@@ -1,0 +1,27 @@
+# Build intermediates (the finished binaries in release/ ARE tracked)
+DuelBotDaemon/build/
+analysis/objs/
+analysis/ghidra_proj/
+analysis/mem/
+analysis/*.exe
+analysis/*.dll
+analysis/*.pdb
+analysis/*.obj
+analysis/functions.json
+analysis/disasm_annotated.txt
+
+# Private runtime copies (regenerate locally from D:\service)
+tests/oracle/
+tests/ours/
+*.log
+*.dmp
+*.tmp
+*.pyc
+__pycache__/
+cfg*.tmp
+
+# Compiler artifacts
+*.obj
+*.pdb
+*.ilk
+*.map

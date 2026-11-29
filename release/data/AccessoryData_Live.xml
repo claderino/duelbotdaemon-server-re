@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="ItemData" release-side="duelbot" type="item" version="1.316">
+	<record alias="Cash_Accessory_Ring_0001" id="80002" level="1" type="accessory"/>
+	<record alias="Cash_Accessory_Earring_0001" id="80003" level="1" type="accessory"/>
+	<record alias="Cash_Accessory_Ring_0002" id="80005" level="1" type="accessory"/>
+	<record alias="Cash_Accessory_Ring_0003" id="80006" level="1" type="accessory"/>
+	<record alias="Cash_Accessory_Necklace_0001" id="80007" level="1" type="accessory"/>
+	<record alias="Cash_Accessory_Ring_0004" id="80008" level="1" type="accessory"/>
+	<record alias="Cash_Accessory_Ring_0005" id="80009" level="1" type="accessory"/>
+	<record alias="Cash_Accessory_Earring_0002" id="80010" level="1" type="accessory"/>
+	<record alias="Cash_Accessory_Earring_0003" id="80011" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Earring_0001" id="80151" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Earring_0002" id="80152" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Earring_0003" id="80153" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Earring_0004" id="80154" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Earring_0005" id="80155" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Earring_0006" id="80156" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Earring_0007" id="80157" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Earring_0008" id="80158" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Earring_0009" id="80159" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Bracelet_0001" id="80558" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Bracelet_0002" id="80559" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Bracelet_0003" id="80560" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_101" id="80561" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_102" id="80561" level="2" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_103" id="80561" level="3" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_104" id="80561" level="4" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_105" id="80561" level="5" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_106" id="80561" level="6" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_107" id="80561" level="7" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_108" id="80561" level="8" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_109" id="80561" level="9" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_110" id="80561" level="10" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_201" id="80562" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_202" id="80562" level="2" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_203" id="80562" level="3" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_204" id="80562" level="4" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_205" id="80562" level="5" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_206" id="80562" level="6" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_207" id="80562" level="7" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_208" id="80562" level="8" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_209" id="80562" level="9" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_210" id="80562" level="10" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_301" id="80563" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_302" id="80563" level="2" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_303" id="80563" level="3" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_304" id="80563" level="4" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_305" id="80563" level="5" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_306" id="80563" level="6" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_307" id="80563" level="7" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_308" id="80563" level="8" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_309" id="80563" level="9" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_310" id="80563" level="10" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_401" id="80564" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_402" id="80564" level="2" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_403" id="80564" level="3" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_404" id="80564" level="4" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_405" id="80564" level="5" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_406" id="80564" level="6" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_407" id="80564" level="7" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_408" id="80564" level="8" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_409" id="80564" level="9" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_410" id="80564" level="10" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_501" id="80565" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_502" id="80565" level="2" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_503" id="80565" level="3" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_504" id="80565" level="4" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_505" id="80565" level="5" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_506" id="80565" level="6" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_507" id="80565" level="7" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_508" id="80565" level="8" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_509" id="80565" level="9" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_510" id="80565" level="10" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_101" id="80566" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_102" id="80566" level="2" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_103" id="80566" level="3" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_104" id="80566" level="4" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_105" id="80566" level="5" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_106" id="80566" level="6" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_107" id="80566" level="7" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_108" id="80566" level="8" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_109" id="80566" level="9" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_110" id="80566" level="10" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_201" id="80567" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_202" id="80567" level="2" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_203" id="80567" level="3" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_204" id="80567" level="4" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_205" id="80567" level="5" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_206" id="80567" level="6" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_207" id="80567" level="7" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_208" id="80567" level="8" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_209" id="80567" level="9" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_210" id="80567" level="10" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_301" id="80568" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_302" id="80568" level="2" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_303" id="80568" level="3" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_304" id="80568" level="4" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_305" id="80568" level="5" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_306" id="80568" level="6" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_307" id="80568" level="7" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_308" id="80568" level="8" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_309" id="80568" level="9" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_310" id="80568" level="10" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_401" id="80569" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_402" id="80569" level="2" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_403" id="80569" level="3" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_404" id="80569" level="4" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_405" id="80569" level="5" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_406" id="80569" level="6" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_407" id="80569" level="7" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_408" id="80569" level="8" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_409" id="80569" level="9" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_410" id="80569" level="10" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_501" id="80570" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_502" id="80570" level="2" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_503" id="80570" level="3" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_504" id="80570" level="4" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_505" id="80570" level="5" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_506" id="80570" level="6" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_507" id="80570" level="7" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_508" id="80570" level="8" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_509" id="80570" level="9" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_510" id="80570" level="10" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0002_101" id="80571" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0002_101" id="80572" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Necklace_0001_110" id="80639" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Necklace_0002_110" id="80640" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Necklace_0003_110" id="80641" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Necklace_0004_110" id="80642" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Necklace_0005_110" id="80643" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Ring_0001_110" id="80644" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Ring_0002_110" id="80645" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Ring_0003_105" id="80646" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Ring_0004_105" id="80647" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Earring_0001_110" id="80648" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Earring_0002_110" id="80649" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Earring_0003_110" id="80650" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0002_110" id="80651" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0003_110" id="80652" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0002_110" id="80653" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0003_110" id="80654" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Earring_0001_001" id="80828" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Ring_0001_001" id="80829" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Earring_0002_001" id="80892" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Ring_0002_001" id="80893" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Soul_0001_301" id="80952" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Ring_0004_110" id="85000" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Earring_0004_110" id="85001" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Necklace_0004_110" id="85002" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Bracelet_0004_110" id="85003" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Belt_0004_110" id="85004" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Ring_0005" id="85005" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Earring_0010" id="85006" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Soul_0002_101" id="85007" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Soul_0002_201" id="85008" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Soul_0002_301" id="85009" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Ring_0006" id="85010" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Earring_0011" id="85011" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Necklace_0006" id="85012" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Earring_0003" id="85013" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Ring_0003" id="85014" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Soul_0003" id="85015" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Ring_0005" id="85016" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Earring_0005" id="85017" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Necklace_0005" id="85018" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Bracelet_0005" id="85019" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Belt_0005" id="85020" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Soul_0004" id="85021" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Ring_0006" id="85022" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Earring_0006" id="85023" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Necklace_0006" id="85024" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Bracelet_0006" id="85025" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Belt_0006" id="85026" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Necklace_0007" id="85027" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Belt_0007" id="85028" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Soul_0005" id="85029" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Soul_0006" id="85030" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0001" id="85031" item-skill-1="ItemSkill_BK_VitaSlash_b2_Lv1_01_1" item-skill-2="ItemSkill_BK_VitaSlash_b2_Lv1_01_2" item-skill-3="ItemSkill_BK_VitaSlash_b2_Lv1_01_3" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0002" id="85032" item-skill-1="ItemSkill_KF_PB_HIGHKICK_b2_Lv1_01_1" item-skill-2="ItemSkill_KF_PB_HIGHKICK_b2_Lv1_01_2" item-skill-3="ItemSkill_KF_PB_HIGHKICK_b2_Lv1_01_3" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0003" id="85033" item-skill-1="ItemSkill_SU_Pollen_LB1_Lv1_01" item-skill-2="ItemSkill_SU_Pollen_LB1_Lv1_02" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0004" id="85034" item-skill-1="ItemSkill_FM_Deal_energy_bomb2_LB1_Lv1_01" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0005" id="85035" item-skill-1="ItemSkill_DE_Explosion_LB1_Lv1_01" item-skill-2="ItemSkill_DE_Explosion_LB1_Lv1_02" item-skill-3="ItemSkill_DE_Explosion_LB1_Lv1_03" item-skill-4="ItemSkill_DE_Explosion_LB1_Lv1_04" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0006" id="85036" item-skill-1="ItemSkill_AS_PoisonBreath_LB1_Lv1_01" item-skill-2="ItemSkill_AS_HeartStab_LB1_Lv1_01" item-skill-3="ItemSkill_AS_HeartStab_LB1_Lv1_02" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0007" id="85037" item-skill-1="ItemSkill_SW_Breeze_Attack_LB1_Lv1_01" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0008" id="85038" item-skill-1="ItemSkill_WL_Hourglass_RdcCoolDown_LB1_Lv1_01" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0009" id="85039" item-skill-1="ItemSkill_SF_FrostWind_LB1_Lv1_01" item-skill-2="ItemSkill_SF_FrostWind_LB1_Lv1_02" item-skill-3="ItemSkill_SF_FrostWind_LB1_Lv1_03" item-skill-4="ItemSkill_SF_FrostWind_LB1_Lv1_04" item-skill-5="ItemSkill_SF_FrostWind_LB1_Lv1_05" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0010" id="85040" item-skill-1="ItemSkill_BK_FireDragon_b2_Lv1_02_1" item-skill-2="ItemSkill_BK_FireDragon_b2_Lv1_02_2" item-skill-3="ItemSkill_BK_FireDragon_b2_Lv1_02_3" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0011" id="85041" item-skill-1="ItemSkill_KF_CrushGround_b2_Lv1_02_1" item-skill-2="ItemSkill_KF_CrushGround_b2_Lv1_02_2" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0012" id="85042" item-skill-1="ItemSkill_SU_Thornbus_LB1_Lv1_01" item-skill-2="ItemSkill_SU_Thornbus_LB1_Lv1_02" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0013" id="85043" item-skill-1="ItemSkill_FM_Deal_energy_bomb_LB2_Lv1_01" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0014" id="85044" item-skill-1="ItemSkill_DE_Wind_LB2_Lv1_01" item-skill-2="ItemSkill_DE_Wind_LB2_Lv1_02" item-skill-3="ItemSkill_DE_Wind_LB2_Lv1_03" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0015" id="85045" item-skill-1="ItemSkill_AS_TimeBomb_LB2_Lv1_01" item-skill-2="ItemSkill_AS_HeartStab_LB2_Lv1_01" item-skill-3="ItemSkill_AS_HeartStab_LB2_Lv1_02" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0016" id="85046" item-skill-1="ItemSkill_SW_Chain_Lightning_LB2_Lv1_01" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0017" id="85047" item-skill-1="ItemSkill_WL_Real_SoulMask_Lv1_01" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0018" id="85048" item-skill-1="ItemSkill_SF_LeaveNuke_LB1_Lv1_01" item-skill-2="ItemSkill_SF_LeaveNuke_LB1_Lv1_02" item-skill-3="ItemSkill_SF_LeaveNuke_LB1_Lv1_03" item-skill-4="ItemSkill_SF_LeaveNuke_LB1_Lv1_04" item-skill-5="ItemSkill_SF_LeaveNuke_LB1_Lv1_05" item-skill-6="ItemSkill_SF_LeaveNuke_LB1_Lv1_06" item-skill-7="ItemSkill_SF_LeaveNuke_LB1_Lv1_07" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Soul_0007" id="85049" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Soul_0008" id="85050" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0001" id="85051" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0002" id="85052" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0003" id="85053" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0004" id="85054" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0005" id="85055" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0006" id="85056" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0007" id="85057" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0008" id="85058" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0009" id="85059" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0010" id="85060" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0011" id="85061" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0012" id="85062" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0013" id="85063" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0014" id="85064" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0015" id="85065" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0016" id="85066" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0017" id="85067" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0018" id="85068" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0019" id="85069" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0020" id="85070" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0021" id="85071" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0022" id="85072" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0023" id="85073" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0024" id="85074" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0025" id="85075" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0026" id="85076" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0027" id="85077" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0028" id="85078" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0029" id="85079" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0030" id="85080" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0031" id="85081" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0032" id="85082" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0033" id="85083" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0034" id="85084" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0035" id="85085" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0036" id="85086" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0037" id="85087" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0038" id="85088" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0039" id="85089" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0040" id="85090" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0041" id="85091" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0042" id="85092" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0043" id="85093" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0044" id="85094" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0045" id="85095" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0046" id="85096" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0047" id="85097" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0048" id="85098" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0049" id="85099" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0050" id="85100" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0051" id="85101" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0052" id="85102" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0053" id="85103" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0054" id="85104" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Soul_0001_101" id="85105" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Soul_0001_102" id="85106" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Soul_0001_103" id="85107" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Soul_0001_104" id="85108" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Soul_0001_105" id="85109" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Soul_0001_106" id="85110" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Soul_0001_107" id="85111" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Soul_0001_108" id="85112" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Soul_0001_109" id="85113" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Soul_0001_110" id="85114" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0019" id="85115" item-skill-1="ItemSkill_PT_bigong_B3_Lv1_01" item-skill-2="ItemSkill_PT_bigong_B3_Lv1_02" item-skill-3="ItemSkill_PT_bigong_B3_Lv1_03" item-skill-4="ItemSkill_PT_bigong_B3_Lv1_04" item-skill-5="ItemSkill_PT_bigong_B3_Lv1_05" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0020" id="85116" item-skill-1="ItemSkill_PT_bigong_B3_Lv2_01" item-skill-2="ItemSkill_PT_bigong_B3_Lv2_02" item-skill-3="ItemSkill_PT_bigong_B3_Lv2_03" item-skill-4="ItemSkill_PT_bigong_B3_Lv2_04" item-skill-5="ItemSkill_PT_bigong_B3_Lv2_05" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0055" id="85117" item-skill-1="ItemSkill_PT_Boomshot_S1_PVP_Lv1_01" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0056" id="85118" item-skill-1="ItemSkill_PT_Wiredash_S1_PVP_Lv2_01" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0057" id="85119" item-skill-1="ItemSkill_PT_StanceChange_S2_Lv1_01" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0058" id="85120" item-skill-1="ItemSkill_PT_StanceChange_S2_Lv2_01" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0059" id="85121" item-skill-1="ItemSkill_PT_Flame_shot_S3_Lv1_01" item-skill-2="ItemSkill_PT_Flame_shot_S3_Lv1_02" item-skill-3="ItemSkill_PT_Flame_shot_S3_Lv1_03" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0060" id="85122" item-skill-1="ItemSkill_PT_Flame_shot_S3_Lv2_01" item-skill-2="ItemSkill_PT_Flame_shot_S3_Lv2_02" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Soul_0009_101" id="85123" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Soul_0009_201" id="85124" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Soul_0009_301" id="85125" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Soul_0009_401" id="85126" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Soul_0009_501" id="85127" level="1" type="accessory"/>
+</table>

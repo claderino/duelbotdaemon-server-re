@@ -1,0 +1,29 @@
+$SKILLFILTER_INTERFACE_VERSION=1
+
+# AIAgent에서 사용하는 스킬 필터 파일
+# 스킬 옵션을 변경한다.
+# Destroyer (변경 시 재 학습이 필요함)
+
+# Common Action
+# @include_file
+@skillfilter_common.csv,
+
+# Skill Action
+#id(alias)	consume_sp	force_movable	ignore_effective	permit
+24001,		-15,		true,			false,				true
+24002,		0,          true,			false,				true
+24003,		0,          true,			false,				true
+24010,		0,          true,			false,				true
+24012,		0,          true,			false,				true
+24013,		0,          true,			false,				true
+24014,		0,          true,			false,				true
+24015,		0,          true,			false,				true
+24091,		0,          true,			false,				true
+24110,		0,          true,			false,				true
+24111,		0,          true,			false,				true
+24114,		0,          true,			false,				true
+24122,		0,          true,			false,				true
+24011,		0,          true,			false,				true
+24261,		0,          true,			false,				true
+24270,		0,          true,			false,				true
+24090,		-120,    	true,			false,				false

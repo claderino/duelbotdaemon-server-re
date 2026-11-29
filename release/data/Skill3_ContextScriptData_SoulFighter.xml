@@ -1,0 +1,1430 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-mversion="0.0.0.1" release-side="duelbot" version="0.1">
+
+<!-- ################   여기부터 기격권사 데이터   ############    여기부터 기격권사 데이터    ############   여기부터 기격권사 데이터 -->
+<!-- #########   여기부터 기격권사 데이터   ############    여기부터 기격권사 데이터    ############   여기부터 기격권사 데이터 -->
+<!-- ##   여기부터 기격권사 데이터   ############    여기부터 기격권사 데이터    ############   여기부터 기격권사 데이터 -->
+
+<contextscript job="기권사">
+
+	<stance abnormal-flag="fast-freezing">
+
+    <!-- 기격 얼음감옥 - 탈출(Tab) -->
+    <layer>
+      <decision>
+        <condition skill="30279"/>
+        <result control-mode="classic" stance="30279" stance-ui-effect="event"/>
+        <result control-mode="bns" stance="30279" stance-ui-effect="event"/>
+      </decision>
+    </layer>
+
+    <!-- 권격 얼음감옥 - 탈출(Tab) -->
+    <layer>
+      <decision>
+        <condition skill="30278"/>
+        <result control-mode="classic" stance="30278" stance-ui-effect="event"/>
+        <result control-mode="bns" stance="30278" stance-ui-effect="event"/>
+      </decision>
+    </layer>
+    
+    	<!-- 얼음감옥 해제 -->
+	<layer>
+		<decision>
+		<condition skill="65013"/>
+			<result context-3="65013" control-mode="classic" skillbar-1="501" skillbar-2="501" skillbar-3="501" skillbar-4="501" skillbar-ui-effect="key-change"/>
+			<result context-3="65013" control-mode="bns" skillbar-1="501" skillbar-2="501" skillbar-3="501" skillbar-4="501" skillbar-ui-effect="key-change"/>
+		</decision>
+	</layer>
+	</stance>
+
+
+<!-- ############################ player 상태 체크 ############################ -->
+
+<!-- player가 제압(마운트) 당했을 때 -->
+
+<!-- ############################ player 상태 체크 ############################ -->
+<stance link="mount" status="link">
+
+  <!-- 기공 스탠스 제압 반격 탈출 성공용 -->
+  <layer>
+    <decision>
+      <condition skill="30381"/>
+      <result control-mode="classic" skillbar-2="30381"/>
+      <result control-mode="bns" skillbar-2="30381"/>
+    </decision>
+  </layer>
+  <!-- 유권 스탠스 제압 반격 탈출 성공용 -->
+  <layer>
+    <decision>
+      <condition skill="30373"/>
+      <result control-mode="classic" skillbar-2="30373"/>
+      <result control-mode="bns" skillbar-2="30373"/>
+    </decision>
+  </layer>
+  <!-- 유권 스탠스 제압 반격 탈출 실패용 -->
+  <layer>
+    <decision>
+      <condition skill="30377"/>
+      <result control-mode="classic" skillbar-2="30377"/>
+      <result control-mode="bns" skillbar-2="30377"/>
+    </decision>
+  </layer>
+  <!-- 기공 스탠스 제압 반격 탈출 실패용 -->
+  <layer>
+    <decision>
+      <condition skill="30373"/>
+      <result control-mode="classic" skillbar-2="30385"/>
+      <result control-mode="bns" skillbar-2="30385"/>
+    </decision>
+  </layer>
+	<!-- 2 탈출 -->
+	<layer>
+		<decision>
+			<condition skill="30271"/>
+				<result control-mode="classic" stance="30271"/>
+				<result control-mode="bns" stance="30271"/>
+		</decision>
+	</layer>
+
+  <!-- 2 탈출 -->
+  <layer>
+    <decision>
+      <condition skill="30275"/>
+      <result control-mode="classic" stance="30275"/>
+      <result control-mode="bns" stance="30275"/>
+    </decision>
+  </layer>
+
+
+  <layer>
+		<decision> 
+			<result control-mode="classic" skillbar-1="501" skillbar-2="501" skillbar-3="501" skillbar-4="501"/>
+			<result control-mode="bns" skillbar-1="501" skillbar-2="501" skillbar-3="501" skillbar-4="501"/>
+		</decision>
+	</layer>
+</stance>
+	
+	
+<!-- ############################ player 상태 체크 ############################ -->
+
+<!-- player가 혼절, 그로기, 다운, 기절 중 -->
+
+<!-- ############################ player 상태 체크 ############################ -->
+
+
+  <stance abnormal-flag="stun">
+    <!-- 탈출 -->
+    <layer>
+      <decision>
+        <condition skill="30270"/>
+        <result control-mode="classic" stance="30270"/>
+        <result control-mode="bns" stance="30270"/>
+      </decision>
+    </layer>
+
+    <!-- 탈출 -->
+    <layer>
+      <decision>
+        <condition skill="30274"/>
+        <result control-mode="classic" stance="30274"/>
+        <result control-mode="bns" stance="30274"/>
+      </decision>
+    </layer>
+
+    <!-- 이탈 -->
+    <layer>
+      <decision>
+        <result cmd-key-down="30252" context-3="501" control-mode="classic" skillbar-1="501" skillbar-2="501" skillbar-3="501" skillbar-4="501" skillbar-ui-effect="key-change"/>
+        <result cmd-key-down="30252" context-3="501" control-mode="bns" skillbar-1="501" skillbar-2="501" skillbar-3="501" skillbar-4="501" skillbar-ui-effect="key-change"/>
+      </decision>
+    </layer>
+
+  </stance>
+
+
+  <stance abnormal-flag="kneel">
+	<!-- 탈출 -->
+	<layer>
+		<decision>
+			<condition skill="30270"/>
+				<result control-mode="classic" stance="30270"/>
+				<result control-mode="bns" stance="30270"/>
+		</decision>
+	</layer>
+
+  <!-- 탈출 -->
+  <layer>
+    <decision>
+      <condition skill="30274"/>
+      <result control-mode="classic" stance="30274"/>
+      <result control-mode="bns" stance="30274"/>
+    </decision>
+  </layer>
+
+	  <!-- 뒤구르기 -->
+      <layer>
+        <decision>
+          <condition skill="30260"/>
+          <result context-3="30260" control-mode="classic" skillbar-ui-effect="key-change"/>
+          <result context-3="30260" control-mode="bns" skillbar-ui-effect="key-change"/>
+        </decision>
+      </layer>
+
+  <!-- 이탈 -->
+  <layer>
+    <decision>
+      <result cmd-key-down="30252" context-3="501" control-mode="classic" skillbar-1="501" skillbar-2="501" skillbar-3="501" skillbar-4="501" skillbar-ui-effect="key-change"/>
+      <result cmd-key-down="30252" context-3="501" control-mode="bns" skillbar-1="501" skillbar-2="501" skillbar-3="501" skillbar-4="501" skillbar-ui-effect="key-change"/>
+    </decision>
+  </layer>
+</stance>
+
+
+  <stance abnormal-flag="swoon">
+    <!-- 탈출 -->
+    <layer>
+      <decision>
+        <condition skill="30270"/>
+        <result control-mode="classic" stance="30270"/>
+        <result control-mode="bns" stance="30270"/>
+      </decision>
+    </layer>
+
+    <!-- 탈출 -->
+    <layer>
+      <decision>
+        <condition skill="30274"/>
+        <result control-mode="classic" stance="30274"/>
+        <result control-mode="bns" stance="30274"/>
+      </decision>
+    </layer>
+
+    <!-- 뒤구르기 -->
+    <layer>
+      <decision>
+        <condition skill="30260"/>
+        <result context-3="30260" control-mode="classic" skillbar-ui-effect="key-change"/>
+        <result context-3="30260" control-mode="bns" skillbar-ui-effect="key-change"/>
+      </decision>
+    </layer>
+
+    <!-- 이탈 -->
+    <layer>
+      <decision>
+        <result cmd-key-down="30252" context-3="501" control-mode="classic" skillbar-1="501" skillbar-2="501" skillbar-3="501" skillbar-4="501" skillbar-ui-effect="key-change"/>
+        <result cmd-key-down="30252" context-3="501" control-mode="bns" skillbar-1="501" skillbar-2="501" skillbar-3="501" skillbar-4="501" skillbar-ui-effect="key-change"/>
+      </decision>
+    </layer>
+  </stance>
+
+
+  <stance abnormal-flag="down">
+  <!-- 탈출 -->
+  <layer>
+    <decision>
+      <condition skill="30270"/>
+      <result control-mode="classic" stance="30270"/>
+      <result control-mode="bns" stance="30270"/>
+    </decision>
+  </layer>
+
+  <!-- 탈출 -->
+  <layer>
+    <decision>
+      <condition skill="30274"/>
+      <result control-mode="classic" stance="30274"/>
+      <result control-mode="bns" stance="30274"/>
+    </decision>
+  </layer>
+
+
+  <!-- 기공 스탠스 회전차기 -->
+  <layer>
+    <decision>
+      <condition skill="30281"/>
+      <result control-mode="classic" skillbar-1="30281"/>
+      <result control-mode="bns" skillbar-1="30281"/>
+    </decision>
+  </layer>
+
+  <!-- 유권 스탠스 회전차기 -->
+  <layer>
+    <decision>
+      <condition skill="30280"/>
+      <result control-mode="classic" skillbar-1="30280"/>
+      <result control-mode="bns" skillbar-1="30280"/>
+    </decision>
+  </layer>
+
+  <!-- 기공 스탠스 반달차기 -->
+  <layer>
+    <decision>
+      <condition skill="30292"/>
+      <result control-mode="classic" skillbar-2="30292"/>
+      <result control-mode="bns" skillbar-2="30292"/>
+    </decision>
+  </layer>
+
+  <!-- 유권 스탠스 반달차기 -->
+  <layer>
+    <decision>
+      <condition skill="30290"/>
+      <result control-mode="classic" skillbar-2="30290"/>
+      <result control-mode="bns" skillbar-2="30290"/>
+    </decision>
+  </layer>
+
+
+  <!-- 뒤구르기 -->
+  <layer>
+    <decision>
+      <condition skill="30260"/>
+      <result context-3="30260" control-mode="classic" skillbar-ui-effect="key-change"/>
+      <result context-3="30260" control-mode="bns" skillbar-ui-effect="key-change"/>
+    </decision>
+  </layer>
+
+  <!-- 이탈 -->
+  <layer>
+    <decision>
+      <result cmd-key-down="30252" context-3="501" control-mode="classic" skillbar-1="501" skillbar-2="501" skillbar-3="501" skillbar-4="501" skillbar-ui-effect="key-change"/>
+      <result cmd-key-down="30252" context-3="501" control-mode="bns" skillbar-1="501" skillbar-2="501" skillbar-3="501" skillbar-4="501" skillbar-ui-effect="key-change"/>
+    </decision>
+  </layer>
+
+</stance>
+
+
+
+	
+	
+<!-- ############################ player 상태 체크 ############################ -->
+<!--                                                                                                                 -->
+<!-- player가 흡공 중 -->
+<!--                                                                                                                 -->
+<!-- ############################ player 상태 체크 ############################ -->
+	
+	<stance link="inhalation-catch" status="linked">
+
+    <!-- 유권 스탠스 흡공 반격 탈출 성공용 -->
+    <layer>
+      <decision>
+        <condition skill="30370"/>
+        <result control-mode="classic" skillbar-2="30370"/>
+        <result control-mode="bns" skillbar-2="30370"/>
+      </decision>
+    </layer>
+    <!-- 기공 스탠스 흡공 반격 탈출 성공용 -->
+    <layer>
+      <decision>
+        <condition skill="30378"/>
+        <result control-mode="classic" skillbar-2="30378"/>
+        <result control-mode="bns" skillbar-2="30378"/>
+      </decision>
+    </layer>
+    <!-- 기공 스탠스  흡공 반격 탈출 실패용 -->
+    <layer>
+      <decision>
+        <condition skill="30382"/>
+        <result control-mode="classic" skillbar-2="30382"/>
+        <result control-mode="bns" skillbar-2="30382"/>
+      </decision>
+    </layer>
+	<!-- 유권 스탠스 흡공 반격 탈출 실패용 -->
+	<layer>
+		<decision>
+			<condition skill="30374"/>
+				<result control-mode="classic" skillbar-2="30374"/>
+				<result control-mode="bns" skillbar-2="30374"/>
+		</decision>
+	</layer>
+
+	<!-- 탈출 -->
+	<layer>
+		<decision>
+			<condition skill="30273"/>
+				<result control-mode="classic" stance="30273"/>
+				<result control-mode="bns" stance="30273"/>
+		</decision>
+	</layer>
+
+    <!-- 탈출 -->
+    <layer>
+      <decision>
+        <condition skill="30277"/>
+        <result control-mode="classic" stance="30277"/>
+        <result control-mode="bns" stance="30277"/>
+      </decision>
+    </layer>
+
+    
+	<!-- default 조건 체크없이 무조건 나옴. 나머지 레이어들이 위에 덮힘. condition태크가 없음. -->
+    <layer>
+    <decision> 
+      <result control-mode="classic" skillbar-1="30361" skillbar-2="501" skillbar-3="501" skillbar-4="501"/>
+      <result control-mode="bns" skillbar-1="30361" skillbar-2="501" skillbar-3="501" skillbar-4="501"/>
+    </decision>
+    </layer>
+	</stance>
+
+	
+<!-- ############################ player 상태 체크 ############################ -->
+<!--                                                                                                                 -->
+<!-- NPC가 흡공 중 -->
+<!--                                                                                                                 -->
+<!-- ############################ player 상태 체크 ############################ -->
+	
+	<stance link="inhalation" status="linked">
+
+	<!-- default 조건 체크없이 무조건 나옴. 나머지 레이어들이 위에 덮힘. condition태크가 없음. -->
+    <layer>
+    <decision> 
+      <result control-mode="classic" skillbar-1="30362" skillbar-2="501" skillbar-3="501" skillbar-4="501"/>
+      <result control-mode="bns" skillbar-1="30362" skillbar-2="501" skillbar-3="501" skillbar-4="501"/>
+    </decision>
+    </layer>
+	</stance>	
+
+
+<!-- ############################ player 상태 체크 ############################ -->
+<!--                                                                                                                 -->
+<!-- player가 장악 중 -->(작업 필요)
+  <!--                                                                                                                 -->
+<!-- ############################ player 상태 체크 ############################ -->
+
+	<stance link="catch" status="linked">
+    <!-- 장악 반격 탈출 성공용 -->
+    <layer>
+      <decision>
+        <condition skill="30371"/>
+        <result control-mode="classic" skillbar-2="30371"/>
+        <result control-mode="bns" skillbar-2="30371"/>
+      </decision>
+    </layer>
+        <!-- 장악 반격 탈출 성공용 -->
+    <layer>
+      <decision>
+        <condition skill="30379"/>
+        <result control-mode="classic" skillbar-2="30379"/>
+        <result control-mode="bns" skillbar-2="30379"/>
+      </decision>
+    </layer>
+    <!-- 장악 반격 탈출 실패용 -->
+    <layer>
+      <decision>
+        <condition skill="30383"/>
+        <result control-mode="classic" skillbar-2="30383"/>
+        <result control-mode="bns" skillbar-2="30383"/>
+      </decision>
+    </layer>
+	<!-- 장악 반격 탈출 실패용 -->
+	<layer>
+		<decision>
+			<condition skill="30375"/>
+				<result control-mode="classic" skillbar-2="30375"/>
+				<result control-mode="bns" skillbar-2="30375"/>
+		</decision>
+	</layer>
+
+	<!-- 탈출 -->
+	<layer>
+		<decision>
+			<condition skill="30272"/>
+				<result control-mode="classic" stance="30272"/>
+				<result control-mode="bns" stance="30272"/>
+		</decision>
+	</layer>
+
+    <!-- 탈출 -->
+    <layer>
+      <decision>
+        <condition skill="30276"/>
+        <result control-mode="classic" stance="30276"/>
+        <result control-mode="bns" stance="30276"/>
+      </decision>
+    </layer>
+
+    <!-- default 조건 체크없이 무조건 나옴. 나머지 레이어들이 위에 덮힘. condition태크가 없음. -->
+    <layer>
+    <decision> 
+      <result control-mode="classic" skillbar-1="30360" skillbar-2="501" skillbar-3="501" skillbar-4="501"/>
+      <result control-mode="bns" skillbar-1="30360" skillbar-2="501" skillbar-3="501" skillbar-4="501"/>
+    </decision>
+    </layer>
+	</stance>
+	
+	
+	
+	
+<!-- ############################ 기격권사 일반 상태 키  ############################ -->
+<!--                                                                                                            	    	-->
+<!--				유권 스탠스			유권 스탠스			유권 스탠스			유권 스탠스 					-->
+<!--                                                                                                                		-->
+<!-- ############################ 기격권사 일반 상태 키  ############################ -->
+	
+	<stance stance="유권" status="stance">
+
+    <layer>
+      <!-- PvE 필살기 -->
+      <decision>
+        <condition skill="35201"/>
+        <result control-mode="classic" special-1="35201" special-ui-effect="event"/>
+        <result control-mode="bns" special-1="35201" special-ui-effect="event"/>
+      </decision>
+      <decision>
+        <condition skill="35200"/>
+        <result control-mode="classic" special-1="35200" special-ui-effect="event"/>
+        <result control-mode="bns" special-1="35200" special-ui-effect="event"/>
+      </decision>
+    </layer>
+
+    <!-- [X] PvP 필살기 -->
+    <layer>
+      <decision>
+        <condition skill="35210"/>
+        <result control-mode="classic" special-2="35210" special-ui-effect="event"/>
+        <result control-mode="bns" special-2="35210" special-ui-effect="event"/>
+      </decision>
+    </layer>
+
+    <!-- [RB] 각성 천룡열권2 콤보 -->
+    <layer>
+      <decision>
+        <condition skill="35159"/>
+        <result context-2="35159" context-ui-effect="event" control-mode="classic"/>
+        <result context-2="35159" context-ui-effect="event" control-mode="bns"/>
+      </decision>
+      <decision>
+        <condition skill="35158"/>
+        <result context-2="35158" context-ui-effect="event" control-mode="classic"/>
+        <result context-2="35158" context-ui-effect="event" control-mode="bns"/>
+      </decision>
+      <decision>
+        <condition skill="35157"/>
+        <result context-2="35157" context-ui-effect="event" control-mode="classic"/>
+        <result context-2="35157" context-ui-effect="event" control-mode="bns"/>
+      </decision>
+      <decision>
+        <condition skill="35156"/>
+        <result context-2="35156" context-ui-effect="event" control-mode="classic"/>
+        <result context-2="35156" context-ui-effect="event" control-mode="bns"/>
+      </decision>
+      <decision>
+        <condition skill="35155"/>
+        <result context-2="35155" context-ui-effect="event" control-mode="classic"/>
+        <result context-2="35155" context-ui-effect="event" control-mode="bns"/>
+      </decision>
+    </layer>
+
+
+
+    <!-- [RB] 각성 천룡열권 콤보 -->
+    <layer>
+      <decision>
+        <condition skill="35154"/>
+        <result context-2="35154" context-ui-effect="event" control-mode="classic"/>
+        <result context-2="35154" context-ui-effect="event" control-mode="bns"/>
+      </decision>
+      <decision>
+        <condition skill="35153"/>
+        <result context-2="35153" context-ui-effect="event" control-mode="classic"/>
+        <result context-2="35153" context-ui-effect="event" control-mode="bns"/>
+      </decision>
+      <decision>
+        <condition skill="35152"/>
+        <result context-2="35152" context-ui-effect="event" control-mode="classic"/>
+        <result context-2="35152" context-ui-effect="event" control-mode="bns"/>
+      </decision>
+      <decision>
+        <condition skill="35151"/>
+        <result context-2="35151" context-ui-effect="event" control-mode="classic"/>
+        <result context-2="35151" context-ui-effect="event" control-mode="bns"/>
+      </decision>
+      <decision>
+        <condition skill="35150"/>
+        <result context-2="35150" context-ui-effect="event" control-mode="classic"/>
+        <result context-2="35150" context-ui-effect="event" control-mode="bns"/>
+      </decision>
+    </layer>
+
+    <layer>
+      <!--각성 창천권2/각성 우벽장2-->
+      <decision>
+        <condition skill="35148"/>
+        <result context-2="35148" context-ui-effect="combo" control-mode="classic"/>
+        <result context-2="35148" context-ui-effect="combo" control-mode="bns"/>
+      </decision>
+      <decision>
+        <condition skill="35147"/>
+        <result context-2="35147" context-ui-effect="event" control-mode="classic"/>
+        <result context-2="35147" context-ui-effect="event" control-mode="bns"/>
+      </decision>
+      <decision>
+        <condition skill="35146"/>
+        <result context-2="35146" context-ui-effect="combo" control-mode="classic"/>
+        <result context-2="35146" context-ui-effect="combo" control-mode="bns"/>
+      </decision>
+      <decision>
+        <condition skill="35145"/>
+        <result context-2="35145" context-ui-effect="event" control-mode="classic"/>
+        <result context-2="35145" context-ui-effect="event" control-mode="bns"/>
+      </decision>
+    </layer>
+
+
+    <layer>
+      <!--각성 창천권/각성 우벽장-->
+        <decision>
+        <condition skill="35143"/>
+        <result context-2="35143" context-ui-effect="combo" control-mode="classic"/>
+        <result context-2="35143" context-ui-effect="combo" control-mode="bns"/>
+      </decision>
+      <decision>
+        <condition skill="35142"/>
+        <result context-2="35142" context-ui-effect="event" control-mode="classic"/>
+        <result context-2="35142" context-ui-effect="event" control-mode="bns"/>
+      </decision>
+      <decision>
+        <condition skill="35141"/>
+        <result context-2="35141" context-ui-effect="combo" control-mode="classic"/>
+        <result context-2="35141" context-ui-effect="combo" control-mode="bns"/>
+      </decision>
+      <decision>
+        <condition skill="35140"/>
+        <result context-2="35140" context-ui-effect="event" control-mode="classic"/>
+        <result context-2="35140" context-ui-effect="event" control-mode="bns"/>
+      </decision>
+    </layer>
+
+
+    <!-- [RB] 천룡열권 콤보 -->
+    <layer>
+      <decision>
+        <condition skill="30074"/>
+        <result context-2="30074" context-ui-effect="event" control-mode="classic"/>
+        <result context-2="30074" context-ui-effect="event" control-mode="bns"/>
+      </decision>
+      <decision>
+        <condition skill="30073"/>
+        <result context-2="30073" context-ui-effect="event" control-mode="classic"/>
+        <result context-2="30073" context-ui-effect="event" control-mode="bns"/>
+      </decision>
+      <decision>
+        <condition skill="30072"/>
+        <result context-2="30072" context-ui-effect="event" control-mode="classic"/>
+        <result context-2="30072" context-ui-effect="event" control-mode="bns"/>
+      </decision>
+      <decision>
+        <condition skill="30071"/>
+        <result context-2="30071" context-ui-effect="event" control-mode="classic"/>
+        <result context-2="30071" context-ui-effect="event" control-mode="bns"/>
+      </decision>
+      <decision>
+        <condition skill="30070"/>
+        <result context-2="30070" context-ui-effect="event" control-mode="classic"/>
+        <result context-2="30070" context-ui-effect="event" control-mode="bns"/>
+      </decision>
+    </layer>
+
+    <!-- 강타 / 대상 기절, 그로기 (근거리) -->
+    <layer>
+      <decision>
+        <condition skill="30320"/>
+        <result control-mode="classic" skillbar-4="30320" skillbar-ui-effect="key-change"/>
+        <result control-mode="bns" skillbar-4="30320" skillbar-ui-effect="key-change"/>
+      </decision>
+    </layer>
+
+    <!-- 공중찍기 (대상 공중) -->
+    <layer>
+      <decision>
+        <condition skill="30330"/>
+        <result context-3="30330" context-ui-effect="key-change" control-mode="classic"/>
+        <result context-3="30330" context-ui-effect="key-change" control-mode="bns"/>
+      </decision>
+    </layer>
+
+    <layer>
+      <!-- [F] 기공파 -->
+      <decision>
+        <condition skill="35160"/>
+        <result context-3="35160" context-ui-effect="event" control-mode="classic"/>
+        <result context-3="35160" context-ui-effect="event" control-mode="bns"/>
+      </decision>
+
+      <!-- [F] 호포 -->
+      <decision>
+        <condition skill="30051"/>
+        <result context-3="30051" context-ui-effect="event" control-mode="classic"/>
+        <result context-3="30051" context-ui-effect="event" control-mode="bns"/>
+      </decision>
+
+      <decision>
+      <condition skill="30050"/>
+      <result context-3="30050" context-ui-effect="event" control-mode="classic"/>
+      <result context-3="30050" context-ui-effect="event" control-mode="bns"/>
+    </decision>
+    </layer>
+
+
+    <!-- [F] 이문정주 성공 시 대쉬 철산고-->
+    <layer>
+      <decision>
+        <condition skill="30032"/>
+        <result context-3="30032" context-ui-effect="event" control-mode="classic"/>
+        <result context-3="30032" context-ui-effect="event" control-mode="bns"/>
+      </decision>
+    </layer>
+
+    <!-- [F] 진각 명중 시 철산고-->
+    <layer>
+      <decision>
+        <condition skill="30030"/>
+        <result context-3="30030" context-ui-effect="event" control-mode="classic"/>
+        <result context-3="30030" context-ui-effect="event" control-mode="bns"/>
+      </decision>
+    </layer>
+
+    <layer>
+      <decision>
+        <condition skill="30040"/>
+        <!-- 섬격권 후 진각 -->
+        <result context-3="30040" context-ui-effect="event" control-mode="classic"/>
+        <result context-3="30040" context-ui-effect="event" control-mode="bns"/>
+      </decision>
+    </layer>
+
+    <!-- [F] 냉기 중첩 시 철산고-->
+    <layer>
+      <decision>
+        <condition skill="30031"/>
+        <result context-3="30031" context-ui-effect="event" control-mode="classic"/>
+        <result context-3="30031" context-ui-effect="event" control-mode="bns"/>
+      </decision>
+    </layer>
+
+    <layer>
+      <decision>
+        <condition skill="30043"/>
+        <!-- 후방 쌍벽장 -->
+        <result context-3="30043" context-ui-effect="event" control-mode="classic"/>
+        <result context-3="30043" context-ui-effect="event" control-mode="bns"/>
+      </decision>
+      <decision>
+        <condition skill="30042"/>
+        <!-- 쌍벽장 -->
+        <result context-3="30042" context-ui-effect="event" control-mode="classic"/>
+        <result context-3="30042" context-ui-effect="event" control-mode="bns"/>
+      </decision>
+      <decision>
+        <condition skill="30041"/>
+        <!-- 후방 쌍벽장 -->
+        <result context-3="30041" context-ui-effect="event" control-mode="classic"/>
+        <result context-3="30041" context-ui-effect="event" control-mode="bns"/>
+      </decision>
+      <decision>
+        <condition skill="30040"/>
+        <!-- 쌍벽장 -->
+        <result context-3="30040" context-ui-effect="event" control-mode="classic"/>
+        <result context-3="30040" context-ui-effect="event" control-mode="bns"/>
+      </decision>
+    </layer>
+
+
+    <!-- [X] 환생 -->
+    <layer>
+      <decision>
+        <condition skill="30350"/>
+        <result control-mode="classic" skillbar-6="30350" skillbar-ui-effect="event"/>
+        <result control-mode="bns" skillbar-6="30350" skillbar-ui-effect="event"/>
+      </decision>
+    </layer>
+
+    <!-- [X] 내공발산 -->
+    <layer>
+      <decision>
+        <condition skill="30145"/>
+        <result context-ui-effect="event" control-mode="classic" skillbar-6="30145"/>
+        <result context-ui-effect="event" control-mode="bns" skillbar-6="30145"/>
+      </decision>
+    </layer>
+    <layer>
+      <decision>
+        <condition skill="30144"/>
+        <result context-ui-effect="event" control-mode="classic" skillbar-6="30144"/>
+        <result context-ui-effect="event" control-mode="bns" skillbar-6="30144"/>
+      </decision>
+    </layer>
+    <layer>
+      <decision>
+        <condition skill="30143"/>
+        <result context-ui-effect="event" control-mode="classic" skillbar-6="30143"/>
+        <result context-ui-effect="event" control-mode="bns" skillbar-6="30143"/>
+      </decision>
+    </layer>
+    <layer>
+      <decision>
+        <condition skill="30142"/>
+        <result context-ui-effect="event" control-mode="classic" skillbar-6="30142"/>
+        <result context-ui-effect="event" control-mode="bns" skillbar-6="30142"/>
+      </decision>
+    </layer>
+    <layer>
+      <decision>
+        <condition skill="30141"/>
+        <result context-ui-effect="event" control-mode="classic" skillbar-6="30141"/>
+        <result context-ui-effect="event" control-mode="bns" skillbar-6="30141"/>
+      </decision>
+    </layer>
+    <layer>
+      <decision>
+        <condition skill="30140"/>
+        <result context-ui-effect="event" control-mode="classic" skillbar-6="30140"/>
+        <result context-ui-effect="event" control-mode="bns" skillbar-6="30140"/>
+      </decision>
+    </layer>
+
+    <layer>
+      <!-- [4] 다리걸기 -->   
+    <decision>
+      <condition skill="30100"/>
+      <result control-mode="classic" skillbar-4="30100"/>
+      <result control-mode="bns" skillbar-4="30100"/>
+    </decision>
+    </layer>
+    
+    <!-- [1] 이문정주 성공 시 배후강타 -->
+    <layer>
+      <decision>
+        <condition skill="30064"/>
+        <result control-mode="classic" skillbar-1="30064" skillbar-ui-effect="event"/>
+        <result control-mode="bns" skillbar-1="30064" skillbar-ui-effect="event"/>
+      </decision>
+    </layer>
+    
+    <!-- [1] 이문정주 타깃 -->
+    <layer>
+      <decision>
+        <condition skill="30061"/>
+        <result context-ui-effect="event" control-mode="classic" skillbar-1="30061"/>
+        <result context-ui-effect="event" control-mode="bns" skillbar-1="30061"/>
+      </decision>
+    </layer>
+
+    <!-- [1] 이문정주 논타깃 -->
+    <layer>
+      <decision>
+        <condition skill="30060"/>
+        <result context-ui-effect="event" control-mode="classic" skillbar-1="30060"/>
+        <result context-ui-effect="event" control-mode="bns" skillbar-1="30060"/>
+      </decision>
+    </layer>
+
+
+    <!-- [RB] 후방 우벽장-->
+    <layer>
+      <decision>
+        <condition skill="30023"/>
+        <result context-2="30023" context-ui-effect="event" control-mode="classic"/>
+        <result context-2="30023" context-ui-effect="event" control-mode="bns"/>
+      </decision>
+    <!-- [RB] 후방 좌벽장-->
+      <decision>
+        <condition skill="30022"/>
+        <result context-2="30022" context-ui-effect="event" control-mode="classic"/>
+        <result context-2="30022" context-ui-effect="event" control-mode="bns"/>
+      </decision>
+    <!-- [RB] 우벽장-->
+      <decision>
+        <condition skill="30021"/>
+        <result context-2="30021" control-mode="classic"/>
+        <result context-2="30021" control-mode="bns"/>
+      </decision>
+    <!-- [RB] 좌벽장-->
+      <decision>
+        <condition skill="30020"/>
+        <result context-2="30020" control-mode="classic"/>
+        <result context-2="30020" control-mode="bns"/>
+      </decision>
+    </layer>
+
+    <!-- 진격권 [2]-->
+    <layer>
+      <decision>
+        <condition skill="30080 "/>
+        <result control-mode="classic" skillbar-2="30080"/>
+        <result control-mode="bns" skillbar-2="30080"/>
+      </decision>
+    </layer>
+
+    <!-- 연환장 -->
+    <layer>
+      <decision>
+        <condition skill="30400"/>
+        <result context-1="30400" context-ui-effect="key-change" control-mode="classic"/>
+        <result context-1="30400" context-ui-effect="key-change" control-mode="bns"/>
+      </decision>
+    </layer>
+
+
+    <!-- 기격포 대지 -->
+    <layer>
+      <decision>
+        <condition skill="35132"/>
+        <result context-1="35132" context-ui-effect="event" control-mode="classic"/>
+        <result context-1="35132" context-ui-effect="event" control-mode="bns"/>
+      </decision>
+      <decision>
+        <condition skill="35131"/>
+        <result context-1="35131" context-ui-effect="event" control-mode="classic"/>
+        <result context-1="35131" context-ui-effect="event" control-mode="bns"/>
+      </decision>
+      <decision>
+        <condition skill="35130"/>
+        <result context-1="35130" context-ui-effect="event" control-mode="classic"/>
+        <result context-1="35130" context-ui-effect="event" control-mode="bns"/>
+      </decision>
+    </layer>
+
+    <!-- R combo -->
+    <layer>
+      <decision>
+        <condition field="state" skill="30001"/>
+        <!-- 강권 Target -->
+        <condition field="combo" skill="30001"/>
+        <result context-1="30001" context-ui-effect="combo" control-mode="classic"/>
+        <result context-1="30001" context-ui-effect="combo" control-mode="bns"/>
+      </decision>
+      <decision>
+        <condition field="state" skill="30002"/>
+        <!-- 선풍권 Target -->
+        <condition field="combo" skill="30002"/>
+        <result context-1="30002" context-ui-effect="combo" control-mode="classic"/>
+        <result context-1="30002" context-ui-effect="combo" control-mode="bns"/>
+      </decision>
+    </layer>
+
+    <layer>
+      <decision>
+        <condition field="state" skill="30004"/>
+        <!-- 강권 NoneTarget / MoveBlock -->
+        <condition field="combo" skill="30004"/>
+        <result context-1="30004" context-ui-effect="combo" control-mode="classic"/>
+        <result context-1="30004" context-ui-effect="combo" control-mode="bns"/>
+      </decision>
+      <decision>
+        <condition field="state" skill="30005"/>
+        <!-- 선풍권 NoneTarget / MoveBlock -->
+        <condition field="combo" skill="30005"/>
+        <result context-1="30005" context-ui-effect="combo" control-mode="classic"/>
+        <result context-1="30005" context-ui-effect="combo" control-mode="bns"/>
+      </decision>
+    </layer>
+
+    <layer>
+      <decision>
+        <condition field="state" skill="30007"/>
+        <!-- 강권 NoneTarget / Free -->
+        <condition field="combo" skill="30007"/>
+        <result context-1="30007" context-ui-effect="combo" control-mode="classic"/>
+        <result context-1="30007" context-ui-effect="combo" control-mode="bns"/>
+      </decision>
+      <decision>
+        <condition field="state" skill="30008"/>
+        <!-- 선풍권 NoneTarget / Free -->
+        <condition field="combo" skill="30008"/>
+        <result context-1="30008" context-ui-effect="combo" control-mode="classic"/>
+        <result context-1="30008" context-ui-effect="combo" control-mode="bns"/>
+      </decision>
+    </layer>
+
+    <layer>
+      <decision>
+        <condition skill="30000"/>
+        <!-- 정권 Target -->
+        <result context-1="30000" control-mode="classic"/>
+        <result context-1="30000" control-mode="bns"/>
+      </decision>
+      <decision>
+        <condition skill="30003"/>
+        <!-- 정권 NoneTarget / MoveBlock -->
+        <result context-1="30003" control-mode="classic"/>
+        <result context-1="30003" control-mode="bns"/>
+      </decision>
+      <decision>
+        <condition skill="30006"/>
+        <!-- 정권 NoneTarget / Free -->
+        <result context-1="30006" control-mode="classic"/>
+        <result context-1="30006" control-mode="bns"/>
+      </decision>
+    </layer>
+
+    <layer>
+      <decision>
+        <condition skill="30115"/>
+        <!-- 패왕권 추가타 -->
+        <result control-mode="classic" skillbar-8="30115" skillbar-ui-effect="event"/>
+        <result control-mode="bns" skillbar-8="30115" skillbar-ui-effect="event"/>
+      </decision>
+      <decision>
+        <condition skill="30114"/>
+        <!-- 패왕권 추가타 -->
+        <result control-mode="classic" skillbar-8="30114" skillbar-ui-effect="event"/>
+        <result control-mode="bns" skillbar-8="30114" skillbar-ui-effect="event"/>
+      </decision>
+      <decision>
+        <condition skill="30113"/>
+        <!-- 패왕권 추가타 -->
+        <result control-mode="classic" skillbar-8="30113" skillbar-ui-effect="event"/>
+        <result control-mode="bns" skillbar-8="30113" skillbar-ui-effect="event"/>
+      </decision>
+      <decision>
+        <condition skill="30112"/>
+        <!-- 패왕권 추가타 -->
+        <result control-mode="classic" skillbar-8="30112" skillbar-ui-effect="event"/>
+        <result control-mode="bns" skillbar-8="30112" skillbar-ui-effect="event"/>
+      </decision>
+      <decision>
+        <condition skill="30111"/>
+        <!-- 패왕권 추가타 /  -->
+        <result control-mode="classic" skillbar-8="30111" skillbar-ui-effect="event"/>
+        <result control-mode="bns" skillbar-8="30111" skillbar-ui-effect="event"/>
+      </decision>
+    </layer>
+
+    <!-- [Z] 내공집중 황룡 -->
+    <layer>
+      <decision>
+        <condition skill="30122"/>
+        <result context-ui-effect="event" control-mode="classic" skillbar-5="30122"/>
+        <result context-ui-effect="event" control-mode="bns" skillbar-5="30122"/>
+      </decision>
+    </layer>
+    <!-- [Z] 내공집중 -->
+    <layer>
+      <decision>
+        <condition skill="30120"/>
+        <result context-ui-effect="event" control-mode="classic" skillbar-5="30120"/>
+        <result context-ui-effect="event" control-mode="bns" skillbar-5="30120"/>
+      </decision>
+    </layer>
+
+    <!-- default 상태. condition태그 없음. 조건 체크없이 무조건 나옴. -->
+	<!-- 타깃 잡기 전 상태로 LB는 Dummy 로 회색 처리. -->
+	<!-- Tab 태세전환> -->
+	<!-- Q : 횡이동, E : 파고들기 -->
+	<!-- 1 이문정주 / 2 진격권(대쉬) / 3 대지파동(CC) / 4 다리걸기(CC) / Z 호신강기(보호막) / X 내공발산(파티 시너지) / C 권무(저항) / V 발경(Nuke) -->
+	<!-- aa: 좌보 / dd: 우보 / ss: 백스텝 -->
+		<layer>
+			<decision>
+				<result cmd-key-double-left="30300" cmd-key-double-right="30310" cmd-key-down="30250" cmd-key-left="30230" cmd-key-right="30240" context-1="30000" context-2="30020" control-mode="classic" skillbar-1="30060" skillbar-2="30080" skillbar-3="30090" skillbar-4="30100" skillbar-5="30120" skillbar-6="30140" skillbar-7="30130" skillbar-8="30110" stance="30150"/>
+				<result cmd-key-double-left="30300" cmd-key-double-right="30310" cmd-key-down="30250" cmd-key-left="30230" cmd-key-right="30240" context-1="30000" context-2="30020" control-mode="bns" skillbar-1="30060" skillbar-2="30080" skillbar-3="30090" skillbar-4="30100" skillbar-5="30120" skillbar-6="30140" skillbar-7="30130" skillbar-8="30110" stance="30150"/>
+			</decision>
+		</layer>
+</stance>
+
+
+<!-- ############################ 기격권사 일반 상태 키  ############################ -->
+<!--                                                                                                            	    	-->
+<!--				기공 스탠스			기공 스탠스			기공 스탠스			기공 스탠스 					-->
+<!--                                                                                                                		-->
+<!-- ############################ 기격권사 일반 상태 키  ############################ -->
+
+	
+<stance stance="기공" status="stance">
+
+  <layer>
+    <!-- PvE 필살기 -->
+    <decision>
+      <condition skill="35201"/>
+      <result control-mode="classic" skillbar-8="35201" skillbar-ui-effect="event"/>
+      <result control-mode="bns" skillbar-8="35201" skillbar-ui-effect="event"/>
+    </decision>
+    <decision>
+      <condition skill="35200"/>
+      <result control-mode="classic" skillbar-8="35200" skillbar-ui-effect="event"/>
+      <result control-mode="bns" skillbar-8="35200" skillbar-ui-effect="event"/>
+    </decision>
+  </layer>
+  
+  <!-- [X] PvP 필살기 -->
+  <layer>
+    <decision>
+      <condition skill="35210"/>
+      <result control-mode="classic" skillbar-6="35210" skillbar-ui-effect="event"/>
+      <result control-mode="bns" skillbar-6="35210" skillbar-ui-effect="event"/>
+    </decision>
+  </layer>
+  
+  <!-- [F] 내공집중 신룡열파 -->
+  <layer>
+    <decision>
+      <condition skill="30347"/>
+      <!-- 신룡열파 콤보3 -->
+      <result context-3="30347" context-ui-effect="combo" control-mode="classic"/>
+      <result context-3="30347" context-ui-effect="combo" control-mode="bns"/>
+    </decision>
+    <decision>
+      <condition skill="30346"/>
+      <!-- 신룡열파 콤보2 -->
+      <result context-3="30346" context-ui-effect="combo" control-mode="classic"/>
+      <result context-3="30346" context-ui-effect="combo" control-mode="bns"/>
+    </decision>
+    <decision>
+      <condition skill="30345"/>
+      <!-- 신룡열파 콤보1 -->
+      <result context-3="30345" context-ui-effect="combo" control-mode="classic"/>
+      <result context-3="30345" context-ui-effect="combo" control-mode="bns"/>
+    </decision>
+    <decision>
+      <condition skill="30344"/>
+      <!-- 신룡열파 -->
+      <result context-3="30344" context-ui-effect="combo" control-mode="classic"/>
+      <result context-3="30344" context-ui-effect="combo" control-mode="bns"/>
+    </decision>
+  </layer>
+  
+  
+  <!-- [F] 공중대상 신룡열파 -->
+  <layer>
+    <decision>
+      <condition skill="30343"/>
+      <!-- 신룡열파 콤보3 -->
+      <result context-3="30343" context-ui-effect="combo" control-mode="classic"/>
+      <result context-3="30343" context-ui-effect="combo" control-mode="bns"/>
+    </decision>
+    <decision>
+      <condition skill="30342"/>
+      <!-- 신룡열파 콤보2 -->
+      <result context-3="30342" context-ui-effect="combo" control-mode="classic"/>
+      <result context-3="30342" context-ui-effect="combo" control-mode="bns"/>
+    </decision>
+    <decision>
+      <condition skill="30341"/>
+      <!-- 신룡열파 콤보1 -->
+      <result context-3="30341" context-ui-effect="combo" control-mode="classic"/>
+      <result context-3="30341" context-ui-effect="combo" control-mode="bns"/>
+    </decision>
+    <decision>
+      <condition skill="30340"/>
+      <!-- 신룡열파 -->
+      <result context-3="30340" context-ui-effect="combo" control-mode="classic"/>
+      <result context-3="30340" context-ui-effect="combo" control-mode="bns"/>
+    </decision>
+  </layer>
+
+
+  <!-- [1] 이문정주 성공 시 배후강타 -->
+  <layer>
+    <decision>
+      <condition skill="30069"/>
+      <result control-mode="classic" skillbar-1="30069" skillbar-ui-effect="event"/>
+      <result control-mode="bns" skillbar-1="30069" skillbar-ui-effect="event"/>
+    </decision>
+  </layer>
+
+
+
+  <!-- [1] 이문정주 타깃 -->
+  <layer>
+    <decision>
+      <condition skill="30066"/>
+      <result context-ui-effect="event" control-mode="classic" skillbar-1="30066"/>
+      <result context-ui-effect="event" control-mode="bns" skillbar-1="30066"/>
+    </decision>
+  </layer>
+
+  <!-- [1] 이문정주 논타깃 -->
+  <layer>
+    <decision>
+      <condition skill="30065"/>
+      <result context-ui-effect="event" control-mode="classic" skillbar-1="30065"/>
+      <result context-ui-effect="event" control-mode="bns" skillbar-1="30065"/>
+    </decision>
+  </layer>
+
+  <!-- [Z] 내공집중 황룡 -->
+  <layer>
+    <decision>
+      <condition skill="30123"/>
+      <result context-ui-effect="event" control-mode="classic" skillbar-5="30123"/>
+      <result context-ui-effect="event" control-mode="bns" skillbar-5="30123"/>
+    </decision>
+  </layer>
+  <!-- [Z] 내공집중 -->
+  <layer>
+    <decision>
+      <condition skill="30121"/>
+      <result context-ui-effect="event" control-mode="classic" skillbar-5="30121"/>
+      <result context-ui-effect="event" control-mode="bns" skillbar-5="30121"/>
+    </decision>
+  </layer>
+
+  <!-- [C] 호신강기 -->
+  <layer>
+    <decision>
+      <condition skill="30131"/>
+      <result context-ui-effect="event" control-mode="classic" skillbar-7="30131"/>
+      <result context-ui-effect="event" control-mode="bns" skillbar-7="30131"/>
+    </decision>
+  </layer>
+
+  <!-- [X] 환생 -->
+  <layer>
+    <decision>
+      <condition skill="30351"/>
+      <result control-mode="classic" skillbar-6="30351" skillbar-ui-effect="event"/>
+      <result control-mode="bns" skillbar-6="30351" skillbar-ui-effect="event"/>
+    </decision>
+  </layer>
+
+  <!-- [X] 내공발산 -->
+  <layer>
+    <decision>
+      <condition skill="30153"/>
+      <result context-ui-effect="event" control-mode="classic" skillbar-6="30153"/>
+      <result context-ui-effect="event" control-mode="bns" skillbar-6="30153"/>
+    </decision>
+  </layer>
+  <layer>
+    <decision>
+      <condition skill="30152"/>
+      <result context-ui-effect="event" control-mode="classic" skillbar-6="30152"/>
+      <result context-ui-effect="event" control-mode="bns" skillbar-6="30152"/>
+    </decision>
+  </layer>
+  <layer>
+    <decision>
+      <condition skill="30149"/>
+      <result context-ui-effect="event" control-mode="classic" skillbar-6="30149"/>
+      <result context-ui-effect="event" control-mode="bns" skillbar-6="30149"/>
+    </decision>
+  </layer>
+  <layer>
+    <decision>
+      <condition skill="30148"/>
+      <result context-ui-effect="event" control-mode="classic" skillbar-6="30148"/>
+      <result context-ui-effect="event" control-mode="bns" skillbar-6="30148"/>
+    </decision>
+  </layer>
+  <layer>
+    <decision>
+      <condition skill="30147"/>
+      <result context-ui-effect="event" control-mode="classic" skillbar-6="30147"/>
+      <result context-ui-effect="event" control-mode="bns" skillbar-6="30147"/>
+    </decision>
+  </layer>
+  <layer>
+    <decision>
+      <condition skill="30146"/>
+      <result context-ui-effect="event" control-mode="classic" skillbar-6="30146"/>
+      <result context-ui-effect="event" control-mode="bns" skillbar-6="30146"/>
+    </decision>
+  </layer>
+
+  <!-- 설빙장 추가 2타 -->
+		<layer>
+			<decision>
+				<condition skill="30212"/>
+					<result context-ui-effect="event" control-mode="classic" skillbar-8="30212"/>
+					<result context-ui-effect="event" control-mode="bns" skillbar-8="30212"/>
+			</decision>
+		</layer>
+  
+  <!-- 설빙장 추가 1타 -->
+		<layer>
+			<decision>
+				<condition skill="30211"/>
+					<result context-ui-effect="event" control-mode="classic" skillbar-8="30211"/>
+					<result context-ui-effect="event" control-mode="bns" skillbar-8="30211"/>
+			</decision>
+		</layer>
+	  
+  <!-- 빙백한포 -->  
+    <layer>
+			<decision>
+				<condition skill="30201"/>
+					<result control-mode="classic" skillbar-4="30201"/>
+					<result control-mode="bns" skillbar-4="30201"/>
+				</decision>
+		</layer>
+
+  <!-- 빙백한포 -->
+  <layer>
+    <decision>
+      <condition skill="30200"/>
+      <result control-mode="classic" skillbar-4="30200"/>
+      <result control-mode="bns" skillbar-4="30200"/>
+    </decision>
+  </layer>
+
+  <!-- 기격포 냉기 -->
+  <layer>
+    <decision>
+      <condition skill="35136"/>
+      <result context-1="35136" context-ui-effect="event" control-mode="classic"/>
+      <result context-1="35136" context-ui-effect="event" control-mode="bns"/>
+    </decision>
+    <decision>
+      <condition skill="35135"/>
+      <result context-1="35135" context-ui-effect="event" control-mode="classic"/>
+      <result context-1="35135" context-ui-effect="event" control-mode="bns"/>
+    </decision>
+    <decision>
+      <condition skill="35134"/>
+      <result context-1="35134" context-ui-effect="event" control-mode="classic"/>
+      <result context-1="35134" context-ui-effect="event" control-mode="bns"/>
+    </decision>
+  </layer>
+
+  <!-- 빙하장 / 동파격 [RB] -->
+  <layer>
+    <decision>
+      <condition skill="30173"/>
+      <result context-2="30173" control-mode="classic"/>
+      <result context-2="30173" control-mode="bns"/>
+    </decision>
+  </layer>
+  <layer>
+    <decision>
+      <condition skill="30172"/>
+      <result context-2="30172" control-mode="classic"/>
+      <result context-2="30172" control-mode="bns"/>
+    </decision>
+  </layer>
+      <layer>
+			<decision>
+				<condition skill="30171"/>
+					<result context-2="30171" control-mode="classic"/>
+					<result context-2="30171" control-mode="bns"/>
+				</decision>
+		</layer>
+    <layer>
+			<decision>
+				<condition skill="30170"/>
+					<result context-2="30170" control-mode="classic"/>
+					<result context-2="30170" control-mode="bns"/>
+				</decision>
+		</layer>
+
+  <!-- 빙하장 / 동파격 이동 [RB] -->
+  <layer>
+    <decision>
+      <condition skill="30177"/>
+      <result context-2="30177" control-mode="classic"/>
+      <result context-2="30177" control-mode="bns"/>
+    </decision>
+  </layer>
+  <layer>
+    <decision>
+      <condition skill="30176"/>
+      <result context-2="30176" control-mode="classic"/>
+      <result context-2="30176" control-mode="bns"/>
+    </decision>
+  </layer>
+  <layer>
+    <decision>
+      <condition skill="30175"/>
+      <result context-2="30175" control-mode="classic"/>
+      <result context-2="30175" control-mode="bns"/>
+    </decision>
+  </layer>
+  <layer>
+    <decision>
+      <condition skill="30174"/>
+      <result context-2="30174" control-mode="classic"/>
+      <result context-2="30174" control-mode="bns"/>
+    </decision>
+  </layer>
+
+  <!-- 기격포 냉기 -->
+  <layer>
+    <decision>
+      <condition skill="35147"/>
+      <result context-1="35147" context-ui-effect="key-change" control-mode="classic"/>
+      <result context-1="35147" context-ui-effect="key-change" control-mode="bns"/>
+    </decision>
+    <decision>
+      <condition skill="35146"/>
+      <result context-1="35146" context-ui-effect="key-change" control-mode="classic"/>
+      <result context-1="35146" context-ui-effect="key-change" control-mode="bns"/>
+    </decision>
+    <decision>
+      <condition skill="35145"/>
+      <result context-1="35145" context-ui-effect="key-change" control-mode="classic"/>
+      <result context-1="35145" context-ui-effect="key-change" control-mode="bns"/>
+    </decision>
+    <decision>
+      <condition skill="35144"/>
+      <result context-1="35144" context-ui-effect="key-change" control-mode="classic"/>
+      <result context-1="35144" context-ui-effect="key-change" control-mode="bns"/>
+    </decision>
+  </layer>
+
+  <!-- 기격포 대지 -->
+  <layer>
+    <decision>
+      <condition skill="35143"/>
+      <result context-1="35143" context-ui-effect="key-change" control-mode="classic"/>
+      <result context-1="35143" context-ui-effect="key-change" control-mode="bns"/>
+    </decision>
+    <decision>
+      <condition skill="35142"/>
+      <result context-1="35142" context-ui-effect="key-change" control-mode="classic"/>
+      <result context-1="35142" context-ui-effect="key-change" control-mode="bns"/>
+    </decision>
+    <decision>
+      <condition skill="35141"/>
+      <result context-1="35141" context-ui-effect="key-change" control-mode="classic"/>
+      <result context-1="35141" context-ui-effect="key-change" control-mode="bns"/>
+    </decision>
+    <decision>
+      <condition skill="35140"/>
+      <result context-1="35140" context-ui-effect="key-change" control-mode="classic"/>
+      <result context-1="35140" context-ui-effect="key-change" control-mode="bns"/>
+    </decision>
+  </layer>
+  
+    <!-- 한빙장 콤보 [LB] -->
+  <layer>
+    <decision>
+      <condition skill="30161"/>
+      <result context-1="30161" control-mode="classic"/>
+      <result context-1="30161" control-mode="bns"/>
+    </decision>
+  </layer>
+  
+    <!-- 한빙장 [LB] -->
+    <layer>
+			<decision>
+				<condition skill="30160"/>
+					<result context-1="30160" control-mode="classic"/>
+					<result context-1="30160" control-mode="bns"/>
+				</decision>
+		</layer>
+  
+    <layer>
+      <decision>
+        <condition skill="30232"/>
+        <result cmd-key-left="30232" cmd-key-right="30242" control-mode="classic"/>
+        <result cmd-key-left="30232" cmd-key-right="30242" control-mode="bns"/>
+      </decision>
+    </layer>
+
+	<!-- default 상태. condition태그 없음. 조건 체크없이 무조건 나옴. -->
+	<!-- 타깃 잡기 전 상태로 LB는 Dummy 로 회색 처리. -->
+	<!-- Tab 태세전환 -->
+	<!-- Q : 화신보, E : 한신보 -->
+	<!-- 1 이문정주 / 2 진공파 / 3 광한지 / 4 빙백한포 / Z 호신강기 / X 내공정진 / C 권무 / V 설빙장 -->
+	<!-- aa: 좌보 / dd: 우보 / ss: 백스텝 -->
+		<layer>
+			<decision>
+				<result cmd-key-double-left="30300" cmd-key-double-right="30310" cmd-key-down="30251" cmd-key-left="30231" cmd-key-right="30241" context-1="30160" context-2="30170" control-mode="classic" skillbar-1="30065" skillbar-2="30180" skillbar-3="30190" skillbar-4="30200" skillbar-5="30121" skillbar-6="30146" skillbar-7="30131" skillbar-8="30210" stance="30151"/>
+				<result cmd-key-double-left="30300" cmd-key-double-right="30310" cmd-key-down="30251" cmd-key-left="30231" cmd-key-right="30241" context-1="30160" context-2="30170" control-mode="bns" skillbar-1="30065" skillbar-2="30180" skillbar-3="30190" skillbar-4="30200" skillbar-5="30121" skillbar-6="30146" skillbar-7="30131" skillbar-8="30210" stance="30151"/>
+			</decision>
+		</layer>
+</stance>
+</contextscript>
+<!-- ################   여기까지 기격권사 데이터   ############    여기까지 기격권사 데이터    ############   여기까지 기격권사 데이터 -->
+<!-- #########   여기까지 기격권사 데이터   ############    여기까지 기격권사 데이터    ############   여기까지 기격권사 데이터 -->
+<!-- ##   여기까지 기격권사 데이터   ############    여기까지 기격권사 데이터    ############   여기까지 기격권사 데이터 -->
+</table>

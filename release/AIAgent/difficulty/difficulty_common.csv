@@ -1,0 +1,7 @@
+﻿$DIFFICULTY_INTERFACE_VERSION=1
+
+# 기본 Difficulty define
+
+# id	common_attack	enab_escape	enb_defense	basic_prob	combo_prob
+# id == 0, default define value
+0,		0.0,			1.0,		1.0,		1.0,		1.0,

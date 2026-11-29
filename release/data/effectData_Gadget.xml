@@ -1,0 +1,1044 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="effect" version="0.237">
+	<record alias="Gadget_BombA_Damage_Lv1" id="80000" level="1" type="hp-damage"/>
+	<record alias="Gadget_BombA_Damage_Lv2" id="80001" level="1" type="hp-damage"/>
+	<record alias="Gadget_BombA_Damage_Lv3" id="80002" level="1" type="hp-damage"/>
+	<record alias="Gadget_PotA_Damage_Lv1" id="80003" level="1" type="hp-damage"/>
+	<record alias="Gadget_PotA_Damage_Lv2" id="80004" level="1" type="hp-damage"/>
+	<record alias="Gadget_PotA_Damage_Lv3" id="80005" level="1" type="hp-damage"/>
+	<record alias="Gadget_PotA_Damage_Lv4" id="80006" level="1" type="hp-damage"/>
+	<record alias="Gadget_ClubA_Damage_Lv1" id="80007" level="1" type="hp-damage"/>
+	<record alias="Gadget_ClubA_Damage_Lv2" id="80008" level="1" type="hp-damage"/>
+	<record alias="Gadget_BowA_Damage_Lv1" id="80009" level="1" type="hp-damage"/>
+	<record alias="Gadget_ShortswordA_Damage_Lv1" id="80010" level="1" type="hp-damage"/>
+	<record alias="Gadget_Healpot_Heal_Lv1" id="80011" level="1" type="interval-hp-heal"/>
+	<record alias="Gadget_SlowswordA_Damage_Lv1" id="80012" level="1" type="hp-damage"/>
+	<record alias="Gadget_SlowswordA_Speeddown_Lv1" function-1="block-hyper" id="80013" level="1" type="stagger"/>
+	<record alias="Gadget_TimebombA_Damage_Lv1" id="80014" level="1" type="hp-damage"/>
+	<record alias="Gadget_Kangsi_Damage_Lv1" id="80015" level="1" type="hp-damage"/>
+	<record alias="Gadget_Firewood_Damage_Lv2" id="80016" level="1" type="hp-damage"/>
+	<record alias="Gadget_Torchlight_Damage_Lv3" id="80017" level="1" type="hp-damage"/>
+	<record alias="Gadget_StoneA_Damage_Lv4" id="80018" level="1" type="hp-damage"/>
+	<record alias="Gadget_BombA2_Damage_Lv1" id="80019" level="1" type="hp-damage"/>
+	<record alias="Gadget_WaterpotA_Damage_Lv1" id="80020" level="1" type="hp-damage"/>
+	<record alias="Gadget_Bone_Damage_Lv1" id="80021" level="1" type="hp-damage"/>
+	<record alias="Gadget_Sesamepot_Damage_Lv1" id="80022" level="1" type="hp-damage"/>
+	<record alias="Gadget_Pastepot_Buff_Lv1" id="80023" level="1" type="buff-max-hp"/>
+	<record alias="Gadget_WaterpotB_Damage_Lv1" id="80024" level="1" type="hp-damage"/>
+	<record alias="Gadget_Test_Shield_parry_Lv1" function-1="immune-damage" function-2="immune-debuff" id="80025" level="1" type="buff-parry"/>
+	<record alias="Gadget_Q_OneHand_BombA_Damage_Lv1" id="80026" level="1" type="hp-damage"/>
+	<record alias="Gadget_Test_Rifle_Damage_Lv1" id="80028" level="1" type="hp-damage"/>
+	<record alias="Gadget_Test_Revolver_Damage_Lv1" id="80029" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_Hades_Lantern_Damage_Lv1" id="80030" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_Ground_SeedA_Damage_Lv1" id="80031" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_YeopSan_BagA_Damage_Lv1" id="80032" level="1" type="hp-damage"/>
+	<record alias="Gadget_OneHand_BombA_Damage_Lv12" id="80033" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_RockColum_Damage_Lv28" id="80034" level="1" type="hp-damage"/>
+	<record alias="Gadget_OneHand_DarkCrazyTribeCloth_Lv23" id="80035" level="1" type="hp-damage"/>
+	<record alias="Gadget_OneHand_TimeBombA_Lv13_damage" id="80038" level="1" type="hp-damage"/>
+	<record alias="Gadget_OneHand_TimeBombA_Lv13_burn" id="80039" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_OneHand_RopeA_Lv15_stun" attribute-1="속박" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80040" level="1" type="stun"/>
+	<record alias="Gadget_TwoHand_RifleA_Lv15_damage" id="80041" level="1" type="melee-physical-attack"/>
+	<record alias="Gadget_TwoHand_RifleA_Lv7_damage" id="80042" level="1" type="melee-physical-attack"/>
+	<record alias="Gadget_OneHand_BombA" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="8000004" level="1" type="stun"/>
+	<record alias="Gadget_Q_PepperA" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="8000006" level="1" type="stun"/>
+	<record alias="Gadget_Q_WaterPotA" function-1="block-hyper" id="8000007" level="1" type="buff-parry"/>
+	<record alias="Gadget_Q_Flash_BangA" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="8000008" level="1" type="stun"/>
+	<record alias="Gadget_Q_Aboil_PotA" id="8000009" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_OneHand_DetecterC_detect_hiding" id="8000011" level="1" type="detect-hiding"/>
+	<record alias="Gadget_OneHand_RockA_stun2" attribute-1="속박" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="8000012" level="1" type="stun"/>
+	<record alias="Gadget_Q_Damage_common" id="80000000" level="1" type="hp-damage"/>
+	<record alias="Gadget_Common_Speedup" id="80000001" level="1" type="Modify-Ability-39"/>
+	<record alias="Gadget_OneHand_TimeBombA_KnockBack_Lv13_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80000390" level="1" type="knockback"/>
+	<record alias="Gadget_OneHand_TimeBombA_KnockBack_Lv13_damage" id="80000391" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_Sesame_PotA_damage" id="80000400" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_Perilla_PotA_buff" id="80000410" level="1" type="buff-parry"/>
+	<record alias="Gadget_Q_PepperA_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80000420" level="1" type="stun"/>
+	<record alias="Gadget_Q_Flash_BangA_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80000430" level="1" type="stun"/>
+	<record alias="Gadget_Q_IronHammerA_Damage" id="80000440" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_FirewoodB_damage" id="80000450" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_SwordA_damage" id="80000460" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_SwordB_damage" id="80000470" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_SwordB_buff" id="80000471" level="1" type="buff-parry"/>
+	<record alias="Gadget_Q_PoisonedNeedleA_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80000482" level="1" type="stun"/>
+	<record alias="Gadget_Q_Dark_SwordA_Damage" id="80000490" level="1" type="hp-damage"/>
+	<record alias="Gadget_OneHand_DetecterA_BurrowScan" id="80000510" level="1" type="burrow-scan"/>
+	<record alias="Gadget_OneHand_DetecterB_BurrowScan" id="80000520" level="1" type="burrow-scan"/>
+	<record alias="Gadget_OneHand_DetecterD_BurrowScan" id="80000530" level="1" type="burrow-scan"/>
+	<record alias="Gadget_OneHand_RockA_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80000540" level="1" type="stun"/>
+	<record alias="Gadget_Q_BomB_PvPvEA_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80000550" level="1" type="stun"/>
+	<record alias="Gadget_Q_BomB_PvPvEA_damage" id="80000551" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_GourdBottleA_death" id="80000570" level="1" type="instantaneous-death"/>
+	<record alias="Gadget_Q_DarkForce_CrystalA_death" id="80000580" level="1" type="instantaneous-death"/>
+	<record alias="Gadget_Q_Flash_BangB_damage" id="80000590" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Shield_All_defense" function-1="immune-damage" function-2="block-move" id="80000610" level="1" type="defence"/>
+	<record alias="Gadget_Q_SwordC_Damage_Lv1" id="80000630" level="1" type="melee-physical-attack"/>
+	<record alias="Gadget_Q_FishA_Damage_Lv1" id="80000640" level="1" type="melee-physical-attack"/>
+	<record alias="Gadget_Q_BombB_Damage_Lv1" id="80000650" level="1" type="melee-physical-attack"/>
+	<record alias="Gadget_Q_BombB_Stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80000651" level="1" type="stun"/>
+	<record alias="Gadget_Q_ShieldA_defense" function-1="immune-damage" id="80000660" level="1" type="defence"/>
+	<record alias="Gadget_Q_SkullA_dispel" id="80000670" level="1" type="dispel-type"/>
+	<record alias="Gadget_Q_SkullA_Stun" attribute-1="속박" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80000671" level="1" type="stun"/>
+	<record alias="Gadget_Q_BombC_Damage_Lv1" id="80000680" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_BombC_Stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80000681" level="1" type="stun"/>
+	<record alias="Gadget_Q_ChainADamage_Lv1" id="80000690" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv1_damage" id="80000700" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv2_damage" id="80000701" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv3_damage" id="80000702" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv4_damage" id="80000703" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv5_damage" id="80000704" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv6_damage" id="80000705" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv7_damage" id="80000706" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv8_damage" id="80000707" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv9_damage" id="80000708" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv10_damage" id="80000709" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv11_damage" id="80000710" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv12_damage" id="80000711" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv13_damage" id="80000712" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv14_damage" id="80000713" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv15_damage" id="80000714" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv16_damage" id="80000715" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv17_damage" id="80000716" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv18_damage" id="80000717" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv19_damage" id="80000718" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv20_damage" id="80000719" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv21_damage" id="80000720" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv22_damage" id="80000721" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv23_damage" id="80000722" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv24_damage" id="80000723" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv25_damage" id="80000724" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv26_damage" id="80000725" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv27_damage" id="80000726" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv28_damage" id="80000727" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv29_damage" id="80000728" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv30_damage" id="80000729" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv31_damage" id="80000730" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv32_damage" id="80000731" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv33_damage" id="80000732" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv34_damage" id="80000733" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv35_damage" id="80000734" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv36_damage" id="80000735" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv37_damage" id="80000736" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv38_damage" id="80000737" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv39_damage" id="80000738" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv40_damage" id="80000739" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv41_damage" id="80000740" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv42_damage" id="80000741" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv43_damage" id="80000742" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv44_damage" id="80000743" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv45_damage" id="80000744" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv46_damage" id="80000745" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv47_damage" id="80000746" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv48_damage" id="80000747" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv49_damage" id="80000748" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv50_damage" id="80000749" level="1" type="hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv1_burn" id="80000800" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv2_burn" id="80000801" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv3_burn" id="80000802" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv4_burn" id="80000803" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv5_burn" id="80000804" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv6_burn" id="80000805" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv7_burn" id="80000806" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv8_burn" id="80000807" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv9_burn" id="80000808" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv10_burn" id="80000809" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv11_burn" id="80000810" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv12_burn" id="80000811" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv13_burn" id="80000812" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv14_burn" id="80000813" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv15_burn" id="80000814" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv16_burn" id="80000815" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv17_burn" id="80000816" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv18_burn" id="80000817" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv19_burn" id="80000818" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv20_burn" id="80000819" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv21_burn" id="80000820" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv22_burn" id="80000821" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv23_burn" id="80000822" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv24_burn" id="80000823" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv25_burn" id="80000824" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv26_burn" id="80000825" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv27_burn" id="80000826" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv28_burn" id="80000827" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv29_burn" id="80000828" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv30_burn" id="80000829" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv31_burn" id="80000830" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv32_burn" id="80000831" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv33_burn" id="80000832" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv34_burn" id="80000833" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv35_burn" id="80000834" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv36_burn" id="80000835" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv37_burn" id="80000836" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv38_burn" id="80000837" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv39_burn" id="80000838" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv40_burn" id="80000839" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv41_burn" id="80000840" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv42_burn" id="80000841" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv43_burn" id="80000842" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv44_burn" id="80000843" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv45_burn" id="80000844" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv46_burn" id="80000845" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv47_burn" id="80000846" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv48_burn" id="80000847" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv49_burn" id="80000848" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TwoHand_Flylizard_Lantern_Lv50_burn" id="80000849" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_Ref_OneHand_HideTool" attribute-1="은신" function-1="block-hyper" id="80000900" level="1" type="marking"/>
+	<record alias="Gadget_Q_TorchlightC_Damage_Lv1" id="80000910" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_TorchlightD_Damage_Lv1" id="80000920" level="1" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv1_Damage" id="80000930" level="1" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv2_Damage" id="80000931" level="2" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv3_Damage" id="80000932" level="3" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv4_Damage" id="80000933" level="4" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv5_Damage" id="80000934" level="5" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv6_Damage" id="80000935" level="6" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv7_Damage" id="80000936" level="7" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv8_Damage" id="80000937" level="8" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv9_Damage" id="80000938" level="9" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv10_Damage" id="80000939" level="10" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv11_Damage" id="80000940" level="11" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv12_Damage" id="80000941" level="12" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv13_Damage" id="80000942" level="13" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv14_Damage" id="80000943" level="14" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv15_Damage" id="80000944" level="15" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv16_Damage" id="80000945" level="16" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv17_Damage" id="80000946" level="17" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv18_Damage" id="80000947" level="18" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv19_Damage" id="80000948" level="19" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv20_Damage" id="80000949" level="20" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv21_Damage" id="80000950" level="21" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv22_Damage" id="80000951" level="22" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv23_Damage" id="80000952" level="23" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv24_Damage" id="80000953" level="24" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv25_Damage" id="80000954" level="25" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv26_Damage" id="80000955" level="26" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv27_Damage" id="80000956" level="27" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv28_Damage" id="80000957" level="28" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv29_Damage" id="80000958" level="29" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv30_Damage" id="80000959" level="30" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv31_Damage" id="80000960" level="31" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv32_Damage" id="80000961" level="32" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv33_Damage" id="80000962" level="33" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv34_Damage" id="80000963" level="34" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv35_Damage" id="80000964" level="35" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv36_Damage" id="80000965" level="36" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv37_Damage" id="80000966" level="37" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv38_Damage" id="80000967" level="38" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv39_Damage" id="80000968" level="39" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv40_Damage" id="80000969" level="40" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv41_Damage" id="80000970" level="41" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv42_Damage" id="80000971" level="42" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv43_Damage" id="80000972" level="43" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv44_Damage" id="80000973" level="44" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv45_Damage" id="80000974" level="45" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv46_Damage" id="80000975" level="46" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv47_Damage" id="80000976" level="47" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv48_Damage" id="80000977" level="48" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv49_Damage" id="80000978" level="49" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv50_Damage" id="80000979" level="50" type="hp-damage"/>
+	<record alias="Gadget_BombA_Lv51_Damage" id="80000980" level="51" type="hp-damage"/>
+	<record alias="Gadget_Q_SapA_damage" id="80000990" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_IronHammerB_damage" id="80001000" level="1" type="hp-damage"/>
+	<record alias="Gadget_Ref_Torchlight_damage" id="80001010" level="25" type="hp-damage"/>
+	<record alias="Gadget_Ref_Torchlight_damage2" id="80001011" level="25" type="hp-damage"/>
+	<record alias="Gadget_Ref_Torchlight_Lv1_burn" id="80001012" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_Ref_OilCask_oily" attribute-1="진드기" id="80001020" level="25" type="internal-injury"/>
+	<record alias="Gadget_Ref_SorceryBomb_damage" id="80001030" level="25" type="hp-damage"/>
+	<record alias="Gadget_Ref_SorceryBomb_midair" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-dodge" function-6="block-bounce" function-7="block-parry" id="80001031" level="1" type="midair-1"/>
+	<record alias="Gadget_Ref_BiYeon_Damage" id="80001040" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_WaterPotD_Damage" id="80001050" level="31" type="hp-damage"/>
+	<record alias="Gadget_Q_DaggerA_Damage" id="80001060" level="29" type="hp-damage"/>
+	<record alias="Gadget_Q_AxeA_Damage" id="80001070" level="29" type="hp-damage"/>
+	<record alias="Gadget_ShockBombA_Lv26_midair" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-dodge" id="80001080" level="1" type="midair-1"/>
+	<record alias="Gadget_ShockBombA_Lv26_Damage" id="80001090" level="31" type="hp-damage"/>
+	<record alias="Gadget_OilCaskA_Lv24_Oily" attribute-1="진드기" id="80001100" level="24" type="internal-injury"/>
+	<record alias="Gadget_TorchlightA_Lv24_Damage" id="80001110" level="24" type="hp-damage"/>
+	<record alias="Gadget_TorchlightA_Lv24_Damage2" id="80001120" level="24" type="hp-damage"/>
+	<record alias="Gadget_TorchlightA_Lv24_burn" id="80001130" level="31" type="hp-damage"/>
+	<record alias="Gadget_BombS_Lv20_damage" id="80001140" level="20" type="melee-physical-attack-hate"/>
+	<record alias="Gadget_CharmA_Damage" id="80001150" level="1" type="hp-damage"/>
+	<record alias="Gadget_CharmA_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80001151" level="1" type="stun"/>
+	<record alias="Gadget_Deadbody_Pest_Damage" attribute-1="독" id="80001160" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_Deadbody_PestSmall_Damage" attribute-1="독" id="80001170" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_Deadbody_HolyMushroom_Heal" id="80001180" level="1" type="interval-hp-heal"/>
+	<record alias="Gadget_Q_BombA_Damage" id="80001190" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_RedBombA_Damage" id="80001200" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_BlueBombA_Swoon" attribute-1="행동불가" attribute-2="혼절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="80001210" level="1" type="swoon"/>
+	<record alias="Gadget_Q_BlueBombA_Damage" id="80001211" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_YellowBombA_Speeddown" function-1="block-hyper" id="80001220" level="1" type="modify-move-speed"/>
+	<record alias="Gadget_Q_BombC2_Damage" id="80001230" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_RifleA_FallDown_Transit" id="80001240" level="1" type="buff-parry"/>
+	<record alias="Gadget_Q_RifleA_Fall" attribute-1="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80001241" level="1" type="midair-1"/>
+	<record alias="Gadget_Q_RifleA_Down" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="80001242" level="1" type="down"/>
+	<record alias="Gadget_Q_RifleA_Damage_Transit" id="80001243" level="1" type="buff-max-hp"/>
+	<record alias="Gadget_Q_RifleA_Damage_Interval" id="80001244" level="1" type="Modify-Ability-30"/>
+	<record alias="Gadget_Q_RifleA_Damage" id="80001245" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_RifleA_DispelBurrow_stack" id="80001246" level="1" type="marking"/>
+	<record alias="Gadget_Q_RifleA_Shot_Damage" id="80001247" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_RockD_Damage" id="80001250" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_RockD_Stun_ImmuneBreak" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80001260" level="1" type="stun"/>
+	<record alias="Gadget_Q_BombD_Damage" id="80001270" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_BombD_Stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80001280" level="1" type="stun"/>
+	<record alias="Gadget_Q_RifleB_Damage" id="80001290" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_BombE_Damage" id="80001300" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_RifleC_Damage" id="80001310" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_CrystalA_Damage" id="80001320" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_CrystalA_Salting" id="80001330" level="1" type="buff-parry"/>
+	<record alias="Gadget_Q_BombF_Damage" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-dodge" function-6="block-bounce" function-7="block-parry" id="80001340" level="1" type="midair-1"/>
+	<record alias="Gadget_Q_DaggerB_Damage" id="80001350" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_DaggerB_Berserker" id="80001360" level="1" type="buff-parry"/>
+	<record alias="Gadget_Q_BombG_Damage" id="80001370" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_BombG_Stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80001380" level="1" type="stun"/>
+	<record alias="Gadget_Q_IronHammerC_Damage" id="80001390" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_DynamiteA_Stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80001400" level="1" type="stun"/>
+	<record alias="Gadget_Q_DynamiteA_Damage" id="80001410" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_GasBombA_Stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80001420" level="1" type="stun"/>
+	<record alias="Gadget_Q_ClubA_Damage" id="80001430" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_GourdBottleB_Damage" id="80001440" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_BombA_Lv32_Damage" id="80001450" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_RedBombB_Knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80001460" level="1" type="knockback"/>
+	<record alias="Gadget_Q_RedBombB_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="80001470" level="1" type="down"/>
+	<record alias="Gadget_Q_RedBombB_Damage" id="80001480" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_RedMarbleA_Damage" id="80001490" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_DBombA_Damage" id="80001500" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_BombC3_Damage" id="80001510" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_BotteA_Damage" id="80001520" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_BotteA_Stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80001530" level="1" type="stun"/>
+	<record alias="Gadget_Q_LumberA_Damage" id="80001540" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_LumberA_Stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80001550" level="1" type="stun"/>
+	<record alias="Gadget_Q_DrumstickA_Damage" id="80001560" level="1" type="hp-damage"/>
+	<record alias="Gadget_AtomA_Green_Damage" id="80001570" level="1" type="hp-damage"/>
+	<record alias="Gadget_AtomA_Red_Damage" id="80001580" level="1" type="hp-damage"/>
+	<record alias="Gadget_AtomA_Blue_Damage" id="80001590" level="1" type="hp-damage"/>
+	<record alias="Gadget_AtomA_Heal_Heal" id="80001600" level="1" type="interval-hp-heal"/>
+	<record alias="Gadget_AtomA_Destroy_Damage" id="80001610" level="1" type="hp-damage"/>
+	<record alias="Gadget_AtomA_Explosion_midair1" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80001620" level="1" type="midair-1"/>
+	<record alias="Gadget_AtomA_Explosion_Damage" id="80001621" level="1" type="hp-damage"/>
+	<record alias="Gadget_AtomB_Heal_Heal" id="80001630" level="1" type="interval-hp-heal"/>
+	<record alias="Gadget_AtomB_Destroy_Damage" id="80001640" level="1" type="hp-damage"/>
+	<record alias="Gadget_AtomB_Explosion_midair1" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80001650" level="1" type="midair-1"/>
+	<record alias="Gadget_AtomB_Explosion_Damage" id="80001651" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_StoneA_Damage" id="80001660" level="1" type="hp-damage"/>
+	<record alias="Gadget_IceBombA_Freezing" attribute-1="이동불가" attribute-2="얼음" function-1="block-move" function-2="block-rotate" id="80001670" level="1" type="frostbite"/>
+	<record alias="Gadget_Q_OrepartsB_Damage" id="80001680" level="1" type="hp-damage"/>
+	<record alias="Gadget_FireBombA_Lv38_Damage" id="80001690" level="1" type="hp-damage"/>
+	<record alias="Gadget_IceBombA_Lv38_freezing" attribute-1="이동불가" attribute-2="얼음" function-1="block-move" function-2="block-rotate" id="80001700" level="1" type="frostbite"/>
+	<record alias="Gadget_BoneA_Damage" id="80001710" level="1" type="hp-damage"/>
+	<record alias="Gadget_TorchlightA_Lv42_Damage" id="80001720" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_AxeB_Damage" id="80001730" level="1" type="hp-damage"/>
+	<record alias="Gadget_BeeHiveB_Damage" id="80001740" level="1" type="hp-damage"/>
+	<record alias="Gadget_BeeHiveB_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80001741" level="1" type="stun"/>
+	<record alias="Gadget_FireBombB_Lv39_Damage" id="80001750" level="1" type="hp-damage"/>
+	<record alias="Gadget_FireBombB_Lv39_DOT" id="80001760" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_Q_StaffA_Damage" id="80001770" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_TorchlightA_2_Damage" id="80001780" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_StaffA_2_Damage" id="80001790" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_BottleB_Stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80001810" level="1" type="stun"/>
+	<record alias="Gadget_Q_BottleB_Damage" id="80001820" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_OrbA_Damage" id="80001830" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_ArconA_Damage" id="80001840" level="1" type="hp-damage"/>
+	<record alias="Gadget_D_BombA_Lv45_Damage" id="80001850" level="1" type="hp-damage"/>
+	<record alias="Gadget_D_BombB_Lv45_Damage" id="80001860" level="1" type="hp-damage"/>
+	<record alias="Gadget_FlameThrowerA_Lv39_Damage" id="80001870" level="1" type="hp-damage"/>
+	<record alias="Gadget_FlameThrowerA_Lv39_DOT" id="80001880" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_LampA_Damage" id="80001890" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_WaterPotE_Damage" id="80001900" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_BagA_Damage" id="80001910" level="1" type="hp-damage"/>
+	<record alias="Gadget_BlueBatA_Damage" id="80001920" level="1" type="hp-damage"/>
+	<record alias="Gadget_ShieldA_defense" id="80001930" level="1" type="defence"/>
+	<record alias="Gadget_ShieldB_defense" id="80001940" level="1" type="defence"/>
+	<record alias="Gadget_BrokenDoorA_defense" id="80001950" level="1" type="defence"/>
+	<record alias="Gadget_FlameThrowerA_Lv14_Damage" id="80001960" level="1" type="hp-damage"/>
+	<record alias="Gadget_FlameThrowerA_Lv14_DOT" id="80001970" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_FlameThrowerA_Lv20_Damage" id="80001980" level="1" type="hp-damage"/>
+	<record alias="Gadget_FlameThrowerA_Lv20_DOT" id="80001990" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_FlameThrowerA_Lv24_Damage" id="80002000" level="1" type="hp-damage"/>
+	<record alias="Gadget_FlameThrowerA_Lv24_DOT" id="80002010" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_FlameThrowerA_Lv30_Damage" id="80002020" level="1" type="hp-damage"/>
+	<record alias="Gadget_FlameThrowerA_Lv30_DOT" id="80002030" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_FlameThrowerA_Lv34_Damage" id="80002040" level="1" type="hp-damage"/>
+	<record alias="Gadget_FlameThrowerA_Lv34_DOT" id="80002050" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_RifleB_Lv44_Damage" id="80002060" level="1" type="hp-damage"/>
+	<record alias="Gadget_D_SpeargunA_Lv45_Shoot_Damage" attribute-1="퀘스트-3" id="80002070" level="1" type="hp-damage"/>
+	<record alias="Gadget_D_SpeargunA_Lv45_Damage" attribute-1="퀘스트-3" id="80002080" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_GourdBottleD_stun" attribute-1="속박" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80002090" level="1" type="stun"/>
+	<record alias="Gadget_Q_GourdBottleD_Damage" id="80002100" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_PoisonNeddleA_kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80002110" level="1" type="kneel"/>
+	<record alias="Gadget_Q_PoisonNeddleA_2_stun" attribute-1="속박" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80002120" level="1" type="stun"/>
+	<record alias="Gadget_Q_RifleC_2_Damage" id="80002130" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_CrapA_Damage" id="80002140" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_StoneA_2_Damage" id="80002150" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_RifleA_2_Damage" id="80002160" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_BombA_3_Damage" id="80002170" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_FlameThrowerA_Damage" id="80002180" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_FlameThrowerA_DOT" id="80002190" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_Q_IronHammerA_2_Damage" id="80002200" level="1" type="hp-damage"/>
+	<record alias="Gadget_AtomA_Heal_Lv39_Heal" id="80002210" level="1" type="interval-hp-heal"/>
+	<record alias="Gadget_AtomA_Destroy_Lv39_Damage" id="80002220" level="1" type="hp-damage"/>
+	<record alias="Gadget_AtomA_Explosion_Lv39_midair1" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="80002230" level="1" type="midair-1"/>
+	<record alias="Gadget_Common_Air_toDown" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="80002231" level="1" type="down"/>
+	<record alias="Gadget_AtomA_Explosion_Lv39_Damage" id="80002240" level="1" type="hp-damage"/>
+	<record alias="Gadget_AtomB_Heal_Lv39_Heal" id="80002250" level="1" type="interval-hp-heal"/>
+	<record alias="Gadget_AtomB_Destroy_Lv39_Damage" id="80002260" level="1" type="hp-damage"/>
+	<record alias="Gadget_AtomB_Explosion_Lv39_midair1" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="80002270" level="1" type="midair-1"/>
+	<record alias="Gadget_AtomB_Explosion_Lv39_Damage" id="80002280" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_BombB_Damage" id="80002290" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_BombA_Lv10_Damage" id="80002300" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_BombH_Damage" id="80002310" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_BombH_stun" attribute-1="속박" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80002320" level="1" type="stun"/>
+	<record alias="Gadget_GinSengA_Lv38_heal" id="80002330" level="1" type="interval-hp-heal"/>
+	<record alias="Gadget_GinSengA_Lv38_sp_heal" attribute-1="치유" id="80002340" level="1" type="sp-heal"/>
+	<record alias="Gadget_PoisonNeddleA_Lv38_Damage" id="80002350" level="1" type="hp-damage"/>
+	<record alias="Gadget_PoisonNeddleA_Lv38_stun" attribute-1="속박" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80002360" level="1" type="stun"/>
+	<record alias="Gadget_RifleA_Lv44_Damage" id="80002370" level="1" type="hp-damage"/>
+	<record alias="Gadget_FlameThrowerA_Lv43_Damage" id="80002380" level="1" type="hp-damage"/>
+	<record alias="Gadget_FlameThrowerA_Lv43_DOT" id="80002390" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_ShieldC_Lv42_detection" id="80002400" level="1" type="defence"/>
+	<record alias="Gadget_ShieldC_Lv42_Counter_Damage" id="80002410" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_BombA_4_Damage" id="80002420" level="1" type="hp-damage"/>
+	<record alias="Gadget_RifleA_Lv17_Damage" id="80002430" level="1" type="hp-damage"/>
+	<record alias="Gadget_RifleA_Lv17_stun" attribute-1="속박" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80002440" level="1" type="stun"/>
+	<record alias="Gadget_Common_equip" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="80002460" level="1" type="Modify-Ability-22"/>
+	<record alias="Gadget_Q_FlameThrowerA_2_Damage" id="80002470" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_FlameThrowerA_2_DOT" id="80002480" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_Q_OrbA_2_Damage" id="80002490" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_OrbA_2_stun" attribute-1="속박" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80002500" level="1" type="stun"/>
+	<record alias="Gadget_Q_PoisonNeddleA_DOT" id="80002510" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_DynamiteA_Lv45_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="80002520" level="1" type="down"/>
+	<record alias="Gadget_AntidotA_dispel" id="80002530" level="1" type="dispel-attribute"/>
+	<record alias="Gadget_RifleA_Lv39_Damage" id="80002540" level="1" type="hp-damage"/>
+	<record alias="Gadget_RifleA_Lv42_Damage" id="80002550" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_OrbB_dispel" id="80002560" level="1" type="dispel-attribute"/>
+	<record alias="Gadget_BombS_Lv20_2_damage" id="80002570" level="1" type="melee-physical-attack-hate"/>
+	<record alias="Gadget_Q_BombA_2_damage" id="80002580" level="1" type="hp-damage"/>
+	<record alias="Gadget_BombS_1_damage" id="80002590" level="1" type="hp-damage"/>
+	<record alias="Gadget_BombS_1_Stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80002600" level="1" type="stun"/>
+	<record alias="Gadget_BombS_Lv36_Damage" id="80002610" level="1" type="hp-damage"/>
+	<record alias="Gadget_BombS_Lv36_Stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80002620" level="1" type="stun"/>
+	<record alias="Gadget_ShieldC_Lv42_Fall" attribute-1="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80002640" level="1" type="midair-1"/>
+	<record alias="Gadget_ShieldC_Lv42_Down" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="80002650" level="1" type="down"/>
+	<record alias="Gadget_BombC_Lv42_1_damage" id="80002660" level="1" type="hp-damage"/>
+	<record alias="Gadget_BombC_Lv42_2_damage" id="80002670" level="1" type="hp-damage"/>
+	<record alias="Gadget_BombC_Lv42_3_damage" id="80002680" level="1" type="hp-damage"/>
+	<record alias="Gadget_BombC_Lv43_1_damage" id="80002690" level="1" type="hp-damage"/>
+	<record alias="Gadget_BombC_Lv43_2_damage" id="80002700" level="1" type="hp-damage"/>
+	<record alias="Gadget_FlameThrowerC_Lv42_1_Damage" id="80002710" level="1" type="hp-damage"/>
+	<record alias="Gadget_FlameThrowerC_Lv42_1_DOT" id="80002720" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_FlameThrowerC_Lv42_2_Damage" id="80002730" level="1" type="hp-damage"/>
+	<record alias="Gadget_FlameThrowerC_Lv42_2_DOT" id="80002740" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_FlameThrowerC_Lv42_3_Damage" id="80002750" level="1" type="hp-damage"/>
+	<record alias="Gadget_FlameThrowerC_Lv42_3_DOT" id="80002760" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_FlameThrowerC_Lv43_1_Damage" id="80002770" level="1" type="hp-damage"/>
+	<record alias="Gadget_FlameThrowerC_Lv43_1_DOT" id="80002780" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_FlameThrowerC_Lv43_2_Damage" id="80002790" level="1" type="hp-damage"/>
+	<record alias="Gadget_FlameThrowerC_Lv43_2_DOT" id="80002800" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_RifleC_Lv42_1_Damage" id="80002810" level="1" type="hp-damage"/>
+	<record alias="Gadget_RifleC_Lv42_2_Damage" id="80002820" level="1" type="hp-damage"/>
+	<record alias="Gadget_RifleC_Lv43_1_Damage" id="80002830" level="1" type="hp-damage"/>
+	<record alias="Gadget_RifleC_Lv43_2_Damage" id="80002840" level="1" type="hp-damage"/>
+	<record alias="Gadget_IronHammerA_Lv40_Damage" id="80002850" level="1" type="hp-damage"/>
+	<record alias="Gadget_RifleC_F_Damage" id="80002860" level="1" type="hp-damage"/>
+	<record alias="Gadget_StoneA_F_Damage" id="80002870" level="1" type="hp-damage"/>
+	<record alias="Gadget_SpeargunA_Lv40_F_Shoot_Damage" id="80002880" level="1" type="hp-damage"/>
+	<record alias="Gadget_SpeargunA_Lv40_F_Damage" id="80002890" level="1" type="hp-damage"/>
+	<record alias="Gadget_BombC_Lv40_F_Stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80002900" level="1" type="stun"/>
+	<record alias="Gadget_HandAxe_F_Damage" id="80002910" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_HandAxe_Lv37_Damage" id="80002920" level="1" type="hp-damage"/>
+	<record alias="Gadget_BombS_In01_damage" id="80002930" level="1" type="hp-damage"/>
+	<record alias="Gadget_RifleS_In01_Damage" id="80002940" level="1" type="hp-damage"/>
+	<record alias="Gadget_EffectBall_In01_instant" attribute-1="독" id="80002950" level="9" type="hp-damage"/>
+	<record alias="Gadget_EffectBall_In01_bleeding" attribute-1="독" id="80002951" level="9" type="bleeding"/>
+	<record alias="Gadget_EffectBall_In02_damage" id="80002960" level="1" type="hp-damage"/>
+	<record alias="Gadget_EffectBall_In03_damage" id="80002970" level="1" type="hp-damage"/>
+	<record alias="Gadget_EffectBall_In03_freezing" attribute-1="이동불가" attribute-2="얼음" function-1="block-move" function-2="block-rotate" id="80002971" level="1" type="frostbite"/>
+	<record alias="Gadget_AntiPoisonBall_01_Heal" id="80002980" level="1" type="interval-hp-heal"/>
+	<record alias="Gadget_AntiPoisonBall_01_dispel_poison" id="80002981" level="1" type="dispel-type"/>
+	<record alias="Gadget_FlameThrowerA_PVE_01_Damage" id="80002990" level="1" type="hp-damage"/>
+	<record alias="Gadget_FlameThrowerA_PVE_01_DOT" id="80002991" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_FlameThrowerA_PVE_02_Damage" id="80003000" level="1" type="hp-damage"/>
+	<record alias="Gadget_FlameThrowerA_PVE_02_DOT" id="80003001" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_EffectBall_In01_2_instant" attribute-1="독" id="80003010" level="9" type="hp-damage"/>
+	<record alias="Gadget_EffectBall_In01_2_bleeding" attribute-1="독" id="80003011" level="9" type="bleeding"/>
+	<record alias="Gadget_EffectBall_In02_2_damage" id="80003020" level="1" type="hp-damage"/>
+	<record alias="Gadget_EffectBall_In03_2_damage" id="80003030" level="1" type="hp-damage"/>
+	<record alias="Gadget_EffectBall_In03_2_freezing" attribute-1="이동불가" attribute-2="얼음" function-1="block-move" function-2="block-rotate" id="80003031" level="1" type="frostbite"/>
+	<record alias="Gadget_SpeargunA_Lv10_Shoot_Damage" id="80003040" level="1" type="hp-damage"/>
+	<record alias="Gadget_SpeargunA_Lv10_Damage" id="80003041" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_FlameThrowerA_Lv10_Damage" id="80003050" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_FlameThrowerA_Lv10_DOT" id="80003051" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_Q_FlameThrowerA_Lv10_2_Damage" id="80003060" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_FlameThrowerA_Lv10_2_DOT" id="80003061" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_TorchlightA_Lv12_damage" attribute-1="퀘스트-3" id="80003070" level="1" type="hp-damage"/>
+	<record alias="Gadget_TorchlightA_Lv12_perdamage" id="80003071" level="1" type="hp-damage"/>
+	<record alias="Gadget_TorchtreeA_Lv12_damage" attribute-1="퀘스트-3" id="80003080" level="1" type="hp-damage"/>
+	<record alias="Gadget_TorchtreeA_Lv12_perdamage" id="80003081" level="1" type="hp-damage"/>
+	<record alias="Gadget_SkullBomb_In01_damage" id="80003090" level="1" type="hp-damage"/>
+	<record alias="Gadget_SkullBomb_In02_damage" id="80003100" level="1" type="hp-damage"/>
+	<record alias="Gadget_SkullBomb_In02_freezing" attribute-1="이동불가" attribute-2="얼음" function-1="block-move" function-2="block-rotate" id="80003101" level="1" type="frostbite"/>
+	<record alias="Gadget_BombS_In02_midair1" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="80003110" level="1" type="midair-1"/>
+	<record alias="Gadget_BlueBatA_In01_damage" id="80003120" level="1" type="hp-damage"/>
+	<record alias="Gadget_EffectBall_In04_spheal" attribute-1="치유" id="80003130" level="1" type="sp-heal"/>
+	<record alias="Gadget_EffectBall_In05_damage" id="80003140" level="1" type="hp-damage"/>
+	<record alias="Gadget_EffectBall_In06_sleepfreeze" attribute-1="행동불가" attribute-2="얼음" attribute-3="얼음감옥" function-1="immune-damage" function-2="block-move" function-3="block-rotate" function-4="block-skill" function-5="immune-debuff" id="80003150" level="1" type="fast-freezing"/>
+	<record alias="Gadget_EffectBall_In07_critical" id="80003160" level="1" type="modify-ability-131"/>
+	<record alias="Gadget_EffectBall_In07_critical_dispel" id="80003170" level="1" type="dispel-type"/>
+	<record alias="Gadget_BombBoxA_In01_damage" id="80003180" level="1" type="hp-damage"/>
+	<record alias="Gadget_Arena_SniperGun_01_Burrow" id="80003190" level="1" type="burrow"/>
+	<record alias="Gadget_Arena_SniperGun_01_BurrowScan" id="80003191" level="1" type="burrow-scan"/>
+	<record alias="Gadget_Arena_SniperGun_01_damage" id="80003192" level="1" type="hp-damage"/>
+	<record alias="Gadget_Tower_Rifle_01_damage" id="80003200" level="1" type="hp-damage"/>
+	<record alias="Gadget_Tower_Rifle_FlameThrower_01_damage" id="80003210" level="1" type="hp-damage"/>
+	<record alias="Gadget_Tower_Rifle_FlameThrower_01_DOT" id="80003211" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_BombB_In01_damage" id="80003220" level="1" type="hp-damage"/>
+	<record alias="Gadget_BombB_In01_Stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80003221" level="1" type="stun"/>
+	<record alias="Gadget_EffectBall_In08_damage" attribute-1="퀘스트-3" id="80003230" level="1" type="hp-damage"/>
+	<record alias="Gadget_EffectBall_In08_DOT" attribute-1="퀘스트-3" id="80003231" level="2" type="interval-hp-damage"/>
+	<record alias="Gadget_EffectBall_In08_DOT_dispel" id="80003232" level="2" type="dispel-type"/>
+	<record alias="Gadget_RifleS_In02_Damage" id="80003240" level="1" type="hp-damage"/>
+	<record alias="Gadget_BombS_In03_damage" id="80003250" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_Rifle_0001_damage" id="80003260" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_IronHammer_0001_damage" id="80003270" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_Rifle_0002__damage" id="80003280" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_WaterPot_0001_damage" id="80003290" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_IcePick_0001_damage" id="80003300" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_GreenBall_0001_damage" id="80003310" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_RedBall_0001_damage" id="80003320" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_IceBomb_0001_freezing" attribute-1="이동불가" attribute-2="얼음" function-1="block-move" function-2="block-rotate" id="80003330" level="1" type="frostbite"/>
+	<record alias="Gadget_Q_BlueBall_0001_damage" id="80003340" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_Torchlight_0005_damage" id="80003350" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_Egg_0002_damage" id="80003360" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_FireWood_0003_damage" id="80003370" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_Bomb_0001_damage" id="80003380" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_FlameThrower_0001_Damage" id="80003390" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_FlameThrower_0001_DOT" id="80003391" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_Q_Bomb_0002_damage" id="80003400" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_Bomb_0003_damage" id="80003410" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_MachineGun_0001_damage" id="80003420" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_PoisonedNeedle_0001_swoon" attribute-1="행동불가" attribute-2="혼절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="80003430" level="1" type="swoon"/>
+	<record alias="Gadget_Q_Rifle_0005_damage" id="80003440" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_BeeHive_0001_damage" id="80003450" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_WoodClub_001_damage" id="80003460" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_Bomb_0004_damage" id="80003470" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_OilBox_0001_damage" id="80003480" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_PoisonedNeedle_0002_swoon" attribute-1="행동불가" attribute-2="혼절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="80003490" level="1" type="swoon"/>
+	<record alias="Gadget_Q_PoisonedNeedle_0003_swoon" attribute-1="행동불가" attribute-2="혼절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="80003500" level="1" type="swoon"/>
+	<record alias="Gadget_Q_PoisonedNeedle_0004_swoon" attribute-1="행동불가" attribute-2="혼절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="80003510" level="1" type="swoon"/>
+	<record alias="Gadget_Q_PoisonedNeedle_0005_swoon" attribute-1="행동불가" attribute-2="혼절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="80003520" level="1" type="swoon"/>
+	<record alias="Gadget_Q_Rifle_0006_damage" id="80003530" level="1" type="hp-damage"/>
+	<record alias="Gadget_Shield_In_01_Counter_Damage" attribute-1="퀘스트-3" id="80003540" level="1" type="hp-damage"/>
+	<record alias="Gadget_Shield_In_01_Throw_Damage" attribute-1="퀘스트-3" id="80003541" level="1" type="hp-damage"/>
+	<record alias="Gadget_Shield_In_01_Counter_Show" id="80003542" level="1" type="Modify-Ability-132"/>
+	<record alias="Gadget_Shield_In_01_Throw_flag" id="80003543" level="1" type="Modify-Ability-132"/>
+	<record alias="Gadget_Shield_In_01_Throw_Cancel" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80003544" level="1" type="Modify-Ability-1"/>
+	<record alias="Gadget_Shield_In_01_Throw_Show" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80003545" level="1" type="Modify-Ability-24"/>
+	<record alias="Gadget_Shield_In_01_Counter_casting" id="80003546" level="1" type="Modify-Ability-24"/>
+	<record alias="Gadget_Shield_In_01_Counter_Front_tumbling" id="80003547" level="1" type="tumbling"/>
+	<record alias="Gadget_Shield_In_01_Counter_Back_tumbling" id="80003548" level="1" type="tumbling"/>
+	<record alias="Gadget_Shield_In_01_Counter_Speeddown" function-1="block-hyper" id="80003549" level="1" type="modify-move-speed"/>
+	<record alias="Gadget_Shield_In_01_Counter_Speeddown_dispel" id="80003550" level="1" type="dispel-type"/>
+	<record alias="Gadget_Shield_In_01_Throw_Damage2" id="80003551" level="1" type="hp-damage"/>
+	<record alias="Gadget_SnowBall_In_04_Damage" id="80003560" level="1" type="hp-damage"/>
+	<record alias="Gadget_SnowBall_In_05_Damage" id="80003561" level="1" type="hp-damage"/>
+	<record alias="Gadget_SnowBall_In_06_Damage" id="80003562" level="1" type="hp-damage"/>
+	<record alias="Gadget_Test_Bomb_damage" id="80003580" level="1" type="hp-damage"/>
+	<record alias="Gadget_Test_Bomb_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80003581" level="1" type="stun"/>
+	<record alias="Gadget_Test_Pot_damage" id="80003590" level="1" type="hp-damage"/>
+	<record alias="Gadget_Test_OnehandSword_damage" id="80003600" level="1" type="hp-damage"/>
+	<record alias="Gadget_Test_TwohandSword_damage" id="80003610" level="1" type="hp-damage"/>
+	<record alias="Gadget_Test_Rifle_damage" id="80003620" level="1" type="hp-damage"/>
+	<record alias="Gadget_Test_Revolver_damage" id="80003630" level="1" type="hp-damage"/>
+	<record alias="Gadget_Test_Shield_defense" id="80003640" level="1" type="defence"/>
+	<record alias="Gadget_Test_Needle_damage" id="80003650" level="1" type="hp-damage"/>
+	<record alias="Gadget_Test_Needle_DOT" id="80003651" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_Test_Torchlight_damage" id="80003660" level="1" type="hp-damage"/>
+	<record alias="Gadget_Test_FlameThrower_damage" id="80003670" level="1" type="hp-damage"/>
+	<record alias="Gadget_Test_FlameThrower_DOT" id="80003671" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_Test_Launcher_Shoot_damage" id="80003680" level="1" type="hp-damage"/>
+	<record alias="Gadget_Test_Launcher_Bomb_damage" id="80003690" level="1" type="hp-damage"/>
+	<record alias="Gadget_Test_Launcher_Bomb_DOT" id="80003691" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_Test_MachineGun_damage" id="80003700" level="1" type="hp-damage"/>
+	<record alias="Gadget_Test_Dagger_damage" id="80003710" level="1" type="hp-damage"/>
+	<record alias="Gadget_Test_SniperGun_damage" id="80003720" level="1" type="hp-damage"/>
+	<record alias="Gadget_Test_Staff_01_blockmove" function-1="block-move" function-2="block-jump" id="80003730" level="1" type="modify-ability-1"/>
+	<record alias="Gadget_Test_Staff_01_modifydamage_caster" id="80003731" level="1" type="modify-ability-36"/>
+	<record alias="Gadget_Test_Staff_01_fire_miss" id="80003732" level="1" type="magnetic-seal"/>
+	<record alias="Gadget_Test_Staff_01_modifydamage" id="80003733" level="1" type="modify-ability-36"/>
+	<record alias="Gadget_Test_Staff_02_CounterFlag" id="80003740" level="1" type="defence"/>
+	<record alias="Gadget_Test_Staff_02_Counter_Hide" attribute-1="은신" id="80003741" level="1" type="hide"/>
+	<record alias="Gadget_Test_Staff_02_Counter_SPHeal3" id="80003742" level="1" type="sp-heal"/>
+	<record alias="Gadget_Test_Staff_02_Counter_SPHeal4_Signal" id="80003743" level="1" type="sp-heal"/>
+	<record alias="Gadget_Test_Staff_02_Counter_Immune" function-1="immune-damage" function-2="immune-debuff" id="80003744" level="1" type="Modify-Ability-122"/>
+	<record alias="Gadget_Test_Staff_02_Counter1" attribute-1="퀘스트-4" function-1="immune-damage" function-2="immune-debuff" id="80003745" level="1" type="Modify-Ability-80"/>
+	<record alias="Gadget_Test_Staff_02_Counter2" attribute-1="퀘스트-4" function-1="immune-damage" function-2="immune-debuff" id="80003746" level="1" type="Modify-Ability-80"/>
+	<record alias="Gadget_Test_Staff_02_Counter3" attribute-1="퀘스트-4" function-1="immune-damage" function-2="immune-debuff" id="80003747" level="1" type="Modify-Ability-80"/>
+	<record alias="Gadget_Q_Bomb_0005_damage" id="80003750" level="1" type="hp-damage"/>
+	<record alias="Gadget_Arena_Rifle_01_damage" id="80003760" level="1" type="hp-damage"/>
+	<record alias="Gadget_Arena_Launcher_01_Shoot_damage" id="80003770" level="1" type="hp-damage"/>
+	<record alias="Gadget_Arena_Launcher_01_Shoot_npc_damage" id="80003771" level="1" type="hp-damage"/>
+	<record alias="Gadget_Arena_Launcher_01_Bomb_damage" id="80003780" level="1" type="hp-damage"/>
+	<record alias="Gadget_Arena_Launcher_01_Bomb_npc_damage" id="80003781" level="1" type="hp-damage"/>
+	<record alias="Gadget_Arena_MachineGun_01_damage" id="80003790" level="1" type="hp-damage"/>
+	<record alias="Gadget_Arena_MachineGun_01_npc_damage" id="80003791" level="1" type="hp-damage"/>
+	<record alias="Gadget_Arena_FlameThrower_01_Damage" id="80003800" level="1" type="hp-damage"/>
+	<record alias="Gadget_Arena_FlameThrower_01_DOT" id="80003801" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_Arena_ShadowBomb_01_blockdash" attribute-1="감속" function-1="block-hyper" id="80003810" level="1" type="dash-block"/>
+	<record alias="Gadget_Arena_Staff_01_Power" id="80003820" level="1" type="Modify-Ability-136"/>
+	<record alias="Gadget_Arena_Staff_02_modifydamage_caster" id="80003830" level="1" type="modify-ability-36"/>
+	<record alias="Gadget_Arena_Staff_02_Firemiss" id="80003831" level="1" type="magnetic-seal"/>
+	<record alias="Gadget_Arena_Staff_03_heal" id="80003840" level="1" type="interval-hp-heal"/>
+	<record alias="Gadget_AntiPoison_0001_dispel_poison" id="80003850" level="1" type="dispel-type"/>
+	<record alias="Gadget_AntiPoison_0001_Heal" attribute-1="회복" id="80003851" level="1" type="hp-heal"/>
+	<record alias="Gadget_Q_Bomb_0006_damage" id="80003860" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_Rifle_0007_damage" id="80003870" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_WaterPot_0002_damage" id="80003880" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_Rifle_0008_Damage" id="80003890" level="1" type="hp-damage"/>
+	<record alias="Gadget_MachineGun_Lv50_damage" id="80003900" level="1" type="hp-damage"/>
+	<record alias="Gadget_FlameThrower_Lv50_damage" id="80003910" level="1" type="hp-damage"/>
+	<record alias="Gadget_FlameThrower_Lv50_DOT" id="80003911" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_SkullBomb_Lv50_Damage" id="80003920" level="1" type="hp-damage"/>
+	<record alias="Gadget_RedBall_In01_damage" attribute-1="퀘스트-3" attribute-2="얼어붙음" id="80003930" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_Bomb_0007_damage" id="80003940" level="1" type="hp-damage"/>
+	<record alias="Gadget_Common_FlagChk_Damage" id="80003950" level="1" type="hp-damage"/>
+	<record alias="Gadget_FlameThrower_0002_damage" id="80003960" level="1" type="hp-damage"/>
+	<record alias="Gadget_FlameThrower_0002_DOT" id="80003961" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_Q_Launcher_01_damage" id="80003970" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_Launcher_01_dot" id="80003980" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_Q_Launcher_01_Bomb_damage" id="80003981" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_Rifle_0009_Damage" id="80003990" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_Rifle_0010_Damage" id="80004000" level="1" type="hp-damage"/>
+	<record alias="Gadget_BombS_In04_damage" id="80004010" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_ExBall_0001_damage" id="80004020" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_ExBall_0001midair" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-dodge" function-6="block-bounce" function-7="block-parry" id="80004030" level="1" type="midair-1"/>
+	<record alias="Gadget_MachineGun_Lv47_damage" id="80004040" level="1" type="hp-damage"/>
+	<record alias="Gadget_NokRimDo_Bomb_0003_damage" id="80004050" level="1" type="hp-damage"/>
+	<record alias="Gadget_NokRimDo_HandAxe_0001_Damage" id="80004060" level="1" type="hp-damage"/>
+	<record alias="Gadget_FlameThrower_In01_damage" id="80004070" level="1" type="hp-damage"/>
+	<record alias="Gadget_FlameThrower_In01_DOT" id="80004071" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_BombS_In05_damage" id="80004080" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_FlameThrower_0003_damage" attribute-1="퀘스트-3" id="80004090" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_FlameThrower_0003_DOT" id="80004091" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_Q_FlameThrower_0003_kill" id="80004092" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_FlameThrower_0004_damage" id="80004100" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_FlameThrower_0004_DOT" id="80004101" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_Q_SnowBall_0001_damage" id="80004110" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_Rifle_0011_Damage" id="80004120" level="1" type="hp-damage"/>
+	<record alias="Gadget_Arena_EffectBall_01_buff1" id="80004130" level="1" type="modify-ability-131"/>
+	<record alias="Gadget_EffectBall_In10_buff1" id="80004140" level="1" type="modify-ability-131"/>
+	<record alias="Gadget_Q_Bomb_0008_damage" id="80004150" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_Bomb_0008_midair" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-dodge" id="80004151" level="1" type="midair-1"/>
+	<record alias="Gadget_Q_Bomb_0009_damage" id="80004160" level="1" type="hp-damage"/>
+	<record alias="Gadget_EffectBall_In11_buff" id="80004170" level="1" type="modify-ability-132"/>
+	<record alias="Gadget_EffectBall_In11_heal" id="80004180" level="1" type="interval-hp-heal"/>
+	<record alias="Gadget_NokRimDo_Bomb_0002_Debuff1" attribute-1="얼음" id="80004190" level="1" type="modify-ability-132"/>
+	<record alias="Gadget_NokRimDo_Bomb_0002_Debuff2" id="80004191" level="1" type="modify-ability-132"/>
+	<record alias="Gadget_NokRimDo_Bomb_0002_Debuff3" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-dodge" function-6="block-bounce" function-7="block-parry" id="80004192" level="1" type="modify-ability-132"/>
+	<record alias="Gadget_NokRimDo_Bomb_0002_Damage" attribute-1="퀘스트-3" id="80004193" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_Rifle_0003_Damage" id="80004200" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_FlameThrower_0002_Damage" id="80004210" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_FlameThrower_0002_DOT" id="80004211" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_SnowBall_In_01_Damage" attribute-1="퀘스트-3" attribute-2="얼어붙음" id="80004220" level="1" type="hp-damage"/>
+	<record alias="Gadget_SnowBall_In_02_Damage" id="80004230" level="1" type="hp-damage"/>
+	<record alias="Gadget_SnowBall_In_03_Damage" id="80004240" level="1" type="hp-damage"/>
+	<record alias="Gadget_WebShooter_0001_FallDown_Transit" id="80004250" level="1" type="buff-parry"/>
+	<record alias="Gadget_WebShooter_0001_Fall" attribute-1="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80004251" level="1" type="midair-1"/>
+	<record alias="Gadget_WebShooter_0001_Down" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="80004252" level="1" type="down"/>
+	<record alias="Gadget_WebShooter_0001_Damage_Transit" id="80004253" level="1" type="buff-max-hp"/>
+	<record alias="Gadget_WebShooter_0001_Damage_Interval" id="80004254" level="1" type="Modify-Ability-30"/>
+	<record alias="Gadget_WebShooter_0001_Damage" id="80004255" level="1" type="hp-damage"/>
+	<record alias="Gadget_WebShooter_0001_DispelBurrow_stack" id="80004256" level="1" type="marking"/>
+	<record alias="Gadget_WebShooter_0001_Shot_Damage" id="80004257" level="1" type="hp-damage"/>
+	<record alias="Gadget_BlueBall_0001_FallDown_Transit" id="80004260" level="1" type="buff-parry"/>
+	<record alias="Gadget_BlueBall_0001_Fall" attribute-1="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80004261" level="1" type="midair-1"/>
+	<record alias="Gadget_BlueBall_0001_Down" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="80004262" level="1" type="down"/>
+	<record alias="Gadget_BlueBall_0001_Damage_Transit" id="80004263" level="1" type="buff-max-hp"/>
+	<record alias="Gadget_BlueBall_0001_Damage_Interval" id="80004264" level="1" type="Modify-Ability-30"/>
+	<record alias="Gadget_BlueBall_0001_Damage" id="80004265" level="1" type="hp-damage"/>
+	<record alias="Gadget_BlueBall_0001_DispelBurrow_stack" id="80004266" level="1" type="marking"/>
+	<record alias="Gadget_BlueBall_0001_Shot_Damage" id="80004267" level="1" type="hp-damage"/>
+	<record alias="Gadget_MachineGun_Lv50_Lv2_damage" id="80004270" level="1" type="hp-damage"/>
+	<record alias="Gadget_EffectBall_In12_buff" id="80004280" level="1" type="modify-ability-131"/>
+	<record alias="Gadget_SniperGun_In01_damage" id="80004290" level="1" type="hp-damage"/>
+	<record alias="Gadget_SniperGun_In01_damage_PungNyeon" id="80040000" level="1" type="hp-damage"/>
+	<record alias="Gadget_FlameThrower_Lv50_Lv2_damage" id="80004300" level="1" type="hp-damage"/>
+	<record alias="Gadget_FlameThrower_Lv50_Lv2_DOT" id="80004301" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_EffectBall_In13_sleepfreeze" attribute-1="행동불가" attribute-2="얼음" attribute-3="얼음감옥" function-1="immune-damage" function-2="block-move" function-3="block-rotate" function-4="block-skill" function-5="immune-debuff" id="80004310" level="1" type="fast-freezing"/>
+	<record alias="Gadget_RedBall_0001_FallDown_Transit" id="80004320" level="1" type="buff-parry"/>
+	<record alias="Gadget_RedBall_0001_Fall" attribute-1="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80004321" level="1" type="midair-1"/>
+	<record alias="Gadget_RedBall_0001_Down" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="80004322" level="1" type="down"/>
+	<record alias="Gadget_RedBall_0001_Damage_Transit" id="80004323" level="1" type="buff-max-hp"/>
+	<record alias="Gadget_RedBall_0001_Damage_Interval" id="80004324" level="1" type="Modify-Ability-30"/>
+	<record alias="Gadget_RedBall_0001_Damage" id="80004325" level="1" type="hp-damage"/>
+	<record alias="Gadget_RedBall_0001_DispelBurrow_stack" id="80004326" level="1" type="marking"/>
+	<record alias="Gadget_RedBall_0001_Shot_Damage" id="80004327" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_FlameThrower_0005_damage" attribute-1="퀘스트-3" id="80004330" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_FlameThrower_0005_DOT" id="80004331" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_Q_FlameThrower_0005_perdamage" id="80004332" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_FlameThrower_0006_damage" attribute-1="퀘스트-3" id="80004340" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_FlameThrower_0006_DOT" id="80004341" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_Arena_Bomb_Ice_01_damage" id="80004350" level="1" type="hp-damage"/>
+	<record alias="Gadget_Arena_Bomb_Ice_01_npc_damage" id="80004351" level="1" type="hp-damage"/>
+	<record alias="Gadget_Arena_Bomb_Ice_01_freezing" attribute-1="이동불가" attribute-2="얼음" function-1="block-move" function-2="block-rotate" id="80004352" level="1" type="frostbite"/>
+	<record alias="Gadget_BombS_In06_damage" attribute-1="퀘스트-3" id="80004360" level="1" type="hp-damage"/>
+	<record alias="Gadget_BombS_In07_damage" id="80004370" level="1" type="hp-damage"/>
+	<record alias="Gadget_Launcher_In01_damage" id="80004380" level="1" type="hp-damage"/>
+	<record alias="Gadget_Launcher_In02_damage" id="80004390" level="1" type="hp-damage"/>
+	<record alias="Gadget_Launcher_In03_damage" id="80004400" level="1" type="hp-damage"/>
+	<record alias="Gadget_Launcher_In04_damage" id="80004410" level="1" type="hp-damage"/>
+	<record alias="Gadget_IronHammerA_In01_Damage" id="80004420" level="1" type="hp-damage"/>
+	<record alias="Gadget_BlueBall_In01_01_spheal" attribute-1="치유" id="80004430" level="1" type="sp-heal"/>
+	<record alias="Gadget_BlueBall_In01_01_buff" id="80004431" level="1" type="modify-ability-131"/>
+	<record alias="Gadget_EffectBall_01_buff" id="80004440" level="1" type="modify-ability-131"/>
+	<record alias="Gadget_BlueBall_0002_Down" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" id="80004450" level="1" type="modify-ability-131"/>
+	<record alias="Gadget_BlueBall_0002_damage" id="80004451" level="1" type="hp-damage"/>
+	<record alias="Gadget_MachineGun_Lv50_03_damage" id="80004460" level="1" type="hp-damage"/>
+	<record alias="Gadget_RedBombB_02_damage" id="80004470" level="1" type="hp-damage"/>
+	<record alias="Gadget_BatA_0001_Damage" id="80004480" level="1" type="hp-damage"/>
+	<record alias="Gadget_BatA_0001_SmokeScreen" id="80004481" level="1" type="smokescreen"/>
+	<record alias="Gadget_BlueBall_In01_02_Damage" attribute-1="퀘스트-3" id="80004490" level="1" type="hp-damage"/>
+	<record alias="Gadget_EffectBall_Su01_buff" id="80004500" level="1" type="modify-ability-131"/>
+	<record alias="Gadget_MachineGun_Su01_damage" id="80004510" level="1" type="hp-damage"/>
+	<record alias="Gadget_MachineGun_Su01_npc_damage" id="80004511" level="1" type="hp-damage"/>
+	<record alias="Gadget_MachineGun_Su01_damage_PungNyeon" id="80041000" level="1" type="hp-damage"/>
+	<record alias="Gadget_MachineGun_Su01_npc_damage_PungNyeon" id="80041001" level="1" type="hp-damage"/>
+	<record alias="Gadget_FlameThrower_Su01_Damage" id="80004520" level="1" type="hp-damage"/>
+	<record alias="Gadget_FlameThrower_Su01_npc_Damage" id="80004521" level="1" type="hp-damage"/>
+	<record alias="Gadget_Bomb_Su01_Damage" id="80004530" level="1" type="hp-damage"/>
+	<record alias="Gadget_Bomb_Su01_npc_Damage" id="80004531" level="1" type="hp-damage"/>
+	<record alias="Gadget_SniperGun_Su01_damage" id="80004540" level="1" type="hp-damage"/>
+	<record alias="Gadget_SniperGun_Su01_npc_damage" id="80004541" level="1" type="hp-damage"/>
+	<record alias="Gadget_EffectBall_In14_buff" id="80004550" level="1" type="modify-ability-131"/>
+	<record alias="Gadget_Arena_EffectBall_02_buff1" id="80004560" level="1" type="modify-ability-133"/>
+	<record alias="Gadget_RedBombB_In01_damage" id="80004570" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_BeonA_Bomb_001_damage" id="80004580" level="1" type="hp-damage"/>
+	<record alias="Gadget_EffectBall_In15_buff" function-1="immune-damage" function-2="immune-debuff" id="80004590" level="1" type="invincible"/>
+	<record alias="Gadget_EffectBall_In15_heal" attribute-1="회복" id="80004591" level="1" type="hp-heal"/>
+	<record alias="Gadget_Q_FlameThrower_Water_damage" id="80004600" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_WoodClub_002_damage" id="80004610" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_WaterPot_0003_damage" id="80004620" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_WaterPot_0004_damage" id="80004621" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_DoubleFire_0001_damage" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="80004630" level="1" type="knockback"/>
+	<record alias="Gadget_Q_DoubleFire_0001_damage_kneel" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="80004631" level="1" type="kneel"/>
+	<record alias="Gadget_Q_Bomb_Epic6_damage" id="80004633" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_MachineGun_Epic6_damage" id="80004634" level="1" type="hp-damage"/>
+	<record alias="Gadget_Akmong_EffectBall_0001_buff" attribute-1="퀘스트-3" id="80004635" level="1" type="hp-heal"/>
+	<record alias="Gadget_EffectBall_02_critical" id="80004636" level="1" type="modify-ability-132"/>
+	<record alias="Gadget_EffectBall_A" attribute-1="마성-1" id="80004637" level="1" type="modify-ability-133"/>
+	<record alias="Gadget_EffectBall_B" attribute-1="마성-1" id="80004638" level="1" type="modify-ability-133"/>
+	<record alias="Gadget_EffectBall_C" attribute-1="마성-1" id="80004639" level="1" type="modify-ability-133"/>
+	<record alias="Gadget_EffectBall_AB" attribute-1="마성-2" id="80004640" level="1" type="modify-ability-133"/>
+	<record alias="Gadget_EffectBall_AC" attribute-1="마성-2" id="80004641" level="1" type="modify-ability-133"/>
+	<record alias="Gadget_EffectBall_BC" attribute-1="마성-2" id="80004642" level="1" type="modify-ability-133"/>
+	<record alias="Gadget_EffectBall_ABC" attribute-1="마성-3" id="80004643" level="1" type="modify-ability-133"/>
+	<record alias="Gadget_HuekUmm_BombBox_damage" id="80004644" level="1" type="hp-damage"/>
+	<record alias="Gadget_Akmong_EffectBall_0001_buff_PC" id="80004645" level="1" type="hp-heal"/>
+	<record alias="Gadget_HuekUmmLim_Speedup" id="80004650" level="1" type="Modify-Ability-39"/>
+	<record alias="Gadget_PoisonedNeedle_0001_swoon" attribute-1="행동불가" attribute-2="혼절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="80004660" level="1" type="swoon"/>
+	<record alias="Gadget_Dispel_Poison_HuekChang" id="80004670" level="1" type="dispel-attribute"/>
+	<record alias="Gadget_Dispel_HealPower_Down_HuekChang" id="80004671" level="1" type="dispel-type"/>
+	<record alias="Gadget_Heal_PC_HuekChang" id="80004672" level="1" type="hp-heal"/>
+	<record alias="Gadget_HuekUmmLim_Bomb_Speeddown" attribute-1="마성-2" function-1="block-hyper" function-2="block-skill" id="80004673" level="1" type="modify-ability-132"/>
+	<record alias="Gadget_PierceUp_Buff" id="80004674" level="1" type="modify-ability-131"/>
+	<record alias="Gadget_EffectBall_In19_buff" id="80004675" level="1" type="Modify-Ability-69"/>
+	<record alias="Gadget_EffectBall_In20_buff" id="80004676" level="1" type="Modify-Ability-69"/>
+	<record alias="Gadget_HaeJukSun_Bomb_0001_Damage" id="80004680" level="1" type="hp-damage"/>
+	<record alias="Gadget_CH_Event_Damage_Defend_Boom_Damage" id="80032700" level="1" type="hp-damage"/>
+	<record alias="Gadget_EffectBall_In15" id="80004677" level="1" type="modify-ability-131"/>
+	<record alias="Gadget_EffectBall_critical_buff" id="80004678" level="1" type="Modify-Ability-140"/>
+	<record alias="Gadget_EffectBall_ABC_buff" attribute-1="마성-3" id="80004679" level="1" type="modify-ability-133"/>
+	<record alias="Gadget_PierceUp_Buff_HuekChang_Event_B" id="80004681" level="1" type="modify-ability-131"/>
+	<record alias="Gadget_CH_Event_Damage_Defend_Boom_Damage_flag" id="80032701" level="1" type="hp-damage"/>
+	<record alias="Gadget_HuekChang_SnowGun_damage" id="80032900" level="1" type="hp-damage"/>
+	<record alias="Gadget_HuekChang_Bomb_damage" id="80033000" level="1" type="hp-damage"/>
+	<record alias="Gadget_HuekChang_Heal_Bomb_diff" id="80034000" level="1" type="hp-heal"/>
+	<record alias="Gadget_EffectBall_In23_instant" attribute-1="독" id="80034100" level="9" type="hp-damage"/>
+	<record alias="Gadget_EffectBall_In23_bleeding" attribute-1="독" id="80034101" level="9" type="bleeding"/>
+	<record alias="Gadget_Q_Bomb_0010_damage" id="80034200" level="1" type="hp-damage"/>
+	<record alias="Gadget_Launcher_In05_damage" id="80034210" level="1" type="hp-damage"/>
+	<record alias="Gadget_Launcher_In05_npc_damage" id="80034211" level="1" type="hp-damage"/>
+	<record alias="Gadget_Launcher_In05_DOT" id="80034212" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_Launcher_In06_damage" id="80034220" level="1" type="hp-damage"/>
+	<record alias="Gadget_Launcher_In06_npc_damage" id="80034221" level="1" type="hp-damage"/>
+	<record alias="Gadget_Launcher_In06_freezing" attribute-1="이동불가" attribute-2="얼음" function-1="block-move" function-2="block-rotate" id="80034222" level="1" type="frostbite"/>
+	<record alias="Gadget_Launcher_In07_damage" id="80034230" level="1" type="hp-damage"/>
+	<record alias="Gadget_Launcher_In07_npc_damage" id="80034231" level="1" type="hp-damage"/>
+	<record alias="Gadget_Launcher_In07_bleeding" attribute-1="독" id="80034232" level="1" type="bleeding"/>
+	<record alias="Gadget_IronHammerA_In02_Damage" id="80034240" level="1" type="hp-damage"/>
+	<record alias="Gadget_IronHammerA_In02_npc_Damage" id="80034241" level="1" type="hp-damage"/>
+	<record alias="Gadget_IronHammerA_In02_Swoon" attribute-1="행동불가" attribute-2="혼절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="80034242" level="1" type="swoon"/>
+	<record alias="Gadget_IronHammerA_In02_Speedup" id="80034243" level="1" type="Modify-Ability-39"/>
+	<record alias="Gadget_BombS_In10_damage" id="80034250" level="1" type="hp-damage"/>
+	<record alias="Gadget_BombS_In10_npc_damage" id="80034251" level="1" type="hp-damage"/>
+	<record alias="Gadget_BombS_In10_freezing" attribute-1="이동불가" attribute-2="얼음" function-1="block-move" function-2="block-rotate" id="80034252" level="1" type="frostbite"/>
+	<record alias="Gadget_BombS_In11_damage" id="80034260" level="1" type="hp-damage"/>
+	<record alias="Gadget_BombS_In11_npc_damage" id="80034261" level="1" type="hp-damage"/>
+	<record alias="Gadget_BombS_In11_midair1" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="80034262" level="1" type="midair-1"/>
+	<record alias="Gadget_BombS_In12_damage" id="80034270" level="1" type="hp-damage"/>
+	<record alias="Gadget_BombS_In12_npc_damage" id="80034271" level="1" type="hp-damage"/>
+	<record alias="Gadget_Arena_Launcher_02_Bomb_damage" id="80034280" level="1" type="hp-damage"/>
+	<record alias="Gadget_Arena_Launcher_02_Bomb_npc_damage" id="80034281" level="1" type="hp-damage"/>
+	<record alias="Gadget_Arena_Launcher_02_Flame_damage" id="80034290" level="1" type="hp-damage"/>
+	<record alias="Gadget_Arena_Launcher_02_Flame_npc_damage" id="80034291" level="1" type="hp-damage"/>
+	<record alias="Gadget_Arena_Launcher_02_Flame_DOT" id="80034292" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_Arena_MachineGun_02_damage" id="80034300" level="1" type="hp-damage"/>
+	<record alias="Gadget_Arena_MachineGun_02_npc_damage" id="80034301" level="1" type="hp-damage"/>
+	<record alias="Gadget_EffectBall_Ice_Lv1_Buff" attribute-1="보스-3" id="80035500" level="1" type="Modify-Ability-223"/>
+	<record alias="Gadget_EffectBall_Poison_Lv1_Buff" attribute-1="보스-2" id="80035600" level="1" type="Modify-Ability-223"/>
+	<record alias="Gadget_EffectBall_Lighting_Lv1_Buff" attribute-1="보스-1" id="80035700" level="1" type="Modify-Ability-223"/>
+	<record alias="Gadget_EffectBall_Ice_Lv2_Buff" id="80035800" level="1" type="Modify-Ability-223"/>
+	<record alias="Gadget_EffectBall_Poison_Lv2_Buff" id="80035900" level="1" type="Modify-Ability-224"/>
+	<record alias="Gadget_EffectBall_Lighting_Lv2_Buff" id="80036000" level="1" type="Modify-Ability-225"/>
+	<record alias="Gadget_EffectBall_Ice_dispel" id="80036100" level="1" type="dispel-attribute"/>
+	<record alias="Gadget_EffectBall_Poison_dispel" id="80036200" level="1" type="dispel-attribute"/>
+	<record alias="Gadget_EffectBall_Lighting_dispel" id="80036300" level="1" type="dispel-attribute"/>
+	<record alias="Gadget_EffectBall_pierce_Lv1_Buff" id="80037000" level="1" type="modify-ability-222"/>
+	<record alias="Gadget_PungNyeon_BombBox_damage" id="80038000" level="1" type="hp-damage"/>
+	<record alias="Gadget_IronHammerA_In02_Damage_BFF" id="80042000" level="1" type="hp-damage"/>
+	<record alias="Gadget_IronHammerA_In02_npc_Damage_BFF" id="80042001" level="1" type="hp-damage"/>
+	<record alias="Gadget_IronHammerA_In02_Swoon_BFF" attribute-1="행동불가" attribute-2="혼절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="80042002" level="1" type="swoon"/>
+	<record alias="Gadget_IronHammerA_In02_Speedup_BFF" id="80042003" level="1" type="Modify-Ability-39"/>
+	<record alias="Gadget_FlameThrower_In01_damage_BFF" id="80042100" level="1" type="hp-damage"/>
+	<record alias="Gadget_FlameThrower_In01_DOT_BFF" id="80042101" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_FlameThrower_In01_damage_PungNyeon" id="80039000" level="1" type="hp-damage"/>
+	<record alias="Gadget_FlameThrower_In01_DOT_PungNyeon" id="80039001" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_Q_FlameThrower_Water_damage_BFF" id="80042200" level="1" type="hp-damage"/>
+	<record alias="Gadget_DandelionSeed_Immune_BFF" id="80042201" level="2" type="Modify-Ability-81"/>
+	<record alias="Gadget_Q_Rifle_0003_Damage_BFF" id="80042300" level="1" type="hp-damage"/>
+	<record alias="Gadget_Arena_Launcher_01_Shoot_damage_BFF" id="80042400" level="1" type="hp-damage"/>
+	<record alias="Gadget_Arena_Launcher_01_Shoot_npc_damage_BFF" id="80042401" level="1" type="hp-damage"/>
+	<record alias="Gadget_Arena_Launcher_01_Bomb_damage_BFF" id="80042500" level="1" type="hp-damage"/>
+	<record alias="Gadget_Arena_Launcher_01_Bomb_npc_damage_BFF" id="80042501" level="1" type="hp-damage"/>
+	<record alias="Gadget_Arena_MachineGun_01_damage_BFF" id="80042600" level="1" type="hp-damage"/>
+	<record alias="Gadget_Arena_MachineGun_01_npc_damage_BFF" id="80042601" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_Aboil_PotA_BFF" id="80042602" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_Q_DaggerB_Berserker_BFF" id="80042700" level="1" type="buff-parry"/>
+	<record alias="Gadget_Q_shock_dispell" id="80042701" level="1" type="dispel-attribute"/>
+	<record alias="Gadget_BombS_Majeok_damage" id="80042800" level="1" type="hp-damage"/>
+	<record alias="Gadget_Torchlight_Majeok_damage" id="80042900" level="1" type="hp-damage"/>
+	<record alias="Gadget_Launcher_Majeok_Bomb_damage" id="80043000" level="1" type="hp-damage"/>
+	<record alias="Gadget_Launcher_Majeok_Bomb_npc_damage" id="80043001" level="1" type="hp-damage"/>
+	<record alias="Gadget_Launcher_Majeok_Flame_damage" id="80043100" level="1" type="hp-damage"/>
+	<record alias="Gadget_Launcher_Majeok_Flame_npc_damage" id="80043101" level="1" type="hp-damage"/>
+	<record alias="Gadget_Launcher_Majeok_Flame_DOT" id="80043102" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_EffectBall_Majeok_critical" id="80043200" level="1" type="modify-ability-131"/>
+	<record alias="Gadget_EffectBall_RainbowLake_critical" id="80043300" level="1" type="modify-ability-131"/>
+	<record alias="GadGet_Q_FreezingThrower_01_damage" id="80043800" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_FlameThrower_02_damage" id="80043900" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_FlameThrower_01_damage" id="80043901" level="1" type="hp-damage"/>
+	<record alias="Gadget_PungNyeon_EffectBall_critical" id="80044000" level="1" type="modify-ability-131"/>
+	<record alias="Gadget_Haobang_MachineGun_01_damage" attribute-1="퀘스트-3" id="80044001" level="1" type="hp-damage"/>
+	<record alias="Gadget_JackPot_EffectBall_01_Dispel" id="80044200" level="1" type="dispel-type"/>
+	<record alias="Gadget_JackPot_EffectBall_01_Heal" id="80044210" level="1" type="hp-heal"/>
+	<record alias="Gadget_BombS_HeaSang50Lv_Damage" id="80044300" level="1" type="hp-damage"/>
+	<record alias="Gadget_BFF_PigTribeC_BombA_Damage" id="80044400" level="1" type="hp-damage"/>
+	<record alias="Gadget_BFF_PigTribeC_BombA_NPC_Damage" id="80044403" level="1" type="hp-damage"/>
+	<record alias="Gadget_BFF_BoneMaskBigALeader_BombA_Damage" id="80044401" level="1" type="hp-damage"/>
+	<record alias="Gadget_BFF_BoneMaskBigALeader_BombA_NPC_Damage" id="80044404" level="1" type="hp-damage"/>
+	<record alias="Gadget_BFF_HumanNotEVE_BombA_Damage" id="80044402" level="1" type="hp-damage"/>
+	<record alias="Gadget_BFF_HumanNotEVE_BombA_NPC_Damage" id="80044405" level="1" type="hp-damage"/>
+	<record alias="Gadget_BFF_PigTribeC_FlameThrower_Damage" id="80044701" level="1" type="hp-damage"/>
+	<record alias="Gadget_BFF_PigTribeC_FlameThrower_NPC_Damage" id="80044703" level="1" type="hp-damage"/>
+	<record alias="Gadget_BFF_PigTribeC_FlameThrower_DOT" id="80044702" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_BFF_PigTribeC_FlameThrower_NPC_DOT" id="80044704" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_BFF_PigTribeC_FlameThrower02_Damage" id="80044705" level="1" type="hp-damage"/>
+	<record alias="Gadget_BFF_PigTribeC_FlameThrower02_NPC_Damage" id="80044706" level="1" type="hp-damage"/>
+	<record alias="Gadget_BFF_PigTribeC_BombB_damage" id="80044901" level="1" type="hp-damage"/>
+	<record alias="Gadget_BFF_PigTribeC_BombB_npc_damage" id="80044902" level="1" type="hp-damage"/>
+	<record alias="Gadget_BFF_HumanNotEVE_BombB_Damage" id="80045100" level="1" type="hp-damage"/>
+	<record alias="Gadget_BFF_HumanNotEVE_BombB_NPC_Damage" id="80045101" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_Birthday_Rifle_Damage" id="80045200" level="1" type="hp-damage"/>
+	<record alias="Gadget_EffectBall_China_01_Dot" attribute-1="독" id="80045301" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_DK_TimeBomb_01_Damage" id="80045302" level="1" type="hp-damage"/>
+	<record alias="Gadget_DK_IceBomb_01_Damage" id="80045303" level="1" type="hp-damage"/>
+	<record alias="Gadget_DK_PoisonBomb_01_DoT" attribute-1="독" id="80045304" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_DK_FlameThrower_01_Damage" attribute-1="퀘스트-3" id="80045305" level="1" type="hp-damage"/>
+	<record alias="Gadget_DK_FreezingThrower_01_Damage" attribute-1="퀘스트-3" id="80045306" level="1" type="hp-damage"/>
+	<record alias="Gadget_DK_Launcher_01_Damage" id="80045307" level="1" type="hp-damage"/>
+	<record alias="Gadget_DK_MachineGun_01_Damage" id="80045308" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_DK_TimeBomb_01_Damage" attribute-1="퀘스트-3" id="80045309" level="1" type="hp-damage"/>
+	<record alias="Gadget_DK_EffectBall_01_Buff" id="80045310" level="1" type="modify-ability-131"/>
+	<record alias="Gadget_DK_EffectBall_02_Buff" id="80045311" level="1" type="modify-ability-132"/>
+	<record alias="Gadget_DK_EffectBall_03_Buff" id="80045312" level="1" type="modify-ability-133"/>
+	<record alias="Gadget_DK_FlameThrower_01_SmallDamage" id="80045313" level="1" type="hp-damage"/>
+	<record alias="Gadget_DK_FreezingThrower_01_SmallDamage" id="80045314" level="1" type="hp-damage"/>
+	<record alias="Gadget_DK_FreezingThrower_01_DamageOnly" id="80045315" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_FlameThrower_03_damage" id="80045400" level="1" type="hp-damage"/>
+	<record alias="Gadget_YJ_Common_AirBombCount" id="80047000" level="1" type="modify-ability-132"/>
+	<record alias="Gadget_YJ_Common_Air" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80047001" level="1" type="midair-1"/>
+	<record alias="Gadget_YJ_Common_Speedup" id="80047002" level="1" type="Modify-Ability-39"/>
+	<record alias="Gadget_YJ_Common_AirBombCount_Boss" id="80047003" level="1" type="modify-ability-133"/>
+	<record alias="Gadget_YJ_Common_AirBombCount_Boss_On" attribute-1="퀘스트-3" id="80047004" level="1" type="modify-ability-131"/>
+	<record alias="Gadget_Dispel_Common_Modyfi132" id="80047005" level="1" type="dispel-type"/>
+	<record alias="Gadget_Dispel_Common_Modyfi133" id="80047006" level="1" type="dispel-type"/>
+	<record alias="Gadget_SniperRifleA_Jr01_damage" id="80047007" level="1" type="hp-damage"/>
+	<record alias="Gadget_SniperRifleA_Jr01_2_damage" id="80047101" level="1" type="hp-damage"/>
+	<record alias="Gadget_SniperRifleA_Jr02_damage" id="80047201" level="1" type="hp-damage"/>
+	<record alias="Gadget_SniperRifleA_Jr02_2_damage" id="80047301" level="1" type="hp-damage"/>
+	<record alias="Gadget_TimeBombBig_Jr01_damage" id="80047401" level="1" type="hp-damage"/>
+	<record alias="Gadget_FireGun_Jr01_damage" id="80047501" level="1" type="hp-damage"/>
+	<record alias="Gadget_FireGun_Jr01_2_damage" id="80047601" level="1" type="hp-damage"/>
+	<record alias="Gadget_FireGun_Jr01_2_freezing" attribute-1="이동불가" attribute-2="얼음" function-1="block-move" function-2="block-rotate" id="80047602" level="1" type="frostbite"/>
+	<record alias="Gadget_FireGun_Jr02_damage" id="80047701" level="1" type="hp-damage"/>
+	<record alias="Gadget_FireGun_Jr02_2_damage" id="80047801" level="1" type="hp-damage"/>
+	<record alias="Gadget_MachineGunA_Gold_Jr01_damage" id="80047901" level="1" type="hp-damage"/>
+	<record alias="Gadget_MachineGunA_Gold_Jr01_2_damage" id="80048001" level="1" type="hp-damage"/>
+	<record alias="Gadget_Capturerifle_Gold_Jr01_damage" id="80048101" level="1" type="hp-damage"/>
+	<record alias="Gadget_Capturerifle_Gold_Jr01_2_damage" id="80048201" level="1" type="hp-damage"/>
+	<record alias="Gadget_RedBall_Jr01_damage" id="80048301" level="1" type="hp-damage"/>
+	<record alias="Gadget_BlueBall_Jr01_damage" id="80048401" level="1" type="hp-damage"/>
+	<record alias="Gadget_BlueBall_Jr01_freezing" attribute-1="이동불가" attribute-2="얼음" function-1="block-move" function-2="block-rotate" id="80048402" level="1" type="frostbite"/>
+	<record alias="Gadget_EffectBall_MushRoom_Heal" id="80048501" level="1" type="hp-heal"/>
+	<record alias="Gadget_EffectBall_MushRoom_RewardBuff" id="80048502" level="1" type="modify-ability-131"/>
+	<record alias="Gadget_FireGun_Jr01_3_damage" id="80048601" level="1" type="hp-damage"/>
+	<record alias="Gadget_FireGun_Jr02_3_damage" id="80048701" level="1" type="hp-damage"/>
+	<record alias="Gadget_NightWindPlain_Thrower_01_Flame_damage" id="80048710" level="1" type="hp-damage"/>
+	<record alias="Gadget_NightWindPlain_Thrower_01_Flame_npc_damage" id="80048711" level="1" type="hp-damage"/>
+	<record alias="Gadget_NightWindPlain_Thrower_01_Flame_DOT" id="80048712" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_NightWindPlain_Thrower_01_Flame_npc_DOT" id="80048713" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_NightWindPlain_Thrower_02_Heal" id="80048720" level="1" type="hp-heal"/>
+	<record alias="Gadget_NightWindPlain_Thrower_02_npc_Heal" id="80048721" level="1" type="hp-heal"/>
+	<record alias="Gadget_NightWindPlain_Thrower_02_Heal_DOT" id="80048722" level="1" type="interval-hp-heal"/>
+	<record alias="Gadget_NightWindPlain_Thrower_02_Heal_npc_DOT" id="80048723" level="1" type="interval-hp-heal"/>
+	<record alias="Gadget_NightWindPlain_Thrower_03_Flame_damage" id="80048730" level="1" type="hp-damage"/>
+	<record alias="Gadget_NightWindPlain_EffectBall_In01_Heal_DOT" id="80048740" level="1" type="interval-hp-heal"/>
+	<record alias="Gadget_NightWindPlain_EffectBall_In01_Dispel" id="80048741" level="1" type="dispel-attribute"/>
+	<record alias="Gadget_NightWindPlain_EffectBall_In01_Speed" id="80048742" level="1" type="modify-move-speed"/>
+	<record alias="Gadget_NightWindPlain_EffectBall_In02_Poison" attribute-1="보스-1" id="80048750" level="1" type="Modify-Ability-132"/>
+	<record alias="Gadget_NightWindPlain_EffectBall_In02_Swoon" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80048751" level="1" type="kneel"/>
+	<record alias="Gadget_NightWindPlain_EffectBall_In02_damage" id="80048752" level="1" type="hp-damage"/>
+	<record alias="Gadget_NightWindPlain_EffectBall_In02_Speed" id="80048753" level="1" type="modify-move-speed"/>
+	<record alias="Gadget_NightWindPlain_EffectBall_In03" id="80048760" level="1" type="modify-ability-131"/>
+	<record alias="Gadget_NightWindPlain_EffectBall_In04" id="80048770" level="1" type="modify-ability-133"/>
+	<record alias="Gadget_NightWindPlain_EffectBall_In04_icon" id="80048771" level="1" type="modify-ability-133"/>
+	<record alias="Gadget_NightWindPlain_EffectBall_In05" id="80048780" level="1" type="dispel-attribute"/>
+	<record alias="Gadget_NightWindPlain_EffectBall_In05_icon" id="80048781" level="1" type="Modify-Ability-133"/>
+	<record alias="Gadget_NightWindPlain_EffectBall_In06" id="80048790" level="1" type="interval-hp-heal"/>
+	<record alias="Gadget_NightWindPlain_EffectBall_In06_icon" id="80048791" level="1" type="modify-ability-133"/>
+	<record alias="Gadget_NightWindPlain_EffectBall_In07" id="80048800" level="1" type="modify-ability-131"/>
+	<record alias="Gadget_NightWindPlain_EffectBall_In07_Exec" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="80048801" level="1" type="stun"/>
+	<record alias="Gadget_NightWindPlain_EffectBall_In07_damage_Cast" id="80048802" level="1" type="modify-ability-133"/>
+	<record alias="Gadget_NightWindPlain_EffectBall_In07_damage" id="80048803" level="1" type="hp-damage"/>
+	<record alias="Gadget_NightWindPlain_EffectBall_In07_icon" id="80048804" level="1" type="modify-ability-133"/>
+	<record alias="Gadget_NightWindPlain_Bomb" attribute-1="보스-2" function-1="block-hyper" function-2="block-skill" id="80048810" level="1" type="modify-ability-132"/>
+	<record alias="Gadget_BC02_Bomb_Ice_01_damage" id="80048820" level="1" type="hp-damage"/>
+	<record alias="Gadget_BC02_Bomb_Ice_01_npc_damage" id="80048821" level="1" type="hp-damage"/>
+	<record alias="Gadget_BC02_Bomb_Ice_01_freezing" attribute-1="행동불가" attribute-2="얼음" attribute-3="얼음감옥" function-1="immune-damage" function-2="block-move" function-3="block-rotate" function-4="block-skill" function-5="immune-debuff" id="80048822" level="1" type="fast-freezing"/>
+	<record alias="Gadget_BC02_Launcher_01_Shoot_damage" id="80048823" level="1" type="hp-damage"/>
+	<record alias="Gadget_BC02_Launcher_01_Shoot_npc_damage" id="80048824" level="1" type="hp-damage"/>
+	<record alias="Gadget_BC02_Launcher_01_Bomb_damage" id="80048825" level="1" type="hp-damage"/>
+	<record alias="Gadget_BC02_Launcher_01_Bomb_npc_damage" id="80048826" level="1" type="hp-damage"/>
+	<record alias="Gadget_BC02_MachineGun_01_damage" id="80048827" level="1" type="hp-damage"/>
+	<record alias="Gadget_BC02_MachineGun_01_npc_damage" id="80048828" level="1" type="hp-damage"/>
+	<record alias="Gadget_SacrificeGrave_Shield_01_Flag" id="80049250" level="1" type="modify-ability-131"/>
+	<record alias="Gadget_SacrificeGrave_Shield_01_Equip" function-1="block-parry" function-2="block-dodge" function-3="block-bounce" id="80049251" level="1" type="modify-ability-132"/>
+	<record alias="Gadget_SacrificeGrave_Shield_01_Throw_Buff1" id="80049261" level="1" type="Modify-Ability-69"/>
+	<record alias="Gadget_SacrificeGrave_Shield_01_Throw_Buff2" id="80049262" level="1" type="Modify-Ability-69"/>
+	<record alias="Gadget_SacrificeGrave_Shield_01_Throw_Buff3" id="80049263" level="1" type="Modify-Ability-69"/>
+	<record alias="Gadget_SacrificeGrave_Shield_01_Throw_Buff0" id="80049264" level="1" type="Modify-Ability-69"/>
+	<record alias="Gadget_SacrificeGrave_Shield_01_Throw_Easy_Buff1" id="80049265" level="1" type="Modify-Ability-69"/>
+	<record alias="Gadget_SacrificeGrave_Shield_01_Throw_Easy_Buff2" id="80049266" level="1" type="Modify-Ability-69"/>
+	<record alias="Gadget_SacrificeGrave_Shield_01_Throw_Easy_Buff3" id="80049267" level="1" type="Modify-Ability-69"/>
+	<record alias="Gadget_SacrificeGrave_Shield_01_Throw_Easy_Buff0" id="80049268" level="1" type="Modify-Ability-69"/>
+	<record alias="Gadget_Launcher_In08_damage" id="80050000" level="1" type="hp-damage"/>
+	<record alias="Gadget_Launcher_In08_npc_damage" id="80050001" level="1" type="hp-damage"/>
+	<record alias="Gadget_Launcher_In08_freezing" id="80050002" level="1" type="modify-move-speed"/>
+	<record alias="Gadget_Launcher_In09_Bomb_damage" id="80050100" level="1" type="hp-damage"/>
+	<record alias="Gadget_Event_Gadget_01_FrostCount" id="80050700" level="1" type="Modify-Ability-131"/>
+	<record alias="Gadget_Event_Gadget_01_Frost" attribute-1="이동불가" attribute-2="얼음" attribute-3="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-rotate" id="80050701" level="1" type="Modify-Ability-132"/>
+	<record alias="Gadget_Event_Gadget_01_Damage" id="80050702" level="1" type="hp-damage"/>
+	<record alias="Gadget_Event_Gadget_05_Heal" id="80050703" level="1" type="hp-heal"/>
+	<record alias="Gadget_Event_Gadget_05_SpeedUp" id="80050704" level="1" type="modify-move-speed"/>
+	<record alias="Gadget_Event_Gadget_01_bomb_HugeDamage" id="80050705" level="1" type="hp-damage"/>
+	<record alias="Gadget_Event_Gadget_01_bomb_Damage" id="80050706" level="1" type="hp-damage"/>
+	<record alias="Gadget_Event_Gadget_02_Damage" id="80050707" level="1" type="hp-damage"/>
+	<record alias="Gadget_Event_Gadget_02_DebuffDamageIncrease" attribute-1="멍해짐" id="80050708" level="1" type="interval-hp-damage"/>
+	<record alias="Gadget_Event_Gadget_02_bomb_midair_Damage" id="80050709" level="1" type="hp-damage"/>
+	<record alias="Gadget_Event_Gadget_02_DebuffDamageIncrease_Dispel" id="80050710" level="1" type="dispel-attribute"/>
+	<record alias="Gadget_Event_Gadget_03_Damage1" id="80050711" level="1" type="hp-damage"/>
+	<record alias="Gadget_Event_Gadget_03_Damage2" id="80050712" level="1" type="hp-damage"/>
+	<record alias="Gadget_Event_Gadget_03_BreakCount" id="80050713" level="1" type="Modify-Ability-131"/>
+	<record alias="Gadget_Event_Gadget_03_BreakQ3" attribute-1="퀘스트-3" id="80050714" level="2" type="Modify-Ability-136"/>
+	<record alias="Gadget_Event_Gadget_03_Q3" attribute-1="퀘스트-3" id="80050715" level="1" type="Modify-Ability-136"/>
+	<record alias="Gadget_Event_Gadget_04_Q3" attribute-1="퀘스트-3" id="80050716" level="1" type="Modify-Ability-136"/>
+	<record alias="Gadget_Event_Gadget_03_icon" id="80050717" level="1" type="modify-ability-138"/>
+	<record alias="Gadget_Event_Gadget_04_icon" id="80050718" level="1" type="modify-ability-138"/>
+	<record alias="Gadget_BuyuDong_Thunderbolt_Damage" id="80050600" level="1" type="hp-damage"/>
+	<record alias="Gadget_BuyuDong_Thunderbolt_Debuff" attribute-1="퀘스트-3" id="80050601" level="1" type="modify-ability-131"/>
+	<record alias="Gadget_BuyuDong_Thunderbolt_Equip" attribute-1="보스-1" function-1="block-parry" function-2="block-dodge" function-3="block-bounce" id="80050602" level="1" type="modify-ability-132"/>
+	<record alias="Gadget_BuyuDong_Thunderbolt_Equip_ShowDispel" attribute-1="퀘스트-3" id="80050603" level="1" type="dispel-type"/>
+	<record alias="Gadget_BuyuDong_Thunderbolt_Debuff_TimeOut" attribute-1="퀘스트-3" id="80050604" level="1" type="modify-ability-132"/>
+	<record alias="Gadget_BuyuDong_Thunderbolt_Damage_CN" id="80050605" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_Epic7_RedBall_Prison_damage" attribute-1="퀘스트-3" id="80051201" level="1" type="dispel-type"/>
+	<record alias="Gadget_BuyuDong_BarrierBall_CurseDispel" id="80050610" level="1" type="dispel-type"/>
+	<record alias="Gadget_BuyuDong_BarrierBall_Buff" attribute-1="치유" attribute-2="멍해짐" id="80050611" level="1" type="interval-sp-heal-3"/>
+	<record alias="Gadget_BuyuDong_BarrierBall_Buff_AttackUP" id="80050612" level="1" type="Modify-Ability-136"/>
+	<record alias="Gadget_BuyuDong_SpeedBall_Buff" id="80050613" level="1" type="Modify-Ability-39"/>
+	<record alias="Gadget_TX_SnowBall_In_01_NPC_damage" id="80051300" level="1" type="hp-damage"/>
+	<record alias="Gadget_TX_SnowBall_In_01_PC_damage" id="80051301" level="1" type="hp-damage"/>
+	<record alias="Gadget_TX_SnowBall_In_01_fastfreezing" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="immune-damage" id="80051302" level="1" type="modify-ability-69"/>
+	<record alias="Gadget_TX_SnowBall_In_02_NPC_damage" id="80051310" level="1" type="hp-damage"/>
+	<record alias="Gadget_TX_SnowBall_In_02_PC_damage" id="80051311" level="1" type="hp-damage"/>
+	<record alias="Gadget_TX_SnowBall_In_03_NPC_damage" id="80051320" level="1" type="hp-damage"/>
+	<record alias="Gadget_TX_SnowBall_In_03_PC_damage" id="80051321" level="1" type="hp-damage"/>
+	<record alias="Gadget_TX_BombA_NPC_Damage" id="80051330" level="1" type="hp-damage"/>
+	<record alias="Gadget_TX_BombA_PC_Damage" id="80051331" level="1" type="hp-damage"/>
+	<record alias="Gadget_TX_BombBoxA_NPC_Damage" id="80051340" level="1" type="hp-damage"/>
+	<record alias="Gadget_TX_BombBoxA_PC_Damage" id="80051341" level="1" type="hp-damage"/>
+	<record alias="Geonwon_FlameThrower_Water_damage" id="80051342" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_DoubleFire_0001_damage_PC" id="80051343" level="1" type="hp-damage"/>
+	<record alias="Gadget_Q_FlameThrower_Water_damage_PC" id="80051344" level="1" type="hp-damage"/>
+	<record alias="Gadget_VT_TimingTest_01_in_01_Aiming_Signal" id="80051400" level="1" type="modify-ability-132"/>
+	<record alias="Gadget_VT_TimingTest_01_in_01_LockedOn_BigShot" id="80051401" level="1" type="modify-ability-260"/>
+	<record alias="Gadget_VT_TimingTest_01_in_01_LockedOn_First" id="80051402" level="1" type="modify-ability-260"/>
+	<record alias="Gadget_VT_TimingTest_01_in_01_LockedOn_1" id="80051403" level="1" type="modify-ability-260"/>
+	<record alias="Gadget_VT_TimingTest_01_in_01_LockedOn_2" id="80051404" level="1" type="modify-ability-260"/>
+	<record alias="Gadget_VT_TimingTest_01_in_01_LockedOn_3" id="80051405" level="1" type="modify-ability-260"/>
+	<record alias="Gadget_VT_TimingTest_01_in_01_LockedOn_4" id="80051406" level="1" type="modify-ability-260"/>
+	<record alias="Gadget_VT_TimingTest_01_in_01_LockedOn_5" id="80051407" level="1" type="modify-ability-260"/>
+	<record alias="Gadget_VT_TimingTest_01_in_01_LockedOn_6" id="80051408" level="1" type="modify-ability-260"/>
+	<record alias="Gadget_VT_TimingTest_01_in_01_LockedOn_7" id="80051409" level="1" type="modify-ability-260"/>
+	<record alias="Gadget_VT_TimingTest_01_in_01_LockedOn_8" id="80051410" level="1" type="modify-ability-260"/>
+	<record alias="Gadget_VT_TimingTest_01_in_01_LockedOn_9" id="80051411" level="1" type="modify-ability-260"/>
+	<record alias="Gadget_VT_TimingTest_01_in_01_LockedOn_10" id="80051412" level="1" type="modify-ability-260"/>
+	<record alias="Gadget_VT_TimingTest_01_in_01_LockedOn_11" id="80051413" level="1" type="modify-ability-260"/>
+	<record alias="Gadget_VT_TimingTest_01_in_01_LockedOn_12" id="80051414" level="1" type="modify-ability-260"/>
+	<record alias="Gadget_VT_TimingTest_01_in_01_LockedOn_13" id="80051415" level="1" type="modify-ability-260"/>
+	<record alias="Gadget_VT_TimingTest_01_in_01_LockedOn_14" id="80051416" level="1" type="modify-ability-260"/>
+	<record alias="Gadget_VT_TimingTest_01_in_01_LockedOn_15" id="80051417" level="1" type="modify-ability-260"/>
+	<record alias="Gadget_VT_TimingTest_01_in_01_LockedOn_16" id="80051418" level="1" type="modify-ability-260"/>
+	<record alias="Gadget_VT_TimingTest_01_in_01_LockedOn_17" id="80051419" level="1" type="modify-ability-260"/>
+	<record alias="Gadget_VT_TimingTest_01_in_01_LockedOn_18" id="80051420" level="1" type="modify-ability-260"/>
+	<record alias="Gadget_VT_TimingTest_01_in_01_ShootNow_Big" id="80051421" level="2" type="modify-ability-260"/>
+	<record alias="Gadget_VT_TimingTest_01_in_01_ShootNow_Normal" id="80051422" level="2" type="modify-ability-260"/>
+	<record alias="Gadget_VT_TimingTest_Dispel_AimingSignal" id="80051423" level="1" type="dispel-type"/>
+	<record alias="Gadget_VT_TimingTest_Charging_Stack" id="80051424" level="3" type="modify-ability-260"/>
+	<record alias="Gadget_VT_TimingTest_Charged" id="80051425" level="4" type="modify-ability-260"/>
+	<record alias="Gadget_CTF_Pipe_01_Equip" id="80051500" level="1" type="modify-ability-132"/>
+	<record alias="Gadget_CTF_Pipe_Occupation_Buff" id="80051502" level="1" type="Modify-Ability-140"/>
+	<record alias="Gadget_CTF_Pipe_Occupation_Buff2" function-1="immune-damage" function-2="immune-debuff" id="80051503" level="1" type="Modify-Ability-139"/>
+	<record alias="Gadget_CTF_Pipe_01_Bounce_Buff" function-1="front-bounce" function-2="back-bounce" id="80051501" level="1" type="Modify-Ability-10"/>
+	<record alias="Gadget_CTF_Pipe_02_SpeedUp_Buff" id="80051511" level="1" type="Modify-Ability-39"/>
+	<record alias="Gadget_CTF_Pipe_03_Invincible_Buff" function-1="immune-damage" function-2="immune-debuff" id="80051521" level="1" type="invincible"/>
+	<record alias="Gadget_SecretHall_RootBall_Buff" attribute-1="이동불가" function-1="block-move" id="80051600" level="1" type="modify-ability-132"/>
+	<record alias="Gadget_SecretHall_RootBall_GravityImmune" id="80051601" level="1" type="modify-ability-131"/>
+	<record alias="Gadget_TX_BlueBall_In_02_damage" id="80051800" level="1" type="hp-damage"/>
+	<record alias="Gadget_TX_BlueBall_In_02_damage_big" id="80051801" level="1" type="hp-damage"/>
+	<record alias="Gadget_TX_BlueBall_In_02_Fastfreezing" attribute-1="행동불가" attribute-2="얼음" attribute-3="얼음감옥" attribute-4="NPC-3" function-1="immune-damage" function-2="immune-debuff" function-3="block-move" function-4="block-rotate" function-5="block-skill" id="80051810" level="1" type="Modify-Ability-131"/>
+	<record alias="Gadget_TX_BlueBall_In_03_Dispel_Fastfreezing" id="80051811" level="1" type="dispel-type"/>
+	<record alias="Gadget_TX_BlueBall_In_03_SpeedUp_Buff" id="80051812" level="1" type="Modify-Ability-39"/>
+	<record alias="Gadget_TX_BlueBall_In_04_Heal" attribute-1="치유" id="80051813" level="1" type="interval-hp-heal"/>
+	<record alias="Gadget_TX_BlueBall_In_04_Heal_Dispel" id="80051814" level="1" type="dispel-type"/>
+	<record alias="Gadget_SpeargunA_In01_Throw_Q3" attribute-1="퀘스트-3" id="80051850" level="1" type="Modify-Ability-138"/>
+	<record alias="Gadget_SpeargunA_In01_flag" attribute-1="멍해짐" id="80051851" level="1" type="Modify-Ability-133"/>
+	<record alias="Gadget_SpeargunA_In01_ReelIn_Debuff" id="80051860" level="1" type="Modify-Ability-132"/>
+	<record alias="Gadget_SpeargunA_In01_ReelIn_Q3" attribute-1="퀘스트-3" id="80051861" level="1" type="Modify-Ability-138"/>
+	<record alias="Gadget_SpeargunA_In01_ReelIn_Kneel" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="80051862" level="1" type="kneel"/>
+	<record alias="Gadget_SpeargunA_In01_ReelIn_Kneel_dispel" id="80051863" level="1" type="dispel-type"/>
+	<record alias="Gadget_SpeargunA_In01_ReelIn_Damage" id="80051864" level="1" type="hp-damage"/>
+	<record alias="Gadget_SpeargunA_In01_ReelIn_flag" id="80051865" level="1" type="Modify-Ability-172"/>
+	<record alias="Gadget_SpeargunA_In01_ReelIn_flag_dispel" id="80051866" level="1" type="dispel-type"/>
+	<record alias="Gadget_SpeargunA_In01_Catch_Q3" attribute-1="퀘스트-3" id="80051880" level="1" type="Modify-Ability-138"/>
+	<record alias="Gadget_SpeargunA_In01_Catch_Damage" id="80051881" level="1" type="hp-damage"/>
+	<record alias="Gadget_SpeargunA_In01_Catch_Knockback" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="80051882" level="1" type="knockback"/>
+	<record alias="Gadget_Shield_FishmanCArmor_In01_Q3" attribute-1="퀘스트-3" id="80051890" level="1" type="Modify-Ability-138"/>
+	<record alias="Gadget_Shield_FishmanCArmor_In01_Immune" attribute-1="보스-1" id="80051891" level="1" type="Modify-Ability-70"/>
+	<record alias="Gadget_Shield_FishmanCArmor_In01_defense" function-1="immune-damage" id="80051892" level="1" type="defence"/>
+	<record alias="Gadget_TreeVill_Root_Bomb_Buff" id="80051910" level="1" type="modify-ability-132"/>
+</table>

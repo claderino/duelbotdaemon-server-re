@@ -1,0 +1,22 @@
+$SKILLFILTER_INTERFACE_VERSION=1
+
+# AIAgent에서 사용하는 스킬 필터 파일
+# 스킬 옵션을 변경한다.
+# Summoner (변경 시 재 학습이 필요함)
+
+# Common Action
+# @include_file
+@skillfilter_common.csv,
+
+# Skill Action
+#id(alias)	consume_sp	force_movable	ignore_effective	permit
+26105,		2,			false,			false,				true
+26106,		3,			false,			false,				true
+26107,		4,			false,			false,				true
+26111,		2,			false,			false,				true
+26450,		2,			false,			false,				true
+26451,		2,			false,			false,				true
+26208,		2,			false,			false,				true
+26215,		2,			false,			false,				true
+26216,		1,			false,			false,				true
+26100,		0,			true,			false,				true

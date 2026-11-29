@@ -1,0 +1,568 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="effect" version="0.237">
+	<record alias="MH_SUA_R0_Common_Immune_Moveblock" id="59009005" level="1" type="modify-ability-4"/>
+	<record alias="MH_CH_AssassinBoss_Hide_Mine_Multi_Flag" attribute-1="멍해짐" id="59009010" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_AssassinBoss_Hide_Mine_Show" id="59009011" level="1" type="Modify-Ability-71"/>
+	<record alias="MH_CH_AssassinBoss_Hide_Mine_Single_Flag" attribute-1="얼어붙음" id="59009020" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_AssassinBoss_Hide_MineBomb_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59009030" level="1" type="down"/>
+	<record alias="MH_CH_AssassinBoss_Hide_Mine_ShowDispel" id="59009031" level="1" type="dispel-type"/>
+	<record alias="MH_CH_AssassinBoss_Disturb_PoisonBreath_DodgeParryBlock" function-1="block-parry" function-2="block-dodge" id="59009040" level="1" type="Modify-Ability-1"/>
+	<record alias="MH_CH_AssassinBoss_Disturb_PoisonBreath_damage" attribute-1="독" id="59009041" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_AssassinBoss_Disturb_WoodBlock_detection" id="59009050" level="1" type="defence"/>
+	<record alias="MH_CH_AssassinBoss_Hide_Passive" attribute-1="은신" id="59009060" level="1" type="hide"/>
+	<record alias="MH_CH_AssassinBoss_Hide_SpineStab_damage" id="59009070" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_AssassinBoss_Hide_SpineStab_stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-dodge" function-6="block-bounce" function-7="block-parry" id="59009071" level="1" type="stun"/>
+	<record alias="MH_CH_AssassinBoss_Hide_Reveal_dispelHide" id="59009072" level="1" type="dispel-attribute"/>
+	<record alias="MH_CH_AssassinBoss_Assassinate_Decapitation_stun" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-dodge" function-6="block-bounce" function-7="block-parry" id="59009080" level="1" type="modify-ability-54"/>
+	<record alias="MH_CH_AssassinBoss_Assassinate_Decapitation_dispel" id="59009081" level="1" type="dispel-type"/>
+	<record alias="MH_CH_AssassinBoss_Assassinate_Decapitation_Kneel" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59009082" level="1" type="Kneel"/>
+	<record alias="MH_CH_AssassinBoss_Assassinate_Decapitation_tumbling" function-1="immune-damage" function-2="immune-debuff" id="59009083" level="1" type="tumbling"/>
+	<record alias="MH_CH_AssassinBoss_Assassinate_Decapitation_Damage" id="59009084" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_AssassinBoss_Common_MoveBlock_700ms" function-1="block-move" function-2="block-rotate" id="59009085" level="1" type="Modify-Ability-1"/>
+	<record alias="MH_CH_AssassinBoss_Disturb_Flashbang_flash" id="59009090" level="1" type="flash"/>
+	<record alias="MH_CH_AssassinBoss_Disturb_Flashbang_tumbling" function-1="immune-damage" function-2="immune-debuff" id="59009091" level="1" type="tumbling"/>
+	<record alias="MH_CH_AssassinBoss_Disturb_Flashbang_stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59009092" level="1" type="stun"/>
+	<record alias="MH_CH_AssassinBoss_Disturb_PoinCharge_cancel" attribute-1="위치바꾸기" id="59009100" level="1" type="cast-cancel"/>
+	<record alias="MH_CH_AssassinBoss_Disturb_PoinCharge_damage" id="59009101" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_AssassinBoss_Disturb_PoinCharge_hate" id="59009102" level="1" type="desire-increase"/>
+	<record alias="MH_CH_AssassinBoss_Disturb_PoinCharge_target" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" id="59009103" level="1" type="Modify-Ability-53"/>
+	<record alias="MH_CH_AssassinBoss_Disturb_PoinCharge_change" attribute-1="위치바꾸기" id="59009104" level="1" type="replace-position"/>
+	<record alias="MH_CH_AssassinBoss_Disturb_PoinCharge_caster" id="59009105" level="1" type="Modify-Ability-1"/>
+	<record alias="MH_CH_AssassinBoss_Disturb_Summon_CasterWarp" function-1="block-parry" function-2="block-dodge" id="59009120" level="1" type="Modify-Ability-1"/>
+	<record alias="MH_CH_AssassinBoss_Disturb_Summon_CasterEnd" function-1="block-parry" function-2="block-dodge" id="59009121" level="1" type="stun"/>
+	<record alias="MH_CH_AssassinBoss_Disturb_Summon_damage" id="59009122" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_AssassinBoss_Hide_TimeBomb_bomb" id="59009130" level="1" type="time-bomb"/>
+	<record alias="MH_CH_AssassinBoss_Hide_TimeBomb_kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59009131" level="1" type="kneel"/>
+	<record alias="MH_CH_AssassinBoss_Hide_TimeBomb_damage" id="59009133" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_AssassinBoss_Hide_TimeBomb_Flag" id="59009134" level="1" type="Modify-Ability-55"/>
+	<record alias="MH_CH_DestroyerBoss_Protection_Raging_Wind_damage" id="59009140" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_DestroyerBoss_Protection_Raging_Wind_parryblock" function-1="block-parry" function-2="block-dodge" function-3="block-perfect-parry" id="59009141" level="1" type="binding-skill-step"/>
+	<record alias="MH_CH_DestroyerBoss_Protection_Swing_Strike_tumbling" function-1="block-move" function-2="block-rotate" id="59009150" level="1" type="tumbling"/>
+	<record alias="MH_CH_DestroyerBoss_Protection_Swing_Strike_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59009151" level="1" type="knockback"/>
+	<record alias="MH_CH_DestroyerBoss_Protection_Swing_Strike_down" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59009152" level="1" type="down"/>
+	<record alias="MH_CH_DestroyerBoss_Protection_Earthquake_damage" id="59009160" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_DestroyerBoss_Protection_Earthquake_swoon" attribute-1="다운" attribute-2="행동불가" attribute-3="혼절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59009161" level="1" type="swoon"/>
+	<record alias="MH_CH_DestroyerBoss_Protection_Earthquake_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59009162" level="1" type="stun"/>
+	<record alias="MH_CH_AssassinBoss_Disturb_Shuriken_damage" id="59009170" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_AssassinBoss_Hide_MineBomb_Multi_Flag" attribute-1="퀘스트-3" id="59009180" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_AssassinBoss_Disturb_ShadowDance_damage" id="59009220" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_AssassinBoss_Disturb_ShadowDance_kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-dodge" function-6="block-bounce" function-7="block-parry" id="59009221" level="1" type="kneel"/>
+	<record alias="MH_CH_AssassinBoss_Disturb_ShadowSlash_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59009230" level="1" type="down"/>
+	<record alias="MH_CH_AssassinBoss_Disturb_ShadowSlash_damage" id="59009231" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_AssassinBoss_Disturb_ShadowSlash_dashblock" attribute-1="대시불가" function-1="block-hyper" id="59009232" level="1" type="dash-block"/>
+	<record alias="MH_CH_Assassin_Disturb_String_Moveblock" attribute-1="은사" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59009500" level="1" type="Modify-Ability-40"/>
+	<record alias="MH_CH_Assassin_Disturb_String_Damage" id="59009501" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_Assassin_Disturb_String_CasterFlag" id="59009502" level="1" type="Modify-Ability-40"/>
+	<record alias="MH_CH_Assassin_Disturb_String_CasterFlag2" id="59009503" level="1" type="binding-skill-step"/>
+	<record alias="MH_CH_ForceMaster_Deal_frost_explosion_damage" id="59009530" level="1" type="force-attack"/>
+	<record alias="MH_CH_ForceMaster_Deal_ice_break_splinter_damage" id="59009540" level="1" type="force-attack"/>
+	<record alias="MH_CH_ForceMaster_Deal_ice_shield_break_dispel" id="59009541" level="1" type="dispel-type"/>
+	<record alias="MH_CH_ForceMaster_Deal_energy_wall_frostshield" function-1="immune-damage" function-2="immune-debuff" function-3="block-move" function-4="block-rotate" id="59009550" level="1" type="immune-debuff"/>
+	<record alias="MH_CH_ForceMaster_Deal_freeze_burst_fastfreezing" attribute-1="행동불가" attribute-2="얼음" attribute-3="얼음감옥" function-1="immune-damage" function-2="block-move" function-3="block-rotate" function-4="block-skill" id="59009570" level="1" type="fast-freezing"/>
+	<record alias="MH_CH_ForceMaster_Deal_freeze_burst_caster_midair1" attribute-1="공중" function-1="block-dodge" function-2="block-bounce" function-3="block-parry" function-4="block-jump" id="59009571" level="1" type="midair-1"/>
+	<record alias="MH_CH_ForceMaster_exec_blockmove_1600" function-1="block-move" function-2="block-jump" id="59009572" level="1" type="modify-ability-1"/>
+	<record alias="MH_CH_BladeMaster_Sword_storm_wind_Damage" id="59009580" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_BladeMaster_Common_MoveBlock_400ms" function-1="block-move" function-2="block-rotate" id="59009581" level="1" type="Modify-Ability-1"/>
+	<record alias="MH_CH_Assassin_Disturb_PoisonBreath_damage" attribute-1="독" id="59009590" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_BladeMaster_Common_AirState_1500ms" attribute-1="공중" function-1="block-parry" function-2="block-dodge" id="59009600" level="1" type="Modify-Ability-3"/>
+	<record alias="MH_CH_BladeMaster_Common_MoveBlock_900ms" function-1="block-move" function-2="block-rotate" id="59009601" level="1" type="Modify-Ability-1"/>
+	<record alias="MH_CH_BladeMaster_Sword_air_six_combo_slash_LV1_MidAir1_1" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59009602" level="1" type="midair-1"/>
+	<record alias="MH_CH_BladeMaster_Sword_air_six_combo_slash_LV1_MidAir2_1" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59009603" level="1" type="midair-2"/>
+	<record alias="MH_CH_BladeMaster_Sword_air_six_combo_slash_LV1_MidAir3_1" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59009604" level="1" type="midair-3"/>
+	<record alias="MH_CH_BladeMaster_Sword_air_six_combo_slash_LV1_MidAir1_2" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59009605" level="1" type="midair-1"/>
+	<record alias="MH_CH_BladeMaster_Sword_air_six_combo_slash_LV1_MidAir2_2" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59009606" level="1" type="midair-2"/>
+	<record alias="MH_CH_BladeMaster_Sword_air_six_combo_slash_LV1_MidAir3_2" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59009607" level="1" type="midair-3"/>
+	<record alias="MH_CH_BladeMaster_Sword_air_six_combo_slash_LV1_MidAir1_3" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59009608" level="1" type="midair-1"/>
+	<record alias="MH_CH_BladeMaster_Sword_air_six_combo_slash_LV1_MidAir2_3" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59009609" level="1" type="midair-2"/>
+	<record alias="MH_CH_BladeMaster_Sword_air_six_combo_slash_LV1_MidAir3_3" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59009610" level="1" type="midair-3"/>
+	<record alias="MH_CH_BladeMaster_Sword_air_six_combo_slash_LV1_MidAir1_4" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59009611" level="1" type="midair-1"/>
+	<record alias="MH_CH_BladeMaster_Sword_air_six_combo_slash_LV1_MidAir2_4" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59009612" level="1" type="midair-2"/>
+	<record alias="MH_CH_BladeMaster_Sword_air_six_combo_slash_LV1_MidAir3_4" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59009613" level="1" type="midair-3"/>
+	<record alias="MH_CH_BladeMaster_Sword_air_six_combo_slash_LV1_MidAir1_5" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59009614" level="1" type="midair-1"/>
+	<record alias="MH_CH_BladeMaster_Sword_air_six_combo_slash_LV1_MidAir2_5" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59009615" level="1" type="midair-2"/>
+	<record alias="MH_CH_BladeMaster_Sword_air_six_combo_slash_LV1_MidAir3_5" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59009616" level="1" type="midair-3"/>
+	<record alias="MH_CH_Destroyer_Common_dispel_invincible" id="59009617" level="1" type="dispel-type"/>
+	<record alias="MH_CH_Destroyer_Common_MoveBlock_Binding" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-parry" function-5="block-jump" id="59009618" level="1" type="Modify-Ability-28"/>
+	<record alias="MH_CH_Destroyer_Protection_HardWall_Defence" function-1="immune-damage" function-2="immune-damage" function-3="block-move" id="59009620" level="1" type="defence"/>
+	<record alias="MH_CH_Destroyer_Hardwall_IronCannon_Invincible" function-1="immune-damage" function-2="immune-debuff" id="59009630" level="1" type="buff-max-hp"/>
+	<record alias="MH_CH_Destroyer_Hardwall_IronCannon_Tumbling" function-1="block-move" function-2="block-rotate" id="59009631" level="1" type="tumbling"/>
+	<record alias="MH_CH_Destroyer_Hardwall_IronCannon_Knockback" attribute-1="넉백" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59009632" level="1" type="knockback"/>
+	<record alias="MH_CH_Destroyer_Hardwall_IronCannon_Kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59009633" level="1" type="kneel"/>
+	<record alias="MH_CH_Destroyer_Hardwall_IronCannon_Knockback_void" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" id="59009634" level="1" type="knockback"/>
+	<record alias="MH_CH_Destroyer_Hardwall_IronCannon_Damage" id="59009635" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_Assassin_Disturb_PoisonBreath_stun_5Sec" attribute-1="속박" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59009640" level="1" type="stun"/>
+	<record alias="ME_CH_SoldierBow_None_HeavyArrow_damage" id="59009660" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_SoldierBow_None_HeavyArrow_stun_20Sec" attribute-1="속박" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59009661" level="1" type="stun"/>
+	<record alias="MH_CH_BladeMaster_Batto_mach_slash_Damage" id="59009670" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_BladeMaster_Batto_mach_slash_Kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59009671" level="1" type="kneel"/>
+	<record alias="MH_CH_BladeMaster_Sword_turning_strike_Damage" id="59009680" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_BladeMaster_Sword_turning_strike_Down" attribute-1="행동불가" attribute-2="다운" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59009681" level="1" type="down"/>
+	<record alias="MH_CH_BladeMaster_Sword_WindyMoonSlash_Damage" id="59009690" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_BladeMaster_Sword_WindyMoonSlash_Damage2" id="59009691" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_BladeMaster_Sword_WindyMoonSlash_KnockbackDash" attribute-1="넉백대시" function-1="block-move" function-2="block-rotate" id="59009692" level="1" type="knockback"/>
+	<record alias="MH_CH_BladeMaster_Batto_VitalSlash_Damage" id="59009700" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_BladeMaster_Batto_VitalSlash_KnockbackDash" attribute-1="넉백대시" function-1="block-move" function-2="block-rotate" id="59009701" level="1" type="knockback"/>
+	<record alias="MH_CH_BladeMaster_Batto_VitalSlash_DefenceBlock" id="59009702" level="1" type="Modify-Ability-31"/>
+	<record alias="ME_CH_FishmanC_None_FinSmash1_damage" id="59011010" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_FishmanC_None_FinSmashPower_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59011020" level="1" type="knockback"/>
+	<record alias="ME_CH_FishmanC_None_FinSmashPower_FrontDown_swoon" attribute-1="다운" attribute-2="행동불가" attribute-3="혼절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59011022" level="1" type="swoon"/>
+	<record alias="ME_CH_FishmanC_None_Jump1_damage" id="59011030" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_FishmanC_None_Jump1_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59011031" level="1" type="knockback"/>
+	<record alias="ME_CH_FishmanC_None_Jump1_knockback_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="59011032" level="1" type="down"/>
+	<record alias="ME_CH_FishmanC_None_Jump2_damage" id="59011040" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_FishmanC_None_Torpedo_damage" id="59011050" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_FishmanC_None_Torpedo_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59011051" level="1" type="knockback"/>
+	<record alias="ME_CH_FishmanC_None_Torpedo_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59011052" level="1" type="down"/>
+	<record alias="ME_CH_FishmanC_None_BoilingWater_damage" id="59011060" level="1" type="force-attack"/>
+	<record alias="ME_CH_FishmanC_None_BoilingWater_HitShow" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-parry" function-5="block-skill" function-6="block-bounce" id="59011061" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_CH_FishmanC_None_Rush_damage" id="59011070" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_FishmanC_None_Rush_ParryCancel" attribute-1="멍해짐" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59011071" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_CH_FishmanC_None_Rush_down" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59011072" level="1" type="down"/>
+	<record alias="ME_CH_FishmanC_None_Rush_BurrowOut" attribute-1="멍해짐" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59011073" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_CH_FishmanC_None_Rush_Arrived" attribute-1="멍해짐" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59011074" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_CH_FishmanC_None_Rush_Flag" attribute-1="퀘스트-3" function-1="block-parry" function-2="block-dodge" function-3="block-rotate" id="59011075" level="1" type="Modify-Ability-69"/>
+	<record alias="MH_CH_Shooter_Rifle_Piercing_shot_damage" id="59011080" level="1" type="range-physical-attack"/>
+	<record alias="MH_CH_Shooter_Rifle_Suppressing_Fire_damage" id="59011090" level="1" type="range-physical-attack"/>
+	<record alias="MH_CH_Shooter_Rifle_Suppressing_Fire_speeddown" attribute-1="감속" function-1="block-hyper" id="59011091" level="1" type="Modify-Ability-32"/>
+	<record alias="MH_CH_Shooter_Rifle_reload" id="59011100" level="1" type="sp-heal"/>
+	<record alias="MH_CH_Shooter_Rifle_sharpshooting_RangeDamage" id="59011110" level="1" type="range-physical-attack"/>
+	<record alias="MH_CH_Shooter_Rifle_sharpshooting_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59011111" level="1" type="stun"/>
+	<record alias="MH_CH_Shooter_Rifle_sharpshooting_speeddown" attribute-1="감속" function-1="block-hyper" id="59011112" level="1" type="Modify-Ability-32"/>
+	<record alias="MH_CH_Destroyer_Protection_Raging_Wind_damage" id="59011120" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_Destroyer_Protection_KickKnockback_damage" id="59011130" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_Destroyer_Protection_KickKnockback_knockback" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59011131" level="1" type="knockback"/>
+	<record alias="MH_CH_Destroyer_Protection_KickKnockback_down" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="59011132" level="1" type="down"/>
+	<record alias="MH_CH_Destroyer_Protection_KickKnockback_dash" id="59011133" level="1" type="tumbling"/>
+	<record alias="MH_CH_Destroyer_Protection_KickKnockback_knockback_parry" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59011134" level="1" type="knockback"/>
+	<record alias="MH_CH_Destroyer_Protection_Axe_Chop_damage" id="59011140" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_Destroyer_Protection_Axe_Chop_downdamage" id="59011141" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_Destroyer_Protection_Axe_Chop_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-parry" id="59011142" level="1" type="knockback"/>
+	<record alias="MH_CH_Destroyer_Protection_Axe_Chop_knockback_void" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" id="59011144" level="1" type="knockback"/>
+	<record alias="MH_CH_Destroyer_Protection_Earthquake_damage" id="59011150" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_Destroyer_Protection_Earthquake_stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="59011151" level="1" type="stun"/>
+	<record alias="MH_CH_ForceMaster_Deal_fire_blast_damage" id="59011160" level="1" type="force-attack"/>
+	<record alias="MH_CH_ForceMaster_Deal_fire_ball_instant_damage" id="59011170" level="1" type="force-attack"/>
+	<record alias="MH_CH_ForceMaster_Deal_fast_energy_missile_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59011180" level="1" type="knockback"/>
+	<record alias="MH_CH_ForceMaster_Deal_fast_energy_missile_damage" id="59011181" level="1" type="force-attack"/>
+	<record alias="MH_CH_ForceMaster_Deal_magnetic_energy_dispelattribute" id="59011190" level="1" type="dispel-attribute"/>
+	<record alias="MH_CH_ForceMaster_Deal_magnetic_energyfront_pull" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59011191" level="1" type="recall-to-caster"/>
+	<record alias="MH_CH_ForceMaster_Deal_magnetic_energy_inhalation" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59011192" level="1" type="link"/>
+	<record alias="ME_CH_FishmanC_None_Dash_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59011200" level="1" type="knockback"/>
+	<record alias="ME_CH_FishmanC_None_Dash_damage" id="59011201" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_FishmanC_None_LightningExplosion_damage" id="59011210" level="1" type="force-attack"/>
+	<record alias="ME_CH_FishmanC_None_LightningExplosion_stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59011211" level="1" type="stun"/>
+	<record alias="ME_CH_FishmanC_None_LightningExplosion_stun2" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59011212" level="1" type="stun"/>
+	<record alias="ME_CH_FishmanC_None_Jab_damage" id="59011240" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_FishmanC_None_Smash_damage" id="59011250" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_FishmanC_None_Smash_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-parry" id="59011251" level="1" type="knockback"/>
+	<record alias="ME_CH_FishmanC_None_MultiSmash_damage1" id="59011260" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_FishmanC_None_MultiSmash_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59011261" level="1" type="knockback"/>
+	<record alias="ME_CH_FishmanC_None_MultiSmash_knockback_parry" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59011262" level="1" type="knockback"/>
+	<record alias="ME_CH_FishmanC_None_LightningFire_damage" id="59011270" level="1" type="force-attack"/>
+	<record alias="ME_CH_SoldierSwordShield_None_GrenadeBomb_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59011280" level="1" type="down"/>
+	<record alias="ME_CH_SoldierSwordShield_None_GrenadeBomb_knockback_parry" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59011281" level="1" type="knockback"/>
+	<record alias="ME_CH_SoldierSwordShield_None_GrenadeBomb_damage" id="59011282" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_BarbarianSpear_None_HeavyRush_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59011290" level="1" type="knockback"/>
+	<record alias="ME_CH_BarbarianSpear_None_HeavyRush_knockback_parry" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59011291" level="1" type="knockback"/>
+	<record alias="ME_CH_BarbarianSpear_None_HeavyRush_damage" id="59011292" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_DarkCrazyTribeBigA_None_Rush_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59011300" level="1" type="knockback"/>
+	<record alias="ME_CH_DarkCrazyTribeBigA_None_Rush_knockback_parry" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59011301" level="1" type="knockback"/>
+	<record alias="ME_CH_DarkCrazyTribeBigA_None_Rush_damage" id="59011302" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_DarkCrazyTribeBigA_None_NAtk1_damage" id="59011310" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_KungfuMaster_Attack_Commandskill_Left_Immune" id="59011330" level="1" type="Modify-Ability-5"/>
+	<record alias="MH_CH_KungfuMaster_Attack_Commandskill_Left_dispel" id="59011331" level="1" type="marking"/>
+	<record alias="ME_CH_FishmanC_None_DownAttack_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59011340" level="1" type="knockback"/>
+	<record alias="ME_CH_FishmanC_None_DownAttack_knockback_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="59011341" level="1" type="down"/>
+	<record alias="ME_SUA_B1_FishmanC_None_Capture_Start" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59011350" level="1" type="stun"/>
+	<record alias="ME_SUA_B1_FishmanC_None_Capture_DispelAttribute" id="59011351" level="1" type="dispel-attribute"/>
+	<record alias="ME_SUA_B1_FishmanC_None_Capture_Recall2Caster" attribute-1="흡공" attribute-2="넉백" attribute-3="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59011352" level="1" type="recall-to-caster"/>
+	<record alias="ME_SUA_B1_FishmanC_None_Capture_Kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59011353" level="1" type="kneel"/>
+	<record alias="MH_CH_ForceMasterBoss_Deal_fast_energy_missile_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59012010" level="1" type="knockback"/>
+	<record alias="MH_CH_ForceMasterBoss_Deal_fast_energy_missile_damage" id="59012011" level="1" type="force-attack"/>
+	<record alias="MH_CH_ForceMasterBoss_Deal_fire_blast_damage" id="59012020" level="1" type="force-attack"/>
+	<record alias="MH_CH_ForceMasterBoss_Deal_fire_blast_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59012021" level="1" type="knockback"/>
+	<record alias="MH_CH_ForceMasterBoss_Deal_fire_blast_kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59012022" level="1" type="kneel"/>
+	<record alias="MH_CH_ForceMasterBoss_Deal_heat_wave_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59012030" level="1" type="down"/>
+	<record alias="MH_CH_ForceMasterBoss_Deal_heat_wave_damage" id="59012031" level="1" type="internal-force-attack"/>
+	<record alias="MH_CH_ForceMasterBoss_Deal_heat_wave_kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59012032" level="1" type="kneel"/>
+	<record alias="MH_CH_ForceMasterBoss_Deal_embers" attribute-1="불" id="59012033" level="1" type="embers"/>
+	<record alias="MH_CH_ForceMasterBoss_Deal_embers_CN" attribute-1="불" id="59012034" level="1" type="embers"/>
+	<record alias="MH_CH_ForceMasterBoss_Deal_fire_bomb_damage" id="59012040" level="1" type="force-attack"/>
+	<record alias="MH_CH_ForceMasterBoss_Deal_fire_bomb_midair1" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59012041" level="1" type="midair-1"/>
+	<record alias="MH_CH_ForceMasterBoss_Deal_fire_ball_instant_damage" id="59012050" level="1" type="force-attack"/>
+	<record alias="MH_CH_ForceMasterBoss_Deal_fire_ball_damage" id="59012060" level="1" type="force-attack"/>
+	<record alias="MH_CH_ForceMasterBoss_Deal_fire_ball_knockback_show" attribute-1="이동불가" attribute-2="넉백" function-1="block-move" function-2="block-rotate" id="59012061" level="1" type="knockback"/>
+	<record alias="MH_CH_ForceMasterBoss_Deal_grenade_damage" id="59012070" level="1" type="force-attack"/>
+	<record alias="MH_CH_ForceMasterBoss_Deal_grenade_midair1" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59012071" level="1" type="midair-1"/>
+	<record alias="MH_CH_ForceMasterBoss_Deal_magnetic_energy_dispelattribute" id="59012080" level="1" type="dispel-attribute"/>
+	<record alias="MH_CH_ForceMasterBoss_Deal_magnetic_energyfront_pull" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59012081" level="1" type="recall-to-caster"/>
+	<record alias="MH_CH_ForceMasterBoss_Deal_magnetic_energy_inhalation" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59012082" level="1" type="link"/>
+	<record alias="MH_CH_ForceMasterBoss_Deal_embers_spread_damage" id="59012090" level="1" type="force-attack"/>
+	<record alias="MH_CH_ForceMasterBoss_Deal_air_hold_inhalation" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59012100" level="1" type="link"/>
+	<record alias="MH_CH_ForceMasterBoss_Deal_air_hold_airdetach" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-parry" id="59012101" level="1" type="down"/>
+	<record alias="MH_CH_ForceMasterBoss_Deal_air_hold_midair2" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59012102" level="1" type="midair-2"/>
+	<record alias="MH_CH_ForceMasterBoss_Deal_air2down" attribute-1="다운" attribute-2="행동불가" attribute-3="도망" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59012103" level="1" type="down"/>
+	<record alias="MH_CH_Assassin_Hide_TimeBomb_bomb" id="59012130" level="1" type="time-bomb"/>
+	<record alias="MH_CH_Assassin_Hide_TimeBomb_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59012131" level="1" type="down"/>
+	<record alias="MH_CH_Assassin_Hide_TimeBomb_CountShow" id="59012132" level="1" type="Modify-ability-71"/>
+	<record alias="MH_CH_Destroyer_Protection_Judgement_damage" id="59012150" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_Destroyer_Protection_Judgement_moveblock" function-1="block-move" id="59012151" level="1" type="buff-parry"/>
+	<record alias="MH_CH_Destroyer_Destruction_Destruction_damage" id="59012160" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_Destroyer_Destruction_Destruction_moveblock" function-1="block-move" id="59012161" level="1" type="buff-parry"/>
+	<record alias="MH_CH_Destroyer_Destruction_AnkleCutOff_Damage" id="59012170" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_Destroyer_Destruction_AnkleCutOff_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59012171" level="1" type="down"/>
+	<record alias="MH_CH_Destroyer_HardWall_Shoulder_Tackle_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59012180" level="1" type="knockback"/>
+	<record alias="MH_CH_Destroyer_HardWall_Shoulder_Tackle_knockback_stun" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59012181" level="1" type="knockback"/>
+	<record alias="MH_CH_Destroyer_HardWall_Shoulder_Tackle_damage" id="59012182" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_Destroyer_HardWall_Shoulder_Tackle_stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="59012183" level="1" type="stun"/>
+	<record alias="MH_CH_Destroyer_Destruction_Chargedash_damage" id="59012190" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_Destroyer_Destruction_Chargedash_stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="59012191" level="1" type="stun"/>
+	<record alias="MH_CH_Destroyer_Catch_link" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="59012200" level="1" type="link"/>
+	<record alias="MH_CH_Destroyer_Catch_link_short" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="59012206" level="1" type="link"/>
+	<record alias="MH_CH_Destroyer_Catch_dispel" id="59012201" level="1" type="dispel-attribute"/>
+	<record alias="MH_CH_Destroyer_Catch_Flag" function-1="block-move" function-2="block-parry" function-3="block-dodge" function-4="block-jump" id="59012202" level="1" type="binding-skill-step"/>
+	<record alias="MH_CH_Destroyer_Catch_TargetFlag" function-1="block-parry" function-2="block-dodge" function-3="block-jump" id="59012203" level="1" type="binding-skill-step"/>
+	<record alias="MH_CH_Destroyer_Catch_detach" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59012204" level="1" type="kneel"/>
+	<record alias="MH_CH_Destroyer_Catch_HeadButt_Damage" id="59012205" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_Destroyer_Destruction_LowRagingWind_Damage" id="59012210" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_Destroyer_Destruction_LowRagingWind_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59012211" level="1" type="down"/>
+	<record alias="MH_CH_Destroyer_Protection_DestructionCircle_damage" id="59012220" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_Destroyer_Protection_DestructionCircle_knockbackdash" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59012221" level="1" type="knockback"/>
+	<record alias="MH_CH_Destroyer_Protection_DestructionCircle_knockbackdash_void" attribute-1="넉백" function-1="block-move" function-2="block-rotate" id="59012222" level="1" type="knockback"/>
+	<record alias="MH_CH_Destroyer_Protection_Swing_Strike_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59012230" level="1" type="knockback"/>
+	<record alias="MH_CH_Destroyer_Protection_Swing_Strike_down" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59012231" level="1" type="down"/>
+	<record alias="MH_CH_BladeMaster_Sword_Rushing_Wind_Damage" id="59012250" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_BladeMaster_Sword_Rushing_Wind_Knockbackdash" attribute-1="넉백대시" function-1="block-move" function-2="block-rotate" id="59012251" level="1" type="knockback"/>
+	<record alias="MH_CH_BladeMaster_Sword_Rushing_Wind_Knockback" attribute-1="넉백" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59012252" level="1" type="knockback"/>
+	<record alias="MH_CH_BladeMaster_Sword_Rushing_Wind_Coma" attribute-1="다운" attribute-2="행동불가" attribute-3="혼절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59012253" level="1" type="swoon"/>
+	<record alias="MH_CH_BladeMaster_Sword_blood_Wind_Damage" id="59012260" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_BladeMaster_Sword_blood_Wind_Knockbackdash" attribute-1="넉백대시" function-1="block-move" function-2="block-rotate" id="59012261" level="1" type="knockback"/>
+	<record alias="MH_CH_BladeMaster_Sword_blocking_Defence" function-1="block-dodge" function-2="front-perfect-parry" id="59012270" level="1" type="defence"/>
+	<record alias="MH_CH_BladeMaster_Sword_stab_Damage" id="59012280" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_BladeMaster_Sword_flying_swallow_sword_Damage" id="59012290" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_BladeMaster_Batto_full_moon_slash_Damage" id="59012300" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_BladeMaster_Sword_rush_Damage" id="59012330" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_BladeMaster_Sword_rush_Stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59012331" level="1" type="stun"/>
+	<record alias="MH_CH_BladeMaster_Batto_crescent_slash_Damage" id="59012340" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_BladeMaster_Batto_crescent_slash_Slow" attribute-1="감속" function-1="block-hyper" id="59012341" level="1" type="Modify-Ability-32"/>
+	<record alias="MH_CH_BladeMaster_Sword_FireStab_Damage" id="59012350" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_BladeMaster_Batto_Pierce_Short_Damage" id="59012360" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_BladeMaster_Batto_Pierce_Short_Stun" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59012361" level="1" type="stun"/>
+	<record alias="MH_CH_BladeMaster_Batto_Pierce_Short_Kneel" attribute-1="행동불가" attribute-2="속박" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59012362" level="1" type="kneel"/>
+	<record alias="MH_CH_BladeMaster_Batto_Pierce_Short_Tumbling" id="59012363" level="1" type="tumbling"/>
+	<record alias="MH_CH_BladeMaster_Sword_take_wing_Damage" id="59012370" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_BladeMaster_Sword_take_wing_MidAir" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59012371" level="1" type="midair-3"/>
+	<record alias="MH_CH_BladeMaster_Sword_ascension_MidAir" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59012380" level="1" type="midair-3"/>
+	<record alias="MH_CH_BladeMaster_Sword_ascension_Damage" id="59012381" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_BladeMaster_Sword_crippling_cut_Damage" id="59012390" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_BladeMaster_Sword_crippling_cut_down" attribute-1="행동불가" attribute-2="다운" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59012391" level="1" type="Modify-Ability-29"/>
+	<record alias="MH_CH_BladeMaster_Batto_Back_Dash_Tumbling" function-1="immune-damage" function-2="immune-debuff" id="59012410" level="1" type="tumbling"/>
+	<record alias="MH_CH_BladeMaster_Batto_six_combo_slash_MidAir" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59012420" level="1" type="midair-1"/>
+	<record alias="MH_CH_BladeMaster_Batto_six_combo_slash_Damage" id="59012421" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_KungfuMaster_Attack_Justicepunch_damage" id="59012430" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_KungfuMaster_Attack_Strongpunch_damage" id="59012440" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_KungfuMaster_Attack_Lowkick_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59012450" level="1" type="down"/>
+	<record alias="MH_CH_KungfuMaster_Attack_Lowkick_damage" id="59012451" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_KungfuMaster_Attack_Takedown_mount" attribute-1="제압" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59012460" level="1" type="link"/>
+	<record alias="MH_CH_KungfuMaster_Attack_Takedown_Flag" function-1="block-parry" function-2="block-dodge" id="59012461" level="1" type="binding-skill-step"/>
+	<record alias="MH_CH_KungfuMaster_Attack_Headbut_extend-link" id="59012470" level="1" type="extend-link"/>
+	<record alias="MH_CH_KungfuMaster_Attack_Headbut_casterdamage" id="59012471" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_KungfuMaster_Attack_Headbut_damage" id="59012472" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_KungfuMaster_Attack_Headbut_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59012473" level="1" type="stun"/>
+	<record alias="MH_CH_KungfuMaster_Attack_Headbut_extend-link_cri" id="59012474" level="1" type="extend-link"/>
+	<record alias="MH_CH_KungfuMaster_Attack_Headbut_Flag" function-1="block-parry" function-2="block-dodge" id="59012475" level="1" type="Modify-Ability-27"/>
+	<record alias="MH_CH_KungfuMaster_Attack_Headbut_Flag2" function-1="block-parry" function-2="block-dodge" id="59012476" level="1" type="Modify-Ability-27"/>
+	<record alias="MH_CH_KungfuMaster_Attack_Counterenemy_detection" id="59012480" level="1" type="defence"/>
+	<record alias="MH_CH_KungfuMaster_Attack_Counterenemy_counterflag" id="59012481" level="1" type="Modify-Ability-15"/>
+	<record alias="MH_CH_KungfuMaster_Attack_Counterenemy_counter_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59012490" level="1" type="Modify-Ability-27"/>
+	<record alias="MH_CH_KungfuMaster_Attack_Counterenemy_counter_stun2" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59012491" level="1" type="stun"/>
+	<record alias="MH_CH_KungfuMaster_Attack_Counterenemy_counter_damage" id="59012492" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_KungfuMaster_Attack_Counterenemy_counter_dash" attribute-1="넉백대시" function-1="block-move" function-2="block-rotate" id="59012493" level="1" type="tumbling"/>
+	<record alias="MH_CH_KungfuMaster_Attack_Heavypunch_damage" id="59012500" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_KungfuMaster_Attack_Heavypunch_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59012501" level="1" type="knockback"/>
+	<record alias="MH_CH_KungfuMaster_Attack_Heavypunch_Frontdown" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59012502" level="1" type="down"/>
+	<record alias="MH_CH_KungfuMaster_Attack_Heavypunch_parryknockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-dodge" id="59012503" level="1" type="knockback"/>
+	<record alias="MH_CH_KungfuMaster_Attack_Jumppunch_damage" id="59012510" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_KungfuMaster_Attack_Jumppunch_swoon" attribute-1="다운" attribute-2="행동불가" attribute-3="혼절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59012511" level="1" type="swoon"/>
+	<record alias="MH_CH_KungfuMaster_Attack_Jumppunch_extend-stun" id="59012512" level="1" type="extend-effect"/>
+	<record alias="MH_CH_ForceMaster_Deal_fire_bomb_damage" id="59012520" level="1" type="force-attack"/>
+	<record alias="MH_CH_ForceMaster_Deal_fire_bomb_midair1" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59012521" level="1" type="midair-1"/>
+	<record alias="MH_CH_ForceMaster_Deal_fire_ball_damage" id="59012530" level="1" type="force-attack"/>
+	<record alias="MH_CH_ForceMaster_Deal_energy_cyclone_damage" id="59012540" level="1" type="force-attack"/>
+	<record alias="MH_CH_ForceMaster_Deal_cold_blast_damage" id="59012550" level="1" type="force-attack"/>
+	<record alias="MH_CH_ForceMaster_Deal_cold_blast_dispel_attribute" id="59012551" level="1" type="dispel-attribute"/>
+	<record alias="MH_CH_Assassin_Disturb_MistSlash_Damage" id="59012560" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_Assassin_Hide_Reveal_Reveal" id="59012561" level="1" type="dispel-attribute"/>
+	<record alias="MH_CH_Assassin_Disturb_DewSlash_Damage" id="59012570" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_Assassin_Disturb_MoonlightSlash_Damage" id="59012580" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_Assassin_Disturb_HeartStab_damage" id="59012590" level="1" type="melee-physical-attack"/>
+	<record alias="MH_SUA_R0_Assassin_Disturb_SideStep_Immune" id="59012591" level="1" type="Modify-Ability-7"/>
+	<record alias="MH_SUA_R0_Assassin_Disturb_SideStep_Hide_Stance" id="59012592" level="1" type="stance"/>
+	<record alias="MH_SUA_R0_Assassin_Disturb_SideStep_Hide_Passive" attribute-1="은신" id="59012593" level="1" type="hide"/>
+	<record alias="MH_CH_Assassin_Disturb_Shuriken_damage" id="59012610" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_Assassin_Hide_SpineStab_damage" id="59012640" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_Assassin_Hide_SpineStab_stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-dodge" function-6="block-bounce" function-7="block-parry" id="59012641" level="1" type="stun"/>
+	<record alias="MH_CH_Assassin_Hide_Reveal_dispelHide" id="59012642" level="1" type="dispel-attribute"/>
+	<record alias="ME_CH_DarkCrazyTribeBigB_None_LaserLong_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59012650" level="1" type="knockback"/>
+	<record alias="ME_CH_DarkCrazyTribeBigB_None_LaserLong_knockback_parry" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59012651" level="1" type="knockback"/>
+	<record alias="ME_CH_DarkCrazyTribeBigB_None_LaserLong_damage" id="59012652" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_DarkCrazyTribeBigB_None_Pull_frontdown" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59012660" level="1" type="down"/>
+	<record alias="ME_CH_DarkCrazyTribeBigB_None_Pull_knockback_parry" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59012661" level="1" type="knockback"/>
+	<record alias="ME_CH_DarkCrazyTribeBigB_None_Pull_damage" id="59012662" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_BigulBogul_None_NAtk1_damage" id="59012670" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_BigulBogul_None_NAtk2_damage" id="59012680" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_Destroyer_Catch_Raging_Wind_knockback" attribute-1="넉백" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59012690" level="1" type="knockback"/>
+	<record alias="MH_CH_Destroyer_Catch_Raging_Wind_damage" id="59012691" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_Destroyer_Catch_HeadButt_CasterPosion_30sec" attribute-1="독" id="59012701" level="9" type="bleeding"/>
+	<record alias="MH_CH_Destroyer_Catch_HeadButt_Posion_Damage" id="59012703" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_Destroyer_Destruction_Raging_Wind_casting_damage" id="59012721" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_ForceMaster_Deal_chain_cold_storm_damage" id="59012730" level="1" type="force-attack"/>
+	<record alias="MH_CH_ForceMaster_Deal_chain_cold_storm_knockback" attribute-1="이동불가" attribute-2="넉백" function-1="block-move" function-2="block-rotate" id="59012731" level="1" type="knockback"/>
+	<record alias="MH_CH_ForceMaster_Deal_magnetic_Vampiric_inhalation" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59012740" level="1" type="link"/>
+	<record alias="MH_CH_ForceMaster_magnetic_energy_catch_unlink" id="59012750" level="1" type="unlink"/>
+	<record alias="MH_CH_ForceMaster_Deal_magnetic_vampiric_damage" id="59012751" level="1" type="force-attack"/>
+	<record alias="MH_CH_ForceMaster_Deal_common_extend_link_1200" id="59012753" level="1" type="extend-link"/>
+	<record alias="MH_CH_ForceMaster_Deal_cold_missile_damage" id="59012760" level="1" type="force-attack"/>
+	<record alias="MH_CH_ForceMaster_Deal_cold_missile_critfreezing" id="59012761" level="1" type="modify-ability-45"/>
+	<record alias="MH_CH_Assassin_Hide_LowKick_swoon" attribute-1="다운" attribute-2="행동불가" attribute-3="혼절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59012770" level="1" type="swoon"/>
+	<record alias="MH_CH_Assassin_Hide_LowKick_damage" id="59012771" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_KungfuMaster_Attack_PowerAttack_damage" id="59012810" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_KungfuMaster_Attack_PowerAttack_moveblock" function-1="block-move" id="59012811" level="1" type="binding-skill-step"/>
+	<record alias="MH_CH_KungfuMaster_Attack_PowerfulAttack_damage" id="59012820" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_KungfuMaster_Attack_Finalattack_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59012830" level="1" type="knockback"/>
+	<record alias="MH_CH_KungfuMaster_Attack_Finalattack_kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59012831" level="1" type="kneel"/>
+	<record alias="MH_CH_KungfuMaster_Attack_Finalattack_damage" id="59012832" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_KungfuMaster_Attack_Finalattack_tumbling" id="59012833" level="1" type="tumbling"/>
+	<record alias="MH_CH_ForceMaster_Deal_energy_cyclone_instant_damage" id="59012840" level="1" type="force-attack"/>
+	<record alias="MH_CH_ForceMaster_Deal_magnetic_seal_magneticseal" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59012860" level="1" type="kneel"/>
+	<record alias="ME_CH_DarkCrazyTribeBigA_None_Defence_Defence" function-1="immune-damage" id="59012870" level="1" type="defence"/>
+	<record alias="ME_CH_PotAxPartyA_None_NAtk1_damage" id="59012880" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_PotAxPartyA_None_NAtk2_damage" id="59012890" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_PotAxPartyB_None_NAtk1_damage" id="59012900" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_PotAxPartyB_None_NAtk2_damage" id="59012910" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_PotAxPartyC_None_NAtk2_Damage" id="59012920" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_PotAxPartyC_None_DoubleBoomerang_Damage" id="59012930" level="1" type="range-physical-attack"/>
+	<record alias="ME_CH_Wolf_None_NAtk1_damage" id="59012940" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_Wolf_None_Target_damage" id="59012950" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_SoldierBow_None_SunAttack_damage" id="59012970" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_Pest_None_Pest360_damage" attribute-1="독" id="59012980" level="1" type="hp-damage"/>
+	<record alias="ME_CH_GatlingGunWoman_None_GunAirFire1_damage" id="59013010" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_GatlingGunWoman_None_GunAirFire1_Feedback" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59013012" level="1" type="midair-1"/>
+	<record alias="ME_CH_GatlingGunWoman_None_GunAirFire1_Feedback_End" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59013013" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_CH_GatlingGunWoman_None_GunAirFire1_CasterTumbling" function-1="block-move" function-2="block-rotate" function-3="block-parry" function-4="block-dodge" function-5="block-bounce" id="59013014" level="1" type="tumbling"/>
+	<record alias="ME_CH_GatlingGunWoman_None_BackDash_Tumbling" function-1="immune-damage" function-2="immune-debuff" id="59013020" level="1" type="tumbling"/>
+	<record alias="ME_CH_GatlingGunWoman_None_GunLowFire_damage" id="59013050" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_GatlingGunWoman_None_GunLowFire_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59013051" level="1" type="knockback"/>
+	<record alias="ME_CH_GatlingGunWoman_None_GunLowFire_kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59013052" level="1" type="kneel"/>
+	<record alias="ME_CH_GatlingGunWoman_None_GunDash_damage" id="59013060" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_GatlingGunWoman_None_GunDash_knockback" attribute-1="넉백" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-skill" function-5="block-parry" id="59013061" level="1" type="knockback"/>
+	<record alias="ME_CH_GatlingGunWoman_None_GunDash_Air" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59013062" level="1" type="midair-1"/>
+	<record alias="ME_CH_GatlingGunWoman_None_GunDash_Dodge" function-1="block-move" function-2="block-rotate" function-3="block-skill" id="59013063" level="1" type="knockback"/>
+	<record alias="ME_CH_GatlingGunWoman_None_GunDash_Tumbling" id="59013064" level="1" type="tumbling"/>
+	<record alias="ME_CH_GatlingGunWoman_None_GunDash_Knockback2" attribute-1="행동불가" attribute-2="그로기" attribute-3="넉백" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59013065" level="1" type="knockback"/>
+	<record alias="ME_CH_GatlingGunWoman_None_GunDash_toKneel" attribute-1="행동불가" attribute-2="속박" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59013066" level="1" type="kneel"/>
+	<record alias="ME_CH_GatlingGunWoman_None_GunFire_damage" id="59013070" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_GatlingGunWoman_None_GunFire_Speeddown" attribute-1="감속" function-1="block-hyper" id="59013071" level="1" type="Modify-Ability-32"/>
+	<record alias="ME_CH_GatlingGunWoman_None_GunFire_Knockback1M" function-1="block-move" function-2="block-rotate" function-3="block-parry" function-4="block-dodge" function-5="block-bounce" id="59013072" level="1" type="knockback"/>
+	<record alias="ME_CH_GatlingGunWoman_None_GunFire_RotateBlock" function-1="block-parry" function-2="block-dodge" function-3="block-move" function-4="block-rotate" id="59013073" level="1" type="binding-skill-step"/>
+	<record alias="ME_CH_GatlingGunWoman_None_BulletDoubleFire_damage" id="59013080" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_GatlingGunWoman_None_BulletDoubleFire_Simdamage" id="59013081" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_GatlingGunWoman_None_Bullet_Speeddown" attribute-1="감속" function-1="block-hyper" id="59013082" level="1" type="Modify-Ability-32"/>
+	<record alias="ME_CH_GatlingGunWoman_None_BulletBomb_damage" id="59013090" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_GatlingGunWoman_None_BulletBomb_Simdamage" id="59013091" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_GatlingGunWoman_None_BulletJumping_damage" id="59013100" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_GatlingGunWoman_None_BulletJumping_CasterAir" attribute-1="공중" attribute-2="행동불가" function-1="block-parry" function-2="block-dodge" id="59013110" level="1" type="midair-1"/>
+	<record alias="ME_CH_GatlingGunWoman_None_AirDash_damage" id="59013120" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_GatlingGunWoman_None_AirDash_Knockback1M" function-1="block-move" function-2="block-rotate" function-3="block-parry" function-4="block-dodge" function-5="block-bounce" id="59013121" level="1" type="knockback"/>
+	<record alias="ME_CH_GatlingGunWoman_None_Steam_Dispel" id="59013130" level="1" type="dispel-attribute"/>
+	<record alias="ME_CH_GatlingGunWoman_None_Steam_ImmuneBuff" id="59013131" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_CH_GatlingGunWoman_None_Steam_hpheal" id="59013132" level="1" type="hp-heal"/>
+	<record alias="ME_CH_GatlingGunWoman_None_MagazineBomb_Knockback2M" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59013140" level="1" type="knockback"/>
+	<record alias="ME_CH_GatlingGunWoman_None_MagazineBomb_damage" id="59013150" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_GatlingGunWoman_None_MagazineBomb_Flag" attribute-1="퀘스트-3" id="59013151" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_GatlingGunWoman_None_MagazineBomb_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59013152" level="1" type="down"/>
+	<record alias="ME_CH_GatlingGunWoman_None_Gun1_damage" id="59013210" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_GatlingGunWoman_None_GunDivingFire_damage" id="59013230" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_GatlingGunWoman_None_GunDivingFire_CasterAir" attribute-1="공중" attribute-2="행동불가" function-1="block-parry" function-2="block-dodge" id="59013231" level="1" type="midair-1"/>
+	<record alias="ME_CH_GatlingGunWoman_None_BulletRapidFire_damage" id="59013240" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_GatlingGunWoman_None_BulletRapidFire_Simdamage" id="59013241" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_GatlingGunWoman_None_IceMineInstall_Flag" attribute-1="멍해짐" id="59013280" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_GatlingGunWoman_None_IceBomb_frostbite" attribute-1="감속" attribute-2="얼음" function-1="block-hyper" id="59013290" level="1" type="modify-ability-8"/>
+	<record alias="ME_CH_GatlingGunWoman_None_IceBomb_sleepfreeze" attribute-1="행동불가" attribute-2="얼음" attribute-3="얼음감옥" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59013291" level="1" type="modify-ability-44"/>
+	<record alias="ME_CH_GatlingGunWoman_None_IceBomb_damage" attribute-1="얼어붙음" id="59013292" level="1" type="force-attack"/>
+	<record alias="ME_CH_GatlingGunWoman_None_BulletFireJump_damage" id="59013310" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_GatlingGunWoman_None_BulletFireJump_Tumbling" id="59013311" level="1" type="tumbling"/>
+	<record alias="ME_CH_GatlingGunWoman_None_BulletFireJump_Hit" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-parry" function-5="block-skill" function-6="block-bounce" id="59013312" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_CH_GatlingGunWoman_None_BulletFireJump_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59013313" level="1" type="knockback"/>
+	<record alias="ME_CH_GatlingGunWoman_None_BulletFireJump_kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59013314" level="1" type="kneel"/>
+	<record alias="ME_CH_GatlingGunWoman_None_BulletFireJump2_tumbling" function-1="block-move" function-2="block-rotate" function-3="block-parry" function-4="block-dodge" function-5="block-bounce" id="59013320" level="1" type="tumbling"/>
+	<record alias="ME_CH_Tiger_None_Dash_damage" id="59013350" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_Tiger_None_Dash_Knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59013351" level="1" type="knockback"/>
+	<record alias="ME_CH_Tiger_None_Dash_knockback_parry" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59013352" level="1" type="knockback"/>
+	<record alias="ME_CH_Tiger_None_Dash_Knockback_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59013353" level="1" type="down"/>
+	<record alias="ME_CH_Tiger_None_Jab_damage" id="59013370" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_Tiger_None_Smash_damage" id="59013380" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_Tiger_None_Smash_tumbling" id="59013381" level="1" type="tumbling"/>
+	<record alias="ME_CH_Tiger_None_Smash_knockback_dash" attribute-1="넉백대시" function-1="block-move" function-2="block-rotate" id="59013382" level="1" type="knockback"/>
+	<record alias="ME_CH_Tiger_None_Swoop_knockback_parry" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59013390" level="1" type="knockback"/>
+	<record alias="ME_CH_Tiger_None_Swoop_damage" id="59013391" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_Tiger_None_Swoop_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59013392" level="1" type="down"/>
+	<record alias="MH_SUA_R0_Common_None_Dodge_Defend_Buff" id="59013500" level="1" type="Modify-Ability-69"/>
+	<record alias="MH_SUA_R0_Common_None_Dodge_Defend_attach" id="59013501" level="1" type="Modify-ability-53"/>
+	<record alias="MH_SUA_R0_Common_None_Dodge_Heal_Buff" id="59013502" level="1" type="Modify-Ability-69"/>
+	<record alias="MH_SUA_R0_Common_None_Dodge_Heal_attach" id="59013503" level="1" type="hp-heal"/>
+	<record alias="MH_SUA_R0_Common_None_Dodge_Invincible_Buff" id="59013504" level="1" type="Modify-Ability-69"/>
+	<record alias="MH_SUA_R0_Common_None_Dodge_Invincible_attach" attribute-1="무적" function-1="immune-debuff" id="59013505" level="1" type="invincible"/>
+	<record alias="MH_SUA_R0_Common_None_Attack_Damage_Buff" id="59013506" level="1" type="Modify-Ability-69"/>
+	<record alias="MH_SUA_R0_Common_None_Attack_Damage_attach" id="59013507" level="1" type="hp-damage"/>
+	<record alias="MH_SUA_R0_Common_None_Attack_Stun_Buff" id="59013508" level="1" type="Modify-Ability-69"/>
+	<record alias="MH_SUA_R0_Common_None_Attack_Stun_attach" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" id="59013509" level="1" type="stun"/>
+	<record alias="MH_SUA_R0_Common_None_Parry_Frostbite_Buff" id="59013510" level="1" type="Modify-Ability-69"/>
+	<record alias="MH_SUA_R0_Common_None_Parry_Frostbite_attach" attribute-1="이동불가" attribute-2="얼음" function-1="block-move" function-2="block-rotate" id="59013511" level="1" type="frostbite"/>
+	<record alias="ME_SUA_R0_DarkCrazyTribeA_None_Fire_damage" id="59017071" level="1" type="melee-physical-attack"/>
+	<record alias="MH_SUA_R0_Assassin_Disturb_PoisonBreath_damage" attribute-1="독" id="59017080" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_SoraCrab_None_Defence_Defence" function-1="block-dodge" id="59020010" level="1" type="defence"/>
+	<record alias="ME_SUP_SoraCrab_None_Jab_damage" id="59020020" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_SoraCrab_None_NAtk1_damage" id="59020030" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_SoraCrab_None_NAtk2_damage" id="59020040" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_BlueCrabScaleUp1_None_NAtk2_damage" id="59020050" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_CrocodileSharkTribeB_None_Jab_damage" id="59020060" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_CrocodileSharkTribeB_None_Area180_damage" id="59020070" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_CrocodileSharkTribeB_None_Area360_damage" id="59020080" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_CrocodileSharkTribeB_None_Area360_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59020081" level="1" type="knockback"/>
+	<record alias="ME_SUP_CrocodileSharkTribeB_None_Area360_knockback_parry" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" id="59020082" level="1" type="knockback"/>
+	<record alias="ME_SUP_CrocodileSharkTribeB_None_Explosion_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59020090" level="1" type="knockback"/>
+	<record alias="ME_SUP_CrocodileSharkTribeB_None_NAtk1_damage" id="59020100" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_CrocodileSharkTribeB_None_NAtk2_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59020110" level="1" type="down"/>
+	<record alias="ME_SUP_CrocodileSharkTribeB_None_NAtk2_knockback_parry" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" id="59020111" level="1" type="knockback"/>
+	<record alias="ME_SUP_CrocodileSharkTribeB_None_NAtk2_damage" id="59020112" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_CrocodileSharkTribeB_None_Dash_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59020120" level="1" type="knockback"/>
+	<record alias="ME_SUP_CrocodileSharkTribeB_None_Dash_knockback_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59020121" level="1" type="down"/>
+	<record alias="ME_SUP_CrocodileSharkTribeB_None_Dash_frontdown" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59020122" level="1" type="down"/>
+	<record alias="ME_SUP_CrocodileSharkTribeB_None_Dash_knockback_parry" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" id="59020123" level="1" type="knockback"/>
+	<record alias="ME_SUP_CrocodileSharkTribeB_None_Dash_damage" id="59020124" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_CrocodileSharkTribeDSorcerer_None_LightWave_damage" id="59020130" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_CrocodileSharkTribeDSorcerer_None_SpiritWave_damage" id="59020140" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_CrocodileSharkTribeDSorcerer_None_ElectricAttack_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59020150" level="1" type="knockback"/>
+	<record alias="ME_SUP_CrocodileSharkTribeDSorcerer_None_ElectricAttack_knockback_p" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" id="59020151" level="1" type="knockback"/>
+	<record alias="ME_SUP_CrocodileSharkTribeDSorcerer_None_ElectricAttack_damage" id="59020152" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_CrocodileSharkTribeDSorcerer_None_GroundWave_damage" id="59020160" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_CrocodileSharkTribeDSorcerer_None_GroundWave_stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59020161" level="1" type="stun"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC2ScaleUp1_None_Beam_damage" id="59020170" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC2ScaleUp1_None_Beam_stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59020171" level="1" type="stun"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC2ScaleUp1_None_Dash_damage" id="59020180" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC2ScaleUp1_None_Dash_stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59020181" level="1" type="stun"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC2ScaleUp1_None_Dash_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59020182" level="1" type="knockback"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC2ScaleUp1_None_Dash_knockback_parry" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" id="59020183" level="1" type="knockback"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC2ScaleUp1_None_Explosion_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59020190" level="1" type="knockback"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC2ScaleUp1_None_Explosion_knockback_parry" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" id="59020191" level="1" type="knockback"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC2ScaleUp1_None_Explosion_damage" id="59020192" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC2ScaleUp1_None_HeavyLightning_damage" id="59020200" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC2ScaleUp1_None_HeavyLightning_stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59020201" level="1" type="stun"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC2ScaleUp1_None_Jab_damage" id="59020210" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC2ScaleUp1_None_JumpDash_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59020220" level="1" type="knockback"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC2ScaleUp1_None_JumpDash_knockback_parry" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" id="59020221" level="1" type="knockback"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC2ScaleUp1_None_JumpDash_damage" id="59020222" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC2ScaleUp1_None_LightningFire_damage" id="59020230" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC2ScaleUp1_None_LightningFire_stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59020231" level="1" type="stun"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC2ScaleUp1_None_MultiSwing_damage" id="59020240" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC2ScaleUp1_None_MultiSwing_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59020241" level="1" type="knockback"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC2ScaleUp1_None_MultiSwing_knockback_parry" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" id="59020242" level="1" type="knockback"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC2ScaleUp1_None_MultiSwing_stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59020243" level="1" type="stun"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC2ScaleUp1_None_Smash_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59020250" level="1" type="knockback"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC2ScaleUp1_None_Smash_knockback_parry" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" id="59020251" level="1" type="knockback"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC2ScaleUp1_None_Smash_damage" id="59020252" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC2ScaleUp1_None_TailSmash_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59020260" level="1" type="knockback"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC2ScaleUp1_None_TailSmash_knockback_parry" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" id="59020261" level="1" type="knockback"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC2ScaleUp1_None_TailSmash_damage" id="59020262" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC_None_Jab_damage" id="59020270" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC_None_Smash_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59020280" level="1" type="knockback"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC_None_Smash_knockback_parry" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" id="59020281" level="1" type="knockback"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC_None_Smash_damage" id="59020282" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC_None_TailSmash_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59020290" level="1" type="knockback"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC_None_TailSmash_knockback_parry" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" id="59020291" level="1" type="knockback"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC_None_TailSmash_damage" id="59020292" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC_None_MultiSwing_damage" id="59020300" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC_None_MultiSwing_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59020301" level="1" type="knockback"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC_None_MultiSwing_knockback_parry" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" id="59020302" level="1" type="knockback"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC_None_Dash_damage" id="59020310" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC_None_Dash_stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59020311" level="1" type="stun"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC_None_Dash_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59020312" level="1" type="knockback"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC_None_Dash_knockback_parry" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" id="59020313" level="1" type="knockback"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC_None_Explosion2_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59020320" level="1" type="knockback"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC_None_Explosion2_knockback_parry" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" id="59020321" level="1" type="knockback"/>
+	<record alias="ME_SUP_CrocodileSharkTribeC_None_Explosion2_damage" id="59020322" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_IronTurtleBig_None_NAtk1_damage" id="59020330" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_IronTurtleBig_None_NAtk2_damage" id="59020340" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_IronTurtleBig_None_SwingBlast_freezing" attribute-1="이동불가" attribute-2="얼음" function-1="block-move" function-2="block-rotate" id="59020360" level="1" type="frostbite"/>
+	<record alias="ME_SUP_IronTurtleBig_None_SwingBlast_damage" id="59020361" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_IronTurtleBig_None_Area360_damage" id="59020370" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_IronTurtleBig_None_Swing_Hit_leftdown" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59020380" level="1" type="down"/>
+	<record alias="ME_SUP_IronTurtleBig_None_Swing_Hit_damage" id="59020381" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_IronTurtleBig_None_Jab_damage" id="59020390" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_DarkCrazyTribeB_None_NAtk2_damage" id="59020391" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_DarkCrazyTribeB_None_MultiHit_damage" id="59020400" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_DarkCrazyTribeB_None_Range1_damage" id="59020410" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_PigBig_None_NAtk1_damage" id="59020420" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_SeaMonsterBoss_None_Poisonlock_damage" id="59020430" level="1" type="force-attack"/>
+	<record alias="ME_SUP_SeaMonsterBoss_None_Bleeding_InsDmg" attribute-1="독" id="59020431" level="1" type="hp-damage"/>
+	<record alias="ME_SUP_SeaMonsterBoss_None_TailSmash_damage" id="59020440" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_SeaMonsterBoss_None_JawUppercut_damage" id="59020450" level="1" type="force-attack"/>
+	<record alias="ME_SUP_SeaMonsterBoss_None_JawUppercut_Midair" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59020451" level="1" type="midair-1"/>
+	<record alias="ME_SUP_SeaMonsterBoss_None_JawUppercut_EndKneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59020452" level="1" type="kneel"/>
+	<record alias="ME_SUP_SeaMonsterBoss_None_TailCyclone_damage" id="59020460" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_SeaMonsterBoss_None_TailCyclone_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59020461" level="1" type="knockback"/>
+	<record alias="ME_SUP_SeaMonsterBoss_None_TailCyclone_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59020462" level="1" type="down"/>
+	<record alias="ME_SUP_SeaMonsterBoss_None_Warcry_EggSpawn" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59020470" level="1" type="knockback"/>
+	<record alias="ME_SUP_SeaMonsterBoss_None_Warcry_EggSpawn_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59020471" level="1" type="down"/>
+	<record alias="ME_SUP_SeaMonsterBoss_None_Warcry_EggSpawn_Dispel" id="59020472" level="1" type="dispel-type"/>
+	<record alias="ME_SUP_SeaMonsterBoss_None_Spawn_EggDispel_HealShow" id="59020473" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_SUP_SeaMonsterBoss_None_Warcry_Flash" id="59020474" level="1" type="flash"/>
+	<record alias="ME_SUP_SeaMonsterBoss_None_Spawn_EggDispel" id="59020475" level="1" type="dispel-type"/>
+	<record alias="ME_SUP_SeaMonsterBoss_None_Rush_Spawn_damage" id="59020480" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_SeaMonsterBoss_None_Rush_Spawn_CasterFlag" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" id="59020481" level="1" type="Modify-Ability-28"/>
+	<record alias="ME_SUP_SeaMonsterBoss_None_Rush_Spawn_EggFlag" id="59020482" level="1" type="interval-hp-damage"/>
+	<record alias="ME_SUP_SeaMonsterBoss_None_Rush_Spawn_down_Dispel" id="59020483" level="1" type="dispel-type"/>
+	<record alias="ME_SUP_SeaMonsterBoss_None_Rush_Spawn_Knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59020484" level="1" type="knockback"/>
+	<record alias="ME_SUP_SeaMonsterBoss_None_Rush_Spawn_down" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59020485" level="1" type="Modify-Ability-1"/>
+	<record alias="ME_SUP_SeaMonsterBoss_None_Rush_Spawn_Feedback_link" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59020486" level="1" type="link"/>
+	<record alias="ME_SUP_SeaMonsterBoss_None_Rush_Spawn_End" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59020487" level="1" type="knockback"/>
+	<record alias="ME_SUP_SeaMonsterBoss_None_Rush_Spawn_End_down" attribute-1="다운" attribute-2="행동불가" attribute-3="혼절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59020488" level="1" type="swoon"/>
+	<record alias="ME_SUP_SeaMonsterBoss_None_BiteHold_Feedback_link" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59020500" level="1" type="link"/>
+	<record alias="ME_SUP_SeaMonsterBoss_None_BiteHold_damage_up" id="59020501" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_SeaMonsterBoss_None_BiteHold_damage" id="59020502" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_SeaMonsterBoss_None_BiteHold_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59020503" level="1" type="knockback"/>
+	<record alias="ME_SUP_SeaMonsterBoss_None_BiteHold_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59020504" level="1" type="down"/>
+	<record alias="ME_SUP_SeaMonsterBoss_common_unlink" id="59020505" level="1" type="unlink"/>
+	<record alias="ME_SUP_SeaMonsterBoss_None_Jab_damage" id="59020510" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_FishmanA_None_BladeWave_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59020520" level="1" type="knockback"/>
+	<record alias="ME_SUP_FishmanA_None_BladeWave_knockback_parry" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" id="59020521" level="1" type="knockback"/>
+	<record alias="ME_SUP_FishmanA_None_BladeWave_damage" id="59020522" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_FishmanA_None_BladeWind_damage" id="59020530" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_GatlingGunWoman_None_IceBomb_frostbite" attribute-1="감속" attribute-2="얼음" function-1="block-hyper" id="59020540" level="1" type="modify-ability-8"/>
+	<record alias="ME_SUP_GatlingGunWoman_None_IceBomb_sleepfreeze" attribute-1="행동불가" attribute-2="얼음" attribute-3="얼음감옥" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59020541" level="1" type="modify-ability-44"/>
+	<record alias="ME_SUP_GatlingGunWoman_None_IceBomb_damage" attribute-1="얼어붙음" id="59020542" level="1" type="force-attack"/>
+	<record alias="ME_SUP_GatlingGunWoman_None_MagazineBomb_Knockback2M" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59020550" level="1" type="knockback"/>
+	<record alias="ME_SUP_GatlingGunWoman_None_MagazineBomb_damage" id="59020551" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_GatlingGunWoman_None_MagazineBomb_Flag" attribute-1="퀘스트-3" id="59020552" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_GatlingGunWoman_None_MagazineBomb_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59020553" level="1" type="down"/>
+	<record alias="ME_SUP_SeaMonsterBoss_None_PosionSpread_damage" id="59020610" level="1" type="force-attack"/>
+	<record alias="ME_SUP_SeaMonsterBoss_None_PosionCloud_damage" id="59020620" level="1" type="force-attack"/>
+	<record alias="MH_SUP_Assassin_Disturb_PoisonBreath_damage" attribute-1="독" id="59020640" level="1" type="melee-physical-attack"/>
+	<record alias="MH_SUP_Destroyer_Protection_Earthquake_damage" id="59020650" level="1" type="melee-physical-attack"/>
+	<record alias="MH_SUP_Destroyer_Protection_Earthquake_stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="59020651" level="1" type="stun"/>
+	<record alias="MH_SUP_Destroyer_Destruction_Raging_Wind_casting_damage" id="59020660" level="1" type="melee-physical-attack"/>
+	<record alias="MH_SUP_N1_Assassin_Disturb_PoisonBreath_damage" attribute-1="독" id="59020670" level="1" type="melee-physical-attack"/>
+	<record alias="MH_SUP_B2_AssassinBoss_Disturb_PoisonBreath_damage" attribute-1="독" id="59020680" level="1" type="melee-physical-attack"/>
+	<record alias="MH_SUP_Assassin_Disturb_HeartStab_damage" id="59020690" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_PotAxPartyA_None_NAtk2_damage" id="59020700" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_PotAxPartyA_None_Jab_damage" id="59020710" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_PotAxPartyB_None_NAtk1_damage" id="59020720" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_PotAxPartyB_None_NAtk2_damage" id="59020730" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_PotAxPartyC_None_NAtk2_Damage" id="59020740" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_PotAxPartyC_None_DoubleBoomerang_Damage" id="59020750" level="1" type="range-physical-attack"/>
+	<record alias="ME_SUP_DarkCrazyTribeBigA_None_LaserShort_damage" id="59020760" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUP_DarkCrazyTribeBigA_None_Area360_damage" id="59020770" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUA_B1_FishmanC_None_Staydown" id="59020771" level="1" type="modify-ability-71"/>
+	<record alias="ME_SUA_B1_FishmanC_None_Staydown2" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59020772" level="1" type="down"/>
+	<record alias="ME_SUA_IceBomb_Berserk_Instantaneous_Death" id="59020773" level="1" type="instantaneous-death"/>
+</table>

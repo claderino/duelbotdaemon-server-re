@@ -1,0 +1,65 @@
+$SKILLFILTER_INTERFACE_VERSION=1
+
+# AIAgent에서 사용하는 스킬 필터 파일
+# 스킬 옵션을 변경한다.
+# Force Master (변경 시 재 학습이 필요함)
+
+# Common Action
+# @include_file
+@skillfilter_common.csv,
+
+# Skill Action
+#id(alias)	consume_sp	force_movable	ignore_effective	permit
+22255,		0,			true,			false,				true
+22256,		0,			true,			false,				true
+22106,		0,			true,			false,				true
+22131,		0,			true,			false,				true
+22133,		0,			true,			false,				true
+22134,		0,			true,			false,				true
+22251,		0,			true,			false,				true
+22382,		0,			true,			false,				true
+22235,		0,			true,			false,				true
+22300,		2,			true,			false,				true
+22238,		0,			true,			false,				true
+22381,		0,			true,			false,				true
+22265,		0,			true,			false,				true
+22120,		2,			true,			false,				true
+22241,		0,			true,			false,				true
+22263,		0,			true,			false,				true
+22239,		0,			true,			false,				true
+22231,		0,			true,			false,				true
+22331,		0,			true,			false,				true
+22266,		0,			true,			false,				true
+22110,		0,			true,			false,				true
+22237,		0,			true,			false,				true
+22125,		0,			true,			false,				true
+22390,		0,			true,			false,				true
+22394,		0,			true,			false,				true
+22312,		0,			true,			false,				true
+22108,		0,			true,			false,				true
+22311,		0,			true,			false,				true
+22221,		0,			true,			false,				true
+22141,		0,			true,			false,				true
+22142,		0,			true,			false,				true
+22145,		0,			true,			false,				true
+22143,		0,			true,			false,				true
+22144,		0,			true,			false,				true
+22146,		0,			true,			false,				true
+22211,		0,			true,			false,				true
+22250,		0,			true,			false,				true
+22380,		0,			true,			false,				true
+22383,		0,			true,			false,				true
+22384,		0,			true,			false,				true
+22386,		0,			true,			false,				true
+22345,		2,			true,			false,				true
+22274,		0,			true,			false,				true
+22275,		0,			true,			false,				true
+22244,		0,			true,			false,				true
+22245,		0,			true,			false,				true
+22343,		0,			true,			false,				true
+22243,		0,			true,			false,				true
+22276,		0,			true,			false,				true
+22136,		0,			true,			false,				true
+22249,		0,			true,			false,				true
+22260,		0,			true,			false,				true
+22371,		0,			true,			false,				true

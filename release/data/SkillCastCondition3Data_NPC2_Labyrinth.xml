@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="SkillCastCondition3" version="1.30">
+	<record alias="S3_ME_BED_B1_ChainKnuckleBoss_None_Stamping" gather-range="ID_ME_BED_B1_ChainKnuckleBoss_None_Stamping" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B1_ChainKnuckleBoss_None_ChangeDrill" gather-range="ID_ME_BED_B1_ChainKnuckleBoss_None_ChangeDrill" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B1_ChainKnuckleBoss_None_Grinding" gather-range="ID_ME_BED_B1_ChainKnuckleBoss_None_Grinding" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B1_ChainKnuckleBoss_None_RecallDrill" gather-range="ID_ME_BED_B1_ChainKnuckleBoss_None_RecallDrill" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B1_ChainKnuckleBoss_None_ChangeSaw" gather-range="ID_ME_BED_B1_ChainKnuckleBoss_None_ChangeSaw" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B1_ChainKnuckleBoss_None_ShootSaw" gather-range="ID_ME_BED_B1_ChainKnuckleBoss_None_ShootSaw" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B1_ChainKnuckleBoss_None_DashCrush" gather-range="ID_ME_BED_B1_ChainKnuckleBoss_None_DashCrush" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B1_ChainKnuckleBoss_None_StormSaw" gather-range="ID_ME_BED_B1_ChainKnuckleBoss_None_StormSaw" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B1_ChainKnuckleBoss_None_ChargeOn" gather-range="ID_ME_BED_B1_ChainKnuckleBoss_None_ChargeOn" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B1_ChainKnuckleBoss_None_ChargeFinish" gather-range="ID_ME_BED_B1_ChainKnuckleBoss_None_ChargeFinish" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B1_ChainKnuckleBoss_None_OverCharge" gather-range="ID_ME_BED_B1_ChainKnuckleBoss_None_OverCharge" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B1_ChainKnuckleBoss_None_ChargeArea" gather-range="ID_ME_BED_B1_ChainKnuckleBoss_None_ChargeArea" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B1_ChainKnuckleBoss_None_ForceChargeArea" gather-range="ID_ME_BED_B1_ChainKnuckleBoss_None_ForceChargeArea" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B1_ChainKnuckleBoss_None_SawWhirlwind" gather-range="ID_ME_BED_B1_ChainKnuckleBoss_None_SawWhirlwind" move-type="free" success-caster-flag-1="npc-state-1" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B1_ChainKnuckleBoss_None_SawBlade" gather-range="ID_ME_BED_B1_ChainKnuckleBoss_None_SawBlade" move-type="free" success-caster-flag-1="npc-state-2" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B2_KillerMachine_None_FireBorehole" gather-range="ID_ME_BED_B2_KillerMachine_None_FireBorehole" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B2_KillerMachine_None_ArtificialEarthquake1" gather-range="ID_ME_BED_B2_KillerMachine_None_ArtificialEarthquake1" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B2_KillerMachine_None_ArtificialEarthquake2" gather-range="ID_ME_BED_B2_KillerMachine_None_ArtificialEarthquake2" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B2_KillerMachine_None_ArtificialEarthquake3" gather-range="ID_ME_BED_B2_KillerMachine_None_ArtificialEarthquake3" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B2_KillerMachine_None_StrongEarthquake" gather-range="ID_ME_BED_B2_KillerMachine_None_StrongEarthquake" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B2_KillerMachine_None_BlindBorehole" gather-range="ID_ME_BED_B2_KillerMachine_None_BlindBorehole" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B2_KillerMachine_None_BlindPunchRush" gather-range="ID_ME_BED_B2_KillerMachine_None_BlindPunchRush" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B2_KillerMachine_None_BlindCrush" gather-range="ID_ME_BED_B2_KillerMachine_None_BlindCrush" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B2_KillerMachine_None_RightPunch" gather-range="ID_ME_BED_B2_KillerMachine_None_RightPunch" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B2_KillerMachine_None_LeftPunch" gather-range="ID_ME_BED_B2_KillerMachine_None_LeftPunch" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B2_KillerMachine_None_MultiPunch" gather-range="ID_ME_BED_B2_KillerMachine_None_MultiPunch" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B2_KillerMachine_None_Crush" gather-range="ID_ME_BED_B2_KillerMachine_None_Crush" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B2_KillerMachine_None_DestroyBeam" gather-range="ID_ME_BED_B2_KillerMachine_None_DestroyBeam" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B2_KillerMachine_None_Lariat" gather-range="ID_ME_BED_B2_KillerMachine_None_Lariat" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B2_KillerMachine_None_Rush" gather-range="ID_ME_BED_B2_KillerMachine_None_Rush" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B2_KillerMachine_None_Reactivate" gather-range="ID_ME_BED_B2_KillerMachine_None_Reactivate" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B2_KillerMachine_None_Napalm" gather-range="ID_ME_BED_B2_KillerMachine_None_Napalm" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B2_MachineCockpit_None_WheelAttack" gather-range="ID_ME_BED_B2_MachineCockpit_None_WheelAttack" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B2_MachineCockpit_None_Commandskill_left" gather-range="ID_ME_BED_B2_MachineCockpit_None_Commandskill_left" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B2_MachineCockpit_None_DestroyBeam" gather-range="ID_ME_BED_B2_MachineCockpit_None_DestroyBeam" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B2_MachineCockpit_None_SpeedRush" gather-range="ID_ME_BED_B2_MachineCockpit_None_SpeedRush" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B2_MachineCockpit_None_PowerTrans" gather-range="ID_ME_BED_B2_MachineCockpit_None_PowerTrans" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B2_MachineCockpit_None_Repair" gather-range="ID_ME_BED_B2_MachineCockpit_None_Repair" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B2_KillerMachine_None_CrackExplosion" gather-range="ID_ME_BED_B2_KillerMachine_None_CrackExplosion" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B2_KillerMachine_None_BoreholeDrop" gather-range="ID_ME_BED_B2_KillerMachine_None_BoreholeDrop" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_R0_Dummy_None_DMZ_A" gather-range="ID_ME_BED_R0_Dummy_None_DMZ_A" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_R0_Dummy_None_DMZ_B" gather-range="ID_ME_BED_R0_Dummy_None_DMZ_B" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_R0_Dummy_None_DMZ_C" gather-range="ID_ME_BED_R0_Dummy_None_DMZ_C" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_R0_Dummy_None_DMZ_D" gather-range="ID_ME_BED_R0_Dummy_None_DMZ_D" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_R0_Dummy_None_DMZ_E" gather-range="ID_ME_BED_R0_Dummy_None_DMZ_E" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B1_ChainKnuckleBoss_None_KnukleShot" gather-range="ID_ME_BED_B1_ChainKnuckleBoss_None_KnukleShot" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B1_ChainKnuckleBoss_None_Jump" gather-range="ID_ME_BED_B1_ChainKnuckleBoss_None_Jump" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B1_ChainKnuckleBoss_None_ChargeOn_1" gather-range="ID_ME_BED_B1_ChainKnuckleBoss_None_ChargeOn" move-type="free" success-caster-flag-1="npc-state-1" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_R0_Dummy_None_DMZ_F" gather-range="ID_ME_BED_R0_Dummy_None_DMZ_F" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_R0_Dummy_None_DMZ_G" gather-range="ID_ME_BED_R0_Dummy_None_DMZ_G" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_R0_Dummy_None_DMZ_H" gather-range="ID_ME_BED_R0_Dummy_None_DMZ_H" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_R0_Dummy_None_DMZ_I" gather-range="ID_ME_BED_R0_Dummy_None_DMZ_I" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_R0_Dummy_None_DMZ_J" gather-range="ID_ME_BED_R0_Dummy_None_DMZ_J" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_R0_Dummy_None_DMZ_K" gather-range="ID_ME_BED_R0_Dummy_None_DMZ_K" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_R0_Dummy_None_DMZ_L" gather-range="ID_ME_BED_R0_Dummy_None_DMZ_L" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_R0_Dummy_None_DMZ_M" gather-range="ID_ME_BED_R0_Dummy_None_DMZ_M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_R0_Dummy_None_DMZ_N" gather-range="ID_ME_BED_R0_Dummy_None_DMZ_N" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_R0_Dummy_None_DMZ_O" gather-range="ID_ME_BED_R0_Dummy_None_DMZ_O" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B1_ChainKnuckleBoss_None_Abnormal" gather-range="ID_ME_BED_B1_ChainKnuckleBoss_None_Abnormal" move-type="free" success-caster-flag-1="npc-state-1" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_R0_Nucleus_None_Explosion" gather-range="ID_ME_BED_R0_Nucleus_None_Explosion" move-type="free" success-caster-flag-1="npc-state-1" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_R0_DokkebiGonB_None_Spin" gather-range="ID_ME_BED_R0_DokkebiGonB_None_Spin" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_R0_Dummy_None_BuffArea" gather-range="ID_ME_BED_R0_Dummy_None_BuffArea" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_R0_Dummy_None_PoisonArea" gather-range="ID_ME_BED_R0_Dummy_None_PoisonArea" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B1_ChainKnuckleBoss_None_StormSaw_NPC" gather-range="ID_ME_BED_B1_ChainKnuckleBoss_None_StormSaw_NPC" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Round_1M" gather-range="ID_Bagic_Round_1M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Round_2M" gather-range="ID_Bagic_Round_2M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Round_3M" gather-range="ID_Bagic_Round_3M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Round_4M" gather-range="ID_Bagic_Round_4M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Round_5M" gather-range="ID_Bagic_Round_5M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Round_6M" gather-range="ID_Bagic_Round_6M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Round_7M" gather-range="ID_Bagic_Round_7M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Round_8M" gather-range="ID_Bagic_Round_8M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Round_9M" gather-range="ID_Bagic_Round_9M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Round_10M" gather-range="ID_Bagic_Round_10M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Round_11M" gather-range="ID_Bagic_Round_11M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Round_12M" gather-range="ID_Bagic_Round_12M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Round_13M" gather-range="ID_Bagic_Round_13M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Round_14M" gather-range="ID_Bagic_Round_14M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Round_15M" gather-range="ID_Bagic_Round_15M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Round_16M" gather-range="ID_Bagic_Round_16M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Round_17M" gather-range="ID_Bagic_Round_17M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Round_18M" gather-range="ID_Bagic_Round_18M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Round_19M" gather-range="ID_Bagic_Round_19M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Round_20M" gather-range="ID_Bagic_Round_20M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Round_21M" gather-range="ID_Bagic_Round_21M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Round_22M" gather-range="ID_Bagic_Round_22M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Round_23M" gather-range="ID_Bagic_Round_23M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Round_24M" gather-range="ID_Bagic_Round_24M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Round_25M" gather-range="ID_Bagic_Round_25M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Round_26M" gather-range="ID_Bagic_Round_26M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Round_27M" gather-range="ID_Bagic_Round_27M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Round_28M" gather-range="ID_Bagic_Round_28M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Round_29M" gather-range="ID_Bagic_Round_29M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Round_30M" gather-range="ID_Bagic_Round_30M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Round_40M" gather-range="ID_Bagic_Round_40M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Round_50M" gather-range="ID_Bagic_Round_50M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Round_60M" gather-range="ID_Bagic_Round_60M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Round_100M" gather-range="ID_Bagic_Round_100M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_BED_R0_Destroyer_Protection_Wrath" gather-range="ID_MH_BED_R0_Destroyer_Protection_Wrath" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_BED_R0_Destroyer_Protection_Axe_Chop_Shortcut" gather-range="ID_MH_BED_R0_Destroyer_Protection_Axe_Chop_Shortcut" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_BED_R0_KungfuMaster_Attack_JusticePunch" fail-target-flag-1="midair-1" fail-target-flag-2="midair-2" fail-target-flag-3="midair-3" fail-target-op="or" gather-range="ID_MH_BED_R0_KungfuMaster_Attack_JusticePunch" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_BED_R0_KungfuMaster_Attack_AxeKick" gather-range="ID_MH_BED_R0_KungfuMaster_Attack_AxeKick" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_BED_R0_KungfuMaster_Attack_TurnKick" fail-target-flag-1="midair-1" fail-target-flag-2="midair-2" fail-target-flag-3="midair-3" gather-range="ID_MH_BED_R0_KungfuMaster_Attack_TurnKick" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_BED_R0_KungfuMaster_Attack_AnkleKick" gather-range="ID_MH_BED_R0_KungfuMaster_Attack_AnkleKick" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_BED_R0_BladeMaster_Sword_stab" fail-target-flag-1="down" fail-target-flag-2="midair-1" fail-target-flag-3="midair-2" fail-target-flag-4="swoon" fail-target-mount-linked="y" fail-target-op="or" gather-range="ID_MH_BED_R0_BladeMaster_Sword_stab" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_BED_R0_BladeMaster_Sword_turning_strike" fail-target-flag-1="midair-1" fail-target-flag-2="midair-2" fail-target-flag-3="midair-3" fail-target-op="or" gather-range="ID_MH_BED_R0_BladeMaster_Sword_turning_strike" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_BED_R0_ForceMaster_Deal_energy_bomb" gather-range="ID_MH_BED_R0_ForceMaster_Deal_energy_bomb" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_BED_R0_ForceMaster_Deal_fire_ball" gather-range="ID_MH_BED_R0_ForceMaster_Deal_fire_ball" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_R0_Dummy_None_LaserWave_Red" gather-range="ID_ME_BED_R0_Dummy_None_LaserWave_Red" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_R0_Dummy_None_LaserWave_Blue" gather-range="ID_ME_BED_R0_Dummy_None_LaserWave_Blue" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_R0_Haetae_None_LaserFire" gather-range="ID_ME_BED_R0_Haetae_None_LaserFire" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_N3_GolemLeader_None_Inhalation" gather-range="ID_ME_BED_N3_GolemLeader_None_Inhalation" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ID2_Bagic_Target" gather-range="ID_Bagic_Target" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B1_ChainKnuckleBoss_Smash" gather-range="ID_ME_BED_B1_ChainKnuckleBoss_Smash" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BED_B1_ChainKnuckleBoss_PushFront" gather-range="ID_ME_BED_B1_ChainKnuckleBoss_PushFront" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+</table>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="effect" version="0.237">
+	<record alias="SRB_B1_BerserkWolfBoss_PC_fastfreezing" attribute-1="보스-3" function-1="immune-damage" function-2="immune-debuff" function-3="block-move" function-4="block-rotate" function-5="block-skill" id="59068001" level="1" type="Modify-Ability-72"/>
+	<record alias="SRB_B1_BerserkWolfBoss_PC_embers" attribute-1="보스-2" id="59068002" level="1" type="Modify-Ability-70"/>
+	<record alias="SRB_B1_BerserkWolfBoss_PC_ashes" attribute-1="멍해짐" id="59068003" level="1" type="Modify-Ability-69"/>
+	<record alias="SRB_B1_BerserkWolfBoss_PC_fastfreezing_Buff" id="59068004" level="1" type="Modify-Ability-136"/>
+	<record alias="SRB_B1_BerserkWolfBoss_Bite_Takedown_mount" attribute-1="제압" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59068005" level="1" type="link"/>
+	<record alias="SRB_B1_BerserkWolfBoss_Bite_Takedown_Flag" function-1="block-parry" function-2="block-dodge" id="59068006" level="1" type="binding-skill-step"/>
+	<record alias="SRB_B1_BerserkWolfBoss_Bite_Takedown_extend-link" id="59068007" level="1" type="extend-link"/>
+	<record alias="SRB_B1_BerserkWolfBoss_Ice_Ball_FireShow" id="59068008" level="1" type="Modify-Ability-173"/>
+	<record alias="SRB_B1_BerserkWolfBoss_PC_embers_FireShow" id="59068009" level="1" type="Modify-Ability-172"/>
+	<record alias="SRB_B1_BerserkWolfBoss_PC_3near_check" attribute-1="보스-1" id="59068010" level="1" type="Modify-Ability-140"/>
+	<record alias="SRB_B1_BerserkWolfBoss_ColdWave_damage100" id="59068011" level="1" type="hp-damage"/>
+	<record alias="SRB_B1_BerserkWolfBoss_PC_Door_open" id="59068012" level="1" type="Modify-Ability-135"/>
+	<record alias="SRB_B1_BerserkWolfBoss_PC_Door_open2" id="59068013" level="1" type="Modify-Ability-135"/>
+	<record alias="SRB_B1_BerserkWolfBoss_Embers_Explosion" id="59068014" level="2" type="interval-hp-damage"/>
+	<record alias="SRB_B1_BerserkWolfBoss_Embers_DOT" id="59068015" level="1" type="interval-hp-damage"/>
+	<record alias="SRB_B1_BerserkWolfBoss_PC_embers_FireAfter" id="59068016" level="1" type="Modify-Ability-135"/>
+	<record alias="SRB_B1_BerserkWolfBoss_PC_Ice_Ball_RecallShow" id="59068017" level="1" type="Modify-Ability-138"/>
+	<record alias="SRB_B1_BerserkWolfBoss_Freezing" attribute-1="이동불가" attribute-2="얼음" function-1="block-move" function-2="block-rotate" id="59068018" level="1" type="frostbite"/>
+	<record alias="SRB_B1_BerserkWolfBoss_Defense_Buff" function-1="immune-debuff" id="59068019" level="1" type="Modify-Ability-71"/>
+	<record alias="SRB_B1_BerserkWolfBoss_PC_fastfreezing_flyShow" id="59068020" level="1" type="Modify-Ability-138"/>
+	<record alias="SRB_B1_BerserkWolfBoss_Absorb_Heal" id="59068021" level="1" type="hp-heal"/>
+	<record alias="SRB_B1_BerserkWolfBoss_Absorb_Heal_Easy" id="59068022" level="1" type="hp-heal"/>
+	<record alias="SRB_B1_BerserkWolfBoss_Absorb_Heal_Show" id="59068023" level="1" type="Modify-Ability-72"/>
+	<record alias="SRB_B1_BerserkWolfBoss_Absorb_Heal_Easy_Show" id="59068024" level="1" type="Modify-Ability-72"/>
+	<record alias="SRB_B1_BerserkWolfBoss_PC_3near_check_Icon" id="59068025" level="1" type="Modify-Ability-71"/>
+</table>

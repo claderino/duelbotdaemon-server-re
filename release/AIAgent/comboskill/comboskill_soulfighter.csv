@@ -1,0 +1,7 @@
+$COMBOSKILL_INTERFACE_VERSION=1
+
+# AIAgent에서 사용하는 콤보 스킬 데이터 파일
+
+# Combo Skill Action
+# id		permit	description		tick:id, ...
+# 82001,	true,	기권콤보01,		0:22255, 3:22120, 5:22300, 13:22312, 1:22251

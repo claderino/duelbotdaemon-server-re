@@ -1,0 +1,12 @@
+$SKILLFILTER_INTERFACE_VERSION=1
+
+# AIAgent에서 사용하는 스킬 필터 파일
+# 스킬 옵션을 변경한다.
+# Soul Fighter Master (변경 시 재 학습이 필요함)
+
+# Common Action
+# @include_file
+@skillfilter_common.csv,
+
+# Skill Action
+#id(alias)	consume_sp	force_movable	ignore_effective	permit

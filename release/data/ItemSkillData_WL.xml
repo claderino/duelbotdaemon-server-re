@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="ItemSkill" version="0.10">
+	<record alias="ItemSkill_WL_TargetBeam_G1_Lv1_01" include-inheritance-skill="y" skill-id="28450" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="13" skill-variation-id-4="51" skill-variation-id-5="52" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_WL_TargetBeam_G1_Lv1_02" include-inheritance-skill="y" skill-id="28450" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_WL_TargetBeam_G1_Lv1_03" include-inheritance-skill="y" skill-id="28457" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_WL_TargetBeam_G1_Lv1_04" include-inheritance-skill="y" skill-id="28457" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_WL_TargetBeam_G1_Lv2_01" include-inheritance-skill="y" skill-id="28450" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="13" skill-variation-id-4="51" skill-variation-id-5="52" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_WL_TargetBeam_G1_Lv2_02" include-inheritance-skill="y" skill-id="28450" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_WL_TargetBeam_G1_Lv2_03" include-inheritance-skill="y" skill-id="28457" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_WL_TargetBeam_G1_Lv2_04" include-inheritance-skill="y" skill-id="28457" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_WL_TargetBeam_G1_Lv3_01" include-inheritance-skill="y" skill-id="28450" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="13" skill-variation-id-4="51" skill-variation-id-5="52" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_WL_TargetBeam_G1_Lv3_02" include-inheritance-skill="y" skill-id="28450" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_WL_TargetBeam_G1_Lv3_03" include-inheritance-skill="y" skill-id="28457" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_WL_TargetBeam_G1_Lv3_04" include-inheritance-skill="y" skill-id="28457" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_WL_TargetBeam_G1_Lv4_01" include-inheritance-skill="y" skill-id="28450" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="13" skill-variation-id-4="51" skill-variation-id-5="52" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_WL_TargetBeam_G1_Lv4_02" include-inheritance-skill="y" skill-id="28450" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_WL_TargetBeam_G1_Lv4_03" include-inheritance-skill="y" skill-id="28457" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_WL_TargetBeam_G1_Lv4_04" include-inheritance-skill="y" skill-id="28457" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_WL_GroundAttack_G2_Lv1_01" include-inheritance-skill="y" skill-id="28170"/>
+	<record alias="ItemSkill_WL_GroundAttack_G2_Lv1_02" include-inheritance-skill="n" skill-id="28090" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_GroundAttack_G2_Lv1_03" include-inheritance-skill="n" skill-id="28091" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_GroundAttack_G2_Lv1_04" include-inheritance-skill="n" skill-id="28092" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_GroundAttack_G2_Lv1_05" include-inheritance-skill="y" skill-id="28090" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_WL_GroundAttack_G2_Lv2_01" include-inheritance-skill="y" skill-id="28170"/>
+	<record alias="ItemSkill_WL_GroundAttack_G2_Lv2_02" include-inheritance-skill="n" skill-id="28090" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_GroundAttack_G2_Lv2_03" include-inheritance-skill="n" skill-id="28091" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_GroundAttack_G2_Lv2_04" include-inheritance-skill="n" skill-id="28092" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_GroundAttack_G2_Lv2_05" include-inheritance-skill="y" skill-id="28090" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_WL_GroundAttack_G2_Lv3_01" include-inheritance-skill="y" skill-id="28170"/>
+	<record alias="ItemSkill_WL_GroundAttack_G2_Lv3_02" include-inheritance-skill="n" skill-id="28090" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_GroundAttack_G2_Lv3_03" include-inheritance-skill="n" skill-id="28091" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_GroundAttack_G2_Lv3_04" include-inheritance-skill="n" skill-id="28092" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_GroundAttack_G2_Lv3_05" include-inheritance-skill="y" skill-id="28090" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_WL_GroundAttack_G2_Lv4_01" include-inheritance-skill="y" skill-id="28170"/>
+	<record alias="ItemSkill_WL_GroundAttack_G2_Lv4_02" include-inheritance-skill="n" skill-id="28090" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_GroundAttack_G2_Lv4_03" include-inheritance-skill="n" skill-id="28091" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_GroundAttack_G2_Lv4_04" include-inheritance-skill="n" skill-id="28092" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_GroundAttack_G2_Lv4_05" include-inheritance-skill="y" skill-id="28090" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_WL_Drain_Soul_G3_Lv1_01" include-inheritance-skill="y" skill-id="28011"/>
+	<record alias="ItemSkill_WL_Drain_Soul_G3_Lv1_02" include-inheritance-skill="n" skill-id="28090" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Drain_Soul_G3_Lv1_03" include-inheritance-skill="n" skill-id="28091" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Drain_Soul_G3_Lv1_04" include-inheritance-skill="n" skill-id="28092" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Drain_Soul_G3_Lv1_05" include-inheritance-skill="y" skill-id="28090" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_WL_Drain_Soul_G3_Lv2_01" include-inheritance-skill="y" skill-id="28011"/>
+	<record alias="ItemSkill_WL_Drain_Soul_G3_Lv2_02" include-inheritance-skill="n" skill-id="28090" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Drain_Soul_G3_Lv2_03" include-inheritance-skill="n" skill-id="28091" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Drain_Soul_G3_Lv2_04" include-inheritance-skill="n" skill-id="28092" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Drain_Soul_G3_Lv2_05" include-inheritance-skill="y" skill-id="28090" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_WL_Drain_Soul_G3_Lv3_01" include-inheritance-skill="y" skill-id="28011"/>
+	<record alias="ItemSkill_WL_Drain_Soul_G3_Lv3_02" include-inheritance-skill="n" skill-id="28090" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Drain_Soul_G3_Lv3_03" include-inheritance-skill="n" skill-id="28091" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Drain_Soul_G3_Lv3_04" include-inheritance-skill="n" skill-id="28092" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Drain_Soul_G3_Lv3_05" include-inheritance-skill="y" skill-id="28090" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_WL_Drain_Soul_G3_Lv4_01" include-inheritance-skill="y" skill-id="28011"/>
+	<record alias="ItemSkill_WL_Drain_Soul_G3_Lv4_02" include-inheritance-skill="n" skill-id="28090" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Drain_Soul_G3_Lv4_03" include-inheritance-skill="n" skill-id="28091" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Drain_Soul_G3_Lv4_04" include-inheritance-skill="n" skill-id="28092" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Drain_Soul_G3_Lv4_05" include-inheritance-skill="y" skill-id="28090" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_WL_Nuke_RW2_Lv1_01" include-inheritance-skill="n" skill-id="28090" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Nuke_RW2_Lv1_02" include-inheritance-skill="n" skill-id="28091" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Nuke_RW2_Lv1_03" include-inheritance-skill="n" skill-id="28092" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Nuke_RW2_Lv1_04" include-inheritance-skill="y" skill-id="28090" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_WL_Nuke_RW2_Lv2_01" include-inheritance-skill="n" skill-id="28090" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Nuke_RW2_Lv2_02" include-inheritance-skill="n" skill-id="28091" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Nuke_RW2_Lv2_03" include-inheritance-skill="n" skill-id="28092" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Nuke_RW2_Lv2_04" include-inheritance-skill="y" skill-id="28090" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_WL_Nuke_RW2_Lv3_01" include-inheritance-skill="n" skill-id="28090" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Nuke_RW2_Lv3_02" include-inheritance-skill="n" skill-id="28091" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Nuke_RW2_Lv3_03" include-inheritance-skill="n" skill-id="28092" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Nuke_RW2_Lv3_04" include-inheritance-skill="y" skill-id="28090" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_WL_Nuke_RW2_Lv4_01" include-inheritance-skill="n" skill-id="28090" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Nuke_RW2_Lv4_02" include-inheritance-skill="n" skill-id="28091" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Nuke_RW2_Lv4_03" include-inheritance-skill="n" skill-id="28092" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Nuke_RW2_Lv4_04" include-inheritance-skill="y" skill-id="28090" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_WL_Nuke_RW2_Lv5_01" include-inheritance-skill="n" skill-id="28090" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Nuke_RW2_Lv5_02" include-inheritance-skill="n" skill-id="28091" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Nuke_RW2_Lv5_03" include-inheritance-skill="n" skill-id="28092" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Nuke_RW2_Lv5_04" include-inheritance-skill="y" skill-id="28090" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_WL_Nuke_RW3_Lv1_01" include-inheritance-skill="n" skill-id="28090" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Nuke_RW3_Lv1_02" include-inheritance-skill="n" skill-id="28091" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Nuke_RW3_Lv1_03" include-inheritance-skill="n" skill-id="28092" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Nuke_RW3_Lv1_04" include-inheritance-skill="y" skill-id="28090" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_WL_Nuke_RW3_Lv2_01" include-inheritance-skill="n" skill-id="28090" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Nuke_RW3_Lv2_02" include-inheritance-skill="n" skill-id="28091" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Nuke_RW3_Lv2_03" include-inheritance-skill="n" skill-id="28092" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Nuke_RW3_Lv2_04" include-inheritance-skill="y" skill-id="28090" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_WL_Nuke_RW3_Lv3_01" include-inheritance-skill="n" skill-id="28090" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Nuke_RW3_Lv3_02" include-inheritance-skill="n" skill-id="28091" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Nuke_RW3_Lv3_03" include-inheritance-skill="n" skill-id="28092" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Nuke_RW3_Lv3_04" include-inheritance-skill="y" skill-id="28090" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_WL_Nuke_RW3_Lv4_01" include-inheritance-skill="n" skill-id="28090" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Nuke_RW3_Lv4_02" include-inheritance-skill="n" skill-id="28091" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Nuke_RW3_Lv4_03" include-inheritance-skill="n" skill-id="28092" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Nuke_RW3_Lv4_04" include-inheritance-skill="y" skill-id="28090" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_WL_Nuke_RW3_Lv5_01" include-inheritance-skill="n" skill-id="28090" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Nuke_RW3_Lv5_02" include-inheritance-skill="n" skill-id="28091" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Nuke_RW3_Lv5_03" include-inheritance-skill="n" skill-id="28092" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Nuke_RW3_Lv5_04" include-inheritance-skill="y" skill-id="28090" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_WL_TargetBeam_B1_Lv1_01" include-inheritance-skill="y" skill-id="28450" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="13" skill-variation-id-4="51" skill-variation-id-5="52" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_WL_TargetBeam_B1_Lv1_02" include-inheritance-skill="y" skill-id="28457" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_WL_TraceLevel_B2_Lv1_01" include-inheritance-skill="n" skill-id="28454" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_WL_TraceLevel_B2_Lv1_02" include-inheritance-skill="n" skill-id="28460" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_WL_TraceLevel_B2_Lv1_03" include-inheritance-skill="y" skill-id="28450" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_WL_TraceLevel_B2_Lv1_04" include-inheritance-skill="y" skill-id="28457" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_WL_EventTargetNuke_B3_Lv1_01" include-inheritance-skill="y" skill-id="28220"/>
+	<record alias="ItemSkill_WL_EventTargetNuke_B4_Lv1_01" include-inheritance-skill="y" skill-id="28220"/>
+	<record alias="ItemSkill_WL_Hourglass_RdcCoolDown_LB1_Lv1_01" include-inheritance-skill="y" item-sim-skill="Warlock_Summoned_Hourglass_RdcCoolDown_Lv1" skill-id="28800" skill-variation-id-1="12" skill-variation-id-2="22"/>
+	<record alias="ItemSkill_WL_Real_SoulMask_Lv1_01" include-inheritance-skill="y" skill-id="28800" skill-variation-id-1="11" skill-variation-id-2="21"/>
+	<record alias="ItemSkill_WL_DrainSoul_S1_Lv1_01" include-inheritance-skill="y" skill-id="28011"/>
+	<record alias="ItemSkill_WL_Command_S2_Lv1_01" include-inheritance-skill="y" skill-id="28090" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_WL_Counter_S3_Lv1_01" include-inheritance-skill="y" skill-id="28020"/>
+	<record alias="ItemSkill_WL_RecallToCaster_S4_Lv1_01" include-inheritance-skill="y" skill-id="28700"/>
+	<record alias="ItemSkill_WL_Command_S5_Lv1_01" include-inheritance-skill="y" skill-id="28090" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_WL_Nuke_S6_Lv1_01" include-inheritance-skill="n" skill-id="28090" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Nuke_S6_Lv1_02" include-inheritance-skill="n" skill-id="28091" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Nuke_S6_Lv1_03" include-inheritance-skill="n" skill-id="28092" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_TargetBeam_S7_Lv1_01" include-inheritance-skill="y" skill-id="28450" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="13" skill-variation-id-4="51" skill-variation-id-5="52" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_WL_TargetBeam_S7_Lv1_02" include-inheritance-skill="y" skill-id="28457" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_WL_TraceLevel_S8_Lv1_01" include-inheritance-skill="y" skill-id="28450" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_WL_TraceLevel_S9_Lv1_01" include-inheritance-skill="y" skill-id="28457" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_WL_RangeMoveBlock_S10_Lv1_01" include-inheritance-skill="y" skill-id="28170"/>
+	<record alias="ItemSkill_WL_DrainSoul_LS1_Lv1_01" include-inheritance-skill="y" skill-id="28011"/>
+	<record alias="ItemSkill_WL_Command_LS5_Lv1_01" include-inheritance-skill="y" skill-id="28090" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_WL_Nuke_LS6_Lv1_01" include-inheritance-skill="n" skill-id="28090" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Nuke_LS6_Lv1_02" include-inheritance-skill="n" skill-id="28091" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_Nuke_LS6_Lv1_03" include-inheritance-skill="n" skill-id="28092" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_WL_TargetBeam_LS7_Lv1_01" include-inheritance-skill="y" skill-id="28450" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="13" skill-variation-id-4="51" skill-variation-id-5="52" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_WL_TargetBeam_LS7_Lv1_02" include-inheritance-skill="y" skill-id="28457" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_WL_TraceLevel_LS8_Lv1_01" include-inheritance-skill="y" skill-id="28450" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+</table>

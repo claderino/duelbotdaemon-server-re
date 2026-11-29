@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="skillAttributeRule" version="0.6">
+	<record attribute="막기" block-caster-flag-1="defence-block"/>
+	<record attribute="반격" block-caster-flag-1="defence-block"/>
+	<record attribute="튕기기"/>
+	<record attribute="방어행동" block-caster-flag-1="defence-block"/>
+	<record attribute="대쉬" block-caster-flag-1="dash-block" block-caster-flag-2="chilblain" block-caster-flag-3="shadow"/>
+	<record attribute="이동"/>
+	<record attribute="회피"/>
+	<record attribute="다운"/>
+	<record attribute="넉백"/>
+	<record attribute="기절"/>
+	<record attribute="그로기"/>
+	<record attribute="공중"/>
+	<record attribute="행동불가"/>
+	<record attribute="이동불가"/>
+	<record attribute="다운대응"/>
+	<record attribute="막기조건"/>
+	<record attribute="회피조건"/>
+	<record attribute="치명타조건"/>
+	<record attribute="연계기"/>
+	<record attribute="스탠스"/>
+	<record attribute="회복"/>
+	<record attribute="게이지회복" block-caster-flag-1="FireWall4"/>
+	<record attribute="부활"/>
+	<record attribute="지원"/>
+	<record attribute="즉시시전"/>
+	<record attribute="캐스팅"/>
+	<record attribute="가드브레이크"/>
+	<record attribute="발사체" block-caster-flag-1="blood"/>
+	<record attribute="발사체2" block-caster-flag-1="blood"/>
+	<record attribute="제압"/>
+	<record attribute="장악"/>
+	<record attribute="흡공"/>
+	<record attribute="비인간장악"/>
+	<record attribute="제압대응"/>
+	<record attribute="장악대응"/>
+	<record attribute="흡공대응"/>
+	<record attribute="해제"/>
+	<record attribute="독"/>
+	<record attribute="쿨타임"/>
+	<record attribute="불"/>
+	<record attribute="얼음"/>
+	<record attribute="전기"/>
+	<record attribute="기공"/>
+	<record attribute="트리거"/>
+	<record attribute="워프"/>
+	<record attribute="근거리"/>
+	<record attribute="원거리"/>
+	<record attribute="광역"/>
+	<record attribute="이동가능"/>
+	<record attribute="데미지존"/>
+	<record attribute="상태면역"/>
+</table>

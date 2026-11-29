@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="ItemSkill" version="0.10">
+	<record alias="ItemSkill_SW_RotateSoulBlade_G1_Lv1_01" include-inheritance-skill="y" skill-id="27407"/>
+	<record alias="ItemSkill_SW_RotateSoulBlade_G1_Lv1_02" include-inheritance-skill="n" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_RotateSoulBlade_G1_Lv1_03" include-inheritance-skill="y" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_RotateSoulBlade_G1_Lv1_04" include-inheritance-skill="y" skill-id="27404" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_RotateSoulBlade_G1_Lv2_01" include-inheritance-skill="y" skill-id="27407"/>
+	<record alias="ItemSkill_SW_RotateSoulBlade_G1_Lv2_02" include-inheritance-skill="n" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_RotateSoulBlade_G1_Lv2_03" include-inheritance-skill="y" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_RotateSoulBlade_G1_Lv2_04" include-inheritance-skill="y" skill-id="27404" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_RotateSoulBlade_G1_Lv3_01" include-inheritance-skill="y" skill-id="27407"/>
+	<record alias="ItemSkill_SW_RotateSoulBlade_G1_Lv3_02" include-inheritance-skill="n" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_RotateSoulBlade_G1_Lv3_03" include-inheritance-skill="y" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_RotateSoulBlade_G1_Lv3_04" include-inheritance-skill="y" skill-id="27404" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_RotateSoulBlade_G1_Lv4_01" include-inheritance-skill="y" skill-id="27407"/>
+	<record alias="ItemSkill_SW_RotateSoulBlade_G1_Lv4_02" include-inheritance-skill="n" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_RotateSoulBlade_G1_Lv4_03" include-inheritance-skill="y" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_RotateSoulBlade_G1_Lv4_04" include-inheritance-skill="y" skill-id="27404" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_Rush_LightningMoonSlash_G2_Lv1_01" include-inheritance-skill="y" skill-id="27111" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_Rush_LightningMoonSlash_G2_Lv1_02" include-inheritance-skill="n" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_Rush_LightningMoonSlash_G2_Lv1_03" include-inheritance-skill="y" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_Rush_LightningMoonSlash_G2_Lv1_04" include-inheritance-skill="y" skill-id="27144" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_Rush_LightningMoonSlash_G2_Lv1_05" include-inheritance-skill="y" skill-id="27404" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_Rush_LightningMoonSlash_G2_Lv2_01" include-inheritance-skill="y" skill-id="27111" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_Rush_LightningMoonSlash_G2_Lv2_02" include-inheritance-skill="n" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_Rush_LightningMoonSlash_G2_Lv2_03" include-inheritance-skill="y" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_Rush_LightningMoonSlash_G2_Lv2_04" include-inheritance-skill="y" skill-id="27144" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_Rush_LightningMoonSlash_G2_Lv2_05" include-inheritance-skill="y" skill-id="27404" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_Rush_LightningMoonSlash_G2_Lv3_01" include-inheritance-skill="y" skill-id="27111" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_Rush_LightningMoonSlash_G2_Lv3_02" include-inheritance-skill="n" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_Rush_LightningMoonSlash_G2_Lv3_03" include-inheritance-skill="y" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_Rush_LightningMoonSlash_G2_Lv3_04" include-inheritance-skill="y" skill-id="27144" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_Rush_LightningMoonSlash_G2_Lv3_05" include-inheritance-skill="y" skill-id="27404" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_Rush_LightningMoonSlash_G2_Lv4_01" include-inheritance-skill="y" skill-id="27111" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_Rush_LightningMoonSlash_G2_Lv4_02" include-inheritance-skill="n" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_Rush_LightningMoonSlash_G2_Lv4_03" include-inheritance-skill="y" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_Rush_LightningMoonSlash_G2_Lv4_04" include-inheritance-skill="y" skill-id="27144" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_Rush_LightningMoonSlash_G2_Lv4_05" include-inheritance-skill="y" skill-id="27404" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_spin_slash_G3_Lv1_01" include-inheritance-skill="y" skill-id="27103"/>
+	<record alias="ItemSkill_SW_spin_slash_G3_Lv1_02" include-inheritance-skill="n" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_spin_slash_G3_Lv1_03" include-inheritance-skill="y" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_spin_slash_G3_Lv1_04" include-inheritance-skill="y" skill-id="27404" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_spin_slash_G3_Lv2_01" include-inheritance-skill="y" skill-id="27103"/>
+	<record alias="ItemSkill_SW_spin_slash_G3_Lv2_02" include-inheritance-skill="n" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_spin_slash_G3_Lv2_03" include-inheritance-skill="y" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_spin_slash_G3_Lv2_04" include-inheritance-skill="y" skill-id="27404" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_spin_slash_G3_Lv3_01" include-inheritance-skill="y" skill-id="27103"/>
+	<record alias="ItemSkill_SW_spin_slash_G3_Lv3_02" include-inheritance-skill="n" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_spin_slash_G3_Lv3_03" include-inheritance-skill="y" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_spin_slash_G3_Lv3_04" include-inheritance-skill="y" skill-id="27404" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_spin_slash_G3_Lv4_01" include-inheritance-skill="y" skill-id="27103"/>
+	<record alias="ItemSkill_SW_spin_slash_G3_Lv4_02" include-inheritance-skill="n" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_spin_slash_G3_Lv4_03" include-inheritance-skill="y" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_spin_slash_G3_Lv4_04" include-inheritance-skill="y" skill-id="27404" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_GodSlash_RW2_Lv1_01" include-inheritance-skill="n" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_GodSlash_RW2_Lv1_02" include-inheritance-skill="y" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_GodSlash_RW2_Lv1_03" include-inheritance-skill="y" skill-id="27404" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_GodSlash_RW2_Lv2_01" include-inheritance-skill="n" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_GodSlash_RW2_Lv2_02" include-inheritance-skill="y" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_GodSlash_RW2_Lv2_03" include-inheritance-skill="y" skill-id="27404" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_GodSlash_RW2_Lv3_01" include-inheritance-skill="n" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_GodSlash_RW2_Lv3_02" include-inheritance-skill="y" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_GodSlash_RW2_Lv3_03" include-inheritance-skill="y" skill-id="27404" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_GodSlash_RW2_Lv4_01" include-inheritance-skill="n" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_GodSlash_RW2_Lv4_02" include-inheritance-skill="y" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_GodSlash_RW2_Lv4_03" include-inheritance-skill="y" skill-id="27404" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_GodSlash_RW2_Lv5_01" include-inheritance-skill="n" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_GodSlash_RW2_Lv5_02" include-inheritance-skill="y" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_GodSlash_RW2_Lv5_03" include-inheritance-skill="y" skill-id="27404" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_GodSlash_RW3_Lv1_01" include-inheritance-skill="n" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_GodSlash_RW3_Lv1_02" include-inheritance-skill="y" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_GodSlash_RW3_Lv1_03" include-inheritance-skill="y" skill-id="27404" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_GodSlash_RW3_Lv2_01" include-inheritance-skill="n" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_GodSlash_RW3_Lv2_02" include-inheritance-skill="y" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_GodSlash_RW3_Lv2_03" include-inheritance-skill="y" skill-id="27404" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_GodSlash_RW3_Lv3_01" include-inheritance-skill="n" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_GodSlash_RW3_Lv3_02" include-inheritance-skill="y" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_GodSlash_RW3_Lv3_03" include-inheritance-skill="y" skill-id="27404" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_GodSlash_RW3_Lv4_01" include-inheritance-skill="n" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_GodSlash_RW3_Lv4_02" include-inheritance-skill="y" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_GodSlash_RW3_Lv4_03" include-inheritance-skill="y" skill-id="27404" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_GodSlash_RW3_Lv5_01" include-inheritance-skill="n" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_GodSlash_RW3_Lv5_02" include-inheritance-skill="y" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_GodSlash_RW3_Lv5_03" include-inheritance-skill="y" skill-id="27404" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_vertical_cut_B1_Lv1_01" include-inheritance-skill="y" skill-id="27633" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_vertical_cut_B1_Lv1_02" include-inheritance-skill="y" skill-id="27104" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_SW_Lightning_Force_B2_Lv1_01" include-inheritance-skill="y" skill-id="27126" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="23" skill-variation-id-4="61" skill-variation-id-5="62" skill-variation-id-6="63"/>
+	<record alias="ItemSkill_SW_Lightning_Force_B2_Lv1_02" include-inheritance-skill="y" skill-id="27407" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_Lightning_Force_B2_Lv1_03" include-inheritance-skill="y" skill-id="27144" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_Lightning_Force_B2_Lv1_04" include-inheritance-skill="y" skill-id="27335" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_Lightning_Force_B2_Lv1_05" include-inheritance-skill="y" skill-id="27444" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_Lightning_Force_B2_Lv1_06" include-inheritance-skill="y" skill-id="27400" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_Lightning_Force_B2_Lv1_07" include-inheritance-skill="y" skill-id="27400" skill-variation-id-1="22"/>
+	<record alias="ItemSkill_SW_Lightning_Force_B2_Lv1_08" include-inheritance-skill="y" skill-id="27632" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_rush_B3_Lv1_01" include-inheritance-skill="y" skill-id="27111" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_LightningMoonSlash_B4_Lv1_01" include-inheritance-skill="y" skill-id="27144" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_Breeze_Attack_LB1_Lv1_01" include-inheritance-skill="y" item-sim-skill="SwordMaster_Sword_Breeze_Attack_Lv1" skill-id="27407" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="13"/>
+	<record alias="ItemSkill_SW_Chain_Lightning_LB2_Lv1_01" include-inheritance-skill="y" item-sim-skill="SwordMaster_Batto_Chain_Lightning_Lv1" skill-id="27407" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_LightningMoonSlash_S1_Lv1_01" include-inheritance-skill="y" skill-id="27144" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_RotateSoulBlade_S2_Lv1_01" include-inheritance-skill="y" skill-id="27304" skill-variation-id-1="11" skill-variation-id-2="51"/>
+	<record alias="ItemSkill_SW_MarkSoulBlade_S3_Lv1_01" include-inheritance-skill="y" skill-id="27305"/>
+	<record alias="ItemSkill_SW_AirSixCombo_S4_Lv1_01" include-inheritance-skill="y" skill-id="27127"/>
+	<record alias="ItemSkill_SW_rush_S5_Lv1_01" include-inheritance-skill="y" skill-id="27111" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_rush_S5_Lv1_02" include-inheritance-skill="y" skill-id="27633" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_rush_S5_Lv1_03" include-inheritance-skill="y" skill-id="27104" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_SW_Lightning_slash_S6_Lv1_01" include-inheritance-skill="y" skill-id="27404" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_six_combo_slash_S7_Lv1_01" include-inheritance-skill="y" skill-id="27407" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="13"/>
+	<record alias="ItemSkill_SW_six_combo_slash_S8_Lv1_01" include-inheritance-skill="y" skill-id="27407" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_six_combo_slash_S9_Lv1_01" include-inheritance-skill="y" skill-id="27407" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_six_combo_slash_S10_Lv1_01" include-inheritance-skill="y" skill-id="27407" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="13"/>
+	<record alias="ItemSkill_SW_six_combo_slash_S10_Lv1_02" include-inheritance-skill="n" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_six_combo_slash_S10_Lv1_03" include-inheritance-skill="y" skill-id="27181" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_LightningMoonSlash_LS1_Lv1_01" include-inheritance-skill="n" skill-id="27144" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_RotateSoulBlade_LS2_Lv1_01" include-inheritance-skill="y" skill-id="27304" skill-variation-id-1="11" skill-variation-id-2="51"/>
+	<record alias="ItemSkill_SW_rush_LS5_Lv1_01" include-inheritance-skill="y" skill-id="27111" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_rush_LS5_Lv1_02" include-inheritance-skill="y" skill-id="27633" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SW_rush_LS5_Lv1_03" include-inheritance-skill="y" skill-id="27104" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_SW_Lightning_slash_LS6_Lv1_01" include-inheritance-skill="y" skill-id="27404" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SW_six_combo_slash_LS7_Lv1_01" include-inheritance-skill="y" skill-id="27407" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="13"/>
+	<record alias="ItemSkill_SW_six_combo_slash_LS8_Lv1_01" include-inheritance-skill="y" skill-id="27407" skill-variation-id-1="21"/>
+</table>

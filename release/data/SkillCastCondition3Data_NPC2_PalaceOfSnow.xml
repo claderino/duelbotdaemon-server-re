@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="SkillCastCondition3" version="1.30">
+	<record alias="S3_ME_BEA_B1_Fatman_None_Choke" fail-target-flag-1="npc-state-1" fail-target-flag-2="npc-state-2" fail-target-op="or" gather-range="ID_ME_BEA_B1_Fatman_None_Choke" link-stage="stage-1" link-state="link" link-type="inhalation" move-type="free" success-target-dead-state="not-dead-restoration" success-target-flag-1="link" target-type="all"/>
+	<record alias="S3_ME_BEA_B1_Fatman_None_Swing_G" gather-range="ID_ME_BEA_B1_Fatman_None_Swing_G" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B1_Fatman_None_Area360_G" gather-range="ID_ME_BEA_B1_Fatman_None_Area360_G" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B1_Fatman_None_Stab_G" gather-range="ID_ME_BEA_B1_Fatman_None_Stab_G" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B1_Fatman_None_Inhalation" gather-range="ID_ME_BEA_B1_Fatman_None_Inhalation" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B1_Fatman_None_Throw_G" gather-range="ID_ME_BEA_B1_Fatman_None_Throw_G" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B1_Fatman_None_Throw_S" gather-range="ID_ME_BEA_B1_Fatman_None_Throw_S" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B1_Fatman_None_Jump" gather-range="ID_ME_BEA_B1_Fatman_None_Jump" immune-caster-block-skill="y" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B1_Fatman_None_DownAttack_G" gather-range="ID_ME_BEA_B1_Fatman_None_DownAttack_G" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B1_Fatman_None_MultiChop_G" gather-range="ID_ME_BEA_B1_Fatman_None_MultiChop_G" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B1_Fatman_None_Strike_G" gather-range="ID_ME_BEA_B1_Fatman_None_Strike_G" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B1_Fatman_None_Spin_S" gather-range="ID_ME_BEA_B1_Fatman_None_Spin_S" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B1_Fatman_None_Slap_S" gather-range="ID_ME_BEA_B1_Fatman_None_Slap_S" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B1_Fatman_None_Social1" gather-range="ID_ME_BEA_B1_Fatman_None_Social1" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B1_Fatman_None_Social2" gather-range="ID_ME_BEA_B1_Fatman_None_Social2" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B1_Fatman_None_Power_G" gather-range="ID_ME_BEA_B1_Fatman_None_Power_G" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B1_Fatman_None_Power_S" gather-range="ID_ME_BEA_B1_Fatman_None_Power_S" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B1_Fatman_None_JumpAttack_G" gather-range="ID_ME_BEA_B1_Fatman_None_JumpAttack_G" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B1_Fatman_None_Power_G_SP" gather-range="ID_ME_BEA_B1_Fatman_None_Power_G_SP" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B1_Fatman_None_Power_S_SP" gather-range="ID_ME_BEA_B1_Fatman_None_Power_S_SP" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B1_Fatman_None_Swing_S" gather-range="ID_ME_BEA_B1_Fatman_None_Swing_S" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B1_Fatman_None_Area360_S" gather-range="ID_ME_BEA_B1_Fatman_None_Area360_S" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B1_Fatman_None_Stab_S" gather-range="ID_ME_BEA_B1_Fatman_None_Stab_S" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B1_Fatman_None_Power_G_Invin" gather-range="ID_ME_BEA_B1_Fatman_None_Power_G_Invin" immune-caster-block-skill="y" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B1_Fatman_None_Power_S_Invin" gather-range="ID_ME_BEA_B1_Fatman_None_Power_S_Invin" immune-caster-block-skill="y" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B1_Fatman_None_JumpAttack_S" gather-range="ID_ME_BEA_B1_Fatman_None_JumpAttack_S" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B1_Fatman_None_DownAttack_S" gather-range="ID_ME_BEA_B1_Fatman_None_DownAttack_S" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B2_Valak_None_Smash" gather-range="ID_ME_BEA_B2_Valak_None_Smash" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B2_Valak_None_MultiSmash" gather-range="ID_ME_BEA_B2_Valak_None_MultiSmash" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B2_Valak_None_LightningDagger" gather-range="ID_ME_BEA_B2_Valak_None_LightningDagger" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B2_Valak_None_LightningBolt" gather-range="ID_ME_BEA_B2_Valak_None_LightningBolt" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B2_Valak_None_LightningRise" gather-range="ID_ME_BEA_B2_Valak_None_LightningRise" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B2_Valak_None_Chop" gather-range="ID_ME_BEA_B2_Valak_None_Chop" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B2_Valak_None_Jump" gather-range="ID_ME_BEA_B2_Valak_None_Jump" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B2_Valak_None_LightningField" gather-range="ID_ME_BEA_B2_Valak_None_LightningField" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B2_Valak_None_LightningSpear1" gather-range="ID_ME_BEA_B2_Valak_None_LightningSpear1" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B2_Valak_None_LightningSpear2" gather-range="ID_ME_BEA_B2_Valak_None_LightningSpear2" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B2_Valak_None_LightningSpear3" gather-range="ID_ME_BEA_B2_Valak_None_LightningNova" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B2_Valak_None_LightningNova" gather-range="ID_ME_BEA_B2_Valak_None_LightningSpear3" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B2_Valak_None_JumpGround" gather-range="ID_ME_BEA_B2_Valak_None_JumpGround" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B3_Flazard_None_MultiSmash" gather-range="ID_ME_BEA_B3_Flazard_None_MultiSmash" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B3_Flazard_None_WindyMoonSlash" gather-range="ID_ME_BEA_B3_Flazard_None_WindyMoonSlash" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B3_Flazard_None_VerticalCut" gather-range="ID_ME_BEA_B3_Flazard_None_VerticalCut" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B3_Flazard_None_FireSword" gather-range="ID_ME_BEA_B3_Flazard_None_FireSword" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B3_Flazard_None_LowKick" gather-range="ID_ME_BEA_B3_Flazard_None_LowKick" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B3_Flazard_None_Pierce" gather-range="ID_ME_BEA_B3_Flazard_None_Pierce" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B3_Flazard_None_Kick" gather-range="ID_ME_BEA_B3_Flazard_None_Kick" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B3_Flazard_None_Warp_Ground" gather-range="ID_ME_BEA_B3_Flazard_None_Warp_Ground" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B3_Flazard_None_SummonFlower" gather-range="ID_ME_BEA_B3_Flazard_None_SummonFlower" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B3_Flazard_None_WindyMoonSlash2" gather-range="ID_ME_BEA_B3_Flazard_None_WindyMoonSlash2" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B3_Flazard_None_IceBurst" gather-range="ID_ME_BEA_B3_Flazard_None_IceBurst" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B3_Flazard_None_FireBurst" gather-range="ID_ME_BEA_B3_Flazard_None_FireBurst" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B3_Flazard_None_IceSpear1" gather-range="ID_ME_BEA_B3_Flazard_None_IceSpear1" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B3_Flazard_None_IceSpear2" gather-range="ID_ME_BEA_B3_Flazard_None_IceSpear2" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B3_Flazard_None_FireSpear1" gather-range="ID_ME_BEA_B3_Flazard_None_FireSpear1" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B3_Flazard_None_FireSpear2" gather-range="ID_ME_BEA_B3_Flazard_None_FireSpear2" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B3_Flazard_None_FireSim1" gather-range="ID_ME_BEA_B3_Flazard_None_FireSim1" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B3_Flazard_None_FireSim2" gather-range="ID_ME_BEA_B3_Flazard_None_FireSim2" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B3_Flazard_None_FireSim3" gather-range="ID_ME_BEA_B3_Flazard_None_FireSim3" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B3_Flazard_None_FireSim4" gather-range="ID_ME_BEA_B3_Flazard_None_FireSim4" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B3_Flazard_None_SummonMarble" gather-range="ID_ME_BEA_B3_Flazard_None_SummonMarble" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B3_Flazard_None_MarbleRush" gather-range="ID_ME_BEA_B3_Flazard_None_MarbleRush" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B3_Flazard_None_IceMultiGround" gather-range="ID_ME_BEA_B3_Flazard_None_IceMultiGround" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B3_Flazard_None_Inhalation_Fire" gather-range="ID_ME_BEA_B3_Flazard_None_Inhalation_Fire" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B3_Flazard_None_Inhalation_Ice" gather-range="ID_ME_BEA_B3_Flazard_None_Inhalation_Ice" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B3_Flazard_None_Berserk" gather-range="ID_ME_BEA_B3_Flazard_None_Berserk" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B3_Flazard_None_FlowerExplosion" gather-range="ID_ME_BEA_B3_Flazard_None_FlowerExplosion" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B3_Flazard_None_FlowerTrasfer" gather-range="ID_ME_BEA_B3_Flazard_None_FlowerTrasfer" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B3_Flazard_None_Warp" gather-range="ID_ME_BEA_B3_Flazard_None_Warp" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B3_Flazard_None_SoulBlade_Start" gather-range="ID_ME_BEA_B3_Flazard_None_SoulBlade_Start" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B3_Flazard_None_SoulBlade_End" gather-range="ID_ME_BEA_B3_Flazard_None_SoulBlade_End" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B3_Flazard_None_MarbleExplosion" gather-range="ID_ME_BEA_B3_Flazard_None_MarbleExplosion" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B3_Flazard_None_Marble_Dispel" gather-range="ID_ME_BEA_B3_Flazard_None_Marble_Dispel" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B4_JunoBoss_None_MultiHit" gather-range="ID_ME_BEA_B4_JunoBoss_None_MultiHit" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B4_JunoBoss_None_Dash" fail-target-effect-attribute-1="공중" gather-range="ID_ME_BEA_B4_JunoBoss_None_Dash" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B4_JunoBoss_None_Area180" gather-range="ID_ME_BEA_B4_JunoBoss_None_Area180" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B4_JunoBoss_None_BackLaser" gather-range="ID_ME_BEA_B4_JunoBoss_None_BackLaser" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B4_JunoBoss_None_Air" gather-range="ID_ME_BEA_B4_JunoBoss_None_Air" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B4_JunoBoss_None_Area180_Ice" gather-range="ID_ME_BEA_B4_JunoBoss_None_Area180_Ice" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B4_JunoBoss_None_Feather_Ice" gather-range="ID_ME_BEA_B4_JunoBoss_None_Feather_Ice" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B4_JunoBoss_None_Yell" gather-range="ID_ME_BEA_B4_JunoBoss_None_Yell" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_B4_JunoBoss_None_FlameFeather" gather-range="ID_ME_BEA_B4_JunoBoss_None_FlameFeather" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_R0_Snow_None_Rush" gather-range="ID_ME_BEA_R0_Snow_None_Rush" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_BEA_R0_ForceMaster_Deal_breakaway_Ground" gather-range="ID_MH_BEA_R0_ForceMaster_Deal_breakaway_Ground" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_BEA_R0_ForceMaster_Deal_freeze_burst" gather-range="ID_MH_BEA_R0_ForceMaster_Deal_freeze_burst" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_BEA_R0_ForceMaster_Deal_cold_missile_Unique" gather-range="ID_MH_BEA_R0_ForceMaster_Deal_cold_missile_Unique" immune-caster-block-skill="y" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_BEA_R0_Common_None_Frost_Explosion" gather-range="ID_MH_BEA_R0_Common_None_Frost_Explosion" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_BEA_R0_ForceMaster_Deal_Fire_missile_Unique" gather-range="Unique_Target_D6504_Depth_Max" immune-caster-block-skill="y" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_R0_SnowWoman_None_IcIcle" gather-range="ID_ME_BEA_R0_SnowWoman_None_IcIcle" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_BEA_N0_ForceMaster_Deal_magnetic_energy" gather-range="ID_MH_BEA_N0_ForceMaster_Deal_magnetic_energy" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEA_N0_SnowWoman_None_SoundWave" gather-range="ID_ME_BEA_N0_SnowWoman_None_SoundWave" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEB_N1_SnowManB_None_PeltSnowball_damage1" gather-range="ID_ME_BEB_N1_SnowManB_None_PeltSnowball" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEB_B1_SnowManBoss_EventID_ColdWave1" gather-range="ID_ME_BEB_B1_SnowManBoss_EventID_ColdWave1" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEB_B1_SnowManBoss_EventID_ColdWave2" gather-range="ID_ME_BEB_B1_SnowManBoss_EventID_ColdWave2" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_SnowmanA_EventID_IceBall_skill3" gather-range="PVE_Ground_T360_CMax3000_RMin0_RMax248" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEB_B1_SnowManBoss_EventID_Pratfall" gather-range="ID_ME_BEB_B1_SnowManBoss_EventID_Pratfall" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+</table>

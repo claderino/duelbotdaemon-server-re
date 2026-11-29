@@ -1,0 +1,51 @@
+$SKILLFILTER_INTERFACE_VERSION=1
+
+# AIAgent에서 사용하는 스킬 필터 파일
+# 스킬 옵션을 변경한다.
+# Warlock (변경 시 재 학습이 필요함)
+
+# Common Action
+# @include_file
+@skillfilter_common.csv,
+
+# Skill Action
+#id(alias)	consume_sp	force_movable	ignore_effective	permit
+28001,		-1,			true,			false,				true
+28002,		-1,			true,			false,				true
+28005,		-1,			true,			false,				true
+28006,		-1,			true,			false,				true
+28011,		-10,		false,			false,				true
+28020,		-3,			false,			true,				true
+28030,		-3,			false,			false,				true
+28035,		-5,			false,			false,				true
+28036,		-3,			true,			false,				true
+28040,		2,			false,			false,				true
+28041,		2,			false,			false,				true
+28050,		2,			false,			false,				true
+28060,		-1,			false,			false,				true
+28070,		-1,			false,			true,				true
+28071,		-1,			true,			true,				true
+28090,		1,			false,			false,				true
+28091,		1,			false,			false,				true
+28170,		-3,			false,			false,				true
+28220,		2,			false,			false,				true
+28230,		2,			true,			false,				true
+28300,		0,			false,			false,				true
+28310,		0,			false,			false,				true
+28311,		0,			false,			false,				true
+28312,		0,			false,			false,				true
+28313,		0,			false,			false,				true
+28320,		0,			false,			false,				true
+28330,		0,			false,			false,				true
+28335,		0,			false,			false,				true
+28340,		0,			false,			false,				true
+28350,		0,			false,			false,				true
+28351,		0,			false,			false,				true
+28450,		3,			true,			false,				true
+28453,		3,			true,			false,				true
+28454,		3,			true,			false,				true
+28455,		3,			true,			false,				true
+28500,		0,			true,			true,				true
+28700,		0,			true,			false,				true
+28710,		0,			true,			true,				true
+28800,		0,			true,			true,				true

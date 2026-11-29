@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="effect" version="0.237">
+	<record alias="ME_GWA_B1_AncientAdamantineMan_None_TripleAttack_Kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59044801" level="1" type="kneel"/>
+	<record alias="ME_GWA_B1_AncientAdamantineMan_None_Smash_Knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59044811" level="1" type="knockback"/>
+	<record alias="ME_GWA_B1_AncientAdamantineMan_None_ChainPunch1_Curse" attribute-1="얼어붙음" id="59044871" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_GWA_B1_AncientAdamantineMan_None_ChainPunch1_Curse_Die" attribute-1="퀘스트-3" id="59044872" level="1" type="instantaneous-death"/>
+	<record alias="ME_GWA_B1_AncientAdamantineMan_None_ChainPunch1_Curse_renewal" attribute-1="얼어붙음" id="59044878" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_GWA_B1_AncientAdamantineMan_None_ChainPunch1_Curse_Damage" attribute-1="퀘스트-3" id="59044879" level="1" type="force-attack"/>
+	<record alias="ME_GWA_B1_AncientAdamantineMan_None_ChainPunch2_Check" id="59044873" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_GWA_B1_AncientAdamantineMan_None_ChainPunch2_Check_Max" id="59044874" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_GWA_B1_AncientAdamantineMan_None_ChainPunch2_Check_AllHit" attribute-1="퀘스트-3" id="59044875" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_GWA_B1_AncientAdamantineMan_None_ChainPunch1_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59044876" level="1" type="knockback"/>
+	<record alias="ME_GWA_B1_AncientAdamantineMan_None_ChainPunch1_kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59044877" level="1" type="kneel"/>
+	<record alias="ME_GWA_B1_AncientAdamantineMan_None_Absorb_ImmuneTarget" function-1="immune-damage" function-2="immune-debuff" id="59044890" level="1" type="Modify-ability-140"/>
+	<record alias="ME_GWA_B1_AncientAdamantineMan_None_Absorb_knockbackBig" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59044891" level="1" type="knockback"/>
+	<record alias="ME_GWA_B1_AncientAdamantineMan_None_Absorb_exhaust" attribute-1="얼어붙음" function-1="block-move" function-2="block-skill" function-3="immune-damage" function-4="immune-debuff" id="59044893" level="1" type="Modify-ability-140"/>
+	<record alias="ME_GWA_B1_AncientAdamantineMan_None_Absorb_inhalation" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59044894" level="1" type="link"/>
+	<record alias="ME_GWA_R0_AncientAdamantineMan_None_Absorb_Barrier" function-1="immune-damage" function-2="immune-debuff" id="59044896" level="1" type="Modify-ability-140"/>
+	<record alias="ME_GWA_B1_RuneMechaYacha_None_Explosion_FailFlag" attribute-1="퀘스트-3" id="51017162" level="1" type="Modify-ability-72"/>
+	<record alias="ME_GWA_B1_AncientAdamantineMan_None_ExplosionBig" attribute-1="멍해짐" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="51017163" level="1" type="Modify-Ability-140"/>
+	<record alias="ME_GWA_B1_AncientAdamantineMan_None_ExplosionBig_Kneel" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="51017164" level="1" type="kneel"/>
+	<record alias="ME_GWA_B1_AncientAdamantineMan_None_ExplosionBig_Damage" id="51017165" level="1" type="hp-damage"/>
+	<record alias="ME_GWA_B1_AncientAdamantineMan_None_ExplosionBig_Damage_Easy" id="51017166" level="1" type="hp-damage"/>
+	<record alias="ME_GWA_B1_AncientAdamantineMan_None_NPC_Flag" attribute-1="퀘스트-3" id="59044930" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_GWA_B1_AncientAdamantineMan_None_ChainCurse_HitOn" attribute-1="멍해짐" id="59044931" level="1" type="Modify-Ability-72"/>
+	<record alias="ME_GWA_B1_RuneMechaYacha_None_Explosion_HitBoss" attribute-1="보스-1" id="51017160" level="1" type="Modify-Ability-72"/>
+	<record alias="ME_GWA_B1_RuneMechaYacha_None_Explosion_Q3Flag" attribute-1="퀘스트-3" id="51017161" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_GWA_B2_AncientMechDragon_None_ElectricBuff" attribute-1="멍해짐" id="59044000" level="1" type="poison2"/>
+	<record alias="ME_GWA_B2_AncientMechDragon_None_ElectricBuff_Explosion" id="59044001" level="1" type="poison2-explosion"/>
+	<record alias="ME_GWA_B2_AncientMechDragon_None_ElectricBuff_Dispel" id="59044002" level="1" type="dispel-type"/>
+	<record alias="ME_GWA_B2_AncientMechDragon_None_LightningRod_Status1" id="59044011" level="1" type="Modify-Ability-135"/>
+	<record alias="ME_GWA_B2_AncientMechDragon_None_LightningRod_Status2" id="59044012" level="1" type="Modify-Ability-135"/>
+	<record alias="ME_GWA_B2_AncientMechDragon_None_LightningRod_Status3" id="59044013" level="1" type="Modify-Ability-135"/>
+	<record alias="ME_GWA_B2_AncientMechDragon_None_LightningRod_Dispel" attribute-1="퀘스트-3" id="59044014" level="1" type="dispel-type"/>
+	<record alias="ME_GWA_B2_AncientMechDragon_None_LightningRod_BombDamage" id="59044015" level="1" type="hp-damage"/>
+	<record alias="ME_GWA_B2_AncientMechDragon_None_LightningRod_BombDamage_CN" id="59044016" level="1" type="hp-damage"/>
+	<record alias="ME_GWA_B2_AncientMechDragon_None_LightningRod_BombDamage_Easy" id="59044017" level="1" type="hp-damage"/>
+	<record alias="ME_GWA_B2_AncientMechDragon_None_LightingBreath_Stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59044021" level="1" type="stun"/>
+	<record alias="ME_GWA_B2_AncientMechDragon_None_TailSmash_down" attribute-1="다운" attribute-2="행동불가" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" id="59044031" level="1" type="down"/>
+	<record alias="ME_GWA_B2_AncientMechDragon_None_Stomp_MidAir" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59044041" level="1" type="midair-1"/>
+	<record alias="ME_GWA_B2_AncientMechDragon_None_Stomp_Down" attribute-1="다운" attribute-2="행동불가" attribute-3="도망" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59044042" level="1" type="down"/>
+	<record alias="ME_GWA_B2_AncientMechDragon_None_EMWave_Stun" attribute-1="기절" attribute-2="행동불가" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" id="59044052" level="1" type="stun"/>
+	<record alias="ME_GWA_B2_AncientMechDragon_None_MissileArea_damage" id="59044060" level="1" type="melee-physical-attack"/>
+	<record alias="ME_GWA_B2_AncientMechDragon_None_BossRush_Parry" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" id="59044101" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_GWA_B2_AncientMechDragon_None_BossRush_Arrive" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" id="59044103" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_GWA_B2_AncientMechDragon_None_BossRush_Bomb1" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" id="59044104" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_GWA_B2_AncientMechDragon_None_BossRush_Bomb2" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" id="59044105" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_GWA_B2_AncientMechDragon_None_BossRush_Bomb1_kneel1" attribute-1="얼어붙음" function-1="block-move" function-2="block-skill" function-3="block-rotate" function-4="block-dodge" id="59044106" level="1" type="kneel"/>
+	<record alias="ME_GWA_B2_AncientMechDragon_None_BossRush_Bomb1_kneel2" attribute-1="얼어붙음" function-1="block-move" function-2="block-skill" function-3="block-rotate" function-4="block-dodge" id="59044107" level="1" type="kneel"/>
+	<record alias="ME_GWA_B2_AncientMechDragon_None_EMAreaB_BuffCheck" attribute-1="멍해짐" id="59044121" level="1" type="Modify-Ability-140"/>
+	<record alias="ME_GWA_B2_AncientMechDragon_None_ChainLightning_damage" id="59044130" level="1" type="melee-physical-attack"/>
+	<record alias="ME_GWA_B2_AncientMechDragon_None_ChainLightning_HitOn" attribute-1="퀘스트-3" id="59044131" level="1" type="Modify-Ability-72"/>
+	<record alias="ME_GWA_B2_AncientMechDragon_None_ImmelmannDash_360_damage" id="59044140" level="1" type="melee-physical-attack"/>
+	<record alias="ME_GWA_B3_AsuraEye_None_Pull_damage" id="59044320" level="1" type="melee-physical-attack"/>
+	<record alias="ME_GWA_B3_AsuraEye_None_Pull_Capture_Link" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59044321" level="1" type="link"/>
+	<record alias="ME_GWA_B3_AsuraEye_None_Watch2_EffectShow" id="59044300" level="1" type="Modify-Ability-140"/>
+	<record alias="ME_GWA_B3_AsuraEye_None_Watch2_EffectShow1" id="59044301" level="1" type="Modify-Ability-140"/>
+	<record alias="ME_GWA_B3_AsuraEye_None_Watch2_EffectShow2" id="59044302" level="1" type="Modify-Ability-140"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_DarkDebuff" attribute-1="보스-2" id="59044330" level="1" type="interval-hp-damage"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_DarkFreeze" attribute-1="멍해짐" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" function-7="immune-debuff" id="59044331" level="1" type="Modify-Ability-140"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_DarkDebuff_Dispel" id="59044332" level="1" type="dispel-type"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_YouWolf" attribute-1="보스-1" id="59044333" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_NotWolf" id="59044338" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_Absorb_DarkSeedPC_Air" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59044335" level="1" type="link"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_LightDebuff" attribute-1="얼어붙음" id="59044336" level="1" type="Modify-Ability-136"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_LightDebuff_Dispel" id="59044337" level="1" type="dispel-type"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_DarkFreeze_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59044339" level="1" type="down"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59044421" level="1" type="down"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_Laser_Knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59044441" level="1" type="knockback"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_Halo_damage" id="59044450" level="1" type="melee-physical-attack"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_Halo_flash" id="59044451" level="1" type="flash"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_Halo_Stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59044452" level="1" type="stun"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_Halo_CastStart" attribute-1="퀘스트-3" id="59044312" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_Halo_SkillUseOK" attribute-1="퀘스트-3" id="59044313" level="1" type="Modify-Ability-72"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_Area360_Knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59044461" level="1" type="knockback"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_FuryExplosion_CastStart" attribute-1="퀘스트-3" id="59044491" level="1" type="Modify-Ability-72"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_GroundHeal_Heal" id="59044530" level="1" type="hp-heal"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_GroundHeal_Heal_EndFlag" id="59044531" level="1" type="Modify-Ability-72"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_GroundHeal_Heal_EndOK" attribute-1="퀘스트-3" id="59044532" level="1" type="Modify-Ability-72"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_HealEnd" attribute-1="퀘스트-3" id="59044533" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_Darkness_CastStart" attribute-1="퀘스트-3" id="59044552" level="1" type="Modify-Ability-72"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_Absorb_BombShow" id="59044561" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_Absorb_CastStart" attribute-1="퀘스트-3" id="59044562" level="1" type="Modify-Ability-72"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_Absorb_EndFlag_F" attribute-1="퀘스트-3" id="59044567" level="1" type="Modify-Ability-72"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_Absorb_EndFlag" attribute-1="퀘스트-3" id="59044563" level="1" type="Modify-Ability-72"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_Absorb_EndKneel" attribute-1="행동불가" attribute-2="다운" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59044564" level="1" type="kneel"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_Immune1" id="59044565" level="1" type="modify-ability-28"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_Immune2" id="59044566" level="1" type="modify-ability-135"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_Darkness_Explosion_CastStart" attribute-1="퀘스트-3" id="59044570" level="1" type="Modify-Ability-72"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_Dummy_Hate_Spread_PC" id="59044620" level="1" type="Modify-Ability-133"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_Ground_Check_Live" attribute-1="퀘스트-3" id="59044771" level="1" type="Modify-Ability-72"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_Damage_Flag" id="59044772" level="1" type="hp-damage"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_Flag" id="59044773" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_Judge_Start" attribute-1="퀘스트-3" id="59044774" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_JudgementGround_D_Wolf" id="59044690" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_JudgementGround_D_NotWolf" id="59044691" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_JudgementGround_D_OK" attribute-1="퀘스트-3" id="59044692" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_JudgementGround_D_NG" attribute-1="퀘스트-3" id="59044693" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_JudgementGround_L_Wolf" id="59044694" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_JudgementGround_L_NotWolf" id="59044695" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_JudgementGround_L_NG" attribute-1="퀘스트-3" id="59044696" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_JudgementGround_L_OK" attribute-1="퀘스트-3" id="59044697" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_GWA_B3_RuneMechaKingAsura_None_DarkDebuff_Immune" id="59044698" level="1" type="Modify-Ability-72"/>
+	<record alias="ME_GWA_R0_RuneMechaYacha3_None_BombArrow_exec1" id="51017221" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_GWA_R0_RuneMechaYacha3_None_BombArrow_BombShow" id="51017223" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_GWA_R0_RuneMechaYacha3_None_BackDash_BackTumbling" function-1="immune-damage" function-2="immune-debuff" id="51017260" level="1" type="tumbling"/>
+	<record alias="ME_GWA_N1_GolemLeader_None_RollDash_Bossrush_Arrive" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" id="59047010" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_GWA_R0_RuneMechaYacha_None_VerticalCut_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="51017040" level="1" type="down"/>
+	<record alias="ME_GWA_N1_Golem_None_Heal_Boss" id="59047070" level="1" type="hp-heal"/>
+	<record alias="ME_GWA_N1_GolemLeader_None_Stomp_KnockbackD" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59047040" level="1" type="knockback"/>
+	<record alias="ME_GWA_N1_GolemLeader_None_Stomp_KnockbackD_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59047041" level="1" type="down"/>
+	<record alias="ME_GWA_N1_GolemLeader_None_Stomp_Damage" id="59047042" level="1" type="force-attack"/>
+</table>

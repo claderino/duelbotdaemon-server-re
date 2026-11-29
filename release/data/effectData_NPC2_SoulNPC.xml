@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="effect" version="0.237">
+	<record alias="ME_SoulNpc_Bulletproof_buff" attribute-1="퀘스트-3" id="59037410" level="1" type="Modify-Ability-150"/>
+	<record alias="ME_SoulNpc_Bulletproof_feedback1" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59037411" level="1" type="Modify-Ability-135"/>
+	<record alias="ME_SoulNpc_Bulletproof_feedback2" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59037412" level="1" type="kneel"/>
+	<record alias="ME_SoulNpc_DamageShield_buff" attribute-1="퀘스트-3" id="59037610" level="1" type="Modify-Ability-151"/>
+	<record alias="ME_SoulNpc_DamageShield_Damage" id="59037611" level="1" type="force-attack"/>
+	<record alias="ME_SoulNpc_PowerPosion_bleeding" attribute-1="독" id="59037310" level="9" type="bleeding"/>
+	<record alias="ME_SoulNpc_RecoveryDown_debuff" id="59037510" level="1" type="Modify-Ability-223"/>
+	<record alias="ME_SoulNpc_Flash_debuff" id="59037710" level="1" type="flash"/>
+	<record alias="ME_SoulNpc_Shackles_freezing" attribute-1="이동불가" function-1="block-hyper" function-2="block-move" function-3="block-rotate" id="59037810" level="1" type="frostbite"/>
+	<record alias="ME_SoulNpc_Grab_Inhalation_Pull" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59037910" level="1" type="knockback"/>
+	<record alias="ME_SoulNpc_Grab_Inhalation_freezing" attribute-1="이동불가" function-1="block-hyper" function-2="block-move" function-3="block-rotate" id="59037911" level="1" type="frostbite"/>
+	<record alias="ME_SoulNpc_Bind_debuff" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59038010" level="1" type="stun"/>
+	<record alias="ME_SoulNpc_Shove_dashBlock" attribute-1="대시불가" id="59038110" level="1" type="dash-block"/>
+	<record alias="ME_SoulNpc_Weak_maxhp_debuff" id="59038210" level="1" type="Modify-Ability-224"/>
+	<record alias="ME_SoulNpc_Phantom_debuff" id="59038310" level="1" type="Modify-Ability-225"/>
+	<record alias="ME_SoulNpc_Bloodsucking_buff" attribute-1="퀘스트-3" id="59038410" level="1" type="Modify-Ability-141"/>
+	<record alias="ME_SoulNpc_Heal_buff" attribute-1="퀘스트-3" id="59038411" level="1" type="melee-physical-attack-drain"/>
+	<record alias="ME_SoulNpc_Rage_buff" attribute-1="퀘스트-3" id="59038510" level="1" type="Modify-Ability-152"/>
+</table>

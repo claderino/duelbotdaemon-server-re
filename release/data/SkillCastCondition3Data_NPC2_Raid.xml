@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="SkillCastCondition3" version="1.30">
+	<record alias="MH_RD_B3_ForceMAster_None_Rage" gather-range="ID_Bagic_Round_50M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_ForceMAster_None_EvilArmor" gather-range="PVE_Target_T_CMax8000_FMax8000_EMax8000" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_MuseongGhost_energy_cyclone_instant" gather-range="PVE_Target_T_CMax10000_FMax10000_EMax10000" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_MuseongGhost_cold_missile" gather-range="PVE_Target_T_CMax10000_FMax10000_EMax10000" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_Ghost_None_Takgi_fire" gather-range="ID_Bagic_Round_4M" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_Ghost_None_Takgi_shoot" gather-range="PVE_Target_T_CMax3000_FMax3000_EMax3000" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_ME_WC_DarkAura_0009" gather-range="ID_Bagic_Round_5M" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_UnbalancedZombieB_None_DownAttack" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax800" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_UnbalancedZombieB_Destruction_Wind" gather-range="ID_ME_JEA_B2_GuGuBung2_Destruction_Wind" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_UnbalancedZombieB_Protection_Charge" gather-range="ID_ME_JEA_B2_GuGuBung2_Protection_Charge" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_UnbalancedZombieB_Deal_magnetic" fail-target-catch-linked="y" fail-target-mount-linked="y" gather-range="ID_ME_JEA_B2_GuGuBung2_Deal_magnetic_energyBack" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_UnbalancedZombieB_Protection_Earthquake" fail-target-effect-attribute-1="공중" gather-range="ID_ME_JEA_B2_GuGuBung2_Protection_Earthquake" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_UnbalancedZombieB_Destruction_Fury" gather-range="ID_ME_JEA_B2_GuGuBung2_Destruction_Fury" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_UnbalancedZombieB_Destruction_Cut" gather-range="ID_ME_JEA_B2_GuGuBung2_Destruction_Cut" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_UnbalancedZombieB_Destruction_Cut2" gather-range="ID_ME_JEA_B2_GuGuBung2_Destruction_Cut2" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_UnbalancedZombieB_Destruction_Summon" gather-range="ID_ME_JEA_B2_GuGuBung2_Destruction_Summon" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_MuseongM_None_Claw" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax1160_H1104" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_MuseongM_None_Tornado" gather-range="ID_ME_RD_B3_MuseongM_None_Tornado" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_MuseongM_None_Vertical" gather-range="PVE_Caster_Laser_CMax3000_Width352_Dis1336" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_MuseongM_None_Inhalation" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax4904" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_MuseongM_None_SummonFeather" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax520" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_MuseongM_None_darknessFlower" gather-range="PVE_Target_T_CMax10000_FMax10000_EMax10000_H4000" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_Ghost_None_Buffzone" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax752_H1104" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_Ghost_None_Explosion" gather-range="ID_Bagic_Round_4M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_MuseongM_None_Tangle" gather-range="PVE_Target_T_CMax10000_FMax10000_EMax10000_H4000" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_MuseongM_None_Featherguard" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax520" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_MuseongM_None_FeatherSpear" gather-range="PVE_Target_T_CMax10000_FMax10000_EMax10000_H4000" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_MuseongM_None_FeatherSpearShort" gather-range="PVE_Ground_T360_CMax8000_RMin0_RMax400" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_MuseongM_None_Berserk" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax9952_H1104" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_MuseongM_None_warp" gather-range="PVE_Ground_T360_CMax10000_RMin0_RMax496_H1104" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_MuseongM_None_DarknessField" gather-range="PVE_Ground_T360_CMax10000_RMin0_Rmax1456" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_MuseongM_None_EvilEye" gather-range="PVE_Target_T_CMax10000_FMax10000_EMax10000_H4000" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_MuseongM_None_darknessBreath" gather-range="PVE_Caster_Laser_CMax8000_Width352_Dis4000" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_MuseongM_None_Deceased1" gather-range="ID_ME_RD_B3_MuseongM_None_Deceased1" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_MuseongM_None_Deceased2" gather-range="ID_ME_RD_B3_MuseongM_None_Deceased2" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_Ghost_None_darknessFlower_fire" gather-range="PVE_Ground_T360_CMax10000_RMin0_RMax400" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_Ghost_None_Feather1" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax4200" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_Ghost_None_Feather2" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax4200" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_Ghost_None_Feather3" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax4200" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_Ghost_None_Feather4" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax4200" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_Ghost_None_Feather5" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax4200" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_Ghost_None_Feather6" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax4200" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_MuseongM_None_GhostMode" gather-range="PVE_Target_T_CMax10000_FMax10000_EMax10000_H4000" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_Ghost_None_GroundHateUp" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax10000" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_Ghost_None_GhostDispel" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax10000" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_ME_WC_PaCheonBoss_0007_Capture_Hell" gather-range="PVE_Caster_T360_CMax6504_RMin0_RMax2000_H2400" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_ME_WC_PaCheonBoss_0007_Cut_Hell" gather-range="PVE_Caster_TF180_CMax2000_RMin0_RMax552_H1104" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_ME_WC_PaCheonBoss_0007_Cut2_Hell" gather-range="PVE_Caster_TF180_CMax2000_RMin0_RMax552_H1104" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_ME_WC_PaCheonBoss_0007_EvilShock_Hell" gather-range="PVE_Caster_T360_CMax5000_RMin0_RMax1496_Per496_H1104" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_ME_WC_PaCheonBoss_0007_Fury_Hell" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax752_H1104" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_ME_WC_PaCheonBoss_0007_Healing_Hell_Lv2" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax400_H1104" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_ME_WC_PaCheonBoss_0007_SelfDestruct_Hell" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax9952_H1104" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_ME_WC_PaCheonBoss_0007_Summon_Hell" gather-range="PVE_Caster_T_CMax3000_FMax3000_EMax3000" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_ME_WC_PaCheonBoss_0007_Wind_Hell" gather-range="PVE_Caster_T360_CMax2000_RMin0_RMax752_H1104" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_GrassBeast_None_NAtk1" gather-range="PVE_Target_T_CMax3000_FMax3000_EMax3000" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_ME_WC_Rick_0002_AntiPoison" gather-range="PVE_Target_T_CMax6504_FMax6504_EMax6504_H4000" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_GrassBeast_None_AntiPoison" gather-range="PVE_Target_T_CMax6504_FMax6504_EMax6504_H4000" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_Flower_Explosion" gather-range="ID_ME_BEA_B3_Flazard_None_FlowerExplosion" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_Flazard_None_FlowerTrasfer" gather-range="ID_ME_BEA_B3_Flazard_None_FlowerTrasfer" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_Flazard_None_MarbleRush" gather-range="ID_ME_BEA_B3_Flazard_None_MarbleRush" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_Flazard_None_MarbleExplosion" gather-range="ID_ME_BEA_B3_Flazard_None_MarbleExplosion" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_Flazard_None_Marble_Dispel" gather-range="ID_ME_BEA_B3_Flazard_None_Marble_Dispel" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_AncientMechTwinsA_None_HateUp" gather-range="ID_Bagic_Laser_W2M_F10M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_AncientMechTwinsA_None_FireSkillBarrier" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax520" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_AncientMechTwinsB_None_IceFreezeAll" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax5552" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_AncientMechTwinsB_None_HateUp" gather-range="ID_Bagic_Laser_W2M_F10M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_AncientMechTwinsB_None_Leap" gather-range="ID_Bagic_Round_5M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_AncientMechTwinsB_None_Explosion" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax9952" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_AncientMechTwinsB_None_IceShield" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax520" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_AncientMechTwinsB_None_ShieldBarrier" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax800" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_AncientMechTwinsB_None_ShieldChop" gather-range="PVE_Caster_Laser_CMax3000_Width384_Dis1400" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_AncientMechTwinsB_None_ShieldCombo" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax1496" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_AncientMechTwinsB_None_ShieldShove" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax2496" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_AncientMechTwinsB_None_ShieldSmash" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax2000" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_AncientMechTwinsB_None_ShieldStab" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax1496" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_AncientMechTwinsB_None_Social" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax520" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_AncientMechTwinsA_None_SpearStab" gather-range="PVE_Caster_T360_CMax392_FMax3000_EMax3000_RMax1000" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_AncientMechTwinsA_None_SpearSwing" gather-range="ID_Bagic_Laser_W2M_F30M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_AncientMechTwinsA_None_SpearVertical" gather-range="ID_Bagic_Laser_W2M_F30M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_AncientMechTwinsA_None_SpearThrowSwing" gather-range="PVE_Target_T_CMax8000_FMax8000_EMax8000" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_AncientMechTwinsA_None_SpearCounter" gather-range="PVE_Caster_T_CMax392_FMax400_EMax400" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_AncientMechTwinsA_None_SpearSpin" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax2000" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_AncientMechTwinsA_None_FireRain" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax5552" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_AncientMechTwinsA_None_Leap" gather-range="ID_Bagic_Round_5M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_AncientMechTwinsA_None_Explosion" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax9952" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_AncientMechTwinsA_None_Inhalation" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax2000" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_AncientMechTwinsA_None_Social" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax520" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B2_GiganToad_None_HowlA" gather-range="PVE_Caster_T360_CMax5000_RMin0_RMax4952_H1104" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B2_GiganToad_None_HowlB" gather-range="PVE_Caster_T360_CMax5000_RMin0_RMax4952_H1104" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B2_GiganToad_None_Jump" gather-range="PVE_Ground_T360_CMax6000_RMin0_RMax1104_H1104" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B2_GiganToad_None_Explosion" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax9952_H1104" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B2_GiganToad_None_Flower" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax800_H1104" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B2_GiganToad_None_TailCombo" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax1200_H1104" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B2_GiganToad_None_TailStrike" gather-range="PVE_Caster_Laser_CMax5000_Width400_BDis1928" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B2_GiganToad_None_PoisonArea" gather-range="PVE_Ground_T360_CMax6000_RMin0_RMax1000_H1104" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B2_GiganToad_None_PoisonBlow" gather-range="PVE_Caster_Laser_CMax5000_Width248_Dis2296_H1104" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B2_GiganToad_None_MultiSmash" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax1336_H1104" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B2_GiganToad_None_TailSmash" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax1840_H1104" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B2_GiganToad_None_Head" gather-range="PVE_Caster_Laser_CMax3000_Width296_Dis1288_H1104" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B2_Dummy_PoisonBomb" fail-target-effect-attribute-1="보스-1" gather-range="PVE_Ground_T360_CMax8000_RMin0_RMax600_H1104" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B2_Ghost_None_PoisonGround" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax6000" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B2_ForceMAster_None_Inject" gather-range="PVE_Target_T_CMax8000_FMax8000_EMax8000" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B4_DemonChungGak_NAtk2" gather-range="ID_ME_BEF_B4_DemonChungGak_NAtk2" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B4_DemonChungGak_JailThrow" gather-range="ID_Bagic_Target" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B4_DemonChungGak_Gaze" gather-range="ID_Bagic_Target" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B4_DemonChungGak_MurkyThrow" gather-range="ID_ME_RD_B4_DemonChungGak_MurkyThrow" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B4_Dummy_None_DebuffArea" gather-range="ID_ME_RD_B4_Dummy_None_DebuffArea" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B4_DemonChungGak_DownAttack" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax800" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B4_DemonChungGak_SelfHeal" fail-caster-flag-1="npc-state-1" gather-range="ID_Bagic_Target" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B4_DemonChungGak_SelfHeal_Ghost" gather-range="ID_Bagic_Target" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B4_Dummy_None_DefenceBlock" gather-range="ID_ME_RD_B4_Dummy_None_DefenceBlock" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B4_Dummy_None_GhostDispel" gather-range="ID_Bagic_Round_100M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_R0_MuSeong_Switch_F" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax520" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_R0_MuSeong_Switch_K" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax520" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_Dummy_None_LightCharge" gather-range="ID_ME_RD_B3_Dummy_None_LightCharge" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_Dummy_None_FireBeam" gather-range="ID_ME_RD_B3_Dummy_None_FireBeam" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_Dummy_None_RedBeam_S" gather-range="ID_ME_RD_B1_Dummy_None_RedBeam_S" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_Dummy_None_RedBeam_M" gather-range="ID_ME_RD_B1_Dummy_None_RedBeam_M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_Dummy_None_RedBeam_L" gather-range="ID_ME_RD_B1_Dummy_None_RedBeam_L" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_Dummy_None_BlueBeam_S" gather-range="ID_ME_RD_B1_Dummy_None_BlueBeam_S" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_Dummy_None_BlueBeam_M" gather-range="ID_ME_RD_B1_Dummy_None_BlueBeam_M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_Dummy_None_BlueBeam_L" gather-range="ID_ME_RD_B1_Dummy_None_BlueBeam_L" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B3_DemonShadow_None_Teleport" gather-range="PVE_Ground_T360_CMax6504_RMin0_RMax496" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_Dummy_None_RedBeam_M_fast" gather-range="ID_ME_RD_B1_Dummy_None_RedBeam_M_fast" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_Dummy_None_BlueBeam_M_fast" gather-range="ID_ME_RD_B1_Dummy_None_BlueBeam_M_fast" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_N1_GolemLeader_None_GolemBlow" gather-range="PVE_Caster_TF180_CMax3000_RMin0_RMax624" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_N1_GolemLeader_None_GolemBounce" gather-range="PVE_Caster_TF180_CMax3000_RMin0_RMax624" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_N1_GolemLeader_None_GolemSpin" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax656" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_N1_GolemLeader_None_Inhalation" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax2000_H1000" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_N1_GolemLeader_None_Jab" gather-range="PVE_Target_T_CMax656_FMax672_EMax672" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_N1_GolemLeader_None_RockAttack" gather-range="PVE_Ground_T360_CMax10000_RMin0_RMax496" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_N1_GolemLeader_None_Smash" gather-range="PVE_Caster_TF90_CMax3000_RMin0_RMax728" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_N1_GolemLeader_None_SmashDown" gather-range="PVE_Caster_Laser_CMax3000_Width248_Dis656" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_N1_GolemLeader_None_Summon" gather-range="PVE_Caster_T_CMax3000_FMax3000_EMax3000" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_N1_GolemLeader_None_RollDash" gather-range="PVE_Caster_Laser_CMax3000_Width200_Dis480" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_N2_AdamantineMan_None_Area360" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax632" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_N2_AdamantineMan_None_Capture" gather-range="PVE_Target_T_CMax3000_FMax3000_EMax3000" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_N2_AdamantineMan_None_Dash" fail-target-effect-attribute-1="공중" gather-range="PVE_Ground_T360_CMax3000_RMin0_RMax456" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_N2_AdamantineMan_None_Laser" gather-range="PVE_Caster_Laser_CMax3000_Width240_Dis656" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_N2_AdamantineMan_None_Laser2" gather-range="PVE_Caster_Laser_CMax3000_Width240_Dis656" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_N2_AdamantineMan_None_NAtk1" gather-range="PVE_Target_T_CMax792_FMax800_EMax800" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_N2_AdamantineMan_None_NAtk2" gather-range="PVE_Target_T_CMax592_FMax600_EMax600" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_N2_AdamantineMan_None_NAtk3" gather-range="PVE_Target_T_CMax792_FMax800_EMax800" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_N2_AdamantineMan_None_NAtk4" gather-range="PVE_Target_T_CMax592_FMax600_EMax600" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_N2_AdamantineMan_None_NAtk5" gather-range="PVE_Target_T_CMax792_FMax800_EMax800" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_N2_AdamantineMan_None_NAtk6" gather-range="PVE_Target_T_CMax592_FMax600_EMax600" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_B1_ZaKan_GhostCircle" gather-range="ID_Bagic_Target" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEJ_B1_ZaKan_HalfMoon" gather-range="ID_ME_BEF_B2_ZaKan_HalfMoon" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_BEJ_B1_ZaKan_NAtk1_fast" gather-range="ID_Bagic_Laser_W2M_F8M" move-type="free" success-caster-flag-1="npc-state-2" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_B1_Dummy_None_FireGround" gather-range="PVE_Ground_T360_CMax5000_RMin0_RMax496" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_B1_Dummy_None_LaserWave" gather-range="ID_ME_BEJ_B1_Dummy_None_LaserWave" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_B1_Dummy_None_EmberGround" gather-range="ID_Bagic_Round_19M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_B1_Dummy_None_FlowerExplosion" gather-range="ID_ME_BEJ_B1_Dummy_None_FlowerExplosion" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_B2_DemonEmpire_MultiAttack" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax872" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_B2_DemonEmpire_RapidMultiAttack" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax872" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_B2_DemonEmpire_HeavyAttack" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax976" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_B2_DemonEmpire_RapidHeavyAttack" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax976" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_B2_DemonEmpire_SpinAttack" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax1224" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_B2_DemonEmpire_RapidSpinAttack" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax1224" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_B2_DemonEmpire_FistBurst" gather-range="PVE_Caster_Laser_CMax4000_Width296_Dis1504" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_B2_DemonEmpire_FistExplosion" gather-range="PVE_Caster_Laser_CMax4000_Width392_Dis3512" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_B2_DemonEmpire_HellFire" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax10000" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_B2_DemonEmpire_BurnMadness_Boss" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax520" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_B2_DemonEmpire_CoolDown" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax520" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_B2_DemonEmpire_SnapSmash" fail-target-catch-linked="y" fail-target-mount-linked="y" gather-range="ID_Bagic_Target" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_B2_DemonEmpire_Leap" gather-range="PVE_Ground_T360_CMax4000_RMin0_RMax432" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_B2_DemonEmpire_Inhale" gather-range="ID_Bagic_Round_80M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_B2_DemonEmpire_Exhale" gather-range="ID_Bagic_Round_80M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_B2_DemonEmpire_Repel" gather-range="ID_ME_BEJ_B2_DemonEmpire_Repel" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_B2_DemonEmpire_RisingAttack" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax1000_H3000" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_B2_DemonEmpire_Repel_Counter" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax1000_H3000" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_WC_EnergyOrb_0001_Explosion" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax2000" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_WC_Dummy_0059_FlameCharge_Cast" gather-range="ID_Bagic_Round_264CM" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_WC_Dummy_0057_Burn" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax4000" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_WC_Dummy_0057_Burn2" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax4000" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_WC_Dummy_0057_CoolDown_01" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax4000" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_WC_Dummy_0057_CoolDown_03" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax4000" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_WC_Dummy_0057_CoolDown_04" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax4000" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_WC_Dummy_0057_CoolDown_05" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax4000" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_WC_Dummy_0057_CoolDown_06" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax4000" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_WC_Dummy_0057_CoolDown_07" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax4000" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_WC_Dummy_0057_CoolDown_08" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax4000" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_WC_Dummy_0057_CoolDown_02" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax4000" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_WC_EnergyOrb_0001_Rush" gather-range="ME_BEJ_B2_ME_WC_EnergyOrb_0001_Rush" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEJ_B2_DemonEmpire_FlameCharge_Cast" gather-range="ID_Bagic_Target" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_ME_WC_Dummy_DoublePoisonArea_R" gather-range="PVE_Ground_T360_CMax8000_RMin0_RMax600_H1104" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_ME_WC_Dummy_DoublePoisonArea_B" gather-range="PVE_Ground_T360_CMax8000_RMin0_RMax600_H1104" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_AncientMechTwinsA_None_Social_Timebomb" gather-range="ID_Bagic_Round_25M" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_AncientMechTwinsB_None_Social_Timebomb" gather-range="ID_Bagic_Round_25M" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_Dummy_None_FireIceSpot" gather-range="ID_ME_RD_B1_Dummy_None_FireIceSpot" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_Dummy_None_HealingCircle_A" gather-range="ID_Bagic_Round_10M" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD_B1_Dummy_None_HealingCircle_B" gather-range="ID_Bagic_Round_10M" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="MH_RD_R0_MuSeong_ForceMaster_Ghost" gather-range="ID_MH_RD_R0_MuSeong_ForceMaster_Ghost" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_B1_GiganToad_None_HowlA" gather-range="PVE_Caster_T360_CMax5000_RMin0_RMax4952_H1104" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_B1_GiganToad_None_HowlB" gather-range="PVE_Caster_T360_CMax5000_RMin0_RMax4952_H1104" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_B1_GiganToad_None_Jump" gather-range="PVE_Ground_T360_CMax6000_RMin0_RMax1104_H1104" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_B1_GiganToad_None_Explosion" gather-range="ID_ME_BEK_B1_GiganToad_None_Explosion" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_B1_GiganToad_None_Flower" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax800_H1104" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_B1_GiganToad_None_TailCombo" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax1200_H1104" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_B1_GiganToad_None_TailStrike" gather-range="PVE_Caster_Laser_CMax5000_Width400_BDis1928" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_B1_GiganToad_None_PoisonArea" gather-range="PVE_Ground_T360_CMax6000_RMin0_RMax1000_H1104" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_B1_GiganToad_None_PoisonBlow" gather-range="PVE_Caster_Laser_CMax5000_Width248_Dis2296_H1104" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_B1_GiganToad_None_MultiSmash" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax1336_H1104" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_B1_GiganToad_None_TailSmash" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax1840_H1104" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_B1_GiganToad_None_Head" gather-range="PVE_Caster_Laser_CMax3000_Width296_Dis1288_H1104" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_B1_Dummy_PoisonBomb" fail-target-effect-attribute-1="보스-1" gather-range="PVE_Ground_T360_CMax8000_RMin0_RMax600_H1104" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_B1_Ghost_None_PoisonGround" gather-range="PVE_Caster_T360_CMax10000_RMin0_RMax6000" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_B1_GrassBeast_None_AntiPoison" gather-range="PVE_Target_T_CMax6504_FMax6504_EMax6504" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_N1_SpiderQueen_None_Smash" gather-range="PVE_Target_T_CMax3000_FMax3000_EMax3000" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_N1_SpiderQueen_None_SpiderCapture" gather-range="PVE_Caster_TF180_CMax3000_RMin0_RMax952" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_N1_SpiderQueen_None_SpiderWeb" gather-range="PVE_Target_T_CMax3000_FMax3000_EMax3000" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_N1_SpiderQueen_None_RushSmash" gather-range="ID_Bagic_Laser_W8M50_F8M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_N1_SpiderQueen_None_QueenBloodyCapture" gather-range="PVE_Target_T_CMax3000_FMax3000_EMax3000" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_N1_SpiderQueen_None_QueenBloodyThrow" gather-range="PVE_Target_T_CMax3000_FMax3000_EMax3000" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_N1_SpiderQueen_None_SpiderWeb_Lv2" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax976" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_N1_SpiderQueen_None_SpinAttack" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax976" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_N2_SnakeSoldier_None_Jab" gather-range="PVE_Target_T_CMax656_FMax672_EMax672" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_N2_SnakeSoldier_None_Smash" gather-range="PVE_Caster_TF180_CMax3000_RMin0_RMax656" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_N2_SnakeSoldier_None_HeavySmash" gather-range="ID_Bagic_Laser_W1M50_F8M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_N2_SnakeSoldier_None_Spin" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax800" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_N2_SnakeSoldier_None_Dash" gather-range="PVE_Ground_T360_CMax3000_RMin0_RMax592" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_N2_SnakeSoldier_None_PoisonBomb" gather-range="PVE_Ground_T360_CMax3000_RMin0_RMax344" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_N2_SnakeSoldier_None_Defence" gather-range="PVE_Caster_TF180_CMax3000_RMin0_RMax752" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_N2_SnakeSoldier_None_RearDash" gather-range="PVE_Target_T_CMax3000_FMax3000_EMax3000" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_N2_SnakeSoldier_None_ShockWave" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax800" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_N2_SnakeSoldier_None_MultiGround" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax496" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_N3_DarkCrazyTribeBigA_None_NAtk1" gather-range="PVE_Target_T_CMax960_FMax960_EMax960" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_N3_DarkCrazyTribeBigA_None_LaserLong" gather-range="PVE_Caster_TF180_CMax3000_RMin0_RMax952" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_N3_DarkCrazyTribeBigA_None_LaserShort" gather-range="PVE_Caster_TF180_CMax3000_RMin0_RMax952" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_N3_DarkCrazyTribeBigA_None_Pull" gather-range="ID_Bagic_Round_6M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_N3_DarkCrazyTribeBigA_None_Rush" gather-range="PVE_Target_T_CMax3000_FMax3000_EMax600" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_N3_DarkCrazyTribeBigA_None_Area360" gather-range="ID_Bagic_Round_9M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_N4_FireGorillaA_None_NAtk3" gather-range="ID_Bagic_Round_6M50" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_N4_FireGorillaA_None_NAtk4" gather-range="ID_Bagic_Round_6M50" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_N4_FireGorillaA_None_Area360" gather-range="ID_Bagic_Round_8M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_N4_FireGorillaA_None_Laser" gather-range="ID_ME_BEE_B1_FireGorillaA_None_Laser" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_N4_FireGorillaA_None_BackNAtk1" gather-range="ID_Bagic_Round_8M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_N4_FireGorillaA_None_SummonTakgi" gather-range="ID_Bagic_Target" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_N4_FireGorillaA_None_FlameShock" gather-range="ID_Bagic_Round_50M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_BEK_N4_FireGorillaA_None_Breath2" gather-range="ID_ME_BEE_B1_FireGorillaA_None_Breath2" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="ME_RD2_B1_Dummy_None_Revive" gather-range="Common_Caster_Circle_R5000_H1000" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+</table>

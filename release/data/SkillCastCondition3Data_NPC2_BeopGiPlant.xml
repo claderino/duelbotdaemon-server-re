@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="SkillCastCondition3" version="1.30">
+	<record alias="S3_ME_GWB_N1_SteelMarble_None_Rush" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax400" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_GWB_N1_SteelMarble_None_Extinction" gather-range="PVE_Caster_T360_CMax6504_RMin0_RMax6504" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_GWB_N1_SteelMarble_None_Bullet" gather-range="PVE_Caster_T360_CMax6504_RMin0_RMax6504" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_GWB_N1_SteelMarble_None_ChainAttack" gather-range="PVE_Chain_T_CMax8000_FMax8000_EMax8000_RMax1304" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_GWB_N1_SteelMarble_None_Explosion" gather-range="ID_ME_BEI_B1_SaintTurtle_DoubleChop" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_GWB_N1_SteelMarble_None_Spawn" gather-range="PVE_Caster_T360_CMax3000_RMin0_RMax704" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_GWB_B1_MechGorilla_ChainShock" fail-target-flag-1="npc-state-2" gather-range="ID_Bagic_Round_100M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_GWB_B1_MechGorilla_ChainShock2" gather-range="ID_Bagic_Round_100M" move-type="free" success-target-dead-state="not-dead-restoration" success-target-flag-1="npc-state-2" target-type="all"/>
+</table>

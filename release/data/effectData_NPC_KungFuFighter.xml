@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="effect" version="0.237">
+	<record alias="ME_KungfuMaster_Common_Q_Suicide_burning" id="55091070" level="1" type="Modify-Ability-30"/>
+	<record alias="ME_KungfuMaster_Common_Q_Suicide_caster_damage" id="55091071" level="1" type="hp-damage"/>
+	<record alias="ME_KungfuMaster_Common_Q_Suicide_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="55091072" level="1" type="knockback"/>
+	<record alias="ME_KungfuMaster_Common_Q_Suicide_damage" id="55091073" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_Justicepunch_Lv1_damage" id="55111010" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_Justicepunch_MoveBlock" function-1="block-move" function-2="block-rotate" id="55111011" level="1" type="Modify-Ability-30"/>
+	<record alias="MH_KungfuMaster_Attack_Strongpunch_Lv1_damage" id="55111020" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_Strongpunch_MoveBlock" function-1="block-move" function-2="block-rotate" id="55111021" level="1" type="Modify-Ability-30"/>
+	<record alias="MH_KungfuMaster_Attack_PowerfulAttack_Lv1_damage" id="55111030" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_PowerfulAttack_Lv1_damage_kneel" id="55111031" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_PowerfulAttack_Lv1_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55111032" level="1" type="stun"/>
+	<record alias="MH_KungfuMaster_Attack_PowerfulAttack_MoveBlock" function-1="block-move" function-2="block-rotate" id="55111033" level="1" type="Modify-Ability-30"/>
+	<record alias="MH_KungfuMaster_Attack_Counterenemy_Lv1_detection" id="55111040" level="1" type="defence"/>
+	<record alias="MH_KungfuMaster_Attack_Counterenemy_MoveBlock" function-1="block-move" function-2="block-rotate" id="55111041" level="1" type="Modify-Ability-30"/>
+	<record alias="MH_KungfuMaster_Attack_Counterenemy_counter_Lv1_stun2" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55111050" level="1" type="stun"/>
+	<record alias="MH_KungfuMaster_Attack_Counterenemy_counter_Lv1_damage" id="55111051" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_Counterenemy_counter_MoveBlock" function-1="block-move" function-2="block-rotate" id="55111052" level="1" type="Modify-Ability-30"/>
+	<record alias="MH_KungfuMaster_Attack_Counterenemy_counter_Lv1_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55111053" level="1" type="stun"/>
+	<record alias="MH_KungfuMaster_Attack_Jumppunch_Lv1_damage" id="55111060" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_Jumppunch_Lv1_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55111061" level="1" type="seal-military-arts"/>
+	<record alias="MH_KungfuMaster_Attack_Jumppunch_MoveBlock" function-1="block-move" function-2="block-rotate" id="55111062" level="1" type="Modify-Ability-30"/>
+	<record alias="MH_KungfuMaster_Attack_Jumppunch_dispel" id="55111063" level="1" type="dispel-type"/>
+	<record alias="MH_KungfuMaster_Defend_Heavyattack_Lv1_damage" id="55111070" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Defend_Heavyattack_Lv1_damage2" id="55111071" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Defend_Heavyattack_Lv1_dashknockback" attribute-1="넉백" attribute-2="행동불가" attribute-3="난무" attribute-4="기절" id="55111072" level="1" type="knockback"/>
+	<record alias="MH_KungfuMaster_Defend_Heavyattack_Lv1_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55111073" level="1" type="down"/>
+	<record alias="MH_KungfuMaster_Defend_Heavyattack_Lv1_stun" attribute-1="행동불가" attribute-2="난무" attribute-3="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55111074" level="1" type="seal-military-arts"/>
+	<record alias="MH_KungfuMaster_Defend_Heavyattack_Lv1_damage3" id="55111075" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Defend_Heavyattack_MoveBlock" function-1="block-move" function-2="block-rotate" id="55111076" level="1" type="Modify-Ability-30"/>
+	<record alias="MH_KungfuMaster_Attack_Finalattack_Lv1_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55111080" level="1" type="knockback"/>
+	<record alias="MH_KungfuMaster_Attack_Finalattack_Lv1_damage" id="55111081" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_Finalattack_Lv1_kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55111082" level="1" type="kneel"/>
+	<record alias="MH_KungfuMaster_Attack_Finalattack_MoveBlock" function-1="block-move" function-2="block-rotate" id="55111083" level="1" type="Modify-Ability-30"/>
+	<record alias="MH_KungfuMaster_Attack_Triplekick_Lv1_damage" id="55111090" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_Triplekick_Lv1_knockbackdash" attribute-1="넉백" attribute-2="행동불가" id="55111091" level="1" type="knockback"/>
+	<record alias="MH_KungfuMaster_Attack_Triplekick_kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55111092" level="1" type="kneel"/>
+	<record alias="MH_KungfuMaster_Attack_Triplekick_hitanim" attribute-1="행동불가" attribute-2="그로기" id="55111093" level="1" type="Modify-Ability-30"/>
+	<record alias="MH_KungfuMaster_Attack_Triplekick_MoveBlock" function-1="block-move" function-2="block-rotate" id="55111094" level="1" type="Modify-Ability-30"/>
+	<record alias="MH_KungfuMaster_Attack_Commandskill_right_targetdebuff" attribute-1="행동불가" attribute-2="기절" id="55111100" level="1" type="concentration"/>
+	<record alias="MH_KungfuMaster_Attack_Commandskill_right_PerfectParry" function-1="front-perfect-parry" id="55111101" level="1" type="concentration"/>
+	<record alias="MH_KungfuMaster_Attack_Commandskill_right_immune" id="55111102" level="1" type="concentration"/>
+	<record alias="MH_KungfuMaster_Attack_Commandskill_right_MoveBlock" function-1="block-move" function-2="block-rotate" id="55111103" level="1" type="Modify-Ability-30"/>
+	<record alias="MH_KungfuMaster_Attack_Lowkick_Lv1_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55111110" level="1" type="down"/>
+	<record alias="MH_KungfuMaster_Attack_Lowkick_Lv1_extend_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55111112" level="1" type="down"/>
+	<record alias="MH_KungfuMaster_Attack_Lowkick_Lv1_downcritical" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55111113" level="1" type="down"/>
+	<record alias="MH_KungfuMaster_Attack_Lowkick_Lv1_moveblock" function-1="block-move" function-2="block-rotate" id="55111114" level="1" type="Modify-Ability-30"/>
+	<record alias="MH_KungfuMaster_Attack_Lowkick_Lv1_damage" id="55111115" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_Trampledown_Lv1_damage" id="55111120" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_Trampledown_MoveBlock" function-1="block-move" function-2="block-rotate" id="55111121" level="1" type="Modify-Ability-30"/>
+	<record alias="MH_KungfuMaster_Attack_Heavypunch_Lv1_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55111130" level="1" type="knockback"/>
+	<record alias="MH_KungfuMaster_Attack_Heavypunch_Lv1_knockback_kneel" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55111131" level="1" type="knockback"/>
+	<record alias="MH_KungfuMaster_Attack_Heavypunch_Lv1_knockback_stun" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55111132" level="1" type="knockback"/>
+	<record alias="MH_KungfuMaster_Attack_Heavypunch_Lv1_damage" id="55111133" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_Heavypunch_Lv1_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55111135" level="1" type="stun"/>
+	<record alias="MH_KungfuMaster_Attack_Heavypunch_Lv1_kneeltodown" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55111136" level="1" type="down"/>
+	<record alias="MH_KungfuMaster_Attack_Heavypunch_MoveBlock" function-1="block-move" function-2="block-rotate" id="55111137" level="1" type="Modify-Ability-30"/>
+	<record alias="MH_KungfuMaster_Attack_Takedown_Lv1_mount" attribute-1="제압" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55111140" level="1" type="link"/>
+	<record alias="MH_KungfuMaster_Attack_Takedown_Lv1_dispel" id="55111141" level="1" type="dispel-attribute"/>
+	<record alias="MH_KungfuMaster_Attack_Takedown_Lv1_Flag" function-1="block-parry" function-2="block-dodge" id="55111142" level="1" type="binding-skill-step"/>
+	<record alias="MH_KungfuMaster_Attack_Armbar_Lv1_mount" attribute-1="제압" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55111150" level="1" type="link"/>
+	<record alias="MH_KungfuMaster_Attack_Armbar_Lv1_damage" id="55111151" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_Armbar_Lv1_Flag" function-1="block-parry" function-2="block-dodge" id="55111152" level="1" type="binding-skill-step"/>
+	<record alias="MH_KungfuMaster_Attack_Armbar_Lv1_extend-link" id="55111153" level="1" type="extend-link"/>
+	<record alias="MH_KungfuMaster_Defend_Crushground_Lv1_damage" id="55111160" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Defend_Crushground_Lv1_stagger" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55111161" level="1" type="seal-military-arts"/>
+	<record alias="MH_KungfuMaster_Defend_Crushground_Lv1_casting" function-1="block-parry" function-2="block-perfect-parry" id="55111162" level="1" type="binding-skill-step"/>
+	<record alias="MH_KungfuMaster_Defend_Crushground_Lv1_swoon" attribute-1="다운" attribute-2="행동불가" attribute-3="혼절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55111163" level="1" type="down"/>
+	<record alias="MH_KungfuMaster_Defend_Crushground_Lv1_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55111164" level="1" type="down"/>
+	<record alias="MH_KungfuMaster_Defend_Crushground_Lv1_extenddown" id="55111165" level="1" type="extend-effect"/>
+	<record alias="MH_KungfuMaster_Defend_Crushground_MoveBlock" function-1="block-move" function-2="block-rotate" id="55111166" level="1" type="Modify-Ability-30"/>
+	<record alias="MH_KungfuMaster_Defend_Crushground_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55111167" level="1" type="stun"/>
+	<record alias="MH_KungfuMaster_Attack_Takedown_hid1_Lv1_mount" attribute-1="제압" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55111170" level="1" type="link"/>
+	<record alias="MH_KungfuMaster_Attack_Takedown_hid1_Lv1_dispel" id="55111171" level="1" type="dispel-attribute"/>
+	<record alias="MH_KungfuMaster_Attack_PowerfulAttack_Tutorial_damage" id="55111190" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_PowerfulAttack_Tutorial_MoveBlock1" function-1="block-move" function-2="block-rotate" id="55111191" level="1" type="Modify-Ability-30"/>
+	<record alias="MH_KungfuMaster_Attack_PowerfulAttack_Tutorial_MoveBlock" function-1="block-move" function-2="block-rotate" id="55111200" level="1" type="Modify-Ability-30"/>
+	<record alias="MH_KungfuMaster_Attack_PowerfulAttack_Tutorial_MoveBlock12" function-1="block-move" function-2="block-rotate" id="55111201" level="1" type="Modify-Ability-30"/>
+	<record alias="MH_KungfuMaster_Attack_Finalattack_MoveBlock_MoveBlock2" function-1="block-move" function-2="block-rotate" id="55112010" level="1" type="Modify-Ability-30"/>
+	<record alias="MH_KungfuMaster_Attack_Lowkick_Lv1_down_0" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55110383" level="1" type="down"/>
+	<record alias="MH_KungfuMaster_Defend_AbdomenAttack_Lv1_damage" id="55113001" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Defend_AbdomenAttack_Lv1_air" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55113002" level="1" type="midair-1"/>
+	<record alias="MH_KungfuMaster_Attack_Uppercut2_Lv1_damage" id="55113011" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_Uppercut2_Lv1_airstart" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55113012" level="1" type="midair-1"/>
+	<record alias="MH_KungfuMaster_Attack_Uppercut2_Lv1_air" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55113013" level="1" type="midair-3"/>
+	<record alias="MH_KungfuMaster_Attack_Uppercut2_Lv1_rupture" function-1="block-move" function-2="block-rotate" id="55113014" level="1" type="rupture"/>
+	<record alias="MH_KungfuMaster_Attack_Pounding_First_Lv1_damage" id="55113031" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_Pounding_First_Lv1_extend-link" id="55113032" level="1" type="extend-link"/>
+	<record alias="MH_KungfuMaster_Attack_Martialdance_Lv1_damage" id="55113041" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_Martialdance_Lv1_moveblock" function-1="block-rotate" function-2="block-move" id="55113042" level="1" type="detection"/>
+	<record alias="MH_KungfuMaster_Attack_Martialdance_Lv1_stagger" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55113043" level="1" type="knockback"/>
+	<record alias="MH_KungfuMaster_Attack_Martialdance_Lv1_knockback" attribute-1="넉백" attribute-2="행동불가" id="55113044" level="1" type="knockback"/>
+	<record alias="MH_KungfuMaster_Attack_Martialdance_Lv1_extend-stun" id="55113045" level="1" type="extend-effect"/>
+	<record alias="MH_KungfuMaster_Attack_Martialdance_Lv1_extend-kneel" id="55113046" level="1" type="extend-effect"/>
+	<record alias="MH_KungfuMaster_Attack_Martialdance_Lv1_extend-down" id="55113047" level="1" type="extend-effect"/>
+	<record alias="MH_KungfuMaster_Attack_Skytakedown_Lv1_damage" id="55113051" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_Skytakedown_Lv1_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55113052" level="1" type="stagger"/>
+	<record alias="MH_KungfuMaster_Attack_Skytakedown_Lv1_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55113053" level="1" type="down"/>
+	<record alias="MH_KungfuMaster_Attack_Skytakedown_Lv1_mount" attribute-1="제압" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55113054" level="1" type="link"/>
+	<record alias="MH_KungfuMaster_Attack_Skytakedown_Lv1_rupture" function-1="block-move" id="55113055" level="1" type="rupture"/>
+	<record alias="MH_KungfuMaster_Attack_Skytakedown_Lv1_casterdown" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55113056" level="1" type="down"/>
+	<record alias="MH_KungfuMaster_Attack_Skytakedown_Lv1_anim" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55113057" level="1" type="stagger"/>
+	<record alias="MH_KungfuMaster_Attack_Skytakedown_Lv1_air" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55113059" level="1" type="midair-3"/>
+	<record alias="MH_KungfuMaster_Attack_PowerAttack_Lv1_damage" id="55113060" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_Ice_PowerfulAttack_Lv1_damage" id="55113080" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_LeftCounter_dash_Lv1_damage" id="55113100" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_BurstAbdomen_Lv1_damage" id="55113120" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_BurstAbdomen_Lv1_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-parry" function-4="block-dodge" id="55113121" level="1" type="knockback"/>
+	<record alias="MH_KungfuMaster_Attack_BurstAbdomen_Lv1_dot" id="55113122" level="1" type="interval-melee-physical-damage"/>
+	<record alias="MH_KungfuMaster_Attack_Fire_Martialdance_Lv1_damage" id="55113130" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_StrongAttack_Lv1_damage1" id="55113140" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_StrongAttack_Lv1_damage2" id="55113141" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_StrongAttack_Lv1_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55113142" level="1" type="knockback"/>
+	<record alias="MH_KungfuMaster_Attack_AreaAttack_damage" id="55113160" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_AreaAttack_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55113161" level="1" type="knockback"/>
+	<record alias="MH_KungfuMaster_Attack_Burstblow_damage" id="55113170" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_Burstblow_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55113171" level="1" type="Modify-Ability-29"/>
+	<record alias="MH_KungfuMaster_Attack_Windmill_Lv1_damage" id="55113180" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_Windmill_Lv1_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55113181" level="1" type="knockback"/>
+	<record alias="MH_KungfuMaster_Attack_Headbut_Lv1_damage" id="55113190" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_Headbut_Lv1_extend-link" id="55113191" level="1" type="extend-link"/>
+	<record alias="MH_KungfuMaster_Attack_Heavypunch_Lv1_kneel" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55113230" level="1" type="knockback"/>
+	<record alias="MH_KungfuMaster_Attack_Heavypunch_Lv1_kneel2" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55113231" level="1" type="kneel"/>
+	<record alias="MH_KungfuMaster_Attack_Uppercut_Lv1_air" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55113270" level="1" type="midair-1"/>
+	<record alias="MH_KungfuMaster_Attack_Uppercut_Lv1_damage" id="55113271" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_Uppercut_Lv1_moveblock" function-1="block-move" id="55113272" level="1" type="buff-max-hp"/>
+	<record alias="MH_KungfuMaster_Attack_Uppercut_Lv1_airdetach" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55113273" level="1" type="Modify-Ability-29"/>
+	<record alias="MH_KungfuMaster_Defend_Crushground_Lv1_hid_damage" id="55113280" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Defend_Crushground_Lv1_hid_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55113281" level="1" type="stun"/>
+	<record alias="MH_KungfuMaster_Attack_Martialdance_Lv1_damage3x" id="55113340" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_HighKick_Lv1_damage" id="55112000" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_Justicepunch_Lv2_Slow_damage" id="55112001" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_Heavypunch_Lv3_damage" id="55112002" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_HeavyPunch_Lv1_Hit" attribute-1="다운" attribute-2="행동불가" function-1="block-parry" function-2="block-dodge" id="55112003" level="1" type="Modify-Ability-29"/>
+	<record alias="MH_KungfuMaster_Attack_BackStep_FireDragonKick_Lv1_damage" id="55112004" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_AxeKick_Lv1_air" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55112005" level="1" type="midair-1"/>
+	<record alias="MH_KungfuMaster3_Attack_AxeKick_Lv1_Damage" id="55112006" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster3_Common_dispelDown" id="55112007" level="1" type="dispel-type"/>
+	<record alias="MH_KungfuMaster_Attack_BackStep_FireDragonKick_Lv1_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55112009" level="1" type="down"/>
+	<record alias="MH_KungfuMaster_Attack_Justicepunch_Named_Damage" id="55119000" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_StrongPunch_Named_Damage" id="55119010" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_PowerfulAttack_Named_Damage" id="55119020" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_HighKick_Named_Damage" id="55119030" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_Commandskill_Named_Immune" function-1="immune-damage" function-2="immune-debuff" id="55119040" level="1" type="Modify-Ability-7"/>
+	<record alias="MH_KungfuMaster_Attack_Commandskill_Named_ImmuneFlag" id="55119041" level="1" type="Modify-Ability-182"/>
+	<record alias="MH_KungfuMaster_Attack_PointBlood_Named_Damage" id="55119060" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_PointBlood_Named_Hit" attribute-1="다운" attribute-2="행동불가" function-1="block-parry" function-2="block-dodge" id="55119061" level="1" type="Modify-Ability-29"/>
+	<record alias="MH_KungfuMaster_Attack_PointBlood_Named_TagetFlag" id="55119062" level="1" type="Modify-Ability-183"/>
+	<record alias="MH_KungfuMaster_Attack_PointBlood_Named_DispelFlag" id="55119063" level="1" type="dispel-type"/>
+	<record alias="MH_KungfuMaster_Attack_HeavyPunch_Named_Cast_Knockback" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55119070" level="1" type="knockback"/>
+	<record alias="MH_KungfuMaster_Attack_HeavyPunch_Named_Cast_Kneel" attribute-1="행동불가" attribute-2="속박" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55119071" level="1" type="kneel"/>
+	<record alias="MH_KungfuMaster_Attack_HeavyPunch_Named_Cast_Damage" id="55119072" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_HeavyPunch_Named_Cast2_Damage" id="55119080" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_HeavyPunch_Named_Instant_Damage" id="55119090" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_MartialDance_Named_Kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55119100" level="1" type="kneel"/>
+	<record alias="MH_KungfuMaster_Attack_MartialDance_Named_KneelDown" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55119101" level="1" type="kneel"/>
+	<record alias="MH_KungfuMaster_Attack_MartialDance_Named_Damage" id="55119102" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_FireDragonKick_Named_Damage" id="55119110" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_FireDragonKick_Named_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55119111" level="1" type="down"/>
+	<record alias="MH_KungfuMaster_Attack_FireDragonKick_Named_Tumbling" id="55119112" level="1" type="tumbling"/>
+	<record alias="MH_KungfuMaster_Attack_BurstBlow_Named_Damage" id="55119120" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_BurstBlow_Named_Tumbling" attribute-1="이동불가" id="55119121" level="1" type="tumbling"/>
+	<record alias="MH_KungfuMaster_Attack_TigerPunch_Named_Damage" id="55119130" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_BurstAbdomen_Named_Damage" id="55119170" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_TurnKick_Named_Damage" id="55119180" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Defend_CrushGround_Named_Damage" id="55119190" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Defend_CrushGround_Named_Stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55119191" level="1" type="stun"/>
+	<record alias="MH_KungfuMaster_Attack_JumpPunch_Named_Damage" id="55119200" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_JumpPunch_Named_Air" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55119201" level="1" type="midair-1"/>
+	<record alias="MH_KungfuMaster_Attack_JumpPunch_Named_Tumbling" id="55119202" level="1" type="tumbling"/>
+	<record alias="MH_KungfuMaster_Attack_FinalAttack_Named_Tumbling" id="55119210" level="1" type="tumbling"/>
+	<record alias="MH_KungfuMaster_Attack_FinalAttack_Named_Damage" id="55119211" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Defend_LeftCounter_Named_Damage" id="55119220" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_JumpPunch2_Named_Damage" id="55119230" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_FlameKick_Named_Damage" id="55119240" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_FlameKick_Named_Stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55119241" level="1" type="stun"/>
+	<record alias="MH_KungfuMaster_Attack_JumpPunch_Named_Lv2_flag" id="55119242" level="1" type="Modify-Ability-144"/>
+	<record alias="MH_KungfuMaster_Attack_PointBlood_Lv3_Kneel" attribute-1="행동불가" attribute-2="속박" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55119310" level="1" type="kneel"/>
+	<record alias="MH_KungfuMaster_Attack_FlyTakedown_Camerablock" id="55119320" level="1" type="Modify-Ability-27"/>
+	<record alias="MH_KungfuMaster_Attack_FlyTakedown_Lv1_Stun_300ms" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55119321" level="1" type="Modify-Ability-29"/>
+	<record alias="MH_KungfuMaster_Attack_FlyTakedown_Lv1_Target_Airstate" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55119322" level="1" type="Modify-Ability-29"/>
+	<record alias="MH_KungfuMaster_Attack_FlyTakedown_Lv1_Damage" id="55119323" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_FlyTakedown_Lv1_Target_NotAir" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55119324" level="1" type="Modify-Ability-29"/>
+	<record alias="MH_KungfuMaster_Attack_FlyTakedown_Lv1_Knockback" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55119325" level="1" type="knockback"/>
+	<record alias="MH_KungfuMaster_Attack_FlyTakedown_Lv1_Kneel" attribute-1="행동불가" attribute-2="속박" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55119326" level="1" type="kneel"/>
+	<record alias="MH_KungfuMaster_Attack_FlyTakedown_Lv1_Mount" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55119327" level="1" type="link"/>
+	<record alias="MH_KungfuMaster_Attack_FlyTakedown_Lv1_Flag" function-1="block-parry" function-2="block-dodge" id="55119328" level="1" type="Modify-Ability-27"/>
+	<record alias="MH_KungfuMaster3_Attack_AreaAttack_Lv21_Stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55119330" level="1" type="stun"/>
+	<record alias="MH_KungfuMaster3_Attack_AreaAttack_Lv1_Damage" id="55119331" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_None_Blastwave_damage" id="55119370" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_None_Blastwave_air" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55119371" level="1" type="midair-1"/>
+	<record alias="MH_KungfuMaster_Attack_AreaAttack_dash_Damage" id="55119380" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_AreaAttack_dash_kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55119381" level="1" type="kneel"/>
+	<record alias="MH_KungfuMaster_Attack_AnkleKick_Lv1_Damage" id="55119390" level="1" type="melee-physical-attack"/>
+	<record alias="MH_KungfuMaster_Attack_Finalattack_Lv3_kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55119350" level="1" type="kneel"/>
+	<record alias="MH_KungfuMaster_Attack_Martialdance_Lv1_kneel2" attribute-1="행동불가" attribute-2="속박" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55119360" level="1" type="kneel"/>
+	<record alias="MH_KungfuMaster_Common_dispelair" id="55119361" level="1" type="dispel-attribute"/>
+</table>

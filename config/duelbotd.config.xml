@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<config module='duelbot-daemon'>
+	<!-- ==== path ==== -->
+	<!-- [REQ] full root path -->
+	<option name='root-path' value='D:\Service\DuelbotDaemon\'/> 
+	<!-- [REQ] full log path -->
+	<option name='log-path' value='D:\log\DuelBotDaemon\'/> 
+	<!-- [REQ] full config path -->
+	<option name='config-path' value='D:\Service\DuelbotDaemon\config\'/> 
+	<!-- [REQ] full data path -->
+	<option name='data-path' value='D:\service\DuelbotDaemon\data\'/> 
+	<!-- ==== aiagent ==== -->
+	<!-- [REQ] full log path for aiagent -->
+	<option name='aiagent-log-path' value='D:\log\DuelBotDaemon\AIAgent\'/>  
+	<!-- [REQ] full data path for aiagent -->
+	<option name='aiagent-data-path' value='D:\Service\DuelbotDaemon\AIAgent\'/>  
+	<!-- [OPT] yes: duelbot is restricted to use given few skill and do not move. (default:no) -->
+	<option name='duelbot-skill-test-mode' value='no'/>
+	<!-- ==== network configuration ==== -->
+	<!-- [OPT] daemon internal access port -->
+	<option name='internal-port' value='22400'/>
+	<!-- [OPT] daemon internal use nagle -->
+	<option name='internal-use-nagle' value='no'/>
+	<!-- [OPT] use ping notify for delayed ack -->
+	<option name='use-ping-notify-for-delayed-ack' value='yes'/>
+	<!-- [OPT] debug access port -->
+	<option name='debug-port' value='32400'/>
+	<!-- [OPT] if true, open debug port access (default:no) -->
+	<option name='open-debug-port' value='no'/>
+	<!-- [OPT] alert log send address (ip:port) -->
+	<option name='alert-send-address' value='127.0.0.1:21102'/> 
+	<!-- [OPT] 해당 시간 동안 ping패킷이 오지 않으면 접속 해제. default:30000 (30sec) -->
+	<option name='check-ping-time' value='30000'/>
+	<!-- [OPT] frozen thread의 수가 설정된 값 이상이면강제 크래쉬 내는 옵션. default:1 -->
+	<option name='crash-if-exist-frozen-thread-count' value='1'/>
+	<!-- ==== system configuration ==== -->
+	<!-- [REQ] log file codepage, write numeric value only. etc) CP_ACP(0, default), CP_949(949), CP_UTF8(65001) -->
+	<option name='log-codepage' value='0'/>
+	<!-- [OPT] 0: no dump, 1: minimal dump, 2: full dump(default) -->
+	<option name='dump-type' value='2'/>
+	<!-- [OPT] 0 is system recommend -->
+	<option name='worker-thread' value='0'/>
+	<!-- [OPT] 0 is system recommend -->
+	<option name='duelbot-thread' value='0'/>
+	<!-- [OPT] max brain count, default:10 * 10,000, can change in runtime -->
+	<option name='max-brain-count' value='100000'/>
+	<!-- [OPT] max brain count per thread, default:50,000, cannot change in runtime -->
+	<option name='max-brain-count-per-thread' value='50000'/>
+	<!-- [OPT] brain think interval, default:100 ms -->
+	<option name='brain-think-interval' value='100'/>
+	<!-- ==== skill log ==== -->
+	<!-- [OPT] 0 이하: no log, 1 이상: 지정된 스킬 개수 이하로 스킬(종류)을 사용한 경우에 파일 로그 기록 -->
+	<option name='skill-log-max-skill-id-count' value='0'/>
+	<!-- [OPT] 0 이하: no log, 1 이상: 지정된 AI level 이상인 경우에 스킬 관련 내용을 파일 로그에 기록 -->
+	<option name='skill-log-min-ai-level' value='0'/>
+	<!-- [OPT] 0 이하: no log, 1 이상: 지정된 스킬 개수 이하로 스킬(종류)을 사용한 경우에 alert 로그 기록 -->
+	<option name='skill-alert-log-max-skill-id-count' value='0'/>
+	<!-- [OPT] 0 이하: no log, 1 이상: 지정된 AI level 이상의 duelbot이 죽을 때 스킬을 _skillAlertLogSkillIdCount 에 지정된 개수 이하로 사용한 경우에 alert 로그 기록 -->
+	<option name='skill-alert-log-min-ai-level' value='0'/>
+</config>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="effect" version="0.237">
+	<record alias="SRA_R0_AnthroEntB_None_RearDash_Root" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="51019500" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_AnthroEntB_None_RearDash_Root" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="51019501" level="1" type="Modify-Ability-70"/>
+	<record alias="SRA_R0_AnthroEntC_None_VineZone_Root" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="51019630" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_AnthroEntC_None_VineZone_Root" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="51019631" level="1" type="Modify-Ability-70"/>
+	<record alias="SRA_R0_AnthroEntC_None_VineZone_Hp_Heal_10p" attribute-1="치유" id="51019632" level="1" type="hp-heal"/>
+	<record alias="SRA_N1_SpiderQueen_None_SpiderWeb" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="59067020" level="1" type="Modify-Ability-70"/>
+	<record alias="SRA_N1_SpiderQueen_None_QueenBloodyCapture_Recall2Caster" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-skill" function-3="block-skill" function-4="block-rotate" function-5="block-bounce" function-6="block-parry" id="59067070" level="1" type="recall-to-caster"/>
+	<record alias="SRA_N1_SpiderQueen_None_QueenBloodyCapture_Link" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-skill" function-3="block-skill" function-4="block-rotate" function-5="block-bounce" function-6="block-parry" id="59067071" level="1" type="link"/>
+	<record alias="SRA_N1_SpiderQueen_Burrow" attribute-1="투명" attribute-2="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-bounce" function-5="block-parry" id="59067090" level="1" type="burrow"/>
+	<record alias="SRA_N1_SpiderQueen_Dispel_burrow" attribute-1="퀘스트-3" id="59067091" level="1" type="dispel-type"/>
+	<record alias="SRA_N1_SpiderQueen_None_SpiderWeb_Lv2_midair1" attribute-1="공중" attribute-2="행동불가" attribute-3="거미줄" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59067130" level="1" type="midair-1"/>
+	<record alias="SRA_N1_SpiderQueen_None_SpiderWeb_Lv2_Spawn" attribute-1="퀘스트-3" id="59067131" level="1" type="Modify-Ability-139"/>
+	<record alias="SRA_N1_SpiderQueen_None_DeathTrap_Inhalation" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59067150" level="1" type="link"/>
+	<record alias="SRA_N1_SpiderQueen_None_DeathTrap_down" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59067151" level="1" type="Modify-Ability-70"/>
+	<record alias="SRA_N1_SpiderQueen_Shield" attribute-1="얼어붙음" id="59067152" level="1" type="Modify-Ability-136"/>
+	<record alias="SRA_N1_SpiderQueen_Shield_Dispel" id="59067153" level="1" type="dispel-type"/>
+	<record alias="SRA_N1_SpiderQueen_Burrow_Bomb" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59067154" level="1" type="Modify-Ability-12"/>
+	<record alias="SRA_N1_SpiderQueen_Burrow_Bomb_Show" id="59067155" level="1" type="Modify-Ability-70"/>
+	<record alias="SRA_N1_SpiderQueen_CasterSkillBlock" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59067156" level="1" type="Modify-Ability-1"/>
+	<record alias="SRA_N1_SpiderQueen_Unlink" id="59067157" level="1" type="unlink"/>
+	<record alias="SRA_N1_SpiderQueen_Shield_Bomb_Show" id="59067158" level="1" type="Modify-Ability-70"/>
+	<record alias="SRA_N1_SpiderQueen_Burrow_Bomb_Signal" attribute-1="퀘스트-3" id="59067159" level="1" type="Modify-Ability-139"/>
+	<record alias="SRA_N1_SpiderQueen_Special_Signal" attribute-1="보스-1" id="59067160" level="1" type="Modify-Ability-135"/>
+	<record alias="SRA_N1_SpiderSmall_None_NoTarget_Buff" id="59067161" level="1" not-targetable="y" type="Modify-Ability-136"/>
+	<record alias="SRA_N1_SpiderQueen_Gadget_Damage" id="59067162" level="1" type="hp-damage"/>
+	<record alias="SRA_N1_SpiderQueen_None_DeathTrap_PC_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59067168" level="1" type="down"/>
+	<record alias="SRA_N1_SpiderQueen_Watch_Death" attribute-1="퀘스트-3" id="59067430" level="1" type="Modify-Ability-140"/>
+	<record alias="SRA_N1_SpiderLeader_DamageShield_Dispel" id="59067166" level="1" type="dispel-type"/>
+	<record alias="SRA_N1_SpiderSmall_None_Suicide_acidic" id="59067210" level="1" type="Modify-Ability-139"/>
+	<record alias="SRA_N1_SpiderSmall_None_Suicide_acidic_signal" attribute-1="퀘스트-3" id="59067211" level="1" type="Modify-Ability-139"/>
+	<record alias="SRA_N1_SpiderSmall_None_Suicide_DOT_PC" attribute-1="독" id="59067212" level="9" type="bleeding"/>
+	<record alias="SRA_N1_SpiderSmall_None_Suicide_ImmuneAttribute1_5000ms" id="59067213" level="1" type="modify-ability-28"/>
+	<record alias="SRA_N1_SpiderSmall_None_Suicide_ImmuneAttribute2_5000ms" id="59067214" level="1" type="modify-ability-140"/>
+	<record alias="SRA_N1_SpiderGochi_None_Inhalation_kneel" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59067380" level="1" type="Modify-Ability-69"/>
+	<record alias="SRA_N1_SpiderGochi_None_Inhalation_kneel_Dispel" id="59067381" level="1" type="dispel-type"/>
+	<record alias="SRA_N1_SpiderQueen_None_Watch" attribute-1="퀘스트-3" id="59067390" level="1" type="Modify-Ability-140"/>
+	<record alias="SRA_N1_SpiderQueen_None_Watch_Dispel" id="59067391" level="1" type="dispel-type"/>
+	<record alias="SRA_N1_SpiderQueen_None_Inhalation_DispelAttribute_ActionBlock" attribute-1="퀘스트-3" id="59067400" level="1" type="dispel-attribute"/>
+	<record alias="SRA_N1_SpiderQueen_None_Inhalation_RecalltoCaster" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59067401" level="1" type="recall-to-caster"/>
+	<record alias="SRA_N1_SpiderSmall_None_BoomSpider_Signal" attribute-1="퀘스트-3" id="59067402" level="1" type="Modify-Ability-139"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_Uppercut_Midair3" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59066010" level="1" type="midair-3"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_GroundStrike_Immune1" attribute-1="퀘스트-3" function-1="immune-debuff" function-2="block-parry" function-3="block-dodge" function-4="block-perfect-parry" function-5="block-bounce" id="59066040" level="1" type="Modify-Ability-140"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_GroundStrike_Immune2" attribute-1="퀘스트-3" function-1="immune-debuff" function-2="block-parry" function-3="block-dodge" function-4="block-perfect-parry" function-5="block-bounce" id="59066042" level="1" type="modify-ability-28"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_GroundStrike_PC" attribute-1="보스-1" id="59066044" level="1" type="interval-hp-damage"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_GroundStrike_Root" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="59066045" level="1" type="Modify-Ability-69"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_GroundStrike_RootBig" attribute-1="행동불가" attribute-2="멍해짐" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59066046" level="1" type="Modify-Ability-70"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_GroundStrike_Immune_Test" attribute-1="퀘스트-3" function-1="immune-debuff" function-2="block-parry" function-3="block-dodge" function-4="block-perfect-parry" function-5="block-bounce" id="59066047" level="1" type="Modify-Ability-140"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_Rush_Parry" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" id="59066051" level="1" type="Modify-Ability-70"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_Rush_Arrive" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" id="59066052" level="1" type="Modify-Ability-70"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_Rush_Parry_Stun" attribute-1="행동불가" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" id="59066053" level="1" type="stun"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_Watch" id="59066070" level="1" type="Modify-Ability-72"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_Watch_Target" attribute-1="얼어붙음" id="59066071" level="1" type="Modify-Ability-72"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_Watch_Target2" attribute-1="얼어붙음" id="59066072" level="2" type="Modify-Ability-72"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_Watch_Target_Dispel" id="59066073" level="1" type="dispel-type"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_GroundStrike_Root_Dispel" id="59066074" level="1" type="dispel-type"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_GroundStrike_RootBig_Dispel" id="59066075" level="1" type="dispel-type"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_Summon_Caster" attribute-1="퀘스트-3" id="59066120" level="1" type="Modify-Ability-139"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_Social_Caster" attribute-1="퀘스트-3" id="59066130" level="1" type="Modify-Ability-139"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_Social_CameraShake" id="59066131" level="1" type="Modify-Ability-71"/>
+	<record alias="SRA_B1_RootBall_BossRush_Parry" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59066151" level="1" type="Modify-Ability-69"/>
+	<record alias="SRA_B1_RootBall_BossRush_Parry_End" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59066152" level="1" type="Modify-Ability-71"/>
+	<record alias="SRA_B1_RootBall_BossRush_Arrive" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59066153" level="1" type="Modify-Ability-69"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_Decapitation_NoTargetFlag" attribute-1="보스-1" id="59066170" level="1" type="Modify-Ability-135"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_Decapitation_NoTargetFlag_Last" attribute-1="보스-1" id="59066171" level="1" type="Modify-Ability-135"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_Summon_Caster2" attribute-1="퀘스트-3" id="59066220" level="1" type="Modify-Ability-139"/>
+	<record alias="SRA_B1_RootBall_Boom_Despawn_Flag" attribute-1="퀘스트-3" id="59066260" level="1" type="Modify-Ability-135"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_Order_Flag" attribute-1="퀘스트-3" id="59066270" level="1" type="Modify-Ability-135"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_DekayDebuff" attribute-1="NPC-4" id="59066500" level="1" type="interval-hp-damage"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_Root_Life" attribute-1="보스-2" attribute-2="이동불가" function-1="block-move" function-2="block-rotate" id="59066501" level="1" type="Modify-Ability-70"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_LifeFlower_Debuff" attribute-1="NPC-3" id="59066502" level="1" type="Modify-Ability-71"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_LifeFlower_Debuff_Key" attribute-1="보스-1" id="59066503" level="2" type="Modify-Ability-72"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_Root_Warp" attribute-1="보스-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59066504" level="1" type="Modify-Ability-70"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_Root_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59066505" level="1" type="down"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_Focus" attribute-1="얼어붙음" id="59066506" level="1" type="Modify-Ability-72"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_SpeedDown" attribute-1="감속" function-1="block-hyper" id="59066507" level="1" type="Modify-Ability-32"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_Root_kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59066508" level="1" type="kneel"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_LifeFlower_DispelCheck" attribute-1="퀘스트-3" id="59066509" level="1" type="Modify-Ability-69"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_DekayDebuff_Dispel" id="59066510" level="2" type="interval-hp-damage"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_DekayDebuff_ExplosionShow" id="59066511" level="1" type="Modify-Ability-69"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_Entangle_Inhalation" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59066570" level="1" type="link"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_Entangle_CastStart" attribute-1="퀘스트-3" id="59066571" level="1" type="Modify-Ability-69"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_MultiGround_Q3Flag" attribute-1="퀘스트-3" id="59066610" level="1" type="Modify-Ability-136"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_Absorb_FireFlower" attribute-1="퀘스트-3" id="59066650" level="1" type="Modify-Ability-136"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_Absorb_Recall_Pull" attribute-1="행동불가" attribute-2="넉백" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-bounce" function-5="block-parry" id="59066651" level="1" type="recall-to-caster"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_Absorb_Recall_Pull_kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59066652" level="1" type="kneel"/>
+	<record alias="SRA_B2_LifeFlower_Summon_Q3Flag" attribute-1="퀘스트-3" id="59066901" level="1" type="Modify-Ability-136"/>
+	<record alias="SRA_B2_LifeFlower_Absorb_Heal" attribute-1="퀘스트-3" id="59066904" level="1" type="hp-heal"/>
+	<record alias="SRA_B2_DunjuFlower_Warp_Recall2Caster" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59066931" level="1" type="recall-to-caster"/>
+	<record alias="SRA_B2_DunjuFlower_Warp_HideShow" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59066932" level="1" type="Modify-Ability-51"/>
+	<record alias="SRA_B2_DunjuFlower_Warp_SpeedUP" id="59066934" level="1" type="Modify-ability-39"/>
+	<record alias="SRA_B2_DunjuFlower_Warp_KillFlag" attribute-1="퀘스트-3" id="59066935" level="1" type="Modify-Ability-136"/>
+	<record alias="SRA_B2_DunjuFlower_Absorb_CountFlag" attribute-1="퀘스트-3" id="59066936" level="1" type="Modify-ability-140"/>
+	<record alias="SRA_B2_DunjuFlower_AfterEffect_Check" attribute-1="퀘스트-3" id="59066937" level="1" type="Modify-ability-173"/>
+	<record alias="SRA_B2_DunjuFlower_AfterEffect" attribute-1="퀘스트-3" attribute-2="멍해짐" id="59066938" level="2" type="Modify-ability-173"/>
+</table>

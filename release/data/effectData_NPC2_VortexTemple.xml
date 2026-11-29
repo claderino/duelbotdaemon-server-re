@@ -1,0 +1,487 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="effect" version="0.237">
+	<record alias="GWD_VT_B1_Common_Instantaneous_Death" id="59054010" level="1" type="instantaneous-death"/>
+	<record alias="GWD_VT_B1_Common_embers" attribute-1="불" id="59054011" level="1" type="embers"/>
+	<record alias="GWD_VT_B1_Common_Frostbite" attribute-1="감속" attribute-2="얼음" function-1="block-hyper" id="59054012" level="1" type="Modify-Ability-8"/>
+	<record alias="GWD_VT_B1_Common_addMaxHP" id="59054013" level="1" type="Modify-Ability-132"/>
+	<record alias="GWD_VT_B1_Common_addMaxHP_dispel" id="59054014" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_B1_Common_MissCount" attribute-1="퀘스트-3" id="59054015" level="1" type="Modify-Ability-172"/>
+	<record alias="GWD_VT_B1_Common_MissCount_dispel" id="59054016" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_B1_Common_HealCount" attribute-1="퀘스트-3" id="59054017" level="1" type="Modify-Ability-173"/>
+	<record alias="GWD_VT_B1_Common_HealCount_dispel" id="59054018" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_B1_Common_GatherCheck" id="59054019" level="1" type="Modify-Ability-135"/>
+	<record alias="GWD_VT_B1_Common_Damage" id="59054020" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Common_ZoneDebuff" attribute-1="가젯드랍" id="59054021" level="1" type="Modify-Ability-172"/>
+	<record alias="GWD_VT_B1_Common_Dispel_Fast_Freezing" id="59054022" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_B1_Common_Dispel_Immune_Debuff" id="59054023" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_B1_Common_Dispel_Modify_Ability_49" id="59054024" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_B1_Common_Dispel_Modify_Ability_80" id="59054025" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_B1_Common_Invincible_debug" id="59054030" level="1" type="Modify-Ability-71"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_Inhalation_Mark" attribute-1="퀘스트-1" id="59054130" level="1" type="Modify-Ability-173"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_Inhalation_Recall2Caster" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59054131" level="1" type="recall-to-caster"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_Inhalation_Air" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59054132" level="1" type="midair-1"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_Inhalation_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59054133" level="1" type="knockback"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_Inhalation_knockback_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59054134" level="1" type="down"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_BladeFall_Kneel" attribute-1="NPC-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59054170" level="1" type="Modify-Ability-139"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_BladeFall_Kneel_dispel" id="59054171" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_MultiCapture_HoT" id="59054190" level="1" type="hp-heal"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_MultiCapture_DoT" id="59054191" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_Inhalation" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59054200" level="1" type="link"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_Down" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59054201" level="1" type="Modify-Ability-136"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_DoT_lv1" id="59054202" level="9" type="interval-hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_DoT_lv2" id="59054203" level="9" type="interval-hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_DoT_lv3" id="59054204" level="9" type="interval-hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_damage_lv11" id="59054205" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_damage_lv12" id="59054206" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_damage_lv13" id="59054207" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_damage_lv14" id="59054208" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_damage_lv15" id="59054209" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_damage_lv21" id="59054210" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_damage_lv22" id="59054211" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_damage_lv23" id="59054212" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_damage_lv24" id="59054213" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_damage_lv25" id="59054214" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_damage_lv31" id="59054215" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_damage_lv32" id="59054216" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_damage_lv33" id="59054217" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_damage_lv34" id="59054218" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_damage_lv35" id="59054219" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_Feedback_PC" id="59054220" level="1" type="Modify-Ability-136"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_GroundFire_Fx" id="59054221" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_OnAttack" attribute-1="보스-2" id="59054222" level="1" type="Modify-Ability-138"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59054223" level="1" type="knockback"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_kneel" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59054224" level="1" type="kneel"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_Capture_dispelattribute" id="59054225" level="1" type="dispel-attribute"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_Capture_Recall2Caster" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59054226" level="1" type="recall-to-caster"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_Capture_Link" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59054227" level="1" type="link"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_Capture_Unlink" id="59054228" level="1" type="unlink"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_Capture_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59054229" level="1" type="down"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_Capture_Freeze" attribute-1="행동불가" attribute-2="얼음" attribute-3="얼음감옥" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59054230" level="1" type="Modify-Ability-139"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_Capture_Freeze_dispel" id="59054231" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_Capture_Link_Short" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59054232" level="1" type="link"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_VerticalCut_knockback" attribute-1="넉백" attribute-2="행동불가" attribute-3="도망" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59054280" level="1" type="knockback"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_VerticalCut_knockback_down" attribute-1="다운" attribute-2="행동불가" attribute-3="도망" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59054281" level="1" type="down"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_Pierce_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59054290" level="1" type="knockback"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_Kick_air" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59054300" level="1" type="midair-1"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_IceMultiGround_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59054350" level="1" type="knockback"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_IceMultiGround_kneel" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59054351" level="1" type="kneel"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_Inhalation_Mark" attribute-1="퀘스트-2" id="59054370" level="1" type="Modify-Ability-173"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_Inhalation_Recall2Caster" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59054371" level="1" type="recall-to-caster"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_Inhalation_Air" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59054372" level="1" type="midair-1"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_Inhalation_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59054373" level="1" type="knockback"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_Inhalation_knockback_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59054374" level="1" type="down"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_IceMist_Frostbite" attribute-1="이동불가" attribute-2="얼음" function-1="block-move" function-2="block-rotate" id="59054390" level="1" type="frostbite"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_BladeFall_Kneel" attribute-1="NPC-2" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59054400" level="1" type="Modify-Ability-139"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_BladeFall_Kneel_dispel" id="59054401" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_MultiCapture_HoT" id="59054420" level="1" type="hp-heal"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_MultiCapture_DoT" id="59054421" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_Inhalation" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59054430" level="1" type="link"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_Down" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59054431" level="1" type="Modify-Ability-136"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_DoT_lv1" id="59054432" level="9" type="interval-hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_DoT_lv2" id="59054433" level="9" type="interval-hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_DoT_lv3" id="59054434" level="9" type="interval-hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_damage_lv11" id="59054435" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_damage_lv12" id="59054436" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_damage_lv13" id="59054437" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_damage_lv14" id="59054438" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_damage_lv15" id="59054439" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_damage_lv21" id="59054440" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_damage_lv22" id="59054441" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_damage_lv23" id="59054442" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_damage_lv24" id="59054443" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_damage_lv25" id="59054444" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_damage_lv31" id="59054445" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_damage_lv32" id="59054446" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_damage_lv33" id="59054447" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_damage_lv34" id="59054448" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_damage_lv35" id="59054449" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_Feedback_PC" id="59054450" level="1" type="Modify-Ability-136"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_GroundIce_Fx" id="59054451" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_OnAttack" attribute-1="보스-2" id="59054452" level="1" type="Modify-Ability-138"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59054453" level="1" type="knockback"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_kneel" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59054454" level="1" type="kneel"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_Capture_dispelattribute" id="59054455" level="1" type="dispel-attribute"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_Capture_Recall2Caster" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59054456" level="1" type="recall-to-caster"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_Capture_Link" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59054457" level="1" type="link"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_Capture_Unlink" id="59054458" level="1" type="unlink"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_Capture_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59054459" level="1" type="down"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_Capture_Freeze" attribute-1="행동불가" attribute-2="얼음" attribute-3="얼음감옥" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59054461" level="1" type="Modify-Ability-139"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_Capture_Freeze_dispel" id="59054462" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_Capture_Link_Short" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59054463" level="1" type="link"/>
+	<record alias="GWD_VT_B1_Flazard_Common_SummonFlower_Q3" attribute-1="퀘스트-3" id="59054530" level="1" type="Modify-Ability-70"/>
+	<record alias="GWD_VT_B1_Flazard_Common_SummonFlower_Heal" id="59054531" level="1" type="hp-heal"/>
+	<record alias="GWD_VT_B1_Gadget_LifeStaff_FlashHeal_heal_PC" id="59054550" level="1" type="hp-heal"/>
+	<record alias="GWD_VT_B1_Gadget_LifeStaff_FlashHeal_Fx" id="59054551" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Gadget_LifeStaff_FlashHeal_HitShow" id="59054552" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Gadget_LifeStaff_GreaterHeal_heal_PC" id="59054560" level="1" type="hp-heal"/>
+	<record alias="GWD_VT_B1_Gadget_LifeStaff_GreaterHeal_Fx" id="59054561" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Gadget_LifeStaff_GreaterHeal_HitShow" id="59054562" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Gadget_LifeStaff_Vanish_speedUp" id="59054569" level="1" type="modify-move-speed"/>
+	<record alias="GWD_VT_B1_Gadget_LifeStaff_Vanish_immuneBuff_PC" id="59054570" level="1" type="Modify-Ability-72"/>
+	<record alias="GWD_VT_B1_Gadget_LifeStaff_equipBuff_PC" id="59054571" level="1" type="Modify-Ability-138"/>
+	<record alias="GWD_VT_B1_Gadget_LifeStaff_FeedBack_Fx" id="59054572" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Gadget_LifeStaff_FeedBack_Fx_3Sec" id="59054573" level="1" type="Modify-Ability-140"/>
+	<record alias="GWD_VT_B1_Gadget_LifeStaff_GreaterHeal_CastShow" id="59054574" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_FireFlower_Explosion_HitShow" id="59054580" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_FireFlower_Trasfer_Heal_NPC" attribute-1="퀘스트-3" id="59054590" level="1" type="hp-heal"/>
+	<record alias="GWD_VT_B1_FireFlower_Trasfer_Fx" id="59054591" level="1" type="Modify-Ability-71"/>
+	<record alias="GWD_VT_B1_FireFlower_Trasfer_Fx_dispel" id="59054592" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_B1_IceFlower_Explosion_HitShow" id="59054600" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_IceFlower_Trasfer_Heal_NPC" attribute-1="퀘스트-3" id="59054610" level="1" type="hp-heal"/>
+	<record alias="GWD_VT_B1_IceFlower_Trasfer_Fx" id="59054611" level="1" type="Modify-Ability-71"/>
+	<record alias="GWD_VT_B1_IceFlower_Trasfer_Fx_dispel" id="59054612" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_B1_FireMarble_Explosion_Buff_lv1" attribute-1="멍해짐" id="59054620" level="1" type="Modify-Ability-69"/>
+	<record alias="GWD_VT_B1_FireMarble_Explosion_Buff_lv2" attribute-1="보스-1" id="59054621" level="2" type="Modify-Ability-69"/>
+	<record alias="GWD_VT_B1_FireMarble_Explosion_Buff_dispel" id="59054622" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_B1_FireMarble_Explosion_Buff_lv2_long" attribute-1="보스-1" id="59054623" level="3" type="Modify-Ability-69"/>
+	<record alias="GWD_VT_B1_FireMarble_Explosion_Buff_lv2_long_PET" attribute-1="보스-1" id="59054624" level="3" type="Modify-Ability-69"/>
+	<record alias="GWD_VT_B1_FireMarble_Explosion_Buff_lv2_short" attribute-1="보스-1" id="59054625" level="4" type="Modify-Ability-69"/>
+	<record alias="GWD_VT_B1_FireMarble_Explosion_Buff_lv2_short_PET" attribute-1="보스-1" id="59054626" level="4" type="Modify-Ability-69"/>
+	<record alias="GWD_VT_B1_FireMarble_Rush_Parry" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59054630" level="1" type="Modify-Ability-69"/>
+	<record alias="GWD_VT_B1_FireMarble_Rush_Parry_KillFlag" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59054631" level="1" type="Modify-Ability-71"/>
+	<record alias="GWD_VT_B1_FireMarble_Rush_Arrived" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59054632" level="1" type="Modify-Ability-69"/>
+	<record alias="GWD_VT_B1_IceMarble_Explosion_Buff_lv1" attribute-1="얼어붙음" id="59054660" level="1" type="Modify-Ability-70"/>
+	<record alias="GWD_VT_B1_IceMarble_Explosion_Buff_lv2" attribute-1="보스-2" id="59054661" level="2" type="Modify-Ability-70"/>
+	<record alias="GWD_VT_B1_IceMarble_Explosion_Buff_dispel" id="59054662" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_B1_IceMarble_Explosion_Buff_lv2_long" attribute-1="보스-2" id="59054663" level="3" type="Modify-Ability-70"/>
+	<record alias="GWD_VT_B1_IceMarble_Explosion_Buff_lv2_long_PET" attribute-1="보스-2" id="59054664" level="3" type="Modify-Ability-70"/>
+	<record alias="GWD_VT_B1_IceMarble_Explosion_Buff_lv2_short" attribute-1="보스-2" id="59054665" level="4" type="Modify-Ability-70"/>
+	<record alias="GWD_VT_B1_IceMarble_Explosion_Buff_lv2_short_PET" attribute-1="보스-2" id="59054666" level="4" type="Modify-Ability-70"/>
+	<record alias="GWD_VT_B1_IceMarble_Rush_Parry" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59054670" level="1" type="Modify-Ability-69"/>
+	<record alias="GWD_VT_B1_IceMarble_Rush_Parry_KillFlag" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59054671" level="1" type="Modify-Ability-71"/>
+	<record alias="GWD_VT_B1_IceMarble_Rush_Arrived" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59054672" level="1" type="Modify-Ability-69"/>
+	<record alias="GWD_VT_B1_Dummy_None_FireGround_damage" attribute-1="보스-3" id="59054460" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Dummy_None_IceGround_damage" attribute-1="보스-3" id="59054470" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Dummy_None_100_Damage" id="59054471" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Dummy_None_100_DoT" id="59054472" level="9" type="bleeding"/>
+	<record alias="GWD_VT_B1_Dummy_None_FireChain_HitShow" id="59054680" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Dummy_None_FireChain_DoT" attribute-1="NPC-4" id="59054681" level="9" type="bleeding"/>
+	<record alias="GWD_VT_B1_Dummy_None_FireChain_DoT_dispel" id="59054682" level="9" type="dispel-type"/>
+	<record alias="GWD_VT_B1_Dummy_None_FireChain_DummyEffect" id="59054683" level="1" type="Modify-Ability-71"/>
+	<record alias="GWD_VT_B1_Dummy_None_IceChain_HitShow" id="59054690" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Dummy_None_IceChain_DoT" attribute-1="NPC-4" id="59054691" level="9" type="interval-hp-damage"/>
+	<record alias="GWD_VT_B1_Dummy_None_IceChain_DoT_dispel" id="59054692" level="9" type="dispel-type"/>
+	<record alias="GWD_VT_B1_Dummy_None_IceChain_DummyEffect" id="59054693" level="1" type="Modify-Ability-71"/>
+	<record alias="GWD_VT_N2_DemonEmpire_Common_Burn" id="59055100" level="1" type="Modify-Ability-69"/>
+	<record alias="GWD_VT_N2_DemonEmpire_Common_Burn_dispel" id="59055101" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_N2_DemonEmpire_Common_Burn_explosion" id="59055102" level="1" type="Modify-Ability-70"/>
+	<record alias="GWD_VT_N2_DemonEmpire_Common_Burn_damage" id="59055103" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_N2_DemonEmpire_Common_Instantaneous_Death" attribute-1="NPC-4" id="59055104" level="1" type="instantaneous-death"/>
+	<record alias="GWD_VT_N2_DemonEmpire_Common_Rage" id="59055105" level="1" type="Modify-Ability-71"/>
+	<record alias="GWD_VT_N2_DemonEmpire_Common_Rage_dispel" id="59055106" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_N2_DemonEmpire_Common_BossCheck" attribute-1="보스-1" id="59055107" level="1" type="Modify-Ability-132"/>
+	<record alias="GWD_VT_N2_DemonEmpire_SnapSmash_Down" attribute-1="다운" attribute-2="행동불가" attribute-3="도망" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59055210" level="1" type="down"/>
+	<record alias="GWD_VT_N2_DemonEmpire_Exhale_damage_NPC" id="59055240" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_N2_DemonEmpire_Repel_Immune" attribute-1="보스-2" id="59055250" level="1" type="Modify-Ability-136"/>
+	<record alias="GWD_VT_N2_DemonEmpire_Repel_Immune_dispel" id="59055251" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_R3_DemonJuriaSpider_Heal" id="59055010" level="1" type="hp-heal"/>
+	<record alias="GWD_VT_R3_DemonJuriaSpiderM_Dispose_Show_On" id="59055050" level="1" type="Modify-Ability-71"/>
+	<record alias="GWD_VT_R3_DemonJuriaSpiderM_Dispose_Show_Off" id="59055051" level="1" type="Modify-Ability-71"/>
+	<record alias="GWD_VT_R3_DemonJuriaSpiderM_Explode_damage_NPC" id="59055052" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_R3_DemonJuriaSpiderM_Heal" id="59055040" level="1" type="hp-heal"/>
+	<record alias="GWD_VT_B3_Dummy_Range_BuffZone_Buff" id="59055310" level="1" type="Modify-Ability-69"/>
+	<record alias="GWD_VT_B3_Dummy_Range_BuffZone_flag" attribute-1="얼어붙음" id="59055311" level="1" type="Modify-Ability-171"/>
+	<record alias="GWD_VT_B3_Dummy_Range_BuffZone_Debuff" id="59055312" level="1" type="Modify-Ability-71"/>
+	<record alias="GWD_VT_B3_Dummy_Range_BuffZone_Damage" id="59055313" level="1" type="melee-physical-attack"/>
+	<record alias="GWD_VT_B3_Dummy_Range_BuffZone_Show_On" id="59055314" level="1" type="Modify-Ability-71"/>
+	<record alias="GWD_VT_B3_Dummy_Range_BuffZone_Show_Off" id="59055315" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_B3_Dummy_P2_DebuffZone_Show_On" id="59055316" level="1" type="Modify-Ability-71"/>
+	<record alias="GWD_VT_B3_Dummy_P2_DebuffZone_Show_Off" id="59055317" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_B3_Dummy_Range_BuffZone_Boss_Q3" attribute-1="퀘스트-3" id="59055320" level="1" type="Modify-Ability-171"/>
+	<record alias="GWD_VT_B3_Dummy_ErosionBurst_TimeUP_Show1" id="59055330" level="1" type="Modify-Ability-136"/>
+	<record alias="GWD_VT_B3_Dummy_ErosionBurst_TimeUP_Show2" id="59055331" level="1" type="Modify-Ability-136"/>
+	<record alias="GWD_VT_B3_DemonJuria_Spurt_Tumbling" id="59055350" level="1" type="tumbling"/>
+	<record alias="GWD_VT_B3_DemonJuria_Evade_Tumbling" id="59055360" level="1" type="tumbling"/>
+	<record alias="GWD_VT_B3_DemonJuria_Mark_Show" id="59055390" level="1" type="modify-ability-138"/>
+	<record alias="GWD_VT_B3_DemonJuria_Mark_Dispel" id="59055391" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_B3_DemonJuria_DarkSector_Dot" id="59055392" level="9" type="interval-hp-damage"/>
+	<record alias="GWD_VT_B3_DemonJuria_Execution_Show" id="59055420" level="1" type="Modify-Ability-140"/>
+	<record alias="GWD_VT_B3_Dummy_ErosionBurst1_Damage" id="59055450" level="1" type="force-attack"/>
+	<record alias="GWD_VT_B3_DemonJuria_Slaughter_Dispelattribute" id="59055480" level="1" type="dispel-attribute"/>
+	<record alias="GWD_VT_B3_DemonJuria_Slaughter_Recall2Caster" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59055481" level="1" type="recall-to-caster"/>
+	<record alias="GWD_VT_B3_DemonJuria_Slaughter_Link" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59055482" level="1" type="link"/>
+	<record alias="GWD_VT_B3_DemonJuria_Slaughter_Show" id="59055483" level="1" type="Modify-Ability-140"/>
+	<record alias="GWD_VT_B3_DemonJuria_Recover_Boss_Q3" attribute-1="퀘스트-3" id="59055490" level="1" type="Modify-Ability-138"/>
+	<record alias="GWD_VT_B3_DemonJuria_Boss_flag" id="59055491" level="1" type="Modify-Ability-136"/>
+	<record alias="GWD_VT_B3_DemonJuria_Recover_invincible" attribute-1="무적" function-1="immune-debuff" function-2="immune-damage" id="59055492" level="1" type="invincible"/>
+	<record alias="GWD_VT_B3_Dummy_gather_flag" id="59055493" level="1" type="Modify-Ability-136"/>
+	<record alias="GWD_VT_B3_DemonJuria_Extinction_Death" attribute-1="NPC-4" id="59055470" level="1" type="instantaneous-death"/>
+	<record alias="GWD_VT_B3_DemonJuria_Extinction_Death_immune" id="59055471" level="1" type="Modify-Ability-70"/>
+	<record alias="GWD_VT_B2_SorcererBoss_Common_Ghost" id="59055600" level="1" type="ghost"/>
+	<record alias="GWD_VT_B2_SorcererBoss_Common_Ghost_dispel" id="59055601" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_B2_SorcererBoss_Common_Ghost_immune" attribute-1="퀘스트-1" id="59055602" level="1" type="Modify-Ability-172"/>
+	<record alias="GWD_VT_B2_SorcererBoss_Common_Ghost_cooltime" attribute-1="퀘스트-2" id="59055603" level="1" type="Modify-Ability-72"/>
+	<record alias="GWD_VT_B2_SorcererBoss_Common_Ghost_cooltime_dispel" id="59055604" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_B2_SorcererBoss_Common_GatherCheck" id="59055605" level="1" type="Modify-Ability-135"/>
+	<record alias="GWD_VT_B2_SorcererBoss_EnergyExplosion_speeddown" attribute-1="감속" function-1="block-hyper" id="59055610" level="1" type="Modify-Ability-32"/>
+	<record alias="GWD_VT_B2_SorcererBoss_TimeReverse_failFlag" id="59055620" level="1" type="Modify-Ability-173"/>
+	<record alias="GWD_VT_B2_SorcererBoss_TimeReverse_failFlag_dispel" id="59055621" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_B2_SorcererBoss_TimeReverse_Q3" attribute-1="퀘스트-3" id="59055622" level="1" type="Modify-Ability-136"/>
+	<record alias="GWD_VT_B2_SorcererBoss_DarknessLight_Q3" attribute-1="퀘스트-3" id="59055640" level="1" type="Modify-Ability-138"/>
+	<record alias="GWD_VT_B2_SorcererBoss_DarknessLight_invincible" attribute-1="무적" function-1="immune-debuff" function-2="immune-damage" id="59055641" level="1" type="invincible"/>
+	<record alias="GWD_VT_B2_SorcererBoss_SoulBurn_Buff_lv1" id="59055650" level="1" type="Modify-Ability-69"/>
+	<record alias="GWD_VT_B2_SorcererBoss_SoulBurn_Buff_lv2" id="59055651" level="1" type="Modify-Ability-69"/>
+	<record alias="GWD_VT_B2_SorcererBoss_SoulBurn_Buff_lv3" id="59055652" level="1" type="Modify-Ability-69"/>
+	<record alias="GWD_VT_B2_SorcererBoss_SoulBurn_Buff_lv4" id="59055653" level="1" type="Modify-Ability-69"/>
+	<record alias="GWD_VT_B2_SorcererBoss_SoulBurn_Buff_dispel" id="59055654" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_B2_SorcererBoss_SoulBurn_DoT_lv1" id="59055655" level="9" type="bleeding"/>
+	<record alias="GWD_VT_B2_SorcererBoss_SoulBurn_DoT_lv2" id="59055656" level="9" type="bleeding"/>
+	<record alias="GWD_VT_B2_SorcererBoss_SoulBurn_DoT_lv3" id="59055657" level="9" type="bleeding"/>
+	<record alias="GWD_VT_B2_SorcererBoss_SoulBurn_DoT_lv4" id="59055658" level="9" type="bleeding"/>
+	<record alias="GWD_VT_B2_SorcererBoss_SoulBurn_DoT_dispel" id="59055659" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_B2_SorcererBoss_SoulBurn_Debuff" id="59055660" level="1" type="Modify-Ability-69"/>
+	<record alias="GWD_VT_B2_SorcererBoss_SoulBurn_Debuff_dispel" id="59055661" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_B2_SorcererBoss_RoundExplosion_M_DoT" id="59055670" level="9" type="interval-hp-damage"/>
+	<record alias="GWD_VT_B2_SorcererBoss_RoundExplosion_R_DoT" id="59055680" level="9" type="interval-hp-damage"/>
+	<record alias="GWD_VT_B2_SorcererBoss_RoundExplosion_dispel" id="59055681" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_B2_SorcererBoss_DeathPillar_Fx" id="59055700" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B2_Dummy_None_NormalCheck_Flag" id="59055730" level="1" type="Modify-Ability-132"/>
+	<record alias="GWD_VT_B2_Dummy_None_NormalCheck_Flag_NPC" id="59055731" level="1" type="Modify-Ability-135"/>
+	<record alias="GWD_VT_B2_Dummy_None_Signal_Q3" attribute-1="퀘스트-3" id="59055740" level="1" type="Modify-Ability-139"/>
+	<record alias="GWD_VT_B2_Dummy_None_PoisonArea_damage" id="59055750" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B2_Dummy_None_Raycast_Heal_NPC" id="59055760" level="1" type="hp-heal"/>
+	<record alias="GWD_VT_B2_Dummy_None_Raycast_Heal_Q3" attribute-1="퀘스트-3" id="59055761" level="1" type="Modify-Ability-71"/>
+	<record alias="GWD_VT_B2_Dummy_None_Raycast_Deal_NPC" id="59055770" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B2_Dummy_None_Raycast_Deal_Q3" attribute-1="퀘스트-3" id="59055771" level="1" type="Modify-Ability-72"/>
+	<record alias="GWD_VT_B2_Dummy_None_Wave_DoT" id="59055780" level="9" type="interval-hp-damage"/>
+	<record alias="GWD_VT_B2_Dummy_None_Wave_Fx" id="59055781" level="1" type="Modify-Ability-140"/>
+	<record alias="GWD_VT_B2_Dummy_None_Wave_Fx_dispel" id="59055782" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_B2_Dummy_None_PanLaser_Q3" attribute-1="퀘스트-3" id="59055790" level="1" type="Modify-Ability-172"/>
+	<record alias="GWD_VT_B2_Dummy_None_PanLaser_immune" id="59055791" level="1" type="Modify-Ability-70"/>
+	<record alias="GWD_VT_B2_Dummy_None_PanLaser_immune_dispel" id="59055792" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_B2_Dummy_None_PanLaser_damage" id="59055793" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B2_Dummy_None_PanLaser_immune_PC" attribute-1="NPC-3" id="59055794" level="1" type="Modify-Ability-71"/>
+	<record alias="GWD_VT_B2_Dummy_None_MultiGround_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59055800" level="1" type="knockback"/>
+	<record alias="GWD_VT_B2_Dummy_None_MultiGround_kneel" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59055801" level="1" type="kneel"/>
+	<record alias="GWD_VT_B2_Dummy_None_Buff_TakgiFire_death" id="59055809" level="1" type="Modify-Ability-70"/>
+	<record alias="GWD_VT_B2_Dummy_None_Buff_TakgiFire" attribute-1="보스-1" id="59055810" level="1" type="Modify-Ability-138"/>
+	<record alias="GWD_VT_B2_Dummy_None_Buff_TakgiFire_dispel" id="59055811" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_B2_Dummy_None_Buff_Focus" attribute-1="보스-2" id="59055812" level="1" type="Modify-Ability-139"/>
+	<record alias="GWD_VT_B2_Dummy_None_Buff_Focus_dispel" id="59055813" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_B2_Dummy_None_Buff_TakgiPoison" id="59055814" level="1" type="Modify-Ability-140"/>
+	<record alias="GWD_VT_B2_Dummy_None_Buff_TakgiPoison_dispel" id="59055815" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_N1_Valak_LightningSpear_FX" id="59055940" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_N1_Warlock_Summoned_SuicideBoom_Dot_PC" id="59060050" level="9" type="interval-hp-damage"/>
+	<record alias="GWD_VT_N1_Warlock_Summoned_SuicideBoom_Dot_NPC" id="59060051" level="9" type="interval-hp-damage"/>
+	<record alias="GWD_VT_N1_Warlock_Summoned_SuicideBoom_Dot_filter" id="59060052" level="1" type="Modify-Ability-108"/>
+	<record alias="GWD_VT_N2_Warlock_Drain_Soul_Heal" id="59060130" level="1" type="hp-heal"/>
+	<record alias="GWD_VT_B3_Dummy_LinkedLaser_P2_1_Dot" id="59055570" level="9" type="interval-hp-damage"/>
+	<record alias="GWD_VT_B3_Dummy_LinkedLaser_P2_1_Dot_Dispel" id="59055571" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_N1_FatmanG_Power_DamageUp" id="59054850" level="1" type="Modify-Ability-69"/>
+	<record alias="GWD_VT_N1_FatmanG_Power_Dot" id="59054851" level="9" type="interval-hp-damage"/>
+	<record alias="GWD_VT_N1_FatmanG_Power_Q3" attribute-1="퀘스트-3" id="59054852" level="1" type="Modify-Ability-139"/>
+	<record alias="GWD_VT_N1_FatmanG_Power_Heal" id="59054853" level="1" type="hp-heal"/>
+	<record alias="GWD_VT_N1_FatmanG_Power_DamageUpDispel" id="59054854" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_N1_FatmanG_Power_DotDispel" id="59054855" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_N1_FatmanG_Power_GoldGloss" attribute-1="얼어붙음" id="59054856" level="1" type="Modify-Ability-69"/>
+	<record alias="GWD_VT_N1_FatmanG_Power_Invincible" attribute-1="무적" function-1="immune-damage" id="59054857" level="1" type="invincible"/>
+	<record alias="GWD_VT_N1_Dummy_Reset_SpeedDownDispel" id="59054858" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_N1_FatmanS_Power_DamageUp" id="59054870" level="1" type="Modify-Ability-71"/>
+	<record alias="GWD_VT_N1_FatmanS_Power_Dot" id="59054871" level="9" type="interval-hp-damage"/>
+	<record alias="GWD_VT_N1_FatmanS_Power_Q3" attribute-1="퀘스트-3" id="59054872" level="1" type="Modify-Ability-172"/>
+	<record alias="GWD_VT_N1_FatmanS_Power_Heal" id="59054873" level="1" type="hp-heal"/>
+	<record alias="GWD_VT_N1_FatmanS_Power_DamageUpDispel" id="59054874" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_N1_FatmanS_Power_SilverGloss" attribute-1="멍해짐" id="59054875" level="1" type="Modify-Ability-71"/>
+	<record alias="GWD_VT_N1_FatmanS_Power_Invincible" attribute-1="무적" function-1="immune-damage" id="59054876" level="1" type="invincible"/>
+	<record alias="GWD_VT_N2_AncientAdamantineMan_ChainPunch2_Curse" id="59060300" level="1" type="Modify-Ability-71"/>
+	<record alias="GWD_VT_N2_AncientAdamantineMan_ChainPunch2_Curse2" id="59060301" level="1" type="Modify-Ability-71"/>
+	<record alias="GWD_VT_N2_Dummy_immune_damage" attribute-1="무적" function-1="immune-damage" id="59055580" level="1" type="invincible"/>
+	<record alias="GWD_VT_N2_Dummy_immune_damage_dispel" id="59055581" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_N2_Dummy_immune_damage_show" id="59055582" level="1" type="Modify-Ability-72"/>
+	<record alias="GWD_VT_N2_Dummy_immune_damage_show_dispel" id="59055583" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_B3_Dummy_LinkedLaser_P1_1_Damage" id="59055540" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_DoT_lv1_TX" id="59060420" level="9" type="interval-hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_DoT_lv2_TX" id="59060421" level="9" type="interval-hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_DoT_lv3_TX" id="59060422" level="9" type="interval-hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_damage_lv11_TX" id="59060423" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_damage_lv12_TX" id="59060424" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_damage_lv13_TX" id="59060425" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_damage_lv14_TX" id="59060426" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_damage_lv15_TX" id="59060427" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_damage_lv21_TX" id="59060428" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_damage_lv22_TX" id="59060429" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_damage_lv23_TX" id="59060430" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_damage_lv24_TX" id="59060431" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_damage_lv25_TX" id="59060432" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_damage_lv31_TX" id="59060433" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_damage_lv32_TX" id="59060434" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_damage_lv33_TX" id="59060435" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_damage_lv34_TX" id="59060436" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Fire_SpikeAttack_damage_lv35_TX" id="59060437" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_DoT_lv1_TX" id="59060450" level="9" type="interval-hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_DoT_lv2_TX" id="59060451" level="9" type="interval-hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_DoT_lv3_TX" id="59060452" level="9" type="interval-hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_damage_lv11_TX" id="59060453" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_damage_lv12_TX" id="59060454" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_damage_lv13_TX" id="59060455" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_damage_lv14_TX" id="59060456" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_damage_lv15_TX" id="59060457" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_damage_lv21_TX" id="59060458" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_damage_lv22_TX" id="59060459" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_damage_lv23_TX" id="59060460" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_damage_lv24_TX" id="59060461" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_damage_lv25_TX" id="59060462" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_damage_lv31_TX" id="59060463" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_damage_lv32_TX" id="59060464" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_damage_lv33_TX" id="59060465" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_damage_lv34_TX" id="59060466" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Flazard_Ice_SpikeAttack_damage_lv35_TX" id="59060467" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B1_Gadget_LifeStaff_FlashHeal_heal_PC_TX" id="59060480" level="1" type="hp-heal"/>
+	<record alias="GWD_VT_B1_Gadget_LifeStaff_GreaterHeal_heal_PC_TX" id="59060490" level="1" type="hp-heal"/>
+	<record alias="GWD_VT_B1_FireFlower_Trasfer_Heal_NPC_TX" attribute-1="퀘스트-3" id="59060500" level="1" type="hp-heal"/>
+	<record alias="GWD_VT_B1_IceFlower_Trasfer_Heal_NPC_TX" attribute-1="퀘스트-3" id="59060510" level="1" type="hp-heal"/>
+	<record alias="GWD_VT_B1_Dummy_None_FireChain_DoT_TX" attribute-1="NPC-4" id="59060520" level="9" type="bleeding"/>
+	<record alias="GWD_VT_B1_Dummy_None_IceChain_DoT_TX" attribute-1="NPC-4" id="59060530" level="9" type="interval-hp-damage"/>
+	<record alias="GWD_VT_B2_SorcererBoss_RoundExplosion_M_DoT_TX" id="59060540" level="9" type="interval-hp-damage"/>
+	<record alias="GWD_VT_B2_SorcererBoss_RoundExplosion_R_DoT_TX" id="59060550" level="9" type="interval-hp-damage"/>
+	<record alias="GWD_VT_B2_Dummy_None_PoisonArea_damage_TX" id="59060560" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_B2_Dummy_None_Raycast_Heal_NPC_TX" id="59060570" level="1" type="hp-heal"/>
+	<record alias="GWD_VT_B2_Dummy_None_Raycast_Deal_NPC_TX" id="59060580" level="1" type="hp-damage"/>
+	<record alias="GWD_VT_R4_PigTribeC_SmashDown_Night_Q3" attribute-1="퀘스트-3" id="59060750" level="1" type="Modify-Ability-136"/>
+	<record alias="GWD_VT_R4_PigTribeC_SmashDown_Night_immune_PC" id="59060751" level="1" type="Modify-Ability-138"/>
+	<record alias="GWD_VT_N4_DemonKala_Heart" attribute-1="보스-1" id="59060600" level="1" type="Modify-Ability-69"/>
+	<record alias="GWD_VT_N4_DemonKala_Enchanted" attribute-1="멍해짐" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59060601" level="1" type="interval-hp-damage"/>
+	<record alias="GWD_VT_N4_DemonKala_Heart2" attribute-1="보스-1" id="59060602" level="1" type="Modify-Ability-69"/>
+	<record alias="GWD_VT_N4_DemonKala_Enchanted2" attribute-1="얼어붙음" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59060603" level="1" type="interval-hp-damage"/>
+	<record alias="GWD_VT_N4_DemonKala_Check1" id="59060604" level="1" type="Modify-Ability-135"/>
+	<record alias="GWD_VT_N4_DemonKala_Check2" id="59060605" level="1" type="Modify-Ability-135"/>
+	<record alias="GWD_VT_N4_DemonKala_CountShow1" id="59060606" level="1" type="Modify-Ability-72"/>
+	<record alias="GWD_VT_N4_DemonKala_CountShow2" id="59060607" level="1" type="Modify-Ability-139"/>
+	<record alias="GWD_VT_N4_DemonKala_CountShow3" id="59060608" level="1" type="Modify-Ability-72"/>
+	<record alias="GWD_VT_N4_DemonKala_CountShow4" id="59060609" level="1" type="Modify-Ability-139"/>
+	<record alias="GWD_VT_N4_DemonKala_Heart_Dispel" id="59060610" level="1" type="dispel-type"/>
+	<record alias="GWD_VT_R4_Dummy_HealCheck_heal" id="59060820" level="1" type="interval-hp-heal"/>
+	<record alias="GWD_LR_SorcererBoss_Common_Ghost" id="59062000" level="1" type="ghost"/>
+	<record alias="GWD_LR_SorcererBoss_Common_Ghost_dispel" id="59062001" level="1" type="dispel-type"/>
+	<record alias="GWD_LR_SorcererBoss_Common_Ghost_immune" attribute-1="퀘스트-1" id="59062002" level="1" type="Modify-Ability-172"/>
+	<record alias="GWD_LR_SorcererBoss_Common_Ghost_cooltime" attribute-1="퀘스트-2" id="59062003" level="1" type="Modify-Ability-72"/>
+	<record alias="GWD_LR_SorcererBoss_Common_Ghost_cooltime_dispel" id="59062004" level="1" type="dispel-type"/>
+	<record alias="GWD_LR_SorcererBoss_Common_GatherCheck" id="59062005" level="1" type="Modify-Ability-135"/>
+	<record alias="GWD_LR_SorcererBoss_EnergyExplosion_speeddown" attribute-1="감속" function-1="block-hyper" id="59062006" level="1" type="Modify-Ability-32"/>
+	<record alias="GWD_LR_SorcererBoss_TimeReverse_failFlag" id="59062020" level="1" type="Modify-Ability-173"/>
+	<record alias="GWD_LR_SorcererBoss_TimeReverse_failFlag_dispel" id="59062021" level="1" type="dispel-type"/>
+	<record alias="GWD_LR_SorcererBoss_TimeReverse_Q3" attribute-1="퀘스트-3" id="59062022" level="1" type="Modify-Ability-136"/>
+	<record alias="GWD_LR_SorcererBoss_DarknessLight_Q3" attribute-1="퀘스트-3" id="59062041" level="1" type="Modify-Ability-138"/>
+	<record alias="GWD_LR_SorcererBoss_DarknessLight_invincible" attribute-1="무적" function-1="immune-debuff" function-2="immune-damage" id="59062042" level="1" type="invincible"/>
+	<record alias="GWD_LR_SorcererBoss_SoulBurn_Buff_lv1" id="59062043" level="1" type="Modify-Ability-69"/>
+	<record alias="GWD_LR_SorcererBoss_SoulBurn_Buff_lv2" id="59062044" level="1" type="Modify-Ability-69"/>
+	<record alias="GWD_LR_SorcererBoss_SoulBurn_Buff_lv3" id="59062045" level="1" type="Modify-Ability-69"/>
+	<record alias="GWD_LR_SorcererBoss_SoulBurn_Buff_lv4" id="59062046" level="1" type="Modify-Ability-69"/>
+	<record alias="GWD_LR_SorcererBoss_SoulBurn_Buff_dispel" id="59062047" level="1" type="dispel-type"/>
+	<record alias="GWD_LR_SorcererBoss_SoulBurn_DoT_lv1" id="59062048" level="9" type="bleeding"/>
+	<record alias="GWD_LR_SorcererBoss_SoulBurn_DoT_dispel" id="59062049" level="1" type="dispel-type"/>
+	<record alias="GWD_LR_SorcererBoss_RoundExplosion_M_DoT" id="59062050" level="9" type="interval-hp-damage"/>
+	<record alias="GWD_LR_SorcererBoss_RoundExplosion_R_DoT" id="59062051" level="9" type="interval-hp-damage"/>
+	<record alias="GWD_LR_SorcererBoss_RoundExplosion_dispel" id="59062052" level="1" type="dispel-type"/>
+	<record alias="GWD_LR_SorcererBoss_DeathPillar_Fx" id="59062080" level="1" type="hp-damage"/>
+	<record alias="GWD_LR_Dummy_None_Signal_Q3" attribute-1="퀘스트-3" id="59062091" level="1" type="Modify-Ability-139"/>
+	<record alias="GWD_LR_Dummy_None_Wave_Fx_dispel" id="59062092" level="1" type="dispel-type"/>
+	<record alias="GWD_LR_Dummy_None_MultiGround_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59062093" level="1" type="knockback"/>
+	<record alias="GWD_LR_Dummy_None_Buff_Focus_dispel" id="59062094" level="1" type="dispel-type"/>
+	<record alias="GWD_LR_Dummy_None_Buff_TakgiPoison_dispel" id="59062095" level="1" type="dispel-type"/>
+	<record alias="GWD_LR_Common_Instantaneous_Death" id="59062096" level="1" type="instantaneous-death"/>
+	<record alias="GWD_LR_Common_embers" attribute-1="불" id="59062140" level="1" type="embers"/>
+	<record alias="GWD_LR_Common_Frostbite" attribute-1="감속" attribute-2="얼음" function-1="block-hyper" id="59062141" level="1" type="Modify-Ability-8"/>
+	<record alias="GWD_LR_Common_HealCount" attribute-1="퀘스트-3" id="59062142" level="1" type="Modify-Ability-173"/>
+	<record alias="GWD_LR_Common_Damage" id="59062143" level="1" type="hp-damage"/>
+	<record alias="GWD_LR_Flazard_Fire_BladeFall_Kneel_dispel" id="59062144" level="1" type="dispel-type"/>
+	<record alias="GWD_LR_Flazard_Ice_VerticalCut_knockback" attribute-1="넉백" attribute-2="행동불가" attribute-3="도망" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59062145" level="1" type="knockback"/>
+	<record alias="GWD_LR_Flazard_Ice_Pierce_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59062146" level="1" type="knockback"/>
+	<record alias="GWD_LR_Flazard_Ice_Kick_air" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59062147" level="1" type="midair-1"/>
+	<record alias="GWD_LR_Flazard_Ice_IceMultiGround_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59062148" level="1" type="knockback"/>
+	<record alias="GWD_LR_Flazard_Ice_IceMist_Frostbite" attribute-1="이동불가" attribute-2="얼음" function-1="block-move" function-2="block-rotate" id="59062149" level="1" type="frostbite"/>
+	<record alias="GWD_LR_Flazard_Ice_BladeFall_Kneel_dispel" id="59062150" level="1" type="dispel-type"/>
+	<record alias="GWD_LR_FireFlower_Trasfer_Heal_NPC" attribute-1="퀘스트-3" id="59062151" level="1" type="hp-heal"/>
+	<record alias="GWD_LR_IceFlower_Trasfer_Heal_NPC" attribute-1="퀘스트-3" id="59062152" level="1" type="hp-heal"/>
+	<record alias="GWD_LR_Dummy_None_FireGround_damage" attribute-1="보스-3" id="59062153" level="1" type="hp-damage"/>
+	<record alias="GWD_LR_Dummy_None_IceGround_damage" attribute-1="보스-3" id="59062154" level="1" type="hp-damage"/>
+	<record alias="ME_LR_Common_None_KillMark_Immune" attribute-1="홍옥" id="59062155" level="1" type="Modify-Ability-171"/>
+	<record alias="ME_LR_Flazard_None_embers" attribute-1="불" id="59062156" level="1" type="embers"/>
+	<record alias="ME_LR_Flazard_None_Frostbite" attribute-1="감속" attribute-2="얼음" function-1="block-hyper" id="59062157" level="1" type="Modify-Ability-8"/>
+	<record alias="ME_LR_Flazard_None_SummonFlower_Q3" attribute-1="퀘스트-3" id="59062158" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_LR_Flazard_None_SummonFlower_Recall2Caster" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59062159" level="1" type="recall-to-caster"/>
+	<record alias="ME_LR_Flazard_None_SummonFlower_Inhalation" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59062160" level="1" type="link"/>
+	<record alias="ME_LR_Flazard_None_SummonFlower2_Q3" attribute-1="퀘스트-3" id="59062161" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_LR_Flazard_None_SummonFlower_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59062162" level="1" type="knockback"/>
+	<record alias="ME_LR_Flazard_None_MarbleRush_damage" id="59062163" level="1" type="melee-physical-attack"/>
+	<record alias="ME_LR_Flazard_None_MarbleRush_Loop" id="59062164" level="1" type="Modify-Ability-140"/>
+	<record alias="ME_LR_Flazard_None_FlowerTrasfer_Heal" attribute-1="퀘스트-3" id="59062165" level="1" type="hp-heal"/>
+	<record alias="ME_LR_Flazard_None_FlowerExplosion_Root" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="59062166" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_LR_Flazard_None_FlowerExplosion_Pcheal" id="59062167" level="1" type="hp-heal"/>
+	<record alias="ME_LR_Flazard_None_FlowerExplosion_bleeding" attribute-1="독" id="59062168" level="9" type="bleeding"/>
+	<record alias="ME_LR_Flazard_None_SPCharge_30p" attribute-1="치유" attribute-2="얼어붙음" id="59062169" level="1" type="interval-sp-heal-3"/>
+	<record alias="ME_LR_Flazard_None_MarbleExplosion_damage" id="59062170" level="1" type="force-attack"/>
+	<record alias="ME_LR_Flazard_None_Marble_Dispel_Effect" id="59062171" level="1" type="dispel-type"/>
+	<record alias="ME_LR_Hades_None_NAtk1_damage" id="59062660" level="1" type="melee-physical-attack"/>
+	<record alias="ME_LR_Hades_None_NAtk2_damage" id="59062661" level="1" type="melee-physical-attack"/>
+	<record alias="ME_LR_Hades_None_Laser_damage" id="59062662" level="1" type="melee-physical-attack"/>
+	<record alias="ME_LR_Hades_None_Jab_damage" id="59062663" level="1" type="melee-physical-attack"/>
+	<record alias="GWD_LR_SorcererBoss_Named_Shield" attribute-1="무적" function-1="immune-debuff" function-2="immune-damage" id="59062664" level="1" type="Modify-Ability-72"/>
+	<record alias="Before_Jump_Dispel_and_Immune" id="59062665" level="1" type="Modify-Ability-72"/>
+	<record alias="Before_Jump_Dispel_and_Dispel" id="59062666" level="1" type="dispel-attribute"/>
+	<record alias="GWD_LR_SorcererBoss_Flower_Immune" id="59062667" level="1" type="Modify-Ability-140"/>
+	<record alias="GWD_LR_Dummy_None_Buff_TakgiFire" attribute-1="보스-1" id="59062668" level="1" type="Modify-Ability-138"/>
+	<record alias="GWD_LR_Dummy_None_Buff_TakgiFire_dispel" id="59062669" level="1" type="dispel-type"/>
+	<record alias="GWD_LR_SnowManBoss_Dispel_Immune-debuff" attribute-1="퀘스트-3" id="59062670" level="1" type="dispel-type"/>
+	<record alias="GWD_LR_SnowManBoss_Dispel_modify-ability-69" attribute-1="퀘스트-3" id="59062671" level="1" type="dispel-type"/>
+	<record alias="GWD_LR_SnowManBoss_None_AbsorbHeat_fastfreezing" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="immune-damage" id="59062672" level="1" type="modify-ability-69"/>
+	<record alias="GWD_LR_SnowManBoss_None_Backdash_tumbling" function-1="immune-damage" function-2="immune-debuff" id="59062673" level="1" type="tumbling"/>
+	<record alias="GWD_LR_SnowManBoss_None_BelchOutCold_damage" id="59062674" level="1" type="force-attack"/>
+	<record alias="GWD_LR_SnowManBoss_None_Dash_damage" id="59062675" level="1" type="melee-physical-attack"/>
+	<record alias="GWD_LR_SnowManBoss_None_IceQuake_damage1" id="59062676" level="1" type="force-attack"/>
+	<record alias="GWD_LR_SnowManBoss_None_IceQuake_damage2" id="59062677" level="1" type="force-attack"/>
+	<record alias="GWD_LR_SnowManBoss_None_IceQuake_Explosion" id="59062678" level="1" type="poison-explosion"/>
+	<record alias="GWD_LR_SnowManBoss_None_IceQuake_poison" id="59062679" level="1" type="poison"/>
+	<record alias="GWD_LR_SnowManBoss_None_Pratfall_damage" id="59062680" level="1" type="melee-physical-attack"/>
+	<record alias="GWD_LR_SnowManBoss_None_Smash_damage" id="59062681" level="1" type="melee-physical-attack"/>
+	<record alias="GWD_LR_SnowManBoss_None_Swing_damage" id="59062682" level="1" type="melee-physical-attack"/>
+	<record alias="GWD_LR_SnowManBoss_None_Uppercut_damage" id="59062683" level="1" type="melee-physical-attack"/>
+	<record alias="GWD_LR_SnowManB_None_PeltSnowball_damage" id="59062684" level="1" type="melee-physical-attack"/>
+	<record alias="GWD_LR_SnowmanB_None_Dash_damage" id="59062685" level="1" type="melee-physical-attack"/>
+	<record alias="GWD_LR_SnowmanB_None_Dash_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59062686" level="1" type="down"/>
+	<record alias="GWD_LR_SnowmanB_None_HeavyWave_damage" id="59062687" level="1" type="melee-physical-attack"/>
+	<record alias="GWD_LR_SnowmanB_None_HeavyWave_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59062688" level="1" type="down"/>
+	<record alias="GWD_LR_SnowmanB_None_Smash_damage" id="59062689" level="1" type="melee-physical-attack"/>
+	<record alias="GWD_LR_Minou_None_TyphoonSlash_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59062690" level="1" type="down"/>
+	<record alias="GWD_LR_ForceMaster_Dispel_Fastfreezing" id="59062691" level="1" type="dispel-type"/>
+	<record alias="GWD_LR_NaHanWind_None_WindBackDash_Dodgeup" id="59062692" level="1" type="Modify-Ability-7"/>
+	<record alias="GWD_LR_FireMarble_Rush_Parry" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59062693" level="1" type="Modify-Ability-69"/>
+	<record alias="GWD_LR_FireMarble_Rush_Parry_KillFlag" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59062694" level="1" type="Modify-Ability-71"/>
+	<record alias="GWD_LR_FireMarble_Rush_Arrived" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59062695" level="1" type="Modify-Ability-69"/>
+	<record alias="GWD_LR_IceMarble_Rush_Parry" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59062696" level="1" type="Modify-Ability-69"/>
+	<record alias="GWD_LR_IceMarble_Rush_Parry_KillFlag" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59062697" level="1" type="Modify-Ability-71"/>
+	<record alias="GWD_LR_IceMarble_Rush_Arrived" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59062698" level="1" type="Modify-Ability-69"/>
+	<record alias="GWD_TR_AttackPower_Down_Debuff" id="59062699" level="1" type="Modify-Ability-69"/>
+	<record alias="GWD_LR_SnowmanB_Heal" attribute-1="퀘스트-3" id="59062700" level="1" type="hp-heal"/>
+	<record alias="GWD_LR_FireMarble_Explosion_Buff_lv2_long" attribute-1="보스-1" id="59062701" level="3" type="Modify-Ability-69"/>
+	<record alias="GWD_LR_IceMarble_Explosion_Buff_lv2_long" attribute-1="보스-2" id="59062702" level="3" type="Modify-Ability-70"/>
+	<record alias="GWD_LR_FireMarble_Explosion_Buff_dispel" id="59062703" level="1" type="dispel-type"/>
+	<record alias="GWD_LR_IceMarble_Explosion_Buff_dispel" id="59062704" level="1" type="dispel-type"/>
+	<record alias="GWD_LR_Common_MissCount" attribute-1="퀘스트-3" id="59062705" level="1" type="Modify-Ability-172"/>
+	<record alias="GWD_LR_Flazard_Inhalation_Recall2Caster" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59062706" level="1" type="recall-to-caster"/>
+	<record alias="GWD_LR_Flazard_Inhalation_Air" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59062707" level="1" type="midair-1"/>
+	<record alias="GWD_LR_AbsorbedCold_Stack" attribute-1="얼어붙음" id="59062708" level="1" type="modify-ability-71"/>
+	<record alias="GWD_LR_Target_Orange" id="59062709" level="1" type="modify-Ability-71"/>
+	<record alias="GWD_LR_SorcererBoss_SoulBurn_DoT_lv1_TX" id="59062710" level="9" type="bleeding"/>
+	<record alias="GWD_LR_SorcererBoss_RoundExplosion_M_DoT_TX" id="59062711" level="9" type="interval-hp-damage"/>
+	<record alias="GWD_LR_SorcererBoss_RoundExplosion_R_DoT_TX" id="59062712" level="9" type="interval-hp-damage"/>
+	<record alias="MH_BladeMaster_Batto_mach_slash_LV1_Damage0" id="59069000" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Batto_Pierce_Short_LV1_Damage0" id="59069001" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Sword_rush_LV21_Damage0" id="59069002" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Sword_stab_Lv21_Damage0" id="59069003" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Sword_turning_strike_LV3_damage0" id="59069004" level="1" type="melee-physical-attack"/>
+	<record alias="GWD_TR_NPC_Shield" id="59069005" level="1" type="invincible"/>
+	<record alias="GWD_TR_Provoke" id="59069006" level="1" type="provocation"/>
+	<record alias="GWD_TR_NPC_Shield2" id="59069007" level="1" type="modify-Ability-8"/>
+	<record alias="GWD_TR_PC_Shield" attribute-1="무적" function-1="immune-damage" id="59069008" level="1" type="invincible"/>
+	<record alias="GWD_TR_PC_Shield_dispel" attribute-1="무적" function-1="immune-damage" id="59069009" level="1" type="dispel-attribute"/>
+	<record alias="GWD_LR_Buff_01" attribute-1="NPC-2" id="59062960" level="1" type="modify-Ability-138"/>
+	<record alias="GWD_LR_Buff_02" attribute-1="NPC-3" id="59062961" level="1" type="modify-Ability-139"/>
+	<record alias="GWD_LR_Buff_03" attribute-1="NPC-4" id="59062962" level="1" type="modify-Ability-140"/>
+	<record alias="GWD_LR_Buff_01_dispel" id="59062963" level="1" type="dispel-attribute"/>
+	<record alias="GWD_LR_Buff_02_dispel" id="59062964" level="1" type="dispel-attribute"/>
+	<record alias="GWD_LR_Buff_03_dispel" id="59062965" level="1" type="dispel-attribute"/>
+	<record alias="GWD_LR_Buff_01_Immune" id="59062966" level="1" type="modify-Ability-138"/>
+	<record alias="GWD_LR_Buff_02_Immune" id="59062967" level="1" type="modify-Ability-139"/>
+	<record alias="GWD_LR_Buff_03_Immune" id="59062968" level="1" type="modify-Ability-140"/>
+	<record alias="GWD_TR_PoisonCheck" attribute-1="NPC-4" id="59069100" level="1" type="modify-Ability-138"/>
+</table>

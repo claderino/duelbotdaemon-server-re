@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="ItemSkill" version="0.10">
+	<record alias="ItemSkill_KF_PointBlood_G1_Lv1_01" include-inheritance-skill="n" skill-id="21611" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_KF_PointBlood_G1_Lv1_02" include-inheritance-skill="y" skill-id="21111" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_KF_PointBlood_G1_Lv1_03" include-inheritance-skill="n" skill-id="21611" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_KF_PointBlood_G1_Lv1_04" include-inheritance-skill="y" skill-id="21111" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_KF_PointBlood_G1_Lv1_05" include-inheritance-skill="y" skill-id="21030" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_KF_PointBlood_G1_Lv2_01" include-inheritance-skill="n" skill-id="21611" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_KF_PointBlood_G1_Lv2_02" include-inheritance-skill="y" skill-id="21111" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_KF_PointBlood_G1_Lv2_03" include-inheritance-skill="n" skill-id="21611" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_KF_PointBlood_G1_Lv2_04" include-inheritance-skill="y" skill-id="21111" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_KF_PointBlood_G1_Lv2_05" include-inheritance-skill="y" skill-id="21030" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_KF_PointBlood_G1_Lv3_01" include-inheritance-skill="n" skill-id="21611" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_KF_PointBlood_G1_Lv3_02" include-inheritance-skill="y" skill-id="21111" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_KF_PointBlood_G1_Lv3_03" include-inheritance-skill="n" skill-id="21611" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_KF_PointBlood_G1_Lv3_04" include-inheritance-skill="y" skill-id="21111" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_KF_PointBlood_G1_Lv3_05" include-inheritance-skill="y" skill-id="21030" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_KF_PointBlood_G1_Lv4_01" include-inheritance-skill="n" skill-id="21611" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_KF_PointBlood_G1_Lv4_02" include-inheritance-skill="y" skill-id="21111" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_KF_PointBlood_G1_Lv4_03" include-inheritance-skill="n" skill-id="21611" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_KF_PointBlood_G1_Lv4_04" include-inheritance-skill="y" skill-id="21111" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_KF_PointBlood_G1_Lv4_05" include-inheritance-skill="y" skill-id="21030" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_KF_PointBlood_G2_Lv1_01" include-inheritance-skill="y" skill-id="21108" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="23" skill-variation-id-4="61" skill-variation-id-5="62" skill-variation-id-6="63"/>
+	<record alias="ItemSkill_KF_PointBlood_G2_Lv1_02" include-inheritance-skill="y" skill-id="21108" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="13" skill-variation-id-4="51" skill-variation-id-5="52" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_KF_PointBlood_G2_Lv2_01" include-inheritance-skill="y" skill-id="21108" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="23" skill-variation-id-4="61" skill-variation-id-5="62" skill-variation-id-6="63"/>
+	<record alias="ItemSkill_KF_PointBlood_G2_Lv2_02" include-inheritance-skill="y" skill-id="21108" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="13" skill-variation-id-4="51" skill-variation-id-5="52" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_KF_PointBlood_G2_Lv3_01" include-inheritance-skill="y" skill-id="21108" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="23" skill-variation-id-4="61" skill-variation-id-5="62" skill-variation-id-6="63"/>
+	<record alias="ItemSkill_KF_PointBlood_G2_Lv3_02" include-inheritance-skill="y" skill-id="21108" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="13" skill-variation-id-4="51" skill-variation-id-5="52" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_KF_PointBlood_G2_Lv4_01" include-inheritance-skill="y" skill-id="21108" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="23" skill-variation-id-4="61" skill-variation-id-5="62" skill-variation-id-6="63"/>
+	<record alias="ItemSkill_KF_PointBlood_G2_Lv4_02" include-inheritance-skill="y" skill-id="21108" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="13" skill-variation-id-4="51" skill-variation-id-5="52" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_KF_PointBlood_S1_Lv1_01" include-inheritance-skill="y" skill-id="21609" skill-variation-id-1="11" skill-variation-id-2="21"/>
+	<record alias="ItemSkill_KF_PointBlood_S1_Lv1_02" include-inheritance-skill="y" skill-id="21979"/>
+	<record alias="ItemSkill_KF_PointBlood_S1_Lv3_01" include-inheritance-skill="y" skill-id="21609" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_KF_PointBlood_S1_Lv3_02" include-inheritance-skill="y" skill-id="21979" skill-variation-id-1="11" skill-variation-id-2="12"/>
+	<record alias="ItemSkill_KF_PointBlood_S1_Lv3_03" include-inheritance-skill="y" skill-id="21406" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_KF_Bounce_Immune_S2_Lv1_01" include-inheritance-skill="y" skill-id="21108"/>
+	<record alias="ItemSkill_KF_CrashGround_Immune_S2_Lv2_01" include-inheritance-skill="y" skill-id="21060"/>
+	<record alias="ItemSkill_KF_4hitkick1_S5_Lv1_01" include-inheritance-skill="y" skill-id="21030"/>
+	<record alias="ItemSkill_KF_4hitkick2_S5_Lv1_01" include-inheritance-skill="y" skill-id="21108" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="23" skill-variation-id-4="61" skill-variation-id-5="62" skill-variation-id-6="63"/>
+	<record alias="ItemSkill_KF_4hitkick3_S5_Lv1_01" include-inheritance-skill="y" skill-id="21108" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="13" skill-variation-id-4="51" skill-variation-id-5="52" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_KF_PB_HV1_S5_Lv1_02_1" include-inheritance-skill="y" skill-id="21609"/>
+	<record alias="ItemSkill_KF_PB_HV1_S5_Lv1_02_2" include-inheritance-skill="y" skill-id="21979"/>
+	<record alias="ItemSkill_KF_PB_HV2_S5_Lv1_02" include-inheritance-skill="y" skill-id="21108" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="23" skill-variation-id-4="61" skill-variation-id-5="62" skill-variation-id-6="63"/>
+	<record alias="ItemSkill_KF_PB_HV3_S5_Lv1_02" include-inheritance-skill="y" skill-id="21108" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="13" skill-variation-id-4="51" skill-variation-id-5="52" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_KF_HeavyPunch1_B1_Lv1_02" include-inheritance-skill="y" skill-id="21108"/>
+	<record alias="ItemSkill_KF_HeavyPunch2_B1_Lv1_02" include-inheritance-skill="y" skill-id="21030" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_KF_HeavyPunch3_B1_Lv1_02" include-inheritance-skill="y" skill-id="21030" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_KF_Crash_HeavyPunch1_B1_Lv1_02" include-inheritance-skill="y" skill-id="21060" skill-variation-id-1="12" skill-variation-id-2="13" skill-variation-id-3="52" skill-variation-id-4="53" skill-variation-id-5="22" skill-variation-id-6="23" skill-variation-id-7="62" skill-variation-id-8="63"/>
+	<record alias="ItemSkill_KF_Crash_HeavyPunch2_B1_Lv1_02" include-inheritance-skill="y" skill-id="21108" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="23" skill-variation-id-4="61" skill-variation-id-5="62" skill-variation-id-6="63"/>
+	<record alias="ItemSkill_KF_Crash_HeavyPunch3_B1_Lv1_02" include-inheritance-skill="y" skill-id="21108" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="13" skill-variation-id-4="51" skill-variation-id-5="52" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_KF_Abdomen_turn1_fire_B1_Lv1_03" include-inheritance-skill="y" skill-id="21070"/>
+	<record alias="ItemSkill_KF_Abdomen_trun2_fire_B1_Lv1_03" include-inheritance-skill="y" skill-id="21256"/>
+	<record alias="ItemSkill_KF_Abdonmen_tiger1_Spheal_B1_Lv1_04" include-inheritance-skill="y" skill-id="21070"/>
+	<record alias="ItemSkill_KF_Abdonmen_tiger2_Spheal_B1_Lv1_04" include-inheritance-skill="y" skill-id="21111" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_KF_PB_HIGHKICK_b2_Lv1_01_1" include-inheritance-skill="y" skill-id="21609"/>
+	<record alias="ItemSkill_KF_PB_HIGHKICK_b2_Lv1_01_2" include-inheritance-skill="y" skill-id="21979"/>
+	<record alias="ItemSkill_KF_PB_HIGHKICK_b2_Lv1_01_3" include-inheritance-skill="y" item-sim-skill="KungfuMaster_Attack_DragonClaw" skill-id="21030" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_KF_CrushGround_b2_Lv1_02_1" include-inheritance-skill="y" item-sim-skill="KungfuMaster_Attack_DragonDive" skill-id="21060"/>
+	<record alias="ItemSkill_KF_CrushGround_b2_Lv1_02_2" include-inheritance-skill="y" skill-id="21111" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_KF_KICK_RW2_Lv1_01_E1_Dmg" include-inheritance-skill="y" skill-id="21030" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_KF_KICK_RW2_Lv1_02_E1_Dmg" include-inheritance-skill="n" skill-id="21611" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_KF_KICK_RW2_Lv1_03_E1_Dmg" include-inheritance-skill="y" skill-id="21111" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_KF_KICK_RW2_Lv2_01_E1_Dmg" include-inheritance-skill="y" skill-id="21030" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_KF_KICK_RW2_Lv2_02_E1_Dmg" include-inheritance-skill="n" skill-id="21611" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_KF_KICK_RW2_Lv2_03_E1_Dmg" include-inheritance-skill="y" skill-id="21111" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_KF_KICK_RW2_Lv3_01_E1_Dmg" include-inheritance-skill="y" skill-id="21030" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_KF_KICK_RW2_Lv3_02_E1_Dmg" include-inheritance-skill="n" skill-id="21611" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_KF_KICK_RW2_Lv3_03_E1_Dmg" include-inheritance-skill="y" skill-id="21111" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_KF_KICK_RW2_Lv4_01_E1_Dmg" include-inheritance-skill="y" skill-id="21030" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_KF_KICK_RW2_Lv4_02_E1_Dmg" include-inheritance-skill="n" skill-id="21611" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_KF_KICK_RW2_Lv4_03_E1_Dmg" include-inheritance-skill="y" skill-id="21111" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_KF_KICK_RW2_Lv5_01_E1_Dmg" include-inheritance-skill="y" skill-id="21030" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_KF_KICK_RW2_Lv5_02_E1_Dmg" include-inheritance-skill="n" skill-id="21611" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_KF_KICK_RW2_Lv5_03_E1_Dmg" include-inheritance-skill="y" skill-id="21111" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_KF_KICK_RW3_Lv1_01_E1_Dmg" include-inheritance-skill="y" skill-id="21030" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_KF_KICK_RW3_Lv1_02_E1_Dmg" include-inheritance-skill="n" skill-id="21611" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_KF_KICK_RW3_Lv1_03_E1_Dmg" include-inheritance-skill="y" skill-id="21111" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_KF_KICK_RW3_Lv2_01_E1_Dmg" include-inheritance-skill="y" skill-id="21030" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_KF_KICK_RW3_Lv2_02_E1_Dmg" include-inheritance-skill="n" skill-id="21611" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_KF_KICK_RW3_Lv2_03_E1_Dmg" include-inheritance-skill="y" skill-id="21111" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_KF_KICK_RW3_Lv3_01_E1_Dmg" include-inheritance-skill="y" skill-id="21030" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_KF_KICK_RW3_Lv3_02_E1_Dmg" include-inheritance-skill="n" skill-id="21611" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_KF_KICK_RW3_Lv3_03_E1_Dmg" include-inheritance-skill="y" skill-id="21111" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_KF_KICK_RW3_Lv4_01_E1_Dmg" include-inheritance-skill="y" skill-id="21030" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_KF_KICK_RW3_Lv4_02_E1_Dmg" include-inheritance-skill="n" skill-id="21611" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_KF_KICK_RW3_Lv4_03_E1_Dmg" include-inheritance-skill="y" skill-id="21111" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_KF_KICK_RW3_Lv5_01_E1_Dmg" include-inheritance-skill="y" skill-id="21030" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_KF_KICK_RW3_Lv5_02_E1_Dmg" include-inheritance-skill="n" skill-id="21611" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_KF_KICK_RW3_Lv5_03_E1_Dmg" include-inheritance-skill="y" skill-id="21111" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_KF_PointBlood_LS1_Lv1_01" include-inheritance-skill="y" skill-id="21609"/>
+	<record alias="ItemSkill_KF_PointBlood_LS1_Lv1_02" include-inheritance-skill="y" skill-id="21979"/>
+	<record alias="ItemSkill_KF_PointBlood_LS1_Lv3_01" include-inheritance-skill="y" skill-id="21609"/>
+	<record alias="ItemSkill_KF_PointBlood_LS1_Lv3_02" include-inheritance-skill="y" skill-id="21979"/>
+	<record alias="ItemSkill_KF_PointBlood_LS1_Lv3_03" include-inheritance-skill="y" skill-id="21111" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_KF_Bounce_Immune_LS2_Lv1_01" include-inheritance-skill="y" skill-id="21108"/>
+	<record alias="ItemSkill_KF_CrashGround_Immune_LS2_Lv2_01" include-inheritance-skill="y" skill-id="21060"/>
+	<record alias="ItemSkill_KF_4hitkick1_LS5_Lv1_01" include-inheritance-skill="y" skill-id="21030"/>
+	<record alias="ItemSkill_KF_4hitkick2_LS5_Lv1_01" include-inheritance-skill="y" skill-id="21108" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62" skill-variation-id-5="23" skill-variation-id-6="63"/>
+	<record alias="ItemSkill_KF_4hitkick3_LS5_Lv1_01" include-inheritance-skill="y" skill-id="21108" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52" skill-variation-id-5="13" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_KF_PB_HV1_LS5_Lv1_02_1" include-inheritance-skill="y" skill-id="21609"/>
+	<record alias="ItemSkill_KF_PB_HV1_LS5_Lv1_02_2" include-inheritance-skill="y" skill-id="21979"/>
+	<record alias="ItemSkill_KF_PB_HV2_LS5_Lv1_02" include-inheritance-skill="y" skill-id="21108" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62" skill-variation-id-5="23" skill-variation-id-6="63"/>
+	<record alias="ItemSkill_KF_PB_HV3_LS5_Lv1_02" include-inheritance-skill="y" skill-id="21108" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52" skill-variation-id-5="13" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_KF_HickFlag_S7_Lv1_01" include-inheritance-skill="y" skill-id="21145" skill-variation-id-1="11" skill-variation-id-2="21"/>
+	<record alias="ItemSkill_KF_LeftSmash_S8_Lv1_01" include-inheritance-skill="y" skill-id="21007"/>
+	<record alias="ItemSkill_KF_HickFlag_LS7_Lv1_01" include-inheritance-skill="y" skill-id="21145" skill-variation-id-1="11" skill-variation-id-2="21"/>
+	<record alias="ItemSkill_KF_LeftSmash_LS8_Lv1_01" include-inheritance-skill="y" skill-id="21007"/>
+	<record alias="ItemSkill_KF_Area_G3_Lv1_01" include-inheritance-skill="y" skill-id="21055"/>
+	<record alias="ItemSkill_KF_Area_G3_Lv1_02" include-inheritance-skill="y" skill-id="21406" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_KF_Area_G3_Lv1_03" include-inheritance-skill="y" skill-id="21406" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_KF_Area_G3_Lv2_01" include-inheritance-skill="y" skill-id="21055"/>
+	<record alias="ItemSkill_KF_Area_G3_Lv2_02" include-inheritance-skill="y" skill-id="21406" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_KF_Area_G3_Lv2_03" include-inheritance-skill="y" skill-id="21406" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_KF_Area_G3_Lv3_01" include-inheritance-skill="y" skill-id="21055"/>
+	<record alias="ItemSkill_KF_Area_G3_Lv3_02" include-inheritance-skill="y" skill-id="21406" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_KF_Area_G3_Lv3_03" include-inheritance-skill="y" skill-id="21406" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_KF_Area_G3_Lv4_01" include-inheritance-skill="y" skill-id="21055"/>
+	<record alias="ItemSkill_KF_Area_G3_Lv4_02" include-inheritance-skill="y" skill-id="21406" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_KF_Area_G3_Lv4_03" include-inheritance-skill="y" skill-id="21406" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_KF_BurstAbdomen_S9_Lv1_01" include-inheritance-skill="y" skill-id="21145" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_KF_BurstAbdomen_S9_Lv1_02" include-inheritance-skill="y" skill-id="21145" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_KF_LeftSmash_S10_Lv1_01" include-inheritance-skill="y" skill-id="21009" skill-variation-id-1="12" skill-variation-id-2="13" skill-variation-id-3="22" skill-variation-id-4="23"/>
+</table>

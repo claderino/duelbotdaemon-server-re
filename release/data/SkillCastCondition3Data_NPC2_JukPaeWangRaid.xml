@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="SkillCastCondition3" version="1.30">
+	<record alias="S3_RDC_B1_AncientAdamantineMan_None_Curse" gather-range="ID_Bagic_Round_100M" move-type="free" success-caster-flag-1="npc-state-1" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_RDC_B1_ElectricBall_ChainLightning" gather-range="ID_RDC_B1_ElectricBall_ChainLightning" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_RDC_B1_JukPaeWang_LinkLaser_1" gather-range="ID_RDC_B1_JukPaeWang_LinkLaser_1" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_RDC_B1_JukPaeWang_LinkLaser_2" gather-range="ID_RDC_B1_JukPaeWang_LinkLaser_2" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_RDC_N1_KillerMachine_BoreholeDrop" gather-range="ID_RDC_N1_KillerMachine_BoreholeDrop" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_RDC_B1_JukPaeWang_SpinSlash" gather-range="ID_RDC_B1_JukPaeWang_SpinSlash" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_RDC_R1_Maze_Inhalation" gather-range="ID_RDC_R1_Maze_Inhalation" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+</table>

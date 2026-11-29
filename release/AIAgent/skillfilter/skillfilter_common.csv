@@ -1,0 +1,18 @@
+$SKILLFILTER_INTERFACE_VERSION=1
+
+# AIAgent에서 사용하는 스킬 필터 파일
+# 스킬 옵션을 변경한다.
+# Common (변경 시 재 학습이 필요함)
+
+# Movement
+#id(alias)	consume_sp	force_movable	ignore_effective	permit
+90001,		0,			false,			false,				true
+90002,		0,			false,			false,				true
+90003,		0,			false,			false,				true
+90004,		0,			false,			false,				true
+90005,		0,			false,			false,				true
+90006,		0,			false,			false,				true
+90007,  	0,			false,			false,				true
+90008,		0,			false,			false,				true
+90009,		0,			false,			false,				true
+90010,		0,			false,			false,				true

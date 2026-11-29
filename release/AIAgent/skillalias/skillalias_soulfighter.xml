@@ -1,0 +1,211 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<SkillAlias job="SoulFighter" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<ExpectMezzTypes>
+		<!-- ~~ 상태 -->
+		<!--
+		<SkillName></SkillName>
+		<SkillID></SkillID>
+		<IsDown>True</IsDown>
+		<IsStun></IsStun>
+		<IsKneel></IsKneel>
+		<IsMidAir></IsMidAir>
+		<IsBlocking></IsBlocking>
+		<IsFreezing></IsFreezing>
+		<IsSkywalk></IsSkywalk>
+		-->
+		<!--
+		Group1 제압, 혼절 등
+		Group2 기절
+		Group3 그로기
+		Group4 공중
+		Group5 방어 뚫기
+		-->
+		<ExpectMezzType name="빙백한포" result="Group3">
+			<SkillName>빙백한포</SkillName>
+		</ExpectMezzType>		
+		
+		<ExpectMezzType name="광한지" result="Group3">
+			<SkillName>광한지</SkillName>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="대지파동" result="Group3">
+			<SkillName>대지파동</SkillName>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="호포" result="Group3">
+			<SkillName>호포</SkillName>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="다리걸기" result="Group2">
+			<SkillName>다리걸기</SkillName>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="회전차기" result="Group2">
+			<SkillName>회전차기</SkillName>
+		</ExpectMezzType>		
+		
+		<ExpectMezzType name="진공파_스턴" result="Group4">
+			<SkillName>진공파</SkillName>
+			<IsStun>True</IsStun>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="진공파_그로기" result="Group4">
+			<SkillName>진공파</SkillName>
+			<IsKneel>True</IsKneel>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="승룡격_스턴" result="Group4">
+			<SkillName>승룡격</SkillName>
+			<IsStun>True</IsStun>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="승룡격_그로기" result="Group4">
+			<SkillName>승룡격</SkillName>
+			<IsKneel>True</IsKneel>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="신룡열파" result="Group4">
+			<SkillName>신룡열파</SkillName>
+			<IsMidAir>True</IsMidAir>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="설화장" result="Group5">
+			<SkillName>설화장</SkillName>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="탈출" result="Group5">
+			<SkillName>설화장</SkillName>
+		</ExpectMezzType>
+		
+	</ExpectMezzTypes>
+	
+	<!-- 기존의 SkillAlias 템플릿 -->
+	<BackstepSkills>
+		<SkillName>후방이동</SkillName>
+	</BackstepSkills>
+	
+	<CriticalSkills>
+		<SkillName>설화장</SkillName>
+		<SkillName>내공집중</SkillName>
+		<SkillName>패왕권</SkillName>
+		<SkillName>천룡열권</SkillName>
+	</CriticalSkills>
+	
+	<CriticalBuffSkills>
+	</CriticalBuffSkills>
+	
+	<CriticalGroundSkills>
+		<SkillName>설화장</SkillName>
+		<SkillName>패왕권</SkillName>
+	</CriticalGroundSkills>
+	
+	<DefenseSkills>
+		<SkillName>이문정주</SkillName>
+	</DefenseSkills>
+	
+	<ResistanceSkills>
+		<SkillName>횡이동</SkillName>
+		<SkillName>파고들기</SkillName>
+		<SkillName>우신보</SkillName>
+		<SkillName>좌신보</SkillName>
+		<SkillName>호신강기</SkillName>
+	</ResistanceSkills>
+	
+	<KneelEscapeSkills>
+		<SkillName>뒤구르기</SkillName>
+		<SkillName>이탈</SkillName>
+	</KneelEscapeSkills>
+	
+	<LinkEscapeSkills>
+		<SkillName>탈출</SkillName>
+	</LinkEscapeSkills>
+	
+	<StunEscapeSkills>
+		<SkillName>탈출</SkillName>
+		<SkillName>이탈</SkillName>
+	</StunEscapeSkills>	
+	
+	<PiercingDefendSkills>
+		<SkillName>호포</SkillName>
+		<SkillName>광한지</SkillName>
+		<SkillName>대지파동</SkillName>
+		<SkillName>설화장</SkillName>
+		<SkillName>패왕권</SkillName>
+	</PiercingDefendSkills>
+	
+	<PiercingBounceSkills>
+		<SkillName>다리걸기</SkillName>
+		<SkillName>진공파</SkillName>
+		<SkillName>창천권</SkillName>
+		<SkillName>한빙장</SkillName>
+	</PiercingBounceSkills>
+	
+	<ShieldBreakSkills>
+		<SkillName></SkillName>
+	</ShieldBreakSkills>
+	
+	<CatchingSkills>
+
+    <ChanceCondition>
+      <SkillName>빙백한포</SkillName>
+      <Duration>
+        <Min>50</Min>
+        <Max>220</Max>
+      </Duration>
+      <Distance>
+        <Min>0</Min>
+        <Max>200</Max>
+      </Distance>
+    </ChanceCondition>
+
+    <ChanceCondition>
+      <SkillName>광한지</SkillName>
+      <Duration>
+        <Min>50</Min>
+        <Max>220</Max>
+      </Duration>
+      <Distance>
+        <Min>0</Min>
+        <Max>200</Max>
+      </Distance>
+    </ChanceCondition>
+
+    <ChanceCondition>
+      <SkillName>대지파동</SkillName>
+      <Duration>
+        <Min>50</Min>
+        <Max>220</Max>
+      </Duration>
+      <Distance>
+        <Min>0</Min>
+        <Max>100</Max>
+      </Distance>
+    </ChanceCondition>
+
+    <ChanceCondition>
+      <SkillName>다리걸기</SkillName>
+      <Duration>
+        <Min>50</Min>
+        <Max>220</Max>
+      </Duration>
+      <Distance>
+        <Min>0</Min>
+        <Max>100</Max>
+      </Distance>
+    </ChanceCondition>
+
+    <ChanceCondition>
+      <SkillName>섬격권</SkillName>
+      <Duration>
+        <Min>50</Min>
+        <Max>220</Max>
+      </Duration>
+      <Distance>
+        <Min>0</Min>
+        <Max>100</Max>
+      </Distance>
+    </ChanceCondition>
+
+  </CatchingSkills>
+	
+</SkillAlias>

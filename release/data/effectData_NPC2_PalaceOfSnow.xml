@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="effect" version="0.237">
+	<record alias="ME_BEA_B1_Zone_Debuff_frostbite" attribute-1="얼음" id="59021000" level="1" type="interval-hp-damage"/>
+	<record alias="ME_BEA_B1_Fatman_None_Spheal_G" attribute-1="치유" attribute-2="얼어붙음" id="59021001" level="1" type="sp-heal"/>
+	<record alias="ME_BEA_B1_Fatman_None_Spheal_S" attribute-1="치유" attribute-2="멍해짐" id="59021002" level="1" type="sp-heal"/>
+	<record alias="ME_BEA_B1_Fatman_None_SPMinus3" id="59021003" level="1" type="sp-damage"/>
+	<record alias="ME_BEA_B1_Fatman_None_StatueDispel" id="59021004" level="1" type="dispel-type"/>
+	<record alias="ME_BEA_B1_Fatman_None_KillMarkDispel" id="59021005" level="1" type="dispel-type"/>
+	<record alias="ME_BEA_B1_Fatman_None_GoldDispel" id="59021006" level="1" type="dispel-type"/>
+	<record alias="ME_BEA_B1_Fatman_None_SilverDispel" id="59021007" level="1" type="dispel-type"/>
+	<record alias="ME_BEA_B1_Common_None_KillMark_95" id="59021008" level="1" type="Modify-Ability-138"/>
+	<record alias="ME_BEA_B1_Common_None_KillMark_75" id="59021009" level="1" type="Modify-Ability-138"/>
+	<record alias="ME_BEA_B1_Common_None_KillMark_55" id="59021015" level="1" type="Modify-Ability-138"/>
+	<record alias="ME_BEA_B1_Common_None_KillMark_Immune" attribute-1="홍옥" id="59021010" level="1" type="Modify-Ability-171"/>
+	<record alias="ME_BEA_B1_Fatman_None_Choke_extend-link" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59021011" level="1" type="extend-link"/>
+	<record alias="ME_BEA_B1_Fatman_None_Choke_damage" id="59021012" level="1" type="force-attack"/>
+	<record alias="ME_BEA_B1_Fatman_None_Choke_EndKneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59021013" level="1" type="kneel"/>
+	<record alias="ME_BEA_B1_Fatman_None_Choke_Feedback_link" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59021014" level="1" type="link"/>
+	<record alias="ME_BEA_B1_Fatman_None_Swing_damage" id="59021021" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B1_Fatman_None_Area360_damage" id="59021031" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B1_Fatman_None_Stab_damage" id="59021041" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B1_Fatman_None_Inhalation_dispelattribute" id="59021051" level="1" type="dispel-attribute"/>
+	<record alias="ME_BEA_B1_Fatman_None_Inhalation_Recall2Caster" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59021052" level="1" type="recall-to-caster"/>
+	<record alias="ME_BEA_B1_Fatman_None_Inhalation_link" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59021053" level="1" type="link"/>
+	<record alias="ME_BEA_B1_Fatman_None_Throw_G_damage" id="59021061" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B1_Fatman_None_Throw_G_damage_Sim" id="59021062" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B1_Fatman_None_Throw_S_damage" id="59021071" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B1_Fatman_None_Throw_S_damage_Sim" id="59021072" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B1_Fatman_None_Jump_damage" id="59021081" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B1_Fatman_None_DownAttack_Q3" attribute-1="퀘스트-3" id="59021090" level="1" type="Modify-Ability-72"/>
+	<record alias="ME_BEA_B1_Fatman_None_DownAttack_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59021091" level="1" type="knockback"/>
+	<record alias="ME_BEA_B1_Fatman_None_DownAttack_knockback_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59021092" level="1" type="down"/>
+	<record alias="ME_BEA_B1_Fatman_None_MultiChop_damage" id="59021101" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B1_Fatman_None_MultiChop_Knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59021102" level="1" type="knockback"/>
+	<record alias="ME_BEA_B1_Fatman_None_MultiChop_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59021103" level="1" type="down"/>
+	<record alias="ME_BEA_B1_Fatman_None_Strike_G_damage" id="59021111" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B1_Fatman_None_Strike_G_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59021112" level="1" type="knockback"/>
+	<record alias="ME_BEA_B1_Fatman_None_Strike_G_kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59021113" level="1" type="kneel"/>
+	<record alias="ME_BEA_B1_Fatman_None_Spin_S_damage" id="59021121" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B1_Fatman_None_Spin_S_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59021122" level="1" type="knockback"/>
+	<record alias="ME_BEA_B1_Fatman_None_Spin_S_knockback_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59021123" level="1" type="down"/>
+	<record alias="ME_BEA_B1_Fatman_None_Spin_S_Bounce2" id="59021124" level="1" type="Modify-Ability-10"/>
+	<record alias="ME_BEA_B1_Fatman_None_Spin_S_Bounce" function-1="front-bounce" function-2="back-bounce" id="59021125" level="1" type="Modify-Ability-10"/>
+	<record alias="ME_BEA_B1_Fatman_None_Spin_S_StunStart" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-parry" id="59021126" level="1" type="Modify-ability-72"/>
+	<record alias="ME_BEA_B1_Fatman_None_Spin_S_Stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59021127" level="1" type="stun"/>
+	<record alias="ME_BEA_B1_Fatman_None_Spin_S_StunStart_Dispel" id="59021128" level="1" type="dispel-type"/>
+	<record alias="ME_BEA_B1_Fatman_None_Slap_S_damage" id="59021130" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B1_Fatman_None_Slap_S_Target" id="59021134" level="1" type="tumbling"/>
+	<record alias="ME_BEA_B1_Fatman_None_Slap_S_Caster" id="59021135" level="1" type="tumbling"/>
+	<record alias="ME_BEA_B1_Fatman_None_SilverGloss_NPC" attribute-1="멍해짐" id="59021160" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_BEA_B1_Fatman_None_GoldGloss_NPC" attribute-1="얼어붙음" id="59021161" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_BEA_B1_Fatman_None_GoldStatue_Down" attribute-1="다운" attribute-2="행동불가" attribute-3="도망" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59021163" level="1" type="down"/>
+	<record alias="ME_BEA_B1_Fatman_None_SliverStatue_Down" attribute-1="다운" attribute-2="행동불가" attribute-3="도망" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59021164" level="1" type="down"/>
+	<record alias="ME_BEA_B1_Fatman_None_GoldWeb" attribute-1="얼어붙음" id="59021165" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_BEA_B1_Fatman_None_GoldStatue" attribute-1="행동불가" attribute-2="보스-1" function-1="immune-damage" function-2="immune-debuff" function-3="block-move" function-4="block-rotate" function-5="block-skill" id="59021166" level="1" type="Modify-Ability-140"/>
+	<record alias="ME_BEA_B1_Fatman_None_GoldGloss1" attribute-1="얼어붙음" id="59021167" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_BEA_B1_Fatman_None_Invincible_Gold" attribute-1="퀘스트-3" id="59021168" level="1" type="Modify-Ability-140"/>
+	<record alias="ME_BEA_B1_Fatman_None_SilverWeb" attribute-1="멍해짐" id="59021169" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_BEA_B1_Fatman_None_SilverStatue" attribute-1="행동불가" attribute-2="보스-1" function-1="immune-damage" function-2="immune-debuff" function-3="block-move" function-4="block-rotate" function-5="block-skill" id="59021170" level="1" type="Modify-Ability-140"/>
+	<record alias="ME_BEA_B1_Fatman_None_SilverGloss1" attribute-1="멍해짐" id="59021171" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_BEA_B1_Fatman_None_Invincible_Silver" attribute-1="퀘스트-3" id="59021172" level="1" type="Modify-Ability-140"/>
+	<record alias="ME_BEA_B1_Fatman_None_Web_SpeedDown" attribute-1="감속" function-1="block-hyper" id="59021177" level="1" type="Modify-Ability-32"/>
+	<record alias="ME_BEA_B1_Fatman_None_Invincible_Gold_Invin" attribute-1="퀘스트-3" function-1="immune-debuff" id="59021240" level="1" type="Modify-Ability-140"/>
+	<record alias="ME_BEA_B1_Fatman_None_Invincible_Silver_Invin" attribute-1="퀘스트-3" function-1="immune-debuff" id="59021250" level="1" type="Modify-Ability-140"/>
+	<record alias="ME_BEA_B1_Fatman_None_JumpAttack_damage" id="59021260" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B2_Valak_None_Ghost_Poison_Valak" id="59021500" level="1" type="Modify-ability-71"/>
+	<record alias="ME_BEA_B2_Valak_None_Ghost_Ice_Valak" id="59021501" level="1" type="Modify-ability-71"/>
+	<record alias="ME_BEA_B2_Valak_None_Ghost_Fire_Valak" id="59021502" level="1" type="Modify-ability-71"/>
+	<record alias="ME_BEA_B2_Valak_None_Ghost_Die_damage" id="59021503" level="1" type="hp-damage"/>
+	<record alias="ME_BEA_B2_Valak_None_Smash_damage" id="59021505" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B2_Valak_None_MultiSmash_damage" id="59021510" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningDagger_damage" id="59021520" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningDagger_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59021521" level="1" type="knockback"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningDagger_kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59021522" level="1" type="kneel"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningBolt_damage" id="59021530" level="1" type="force-attack"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningBolt_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59021531" level="1" type="knockback"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningBolt_kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59021532" level="1" type="kneel"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningBolt_Knockback2M" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59021533" level="1" type="knockback"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningBolt_damage3" id="59021534" level="1" type="force-attack"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningRise_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59021540" level="1" type="knockback"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningRise_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59021541" level="1" type="down"/>
+	<record alias="ME_BEA_B2_Valak_None_Chop_damage" id="59021550" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B2_Valak_None_Chop_LightingFeedback" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59021551" level="1" type="stun"/>
+	<record alias="ME_BEA_B2_Valak_None_Jump_damage" id="59021560" level="1" type="force-attack"/>
+	<record alias="ME_BEA_B2_Valak_None_Jump_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59021561" level="1" type="knockback"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningField_damage" id="59021570" level="1" type="force-attack"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningField_damage_Sim" id="59021571" level="1" type="force-attack"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningSpear1_damage" id="59021580" level="1" type="force-attack"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningNova_CastingFlag" id="59021600" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningNova_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59021602" level="1" type="knockback"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningNova_FrontDown" attribute-1="다운" attribute-2="행동불가" attribute-3="혼절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59021603" level="1" type="swoon"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningNova_CasterImmune" function-1="immune-damage" function-2="immune-debuff" id="59021604" level="1" type="Modify-Ability-140"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningSpear_ImmuneDispel" id="59021606" level="1" type="dispel-type"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningSpear_CounterDispel" attribute-1="퀘스트-3" id="59021607" level="1" type="dispel-type"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningSpear_Counter_damage1" id="59021611" level="1" type="force-attack"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningSpear_Counter_damage2" id="59021612" level="1" type="force-attack"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningSpear_Counter_damage3" id="59021613" level="1" type="force-attack"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningSpear_Counter_damage4" id="59021614" level="1" type="force-attack"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningSpear_Counter_damage5" id="59021615" level="1" type="force-attack"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningSpear_Counter_damage6" id="59021616" level="1" type="force-attack"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningSpear_Counter_damage7" id="59021617" level="1" type="force-attack"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningSpear_Counter_damage8" id="59021618" level="1" type="force-attack"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningSpear_Counter_damage9" id="59021619" level="1" type="force-attack"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningSpear_Counter_damage10" id="59021620" level="1" type="force-attack"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningSpear_Counter_damage11" id="59021621" level="1" type="force-attack"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningSpear_Counter_damage12" id="59021622" level="1" type="force-attack"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningNova_Counter_Show1" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59021623" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningNova_Counter_Show2" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59021624" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningNova_Counter_Show3" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59021625" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningNova_Counter_Show4" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59021626" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningNova_Counter_Show5" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59021627" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningNova_Counter_Show6" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59021628" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningNova_Counter_Show7" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59021629" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningNova_Counter_Show8" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59021630" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningNova_Counter_Show9" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59021631" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningNova_Counter_Show10" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59021632" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningNova_Counter_Show11" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59021633" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningNova_Counter_Show12" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59021634" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningNova_Down1" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59021635" level="1" type="down"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningNova_Down2" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59021636" level="1" type="down"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningNova_Down3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59021637" level="1" type="down"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningNova_Down4" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59021638" level="1" type="down"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningNova_Down5" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59021639" level="1" type="down"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningNova_Down6" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59021640" level="1" type="down"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningNova_Down7" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59021641" level="1" type="down"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningNova_Down8" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59021642" level="1" type="down"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningNova_Down9" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59021643" level="1" type="down"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningNova_Down10" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59021644" level="1" type="down"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningNova_Down11" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59021645" level="1" type="down"/>
+	<record alias="ME_BEA_B2_Valak_None_LightningNova_Down12" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59021646" level="1" type="down"/>
+	<record alias="ME_BEA_B3_Flazard_None_embers" attribute-1="불" id="59022001" level="1" type="embers"/>
+	<record alias="ME_BEA_B3_Flazard_None_Frostbite" attribute-1="감속" attribute-2="얼음" function-1="block-hyper" id="59022002" level="1" type="Modify-Ability-8"/>
+	<record alias="ME_BEA_B3_Flazard_None_Flower_Count" id="59022007" level="1" type="Modify-ability-138"/>
+	<record alias="ME_BEA_B3_Flazard_None_MultiSmash_damage" id="59022010" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B3_Flazard_None_WindyMoonSlash_damage" id="59022020" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B3_Flazard_None_WindyMoonSlash_damage2" id="59022021" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B3_Flazard_None_VerticalCut_damage" id="59022030" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B3_Flazard_None_VerticalCut_Knockback2" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59022031" level="1" type="knockback"/>
+	<record alias="ME_BEA_B3_Flazard_None_VerticalCut_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59022032" level="1" type="down"/>
+	<record alias="ME_BEA_B3_Flazard_None_VerticalCut_knockback3" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59022033" level="1" type="knockback"/>
+	<record alias="ME_BEA_B3_Flazard_None_VerticalCut_kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59022034" level="1" type="kneel"/>
+	<record alias="ME_BEA_B3_Flazard_None_FireSword_damage" id="59022040" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B3_Flazard_None_FireSword_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59022041" level="1" type="knockback"/>
+	<record alias="ME_BEA_B3_Flazard_None_LowKick_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59022050" level="1" type="down"/>
+	<record alias="ME_BEA_B3_Flazard_None_LowKick_damage" id="59022051" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B3_Flazard_None_Pierce_damage" id="59022060" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B3_Flazard_None_Kick_damage" id="59022070" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B3_Flazard_None_Kick_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59022071" level="1" type="knockback"/>
+	<record alias="ME_BEA_B3_Flazard_None_SummonFlower_Q3" attribute-1="퀘스트-3" id="59022090" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_BEA_B3_Flazard_None_SummonFlower_Recall2Caster" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59022091" level="1" type="recall-to-caster"/>
+	<record alias="ME_BEA_B3_Flazard_None_SummonFlower_Inhalation" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59022092" level="1" type="link"/>
+	<record alias="ME_BEA_B3_Flazard_None_SummonFlower2_Q3" attribute-1="퀘스트-3" id="59022093" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_BEA_B3_Flazard_None_SummonFlower_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59022097" level="1" type="knockback"/>
+	<record alias="ME_BEA_B3_Flazard_None_WindyMoonSlash2_damage" id="59022100" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B3_Flazard_None_IceBurst_damage" id="59022110" level="1" type="force-attack"/>
+	<record alias="ME_BEA_B3_Flazard_None_IceBurst_damage_Sim" id="59022111" level="1" type="force-attack"/>
+	<record alias="ME_BEA_B3_Flazard_None_IceBurst_Fire_Miss" id="59022112" level="1" type="magnetic-seal"/>
+	<record alias="ME_BEA_B3_Flazard_None_FireBurst_damage" id="59022120" level="1" type="force-attack"/>
+	<record alias="ME_BEA_B3_Flazard_None_FireBurst_damage_Sim" id="59022121" level="1" type="force-attack"/>
+	<record alias="ME_BEA_B3_Flazard_None_FireBurst_Fire_Miss" id="59022122" level="1" type="magnetic-seal"/>
+	<record alias="ME_BEA_B3_Flazard_None_IceSpear_damage" id="59022130" level="1" type="force-attack"/>
+	<record alias="ME_BEA_B3_Flazard_None_FireSpear_damage" id="59022150" level="1" type="force-attack"/>
+	<record alias="ME_BEA_B3_Flazard_None_FireSim1_damage" id="59022170" level="1" type="force-attack"/>
+	<record alias="ME_BEA_B3_Flazard_None_FireSim1_damage_Sim" id="59022171" level="1" type="force-attack"/>
+	<record alias="ME_BEA_B3_Flazard_None_FireSim1_PCShow" id="59022172" level="1" type="Modify-ability-72"/>
+	<record alias="ME_BEA_B3_Flazard_None_SummonMarble_Q3" attribute-1="퀘스트-3" id="59022210" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_BEA_B3_Flazard_None_MarbleRush_damage" id="59022220" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B3_Flazard_None_MarbleRush_Parry" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59022221" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_BEA_B3_Flazard_None_MarbleRush_Parry_KillFlag" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59022222" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_BEA_B3_Flazard_None_MarbleRush_Arrived" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59022223" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_BEA_B3_Flazard_None_MarbleRush_Loop" id="59022224" level="1" type="Modify-Ability-140"/>
+	<record alias="ME_BEA_B3_Flazard_None_IceMultiGround_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59022230" level="1" type="knockback"/>
+	<record alias="ME_BEA_B3_Flazard_None_IceMultiGround_kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59022231" level="1" type="kneel"/>
+	<record alias="ME_BEA_B3_Flazard_None_Inhalation_Fire_Inhalation" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59022240" level="1" type="link"/>
+	<record alias="ME_BEA_B3_Flazard_None_Inhalation_Fire_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59022241" level="1" type="down"/>
+	<record alias="ME_BEA_B3_Flazard_None_Inhalation_Fire_damage" id="59022242" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B3_Flazard_None_Inhalation_Ice_Inhalation" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59022250" level="1" type="link"/>
+	<record alias="ME_BEA_B3_Flazard_None_Inhalation_Ice_damage" id="59022251" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B3_Flazard_None_Inhalation_Ice_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59022252" level="1" type="knockback"/>
+	<record alias="ME_BEA_B3_Flazard_None_Inhalation_MoveDispel" id="59022253" level="1" type="dispel-attribute"/>
+	<record alias="ME_BEA_B3_Flazard_None_Berserk_Inhalation" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59022260" level="1" type="link"/>
+	<record alias="ME_BEA_B3_Flazard_None_Berserk_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59022262" level="1" type="knockback"/>
+	<record alias="ME_BEA_B3_Flazard_None_Berserk_FrontDown" attribute-1="다운" attribute-2="행동불가" attribute-3="혼절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59022263" level="1" type="swoon"/>
+	<record alias="ME_BEA_B3_Flazard_None_Berserk_Recall2Caster" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59022264" level="1" type="recall-to-caster"/>
+	<record alias="ME_BEA_B3_Flazard_None_FlowerExplosion_Q3" attribute-1="퀘스트-3" id="59022270" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_BEA_B3_Flazard_None_FlowerTrasfer_Heal" attribute-1="퀘스트-3" id="59022271" level="1" type="hp-heal"/>
+	<record alias="ME_BEA_B3_Flazard_None_FlowerExplosion_Root" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="59022272" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_BEA_B3_Flazard_None_FlowerExplosion_Pcheal" id="59022273" level="1" type="hp-heal"/>
+	<record alias="ME_BEA_B3_Flazard_None_FlowerExplosion_bleeding" attribute-1="독" id="59022274" level="9" type="bleeding"/>
+	<record alias="ME_BEA_B3_Flazard_None_SPCharge_30p" attribute-1="치유" attribute-2="얼어붙음" id="59022275" level="1" type="interval-sp-heal-3"/>
+	<record alias="ME_BEA_B3_Flazard_None_SoulBlade_Buff" id="59022300" level="1" type="Modify-Ability-140"/>
+	<record alias="ME_BEA_B3_Flazard_None_SoulBlade_Dispel" id="59022301" level="1" type="dispel-type"/>
+	<record alias="ME_BEA_B3_Flazard_None_SoulBladeIce_Buff" id="59022302" level="1" type="Modify-Ability-140"/>
+	<record alias="ME_BEA_B3_Flazard_None_SoulBladeFire_Buff" id="59022303" level="1" type="Modify-Ability-140"/>
+	<record alias="ME_BEA_B3_Flazard_None_MarbleExplosion_damage" id="59022380" level="1" type="force-attack"/>
+	<record alias="ME_BEA_B3_Flazard_None_Marble_Dispel_Effect" id="59022390" level="1" type="dispel-type"/>
+	<record alias="ME_BEA_B4_JunoBoss_None_MultiHit_damage" id="59022400" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B4_JunoBoss_None_Dash_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59022410" level="1" type="knockback"/>
+	<record alias="ME_BEA_B4_JunoBoss_None_Dash_damage" id="59022411" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B4_JunoBoss_None_Area180_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59022420" level="1" type="knockback"/>
+	<record alias="ME_BEA_B4_JunoBoss_None_Area180_knockback3" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59022421" level="1" type="knockback"/>
+	<record alias="ME_BEA_B4_JunoBoss_None_BackLaser_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59022430" level="1" type="knockback"/>
+	<record alias="ME_BEA_B4_JunoBoss_None_BackLaser_damage" id="59022431" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B4_JunoBoss_None_Air_air" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59022440" level="1" type="midair-1"/>
+	<record alias="ME_BEA_B4_JunoBoss_None_Air_damage" id="59022441" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B4_JunoBoss_None_Area180_Ice_damage" id="59022450" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B4_JunoBoss_None_Area180_Ice_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59022451" level="1" type="knockback"/>
+	<record alias="ME_BEA_B4_JunoBoss_None_Area180_Ice_damage3" id="59022452" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B4_JunoBoss_None_Area180_Ice_knockback3" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59022453" level="1" type="knockback"/>
+	<record alias="ME_BEA_B4_JunoBoss_None_Feather_Ice_damage" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59022460" level="1" type="knockback"/>
+	<record alias="ME_BEA_B4_JunoBoss_None_Feather_Ice_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59022461" level="1" type="down"/>
+	<record alias="ME_BEA_B4_JunoBoss_None_Yell_damage" id="59022470" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B4_JunoBoss_None_Yell_damage_zone" id="59022471" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B4_JunoBoss_None_FlameFeather_damage" id="59022480" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_B4_JunoBoss_None_FlameFeather_damage_zone" id="59022481" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_R0_Snow_None_Rush_Arrived" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59024010" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_BEA_R0_Snow_None_Rush_damage" id="59024012" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEA_R0_Common_None_Ghost_Ice_Human" id="59024013" level="1" type="Modify-ability-71"/>
+	<record alias="ME_BEA_R0_Common_None_Ghost_Fire_Human" id="59024014" level="1" type="Modify-ability-71"/>
+	<record alias="ME_BEA_R0_Common_None_Ghost_Fire_SpeedUP" id="59024015" level="1" type="Modify-Ability-39"/>
+	<record alias="ME_BEA_R0_Common_None_Ghost_Ice_Freezing" attribute-1="이동불가" attribute-2="얼음" function-1="block-move" function-2="block-rotate" id="59024016" level="1" type="frostbite"/>
+	<record alias="ME_BEA_R0_Common_None_Ghost_Immotal" id="59024017" level="1" type="Modify-ability-71"/>
+	<record alias="ME_BEA_R0_Common_None_Ghost_Ice_JunoBoss" id="59024018" level="1" type="Modify-ability-71"/>
+	<record alias="ME_BEA_R0_Common_None_Ghost_Fire_JunoBoss" id="59024019" level="1" type="Modify-ability-71"/>
+	<record alias="MH_BEA_R0_ForceMaster_Deal_cold_missile_Unique_damage" id="59024040" level="1" type="force-attack"/>
+	<record alias="MH_BEA_N0_Common_None_Frost_Explosion_CountShow" id="59024050" level="1" type="Modify-ability-71"/>
+	<record alias="MH_BEA_N0_Common_None_Frost_Explosion_damage_fx" id="59024051" level="1" type="force-attack"/>
+	<record alias="MH_BEA_N0_Common_None_Frost_Explosion_Q3" attribute-1="퀘스트-3" id="59024052" level="1" type="Modify-Ability-69"/>
+</table>

@@ -1,0 +1,51 @@
+$SKILLFILTER_INTERFACE_VERSION=1
+
+# AIAgent에서 사용하는 스킬 필터 파일
+# 스킬 옵션을 변경한다.
+# KungFu Fighter (변경 시 재 학습이 필요함)
+
+# Common Action
+# @include_file
+@skillfilter_common.csv,
+
+# Skill Action
+#id(alias)	consume_sp	force_movable	ignore_effective	permit
+21000,		-1,			false,			false,				true
+21001,		-1,			false,			false,				true
+21002,		-2,			false,			false,				true
+21005,		-3,			false,			false,				true
+21007,		-2,			false,			false,				true
+21409,		-3,			false,			false,				true
+21019,		-2,			false,			false,				true
+21430,		-2,			false,			false,				false
+21053,		2,			false,			false,				true
+21060,		2,			false,			false,				true
+21065,		2,			false,			false,				true
+21070,		-2,			false,			false,				true
+21090,		-2,			false,			false,				true
+21106,		-1,			false,			false,				true
+21108,		2,			false,			false,				true
+21110,		2,			false,			false,				true
+21111,		2,			false,			false,				true
+21312,		2,			false,			false,				true
+21114,		2,			false,			false,				true
+21115,		1,			false,			true,				true
+21116,		1,			false,			false,				true
+21136,		2,			false,			false,				true
+21142,		-1,			false,			false,				true
+21144,		3,			false,			false,				true
+21145,		-3,			false,			false,				true
+21175,		0,			false,			false,				false
+21180,		2,			false,			false,				true
+21181,		1,			false,			false,				true
+21182,		3,			false,			false,				true
+21205,		-3,			false,			false,				true
+21206,		-3,			false,			false,				true
+21208,		-3,			false,			false,				true
+21209,		-3,			false,			false,				true
+21210,		-3,			false,			false,				true
+21355,		-2,			false,			false,				true
+21256,		-3,			false,			false,				true
+21385,		-1,			false,			false,				true
+21406,		-1,			false,			false,				true
+21619,		1,			false,			false,				true

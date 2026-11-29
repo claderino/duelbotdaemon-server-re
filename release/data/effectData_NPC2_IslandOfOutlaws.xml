@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="effect" version="0.237">
+	<record alias="SW_IO_B5_YeonHwaLin_HeelStamp_cast" id="59061010" level="1" type="Modify-Ability-136"/>
+	<record alias="SW_IO_B5_YeonHwaLin_HeelStamp_Q3" attribute-1="퀘스트-3" id="59061011" level="1" type="Modify-Ability-136"/>
+	<record alias="SW_IO_B5_YeonHwaLin_Bind" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="59061070" level="1" type="Modify-Ability-29"/>
+	<record alias="SW_IO_B5_YeonHwaLin_Die_Show" id="59061080" level="1" type="instantaneous-death"/>
+	<record alias="SW_IO_Die_Show" id="59061081" level="1" type="instantaneous-death"/>
+	<record alias="SW_IO_Cat_Die_Show" id="59061082" level="1" type="instantaneous-death"/>
+	<record alias="SW_IO_B5_YeonHwaLin_BackStep_tumbling" id="59061150" level="1" type="tumbling"/>
+	<record alias="SW_IO_B5_YeonHwaLin_AnchorThrow_Q3" attribute-1="퀘스트-3" id="59061160" level="1" type="Modify-Ability-138"/>
+	<record alias="SW_IO_B5_Dummy_AnchorRush_bleed" id="59061170" level="9" type="interval-hp-damage"/>
+	<record alias="SW_IO_B5_Dummy_AnchorRush_flag" id="59061171" level="1" type="Modify-Ability-135"/>
+	<record alias="SW_IO_B5_YeonHwaLin_TurretThrow_cast" id="59061180" level="1" type="Modify-Ability-139"/>
+	<record alias="SW_IO_B5_YeonHwaLin_TurretThrow_Q3" attribute-1="퀘스트-3" id="59061181" level="1" type="Modify-Ability-139"/>
+	<record alias="SW_IO_B5_YeonHwaLin_SlowSnipe_castshow" id="59061230" level="1" type="Modify-Ability-71"/>
+	<record alias="SW_IO_B5_YeonHwaLin_SlowSnipe_castshow_dispel" id="59061231" type="dispel-type"/>
+	<record alias="SW_IO_B5_YeonHwaLin_QuickSnipe_show" id="59061240" level="1" type="Modify-Ability-72"/>
+	<record alias="SW_IO_B5_YeonHwaLin_QuickSnipe_show_dispel" id="59061241" type="dispel-type"/>
+	<record alias="SW_IO_B5_YeonHwaLin_QuickSnipe_Q3" attribute-1="퀘스트-3" id="59061242" level="1" type="Modify-Ability-139"/>
+	<record alias="SW_IO_B5_Cat_Heal_Heal" id="59061270" level="1" type="hp-heal"/>
+	<record alias="SW_IO_B5_Cat_Crouch_shield" id="59065330" level="1" type="modify-ability-38"/>
+	<record alias="SW_IO_B5_Cat_Crouch_Heal" id="59065331" level="1" type="hp-heal"/>
+	<record alias="SW_IO_B2_YukSonFich_IceSmog_Frostbite" attribute-1="이동불가" attribute-2="얼음" function-1="block-move" function-2="block-rotate" id="59061510" level="1" type="frostbite"/>
+	<record alias="SW_IO_B2_YukSonFich_Drunken_Out_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59061780" level="1" type="knockback"/>
+	<record alias="SW_IO_B3_FishmanC_Camera_Show" id="59061850" level="1" type="Modify-Ability-71"/>
+	<record alias="SW_IO_B3_FishmanC_Camera_Show2" id="59061851" level="1" type="Modify-Ability-71"/>
+	<record alias="SW_IO_B3_FishmanCBoss_Rush_Arrived" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59061890" level="1" type="Modify-Ability-69"/>
+	<record alias="SW_IO_B3_FishmanCBoss_Rush_Flag" attribute-1="퀘스트-3" function-1="block-parry" function-2="block-dodge" function-3="block-rotate" id="59061891" level="1" type="Modify-Ability-69"/>
+	<record alias="SW_IO_B3_FishmanCBoss_Rush_Cancel" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59061892" level="1" type="Modify-Ability-69"/>
+	<record alias="SW_IO_B3_FishmanCBoss_Rush_BurrowOut" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59061893" level="1" type="Modify-Ability-69"/>
+	<record alias="SW_IO_B3_FishmanC_Staydown" id="59061894" level="1" type="modify-ability-71"/>
+	<record alias="SW_IO_B3_FishmanC_Staydown2" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59061895" level="1" type="down"/>
+	<record alias="SW_IO_B3_FishmanCBoss_Rush_damage" id="59061896" level="1" type="melee-physical-attack"/>
+	<record alias="SW_IO_B3_FishmanCBoss_Rush_immune_damage" attribute-1="무적" function-1="immune-damage" id="59061897" level="1" type="invincible"/>
+	<record alias="SW_IO_B3_FishmanCBoss_LightningExplosion_stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59061910" level="1" type="stun"/>
+	<record alias="SW_IO_B3_FishmanCBoss_LightningExplosion_stun2" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59061911" level="1" type="stun"/>
+	<record alias="SW_IO_B3_FishmanCBoss_MultiSmash_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59061940" level="1" type="knockback"/>
+	<record alias="SW_IO_B4_DongJinA_BackStep_Tumbling" id="59065110" level="1" type="tumbling"/>
+	<record alias="SW_IO_B4_DongJinA_BackStep2_Tumbling" id="59065140" level="1" type="tumbling"/>
+	<record alias="SW_IO_B4_DongJinA_BombThrow2_Dot" attribute-1="독" id="59065150" level="9" type="bleeding"/>
+	<record alias="SW_IO_B4_DongJinA_FlashExplosion_Flash" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59065190" level="1" type="flash"/>
+	<record alias="SW_IO_B4_DongJinA_FlashExplosion_Kneel" attribute-1="얼어붙음" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59065191" level="1" type="Modify-Ability-136"/>
+	<record alias="SW_IO_B3_Dummy_Wave_Immume" attribute-1="얼어붙음" id="59065200" level="1" type="Modify-Ability-171"/>
+	<record alias="SW_IO_B3_Dummy_LowWave_Dot" id="59065201" level="9" type="interval-hp-damage"/>
+	<record alias="SW_IO_B3_FishmanCBoss_attachArmour" id="59065220" level="1" type="Modify-Ability-136"/>
+	<record alias="SW_IO_B3_FishmanCBoss_shield1" id="59065230" level="1" type="Modify-Ability-38"/>
+	<record alias="SW_IO_B3_FishmanCBoss_shield1_dispel" id="59065231" level="1" type="dispel-type"/>
+	<record alias="SW_IO_B3_FishmanCBoss_shield2" id="59065232" level="1" type="Modify-Ability-72"/>
+	<record alias="SW_IO_B3_FishmanCBoss_shield2_dispel" id="59065233" level="1" type="dispel-type"/>
+	<record alias="SW_IO_B3_Dummy_FishingGut_flag" attribute-1="퀘스트-3" id="59065240" level="1" type="Modify-Ability-140"/>
+	<record alias="SW_IO_B3_Dummy_FishingGut_flag_dispel" id="59065241" level="1" type="dispel-type"/>
+	<record alias="SW_IO_B3_FishmanCBoss_DetachArmour" id="59065250" level="1" type="dispel-type"/>
+	<record alias="SW_IO_B3_FishmanCBoss_Boss_flag" id="59065251" level="1" type="Modify-Ability-135"/>
+	<record alias="SW_IO_B3_FishmanCBoss_Boss_flag_dispel" id="59065252" level="1" type="dispel-type"/>
+	<record alias="SW_IO_B4_DongJinA_Sliding_shoot_Berserk_kneel" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59065420" level="1" type="kneel"/>
+	<record alias="SW_IO_B1_SoulFighter_Attack_Forcebuff_Heal" id="59065470" level="1" type="hp-heal"/>
+</table>

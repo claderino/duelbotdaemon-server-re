@@ -1,0 +1,664 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="effect" version="0.237">
+	<record alias="Summoned_Common_Stance_Command" id="16000020" level="1" type="stance"/>
+	<record alias="Summoned_Common_Stance_Follow" id="16000021" level="1" type="stance"/>
+	<record alias="Summoner_Common_Dispel_Block" id="16000022" level="1" type="dispel-attribute"/>
+	<record alias="Summoner_Common_Hide_3000ms" attribute-1="은신" id="16000023" level="1" type="hide"/>
+	<record alias="Summoner_Common_Dispel_Moveblock_Swoon" id="16000024" level="1" type="dispel-attribute"/>
+	<record alias="Summoner_Common_Dispel_skillblock_stum_down_kneel" id="16000025" level="1" type="dispel-attribute"/>
+	<record alias="Summoner_Common_hateup1" id="16000026" level="1" type="desire-increase"/>
+	<record alias="Summoner_Common_Dispel_Moveblock" id="16000027" level="1" type="dispel-attribute"/>
+	<record alias="Summoner_Common_Skillblock" function-1="block-skill" id="16000028" level="2" type="Modify-Ability-1"/>
+	<record alias="Summoned_hp_damage_10p" id="26304020" level="1" type="hp-damage"/>
+	<record alias="Summoned_hp_damage_20p" id="26304021" level="1" type="hp-damage"/>
+	<record alias="Summoned_hp_damage_30p" id="26304022" level="1" type="hp-damage"/>
+	<record alias="Summoned_Dispel_Additional_Hp" id="26304023" level="1" type="dispel-type"/>
+	<record alias="Summoner_Common_MoveBlock_500ms" function-1="block-rotate" function-2="block-move" function-3="block-parry" function-4="block-dodge" id="26304024" level="1" type="Modify-Ability-1"/>
+	<record alias="Summoned_Summon_Abnormal_Immune_600ms" function-1="block-parry" function-2="block-dodge" id="16300012" level="1" type="Modify-Ability-9"/>
+	<record alias="Summoned_Summon_Abnormal_Immune_800ms" function-1="block-parry" function-2="block-dodge" id="16300011" level="1" type="Modify-Ability-9"/>
+	<record alias="Summoned_Summon_Air_Immune_600ms" id="16300014" level="1" type="Modify-Ability-22"/>
+	<record alias="Summoned_Summon_Air_Immune_800ms" id="16300013" level="1" type="Modify-Ability-22"/>
+	<record alias="Summoned_Summon_BurningFist_Lv1_Damage" id="16214011" level="1" type="melee-physical-attack"/>
+	<record alias="Summoned_Summon_Tackle_Chain_Lv1_Damage" id="16303020" level="1" type="melee-physical-attack"/>
+	<record alias="Summoned_Summon_ChainTackle_Immune_1000ms" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="16303012" level="1" type="Modify-Ability-122"/>
+	<record alias="Summoned_Summon_ChainTackle_Immune_400ms" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="16303011" level="1" type="Modify-Ability-122"/>
+	<record alias="Summoned_Summon_ChainTackle_Immune_600ms" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="16303013" level="1" type="Modify-Ability-122"/>
+	<record alias="Summoned_Summon_CPR_Immune_1700ms" function-1="immune-debuff" function-2="block-parry" function-3="block-dodge" function-4="block-bounce" id="16220021" level="1" type="Modify-Ability-82"/>
+	<record alias="Summoned_Summon_CPR_Immune_300ms" function-1="immune-debuff" function-2="block-parry" function-3="block-dodge" function-4="block-bounce" id="16220023" level="1" type="Modify-Ability-82"/>
+	<record alias="Summoned_Summon_CPR_Immune_5200ms" function-1="immune-debuff" function-2="block-parry" function-3="block-dodge" function-4="block-bounce" id="16220022" level="1" type="Modify-Ability-82"/>
+	<record alias="Summoned_Summon_CPR_Lv1_Tumbling" id="16220011" level="1" type="tumbling"/>
+	<record alias="Summoned_Summon_Crouch_Lv1_Def_Buff" function-1="block-dodge" function-2="block-bounce" function-3="block-parry" function-4="immune-debuff" id="26209021" level="1" type="Modify-Ability-75"/>
+	<record alias="Summoned_Summon_Crouch_Lv1_Hp_Heal" id="26209022" level="1" type="hp-heal"/>
+	<record alias="Summoned_Summon_Crouch_Lv1_Sp_Heal" attribute-1="치유" id="26209023" level="1" type="interval-sp-heal"/>
+	<record alias="Summoner_Summon_Foxtail_Lv1_IRG28" id="26209024" level="1" type="initialize-recycle-group"/>
+	<record alias="Summoned_Summon_Crouch_Friend_AdditionalHP" id="26209041" level="1" type="additional-hp"/>
+	<record alias="Summoned_Summon_Crouch_Friend_HatePowerDown" id="26209051" level="1" type="Modify-Ability-117"/>
+	<record alias="Summoned_Summon_Crouch_Friend_Immediately_Exec" attribute-1="난무" id="26209052" level="1" type="immediately-exec"/>
+	<record alias="Summoned_Summon_Crouch_Lv1_HPRegen" id="16209012" level="1" type="hp-heal"/>
+	<record alias="Summoned_Summon_Crouch_Lv1_Provoke" id="16209013" level="1" type="provocation"/>
+	<record alias="Summoned_Summon_Crouch_Lv1_Provoke_Final" id="16209014" level="1" type="provocation"/>
+	<record alias="Summoned_Summon_Crouch_Master_Hp_Transfer" id="26209031" level="1" type="Modify-Ability-75"/>
+	<record alias="Summoned_Summon_Escort_Lv1_Immune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="16217011" level="1" type="Modify-Ability-82"/>
+	<record alias="Summoned_Summon_Escort_Lv1_ResultBlock" function-1="block-parry" function-2="block-dodge" function-3="block-bounce" id="16217012" level="1" type="binding-skill-step"/>
+	<record alias="Summoned_Summon_Explosion_Lv1_Air" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="16213013" level="1" type="midair-1"/>
+	<record alias="Summoned_Summon_Explosion_Lv1_Damage" id="16213012" level="1" type="melee-physical-attack"/>
+	<record alias="Summoned_Summon_Explosion_Lv1_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="16213011" level="1" type="down"/>
+	<record alias="Summoned_Summon_Explosion_Lv1_Down_NoDamage" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="26213015" level="1" type="down"/>
+	<record alias="Summoned_Summon_Explosion_Lv1100_Damage" id="16213014" level="1" type="melee-physical-attack"/>
+	<record alias="Summoned_Summon_Explosion_0030_Damage" id="26213016" level="1" type="melee-physical-attack"/>
+	<record alias="Summoned_Summon_Explosion_0030_Damage_Nuke" id="26213017" level="1" type="melee-physical-attack"/>
+	<record alias="Summoned_Summon_Flap_Lv1_Immune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="26215015" level="1" type="Modify-Ability-82"/>
+	<record alias="Summoned_Summon_Flap_Lv1_air" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="16216012" level="1" type="midair-3"/>
+	<record alias="Summoned_Summon_Flap_Lv1_Damage" id="16216011" level="1" type="melee-physical-attack"/>
+	<record alias="Summoner_Summon_Friendship_Lv12_Immune" id="26304041" level="1" type="Modify-Ability-9"/>
+	<record alias="Summoned_Summon_Grooming_Immune_1000ms" function-1="immune-debuff" function-2="block-parry" function-3="block-dodge" function-4="block-bounce" id="16219012" level="1" type="Modify-Ability-82"/>
+	<record alias="Summoned_Summon_Grooming_Lv1_help-restoration" id="16219011" level="1" type="help-restoration"/>
+	<record alias="Summoned_Summon_HammerImpact_Lv12_Damage" id="26211011" level="1" type="melee-physical-attack"/>
+	<record alias="Summoned_Summon_HammerImpact_Lv1_Damage_Plus" id="26211012" level="1" type="melee-physical-attack"/>
+	<record alias="Summoned_Summon_HammerImpact_Kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="26211013" level="1" type="kneel"/>
+	<record alias="Summoned_Summon_HammerImpact_Lv1_HP_Heal" id="26211014" level="1" type="hp-heal"/>
+	<record alias="Summoned_Summon_DanceAttack_Lv12_Hp_Heal" id="26211015" level="1" type="hp-heal"/>
+	<record alias="Summoned_Summon_DanceAttack_Lv12_Damage" id="26211016" level="1" type="melee-physical-attack"/>
+	<record alias="Summoned_Summon_DanceAttack_Lv12_Damage_Plus" id="26211017" level="1" type="melee-physical-attack"/>
+	<record alias="Summoned_Summon_HammerSmack_Basic_Damage" id="26224012" level="1" type="melee-physical-attack"/>
+	<record alias="Summoned_Summon_HammerSmack_Basic_Damage_hp_heal" id="26224011" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Summoned_Summon_HammerSmack_Lv1_Damage" id="16218011" level="1" type="melee-physical-attack"/>
+	<record alias="Summoned_Summon_HammerSpin_Lv1_Damage" id="16210011" level="1" type="melee-physical-attack"/>
+	<record alias="Summoned_Summon_HammerSpin_Lv1_embers_explosion" id="16210012" level="1" type="embers-explosion"/>
+	<record alias="Summoned_Summon_HammerSpin_Lv1_Knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="16210013" level="1" type="knockback"/>
+	<record alias="Summoned_Summon_HeadButt_Lv1_Damage" id="16208011" level="1" type="melee-physical-attack"/>
+	<record alias="Summoned_Summon_HeadButt_Lv1_extend-link" id="16208012" level="1" type="extend-link"/>
+	<record alias="Summoned_Summon_HeadButt_Lv1_ResetCool" id="16208013" level="1" type="initialize-recycle-group"/>
+	<record alias="Summoned_Summon_HeavyAttack_Lv1_Dmg" id="16430011" level="1" type="melee-physical-attack"/>
+	<record alias="Summoned_Summon_HeavyAttack_Recycle_Reset" id="26211035" level="1" type="initialize-recycle-group"/>
+	<record alias="Summoned_Summon_HeavyAttack_Lv1_Dmg_Plus" id="26211036" level="1" type="melee-physical-attack"/>
+	<record alias="Summoned_Summon_NormalAttack_CriticalUp_Buff" id="26201021" level="1" type="Modify-Ability-102"/>
+	<record alias="Summoned_Summon_NormalAttack_RearDash_Flag" id="26201031" level="1" type="Modify-Ability-17"/>
+	<record alias="Summoned_Summon_NormalAttack1_1000_Damage_Plus" id="26201011" level="1" type="melee-physical-attack"/>
+	<record alias="Summoned_Summon_NormalAttack1_Lv1_Damage" id="16201011" level="1" type="melee-physical-attack"/>
+	<record alias="Summoned_Summon_NormalAttack2_1000_Damage_Plus" id="26201012" type="melee-physical-attack"/>
+	<record alias="Summoned_Summon_NormalAttack2_Lv1_Damage" id="16204011" type="melee-physical-attack"/>
+	<record alias="Summoned_Summon_NormalAttack3_1000_Damage_Plus" id="26201013" type="melee-physical-attack"/>
+	<record alias="Summoned_Summon_NormalAttack3_Lv1_Damage" id="16205011" type="melee-physical-attack"/>
+	<record alias="Summoned_Summon_Planting_Bomb_Press_Cool_Reset" id="26202031" level="1" type="initialize-recycle-group"/>
+	<record alias="Summoned_Summon_Press_Lv1_casting" function-1="block-parry" function-2="block-perfect-parry" id="16206013" level="1" type="binding-skill-step"/>
+	<record alias="Summoned_Summon_Press_Lv1_dispel" id="16206012" level="1" type="dispel-attribute"/>
+	<record alias="Summoned_Summon_Press_Lv1_extend-link" id="16206015" level="1" type="extend-link"/>
+	<record alias="Summoned_Summon_Press_Lv1_Flag" function-1="block-parry" function-2="block-dodge" function-3="block-move" function-4="block-rotate" id="16206014" level="1" type="Modify-Ability-28"/>
+	<record alias="Summoned_Summon_Press_Lv1_Flag_critical" function-1="block-parry" function-2="block-dodge" id="16206016" level="1" type="Modify-Ability-28"/>
+	<record alias="Summoned_Summon_Press_Lv1_mount" attribute-1="클래스-11" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="16206011" level="1" type="link"/>
+	<record alias="Summoned_Summon_Press_Lv1_mount_4s" attribute-1="클래스-11" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="26206011" level="1" type="link"/>
+	<record alias="Summoned_Summon_Press_Lv1_HeadButt_Flag_2s" id="26206013" level="1" type="Modify-Ability-156"/>
+	<record alias="Summoned_Summon_Press_Lv1_HeadButt_Flag4s" id="26206014" level="1" type="Modify-Ability-156"/>
+	<record alias="Summoned_Summon_Press_Lv1_DefenceBlock_Down" id="26206015" level="1" type="Modify-Ability-75"/>
+	<record alias="Summoned_Summon_Press_Lv1_Damage" id="26206016" level="1" type="melee-physical-attack"/>
+	<record alias="Summoned_Summon_Press_Lv1_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="26206017" level="1" type="down"/>
+	<record alias="Summoned_Summon_Press_Lv1_Down_flag" id="26206018" level="1" type="Modify-Ability-113"/>
+	<record alias="Summoned_Summon_Press_Lv1_Defence_block" id="26206019" level="1" type="defence-block"/>
+	<record alias="Summoned_Summon_RagingWind_bounce_500ms" function-1="front-bounce" function-2="back-bounce" id="26201051" level="1" type="Modify-Ability-10"/>
+	<record alias="Summoned_Summon_RagingWind_Lv1_Damage" id="16300020" level="1" type="melee-physical-attack"/>
+	<record alias="Summoned_Summon_RagingWind_Dmg_Plus" id="16300022" level="1" type="melee-physical-attack"/>
+	<record alias="Summoned_Summon_RagingWind_Hurricane_flag" id="26201041" level="1" type="Modify-Ability-20"/>
+	<record alias="Summoned_Summon_RagingWind_Hurricane_flag_Dispel" id="26201042" level="1" type="dispel-type"/>
+	<record alias="Summoned_Summon_RagingWind_Hurricane_pull" attribute-1="행동불가" attribute-2="넉백" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-bounce" function-5="block-parry" id="26201043" level="1" type="recall-to-caster"/>
+	<record alias="Summoned_Summon_RagingWind_Short_Dmg" id="16300021" level="1" type="melee-physical-attack"/>
+	<record alias="Summoned_Summon_RearDash_Lv1_Immune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="16302011" level="1" type="Modify-Ability-122"/>
+	<record alias="Summoned_Summon_Sacrifice_Lv1_Death" id="16203011" type="instantaneous-death"/>
+	<record alias="Summoned_Summon_Sacrifice_Lv1_Immune_Debuff" function-1="immune-debuff" id="16203014" level="1" type="Modify-Ability-82"/>
+	<record alias="Summoned_Summon_Sacrifice_Lv1_Resurrection" attribute-1="클래스-12" id="16203012" level="1" type="resurrection"/>
+	<record alias="Summoned_Summon_Sacrifice_Lv1_Resurrection_blockact" function-1="block-move" function-2="block-rotate" function-3="block-skill" id="16203013" level="1" type="detection"/>
+	<record alias="Summoned_Summon_Sacrifice_Lv1_Immune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="16203015" level="1" type="Modify-Ability-4"/>
+	<record alias="Summoned_Summon_Scratch_Flash" id="26207021" level="1" type="flash"/>
+	<record alias="Summoned_Summon_Scratch_HealPowerDown_debuff" id="26207011" level="1" type="Modify-Ability-113"/>
+	<record alias="Summoned_Summon_Scratch_Lv1_Damage" id="16207011" level="1" type="melee-physical-attack"/>
+	<record alias="Summoned_Summon_Scratch_0400_Damage" id="26207012" level="1" type="melee-physical-attack"/>
+	<record alias="Summoned_Summon_Scratch_Lv1_DefenceBlock" id="16207014" level="1" type="Modify-Ability-75"/>
+	<record alias="Summoned_Summon_Scratch_Lv1_DefenceBlock_Down" id="16207015" level="1" type="Modify-Ability-75"/>
+	<record alias="Summoned_Summon_Scratch_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="16207016" level="1" type="down"/>
+	<record alias="Summoned_Summon_Scratch_Down_flag" id="16207017" level="1" type="Modify-Ability-113"/>
+	<record alias="Summoned_Summon_Scratch_Lv1_extend-link" id="16207012" level="1" type="extend-link"/>
+	<record alias="Summoned_Summon_Tackle_2000_Bounce_buff" function-1="front-bounce" id="26200011" level="1" type="Modify-Ability-10"/>
+	<record alias="Summoned_Summon_Tackle_2000_Bounce_buff_dispel" id="26200012" level="1" type="dispel-type"/>
+	<record alias="Summoned_Summon_Tackle_5000_Stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="26200031" level="1" type="stun"/>
+	<record alias="Summoned_Summon_Tackle_Chain_Lv1_stack" id="26200051" level="1" type="Modify-Ability-177"/>
+	<record alias="Summoned_Summon_Tackle_Dash_Block_8000ms" attribute-1="대시불가" function-1="block-hyper" id="26200021" level="1" type="dash-block"/>
+	<record alias="Summoned_Summon_Tackle_Lv1_Damage" id="16200012" level="1" type="melee-physical-attack"/>
+	<record alias="Summoned_Summon_Tackle_Lv1_Immune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="16200016" level="1" type="Modify-Ability-122"/>
+	<record alias="Summoned_Summon_Tackle_Lv1_Knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="16200011" level="1" type="knockback"/>
+	<record alias="Summoned_Summon_Tackle_Lv1_Provocation" id="16200013" level="1" type="provocation"/>
+	<record alias="Summoned_Summon_Tackle_Lv1_Stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="16200014" level="1" type="stun"/>
+	<record alias="Summoned_Summon_Tackle_SpeedDown_8000ms" attribute-1="감속" function-1="block-hyper" id="26200022" level="1" type="Modify-Ability-32"/>
+	<record alias="Summoner_Summon_Thornbus_Lv1_Dash_Block" attribute-1="대시불가" function-1="block-hyper" id="26110010" level="1" type="dash-block"/>
+	<record alias="Summoner_Summon_Thornbus_Lv1_Defence_block" id="26110011" level="1" type="defence-block"/>
+	<record alias="Summoned_Summon_ThornVine_BackHit_Dmg" id="26106061" level="1" type="force-attack"/>
+	<record alias="Summoned_Summon_ThornVine_Poison5_Dmg" id="26106062" level="1" type="force-attack"/>
+	<record alias="Summoned_Summon_ThornVine_BackHit_Poison5_Dmg" id="26106063" level="1" type="force-attack"/>
+	<record alias="Summoned_Summon_Thornbus_Flag" id="26106064" level="1" type="Modify-Ability-242"/>
+	<record alias="Summoned_Summon_Thornbus_Flag_4s" id="26106065" level="1" type="Modify-Ability-242"/>
+	<record alias="Summoned_Summon_Thornbus_Flag_3s" id="26106066" level="1" type="Modify-Ability-242"/>
+	<record alias="Summoned_Summon_ThornVine_Lv1_Dmg" id="16410011" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_ThornVine_DOT" id="26106067" level="2" type="interval-force-damage"/>
+	<record alias="Summoner_Summon_ThornVine_DOT_Lv2" id="26106068" level="2" type="interval-force-damage"/>
+	<record alias="Summoner_Summon_ThornVine_Kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="26106070" level="1" type="kneel"/>
+	<record alias="Summoner_Summon_ThornVine_Lv12_Dmg" id="26106071" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_ThornVine_Defence_block" id="26106072" level="1" type="Modify-Ability-75"/>
+	<record alias="Summoner_Summon_ThornVine_Recycle_reduce_9s" id="26106073" level="1" type="modify-recycle-time"/>
+	<record alias="Summoned_Summon_ThornVine_Lv21_Drain" id="26106074" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoned_Summon_ThornVine_Lv21_Back_Drain" id="26106075" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoned_Summon_ThornVine_Lv21_Drain_Plus" id="26106076" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoned_Summon_ThornVine_Lv21_Back_Drain_Plus" id="26106077" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoned_Summon_ThornVine_Lv1_Drain" id="26106078" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoned_Summon_ThornVine_Lv1_Drain_Plus" id="26106079" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoned_Summon_ThornVine_Lv1_HPHeal" id="26106080" level="1" type="hp-heal"/>
+	<record alias="Summoner_Summon_ThornVine_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="26106081" level="1" type="down"/>
+	<record alias="Summoner_Summon_ThornVine_SpinSkillBlock" id="26106082" level="1" type="Modify-Ability-175"/>
+	<record alias="Summoned_Summon_TurningSlash_Lv1_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="26202011" level="1" type="down"/>
+	<record alias="Summoned_Summon_TurningSlash_Lv1_Dash_Block" attribute-1="대시불가" function-1="block-hyper" id="26202021" level="1" type="dash-block"/>
+	<record alias="Summoned_Summon_TurningSlash_Lv1_Damage" id="16202012" level="1" type="melee-physical-attack"/>
+	<record alias="Summoned_Summon_TurningSlash_Lv1100_Damage" id="16202014" level="1" type="melee-physical-attack"/>
+	<record alias="Summoned_Summon_TurningSlash_Lv1_Slow" attribute-1="감속" function-1="block-hyper" id="26202022" level="1" type="Modify-Ability-32"/>
+	<record alias="Summoned_Summon_UpperCut_ember_extend" id="26215012" level="1" type="extend-effect"/>
+	<record alias="Summoned_Summon_UpperCut_Lv1_air" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="16215011" level="1" type="midair-1"/>
+	<record alias="Summoned_Summon_UpperCut_Lv1_airdetach" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="16215015" level="1" type="Modify-Ability-30"/>
+	<record alias="Summoned_Summon_UpperCut_Lv1_damage" id="16215013" level="1" type="melee-physical-attack"/>
+	<record alias="Summoned_Summon_UpperCut_Lv1_moveblock" function-1="block-move" id="16215014" level="1" type="buff-max-hp"/>
+	<record alias="Summoned_Summon_UpperCut_Lv1_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="16215012" level="1" type="stun"/>
+	<record alias="Summoned_Summon_UpperCut_poison_extend" id="26215011" level="1" type="extend-effect"/>
+	<record alias="Summoned_Summoned_PoisonBlow_Damage_noShow" id="26214012" level="1" type="melee-physical-attack"/>
+	<record alias="Summoned_Summoned_PoisonBlow_Damage_w_Show" id="26214011" level="1" type="melee-physical-attack"/>
+	<record alias="Summoned_Summoner_Friendship_Immune_1000ms" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="26304042" level="1" type="Modify-Ability-4"/>
+	<record alias="Summoner_Common_airDown" attribute-1="다운" attribute-2="행동불가" attribute-3="도망" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="16000040" level="1" type="down"/>
+	<record alias="Summoner_Common_Dispel_Down" id="16000032" level="1" type="dispel-type"/>
+	<record alias="Summoner_Common_dispel_Midair1" id="26215013" level="1" type="dispel-type"/>
+	<record alias="Summoner_Common_dispel_Midair3" id="26215014" level="1" type="dispel-type"/>
+	<record alias="Summoner_Common_Dmg_Rdc_dispel" id="16116016" level="1" type="dispel-type"/>
+	<record alias="Summoner_Common_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="16000049" level="1" type="down"/>
+	<record alias="Summoner_Common_hide_dispel" id="16000043" level="1" type="dispel-attribute"/>
+	<record alias="Summoner_Common_kneel_dispel" id="16000042" level="1" type="dispel-type"/>
+	<record alias="Summoner_Common_Mount_Swoon" attribute-1="행동불가" attribute-2="혼절" attribute-3="다운" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="16000034" level="1" type="swoon"/>
+	<record alias="Summoner_Common_Rdc_eventBuff_dispel" id="26109012" level="1" type="dispel-type"/>
+	<record alias="Summoner_Common_ResetCool_11" id="16000046" level="1" type="initialize-recycle-group"/>
+	<record alias="Summoner_Common_ResultBlock" function-1="block-parry" function-2="block-dodge" function-3="block-bounce" id="16000045" level="1" type="binding-skill-step"/>
+	<record alias="Summoner_Common_ResultBlockbyTime" function-1="block-parry" function-2="block-dodge" function-3="block-bounce" id="16000047" level="1" type="Modify-Ability-83"/>
+	<record alias="Summoner_Common_Rotate_Block" function-1="block-rotate" id="16000044" level="1" type="binding-skill-step"/>
+	<record alias="Summoner_Common_SkillCancel_Stun_Fake" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="16000054" level="1" type="Modify-Ability-29"/>
+	<record alias="Summoner_Common_Slow" id="16000048" level="1" type="Modify-Ability-84"/>
+	<record alias="Summoner_Common_SPDamage1" id="16000015" level="1" type="sp-damage"/>
+	<record alias="Summoner_Common_SPDamage1_Signal" id="16000061" level="1" type="sp-damage"/>
+	<record alias="Summoner_Common_SPDamage2" id="16000016" level="1" type="sp-damage"/>
+	<record alias="Summoner_Common_SPDamage2_Signal" id="16000062" level="1" type="sp-damage"/>
+	<record alias="Summoner_Common_SPDamage3" id="16000017" level="1" type="sp-damage"/>
+	<record alias="Summoner_Common_SPDamage3_Signal" id="16000063" level="1" type="sp-damage"/>
+	<record alias="Summoner_Common_SPDamage4" id="16000018" level="1" type="sp-damage"/>
+	<record alias="Summoner_Common_SPDamage4_Signal" id="16000064" level="1" type="sp-damage"/>
+	<record alias="Summoner_Common_SPHeal1" id="16000011" level="1" type="sp-heal"/>
+	<record alias="Summoner_Common_SPHeal1_Signal" id="16000050" level="1" type="sp-heal"/>
+	<record alias="Summoner_Common_SPHeal2" id="16000012" level="1" type="sp-heal"/>
+	<record alias="Summoner_Common_SPHeal2_Signal" id="16000051" level="1" type="sp-heal"/>
+	<record alias="Summoner_Common_SPHeal3" id="16000013" level="1" type="sp-heal"/>
+	<record alias="Summoner_Common_SPHeal3_Signal" id="16000052" level="1" type="sp-heal"/>
+	<record alias="Summoner_Common_SPHeal4" id="16000014" level="1" type="sp-heal"/>
+	<record alias="Summoner_Common_SPHeal4_Signal" id="16000053" level="1" type="sp-heal"/>
+	<record alias="Summoner_Common_stun_dispel" id="16000041" level="1" type="dispel-type"/>
+	<record alias="Summoner_Common_Swing_Flag" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-bounce" function-5="block-parry" id="16000033" level="1" type="Modify-Ability-38"/>
+	<record alias="Summoner_Common_Swoon" attribute-1="행동불가" attribute-2="혼절" attribute-3="다운" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="16000031" level="1" type="swoon"/>
+	<record alias="Summoner_Immune_Physical_Abnormal_100ms" attribute-1="중첩불가2" function-1="block-parry" function-2="block-dodge" id="26112028" level="1" type="Modify-Ability-9"/>
+	<record alias="Summoner_Logic_Flag_Check" attribute-1="조건만족" id="26106011" level="1" type="Modify-Ability-108"/>
+	<record alias="Summoner_Logic_Flag_Dispel" id="26106012" level="1" type="dispel-attribute"/>
+	<record alias="Summoner_Summon_AdditionalHP_Buff" id="26108031" level="1" type="additional-hp"/>
+	<record alias="Summoner_Summon_AdditionalHP_Buff2" id="26108032" level="1" type="additional-hp"/>
+	<record alias="Summoner_Summon_AdditionalHP_Stack" id="26108040" level="1" type="Modify-Ability-143"/>
+	<record alias="Summoner_Summon_BackStep_Recycle_Init" id="26108041" level="1" type="initialize-recycle-group"/>
+	<record alias="Summoner_Summon_BackwardRoll_5000_Tumbling" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="26137011" level="1" type="tumbling"/>
+	<record alias="Summoner_Summon_BackwardRoll_Additional_HP" id="26137021" level="1" type="additional-hp"/>
+	<record alias="Summoner_Summon_BackwardRoll_Lv1_Cooltime2_dispel" id="16113015" level="1" type="dispel-type"/>
+	<record alias="Summoner_Summon_BackwardRoll_Lv1_Tumbling" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="16113011" level="1" type="tumbling"/>
+	<record alias="Summoner_Summon_BackwardRoll_Lv1_Tumbling_Immune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="16113012" level="1" type="tumbling"/>
+	<record alias="Summoner_Summon_BackwardRoll_Lv1_Tumbling_Flag_1000ms" id="26113014" level="1" type="Modify-Ability-154"/>
+	<record alias="Summoner_Summon_BackwardRoll_Lv1_Tumbling_Flag" id="26113015" level="1" type="Modify-Ability-154"/>
+	<record alias="Summoner_Summon_BackwardRoll_Lv1_TumblingOnly_1000ms_10m" id="16113016" level="1" type="tumbling"/>
+	<record alias="Summoner_Summon_BackwardRoll_Lv1_Tumbling_Only" id="16113017" level="1" type="tumbling"/>
+	<record alias="Summoner_Summon_Burning_Pollen_0030_damage" id="26111051" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Burning_Pollen_0200_SimFinish" id="26111065" level="1" type="return-sim-skill"/>
+	<record alias="Summoner_Summon_Burning_Pollen_0300_SimFinish" id="26111066" level="1" type="return-sim-skill"/>
+	<record alias="Summoner_Summon_Burning_Pollen_0400_SimFinish" id="26111067" level="1" type="return-sim-skill"/>
+	<record alias="Summoner_Summon_Burning_Pollen_0500_SimFinish" id="26111068" level="1" type="return-sim-skill"/>
+	<record alias="Summoner_Summon_Burning_Pollen_1000_SimFinish" id="26111061" level="1" type="return-sim-skill"/>
+	<record alias="Summoner_Summon_Burning_Pollen_2000_SimFinish" id="26111062" level="1" type="return-sim-skill"/>
+	<record alias="Summoner_Summon_Burning_Pollen_4000_SimFinish" id="26111063" level="1" type="return-sim-skill"/>
+	<record alias="Summoner_Summon_Burning_Pollen_5000_SimFinish" id="26111064" level="1" type="return-sim-skill"/>
+	<record alias="Summoner_Summon_Burning_Pollen_Basic_SimFinish" id="26111060" level="1" type="return-sim-skill"/>
+	<record alias="Summoner_Summon_Burning_Pollen_Lv0100_SimFinish" id="16130013" level="1" type="return-sim-skill"/>
+	<record alias="Summoner_Summon_Burning_Pollen_Lv1_damage" id="16130010" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Burning_Pollen_Lv1_Dispel" id="16111011" level="1" type="dispel-type"/>
+	<record alias="Summoner_Summon_Burning_Pollen_Lv1_SimFinish" id="16130011" level="1" type="return-sim-skill"/>
+	<record alias="Summoner_Summon_Burning_Pollen_Lv1100_SimFinish" id="16130012" level="1" type="return-sim-skill"/>
+	<record alias="Summoner_Summon_Butterfly_Lv21_damage" id="26101052" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Butterfly_Lv1_damage" id="16102011" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Butterfly_Lv1_DOT" attribute-1="맹독" id="16102012" level="1" type="interval-force-damage"/>
+	<record alias="Summoner_Summon_Butterfly_Lv1000_DOT" attribute-1="맹독" id="16102013" level="2" type="interval-force-damage"/>
+	<record alias="Summoner_Summon_R_Combo_Int_Sp_Heal" attribute-1="치유" id="26102013" level="1" type="interval-sp-heal"/>
+	<record alias="Summoner_Summon_CatGlass_0040_CriticalUpBuff" id="26104031" level="1" type="Modify-Ability-102"/>
+	<record alias="Summoner_Summon_CatGlass_0050_CriticalUpBuff_Stackable" id="26104032" level="1" type="Modify-Ability-102"/>
+	<record alias="Summoner_Summon_CatGlass_0400_AttackBuff" id="26104013" level="1" type="Modify-Ability-77"/>
+	<record alias="Summoner_Summon_CatGlass_0400_DefendUpBuff" id="26104021" level="1" type="Modify-Ability-38"/>
+	<record alias="Summoner_Summon_CatGlass_0500_AttackBuff_sp_Heal" id="26104014" level="1" type="Modify-Ability-77"/>
+	<record alias="Summoner_Summon_CatGlass_0500_DefendUpBuff_stackable" id="26104022" level="1" type="Modify-Ability-38"/>
+	<record alias="Summoner_Summon_CatGlass_2000_Heal" id="26104011" level="1" type="hp-heal"/>
+	<record alias="Summoner_Summon_CatGlass_4000_DefendUpBuff" id="26104012" level="1" type="Modify-Ability-146"/>
+	<record alias="Summoner_Summon_CatGlass_Lv1_AoEDefendUpBuff" id="26104015" level="1" type="Modify-Ability-146"/>
+	<record alias="Summoner_Summon_CatGlass_Lv1_Hp_Heal" id="16104011" level="1" type="hp-heal"/>
+	<record alias="Summoner_Summon_CatGlass_Lv1000_CriBuff" id="16104013" level="1" type="Modify-Ability-77"/>
+	<record alias="Summoner_Summon_CatGlass_Lv1000_DmgReduceBuff" id="16104014" level="1" type="Modify-Ability-77"/>
+	<record alias="Summoner_Summon_CatGlass_Lv1_Hp_Heal_2nd" id="16104012" level="1" type="hp-heal"/>
+	<record alias="Summoner_Summon_CatGlass_Lv12_Hp_Heal" id="16104015" level="1" type="hp-heal"/>
+	<record alias="Summoner_Summon_CatGlass_Lv12_Buff" id="16104016" level="1" type="Modify-Ability-261"/>
+	<record alias="Summoner_Summon_CatGlass_Lv12_Caster_Hp_Heal" attribute-1="치유" id="16104017" level="1" type="hp-heal"/>
+	<record alias="Summoner_Summon_Coil_Lv1_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="16103011" level="1" type="down"/>
+	<record alias="Summoner_Summon_Coil_Lv1_Damage" id="16103012" level="1" type="melee-physical-attack"/>
+	<record alias="Summoner_Summon_DandelionSeed_0030_Counter1" attribute-1="퀘스트-4" attribute-2="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="26112031" level="1" type="Modify-Ability-80"/>
+	<record alias="Summoner_Summon_DandelionSeed_0030_Counter2" attribute-1="퀘스트-4" attribute-2="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="26112032" level="1" type="Modify-Ability-80"/>
+	<record alias="Summoner_Summon_DandelionSeed_0030_Counter3" attribute-1="퀘스트-4" attribute-2="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="26112033" level="1" type="Modify-Ability-80"/>
+	<record alias="Summoner_Summon_DandelionSeed_0050_Counter1" attribute-1="퀘스트-4" attribute-2="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="26112034" level="1" type="Modify-Ability-80"/>
+	<record alias="Summoner_Summon_DandelionSeed_0050_Counter2" attribute-1="퀘스트-4" attribute-2="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="26112035" level="1" type="Modify-Ability-80"/>
+	<record alias="Summoner_Summon_DandelionSeed_0050_Counter3" attribute-1="퀘스트-4" attribute-2="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="26112036" level="1" type="Modify-Ability-80"/>
+	<record alias="Summoner_Summon_DandelionSeed_0050_Counter4" attribute-1="퀘스트-4" attribute-2="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="26112037" level="1" type="Modify-Ability-155"/>
+	<record alias="Summoner_Summon_DandelionSeed_Counter_0030_Hide_6000ms" attribute-1="은신" id="26112022" level="1" type="hide"/>
+	<record alias="Summoner_Summon_DandelionSeed_Counter_0030_Hide_Exhaustion_6000ms" attribute-1="은신" id="26112024" level="1" type="hide"/>
+	<record alias="Summoner_Summon_DandelionSeed_Counter_0030_Hide_Friend_6000ms" attribute-1="은신" id="26112023" level="1" type="hide"/>
+	<record alias="Summoner_Summon_DandelionSeed_Counter_0050_Hide_4000ms" attribute-1="은신" id="26112025" level="1" type="hide"/>
+	<record alias="Summoner_Summon_DandelionSeed_Counter_0050_Hide_Exhaustion_4000ms" attribute-1="은신" id="26112027" level="1" type="hide"/>
+	<record alias="Summoner_Summon_DandelionSeed_Counter_0050_Hide_Friend_4000ms" attribute-1="은신" id="26112026" level="1" type="hide"/>
+	<record alias="Summoner_Summon_DandelionSeed_Counter_5000_Hide_6000ms" attribute-1="은신" id="26112021" level="1" type="hide"/>
+	<record alias="Summoner_Summon_DandelionSeed_Counter_Hide_Dmg_Rdc" id="16116015" level="1" type="Modify-Ability-16"/>
+	<record alias="Summoner_Summon_DandelionSeed_Counter_Lv1_Hide" attribute-1="은신" id="16116011" level="1" type="hide"/>
+	<record alias="Summoner_Summon_DandelionSeed_Counter_Lv1_Hide_Exhaustion" attribute-1="은신" id="16116013" level="1" type="hide"/>
+	<record alias="Summoner_Summon_DandelionSeed_Counter_Lv1_Hide_Friend" attribute-1="은신" id="16116012" level="1" type="hide"/>
+	<record alias="Summoner_Summon_DandelionSeed_Counter_Lv1_ResetCool" id="16116014" level="1" type="initialize-recycle-group"/>
+	<record alias="Summoner_Summon_DandelionSeed_Counter_Lv1_IRG_Ivy" id="26112011" level="1" type="initialize-recycle-group"/>
+	<record alias="Summoner_Summon_DandelionSeed_CounterFlag_Dmg_Reduce" id="16112020" level="1" type="defence"/>
+	<record alias="Summoner_Summon_DandelionSeed_Lv1_Hp_Heal" id="26112041" level="1" type="hp-heal"/>
+	<record alias="Summoner_Summon_DandelionSeed_Lv0010_Counter1" attribute-1="퀘스트-4" attribute-2="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="16112015" level="1" type="Modify-Ability-80"/>
+	<record alias="Summoner_Summon_DandelionSeed_Lv0010_Counter2" attribute-1="퀘스트-4" attribute-2="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="16112016" level="1" type="Modify-Ability-80"/>
+	<record alias="Summoner_Summon_DandelionSeed_Lv0010_Counter3" attribute-1="퀘스트-4" attribute-2="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="16112017" level="1" type="Modify-Ability-80"/>
+	<record alias="Summoner_Summon_DandelionSeed_Lv0010_Immune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="16112018" level="1" type="Modify-Ability-122"/>
+	<record alias="Summoner_Summon_DandelionSeed_Lv1_Counter1" attribute-1="퀘스트-4" attribute-2="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="16112011" level="1" type="Modify-Ability-80"/>
+	<record alias="Summoner_Summon_DandelionSeed_Lv1_Counter2" attribute-1="퀘스트-4" attribute-2="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="16112012" level="1" type="Modify-Ability-80"/>
+	<record alias="Summoner_Summon_DandelionSeed_Lv1_Counter3" attribute-1="퀘스트-4" attribute-2="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="16112013" level="1" type="Modify-Ability-80"/>
+	<record alias="Summoner_Summon_DandelionSeed_NextSkillCritical" id="26112018" level="2" type="Modify-Ability-102"/>
+	<record alias="Summoner_Summon_DandelionSeed_Lv1_CounterFlag" id="16112019" level="1" type="defence"/>
+	<record alias="Summoner_Summon_DandelionSeed_Thornbus_Caller" id="26112019" level="1" type="Modify-Ability-159"/>
+	<record alias="Summoner_Summon_DandelionSeed_Lv12_Dmg_Reduce" id="26112020" level="1" type="Modify-Ability-16"/>
+	<record alias="Summoner_Summon_DandelionSeed_Lv1_Immune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="16112014" level="1" type="Modify-Ability-122"/>
+	<record alias="Summoner_Summon_DandelionSeed_HP_Heal_1p" id="26112042" level="1" type="hp-heal"/>
+	<record alias="Summoner_Summon_DandelionSeed_Defend_Flag" id="26112030" level="1" type="Modify-Ability-108"/>
+	<record alias="Summoner_Summon_DandelionSeed_Defend_Flag_Dispel" id="26112040" level="1" type="dispel-type"/>
+	<record alias="Summoner_Summon_DandelionSeed_Lv52_Sp_Heal" attribute-1="치유" id="26112043" level="1" type="interval-sp-heal"/>
+	<record alias="Summoner_Summon_DandelionSeed_Lv1_PartyImmune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="26112044" level="1" type="Modify-Ability-122"/>
+	<record alias="Summoner_Summon_DandelionSeed_Lv1_Hornet_Caller" id="26112045" level="1" type="Modify-Ability-147"/>
+	<record alias="Summoner_Summon_Drain_Lv1_SPDrain" id="16106016" type="force-attack-sp-drain"/>
+	<record alias="Summoner_Summon_Drain_Lv1_SPDrain_Destroyer" id="16106017" type="force-attack-sp-drain"/>
+	<record alias="Summoner_Summon_Drain_Lv1_TargetDrain" id="16106013" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Drain_Lv1_TargetMoveBlockDrain" id="16106014" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Drain_Lv1_WideDrain" id="16106011" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Drain_Lv1_WideMoveBlockDrain" id="16106012" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Foxtail_BackStep_CooltimeFlag_dispel_stack" id="26109063" level="1" type="Modify-Ability-153"/>
+	<record alias="Summoner_Summon_Foxtail_BackStep_Recycle_Init_event" id="26109062" level="1" type="Modify-Ability-151"/>
+	<record alias="Summoner_Summon_Foxtail_BackStep_Recycle_Init_event_Caller" id="26109061" level="1" type="Modify-Ability-108"/>
+	<record alias="Summoner_Summon_Foxtail_Combo_Flag_1s" id="26109055" level="1" type="Modify-Ability-144"/>
+	<record alias="Summoner_Summon_Foxtail_Combo_Flag_Dispel" id="26109056" level="1" type="dispel-type"/>
+	<record alias="Summoner_Summon_Foxtail_Lv1_Defence_block" id="26109041" level="1" type="defence-block"/>
+	<record alias="Summoner_Summon_Foxtail_dispeldebuff" id="26109021" level="1" type="dispel-debuff"/>
+	<record alias="Summoner_Summon_Foxtail_Lv1_Damage" id="16109023" level="1" type="melee-physical-attack"/>
+	<record alias="Summoner_Summon_Foxtail_Lv1_Dispel" id="16109012" level="1" type="dispel-debuff"/>
+	<record alias="Summoner_Summon_Foxtail_Lv1_KneeltoDown" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="16109022" level="1" type="down"/>
+	<record alias="Summoner_Summon_Foxtail_Lv1_Knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="16109021" level="1" type="knockback"/>
+	<record alias="Summoner_Summon_Foxtail_Lv1_Recall" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="16109011" level="1" type="recall-to-caster"/>
+	<record alias="Summoner_Summon_Foxtail_Lv1_Recall_Immune" attribute-1="행동불가" attribute-2="클래스-17" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" function-7="immune-debuff" function-8="immune-damage" id="16109014" level="1" type="recall-to-caster"/>
+	<record alias="Summoner_Summon_Foxtail_Lv1_Stay" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" function-3="block-parry" function-4="block-dodge" function-5="block-bounce" id="16109013" level="1" type="Modify-Ability-74"/>
+	<record alias="Summoner_Summon_Foxtail_pul_2_Down_show" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="26109031" level="1" type="down"/>
+	<record alias="Summoner_Summon_Foxtail_pull_2_Down_noshow" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="26109033" level="1" type="down"/>
+	<record alias="Summoner_Summon_Foxtail_pull_noshow" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-bounce" function-5="block-parry" id="26109034" level="1" type="knockback"/>
+	<record alias="Summoner_Summon_Foxtail_pull_show" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-bounce" function-5="block-parry" id="26109032" level="1" type="knockback"/>
+	<record alias="Summoner_Summon_Foxtail_Lv1_immune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="26109035" level="1" type="Modify-Ability-4"/>
+	<record alias="Summoner_Summon_Friendship_1000_Heal_Plus" id="26304016" level="1" type="hp-heal"/>
+	<record alias="Summoner_Summon_Friendship_Lv12_Hp_Heal" id="26304017" level="1" type="hp-heal"/>
+	<record alias="Summoner_Summon_Friendship_2000_Heal_Plus" id="26304018" level="1" type="hp-heal"/>
+	<record alias="Summoner_Summon_Friendship_Lv1_Heal" id="26304015" level="1" type="hp-heal"/>
+	<record alias="Summoner_Summon_Friendship_Lv1_Immune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="26304052" level="1" type="Modify-Ability-4"/>
+	<record alias="Summoner_Summon_Friendship_Lv1_Immune_Summoned" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="26304054" level="1" type="Modify-Ability-4"/>
+	<record alias="Summoned_Summoner_Friendship_Thornbus_Flag" id="26304055" level="1" type="Modify-Ability-148"/>
+	<record alias="Summoned_Summoner_Friendship_Thornbus_Flag_summoned" id="26304056" level="1" type="Modify-Ability-148"/>
+	<record alias="Summoned_Summoner_Friendship_Immune_dispel" id="26304057" level="1" type="dispel-type"/>
+	<record alias="Summoned_Summoner_Friendship_Thornbus_Flag_dispel" id="26304058" level="1" type="dispel-type"/>
+	<record alias="Summoner_Summon_Friendship_Lv1_Hp_Heal" id="26304059" level="1" type="hp-heal"/>
+	<record alias="Summoner_Summon_Hornet_Lv1_Damage" id="26107032" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Hornet_Lv1_Damage_Plus" id="26107033" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Hornet_Lv1_Damage_Flag" id="26107031" level="1" type="Modify-Ability-116"/>
+	<record alias="Summoner_Summon_Hornet_Lv13_Damage" id="26107042" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Hornet_Lv13_Damage_Plus" id="26107043" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Hornet_0500_CriticalUp_Buff" id="26090021" level="1" type="Modify-Ability-102"/>
+	<record alias="Summoner_Summon_Hornet_5000_poison_extend" id="26107021" level="1" type="extend-effect"/>
+	<record alias="Summoner_Summon_Hornet_5000_slow" id="26107011" level="1" type="Modify-Ability-84"/>
+	<record alias="Summoner_Summon_Hornet_Combo_Flag" id="26090061" level="1" type="Modify-Ability-18"/>
+	<record alias="Summoner_Summon_Hornet_Combo_Flag_dispel" id="26090062" level="1" type="dispel-type"/>
+	<record alias="Summoner_Summon_Hornet_HealPower_Reduce" id="16107010" level="1" type="Modify-Ability-190"/>
+	<record alias="Summoner_Summon_Hornet_Lv12_Damage" id="16107011" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Hornet_Lv12_Damage_Plus" id="16107012" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Hornet_Lv1_Damage_PoisonPlus" id="26090043" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Hornet_Lv12_Flag" id="16107013" level="1" type="Modify-Ability-73"/>
+	<record alias="Summoner_Summon_Hornet_0500_Hornet" id="26107013" level="1" type="Modify-Ability-73"/>
+	<record alias="Summoner_Summon_Hornet_Lv1_ResetCool" id="16107014" level="1" type="initialize-recycle-group"/>
+	<record alias="Summoner_Summon_Hornet_Lv1000_Damage" id="16107015" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Hornet_Lv1000_Damage_Plus" id="16107016" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Hornet_Lv1000_ResetCool" id="16107018" level="1" type="initialize-recycle-group"/>
+	<record alias="Summoner_Summon_Hornet_0500_Damage" id="26107015" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Hornet_Lv13_Drain" id="26107017" level="1" type="force-attack-sp-drain"/>
+	<record alias="Summoner_Summon_Hornet_Lv13_Drain_Plus" id="26107018" level="1" type="force-attack-sp-drain"/>
+	<record alias="Summoner_Summon_Hornet_1000_ThornVine_Check" id="26107019" level="1" type="Modify-Ability-114"/>
+	<record alias="Summoner_Summon_Sunflower_Lv1_Check" id="26107050" level="1" type="Modify-Ability-153"/>
+	<record alias="Summoner_Summon_BigSunflower_Lv1_flag" id="26107051" level="1" type="Modify-Ability-151"/>
+	<record alias="Summoner_Summon_BigSunflower_Lv1_flag_Dispel" id="26107052" level="1" type="dispel-type"/>
+	<record alias="Summoner_Summon_Sunflower_Lv21_Damage" id="26107053" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_BigSunflower_Lv21_Damage" id="26107054" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Sunflower_Recycle_reduce_3s" id="26107055" level="1" type="modify-recycle-time"/>
+	<record alias="Summoner_Summon_Sunflower_Recycle_reduce_3s_42" id="26107066" level="1" type="modify-recycle-time"/>
+	<record alias="Summoner_Summon_Sunflower_MoveBlock" function-1="block-rotate" function-2="block-move" function-3="block-parry" function-4="block-dodge" id="26107056" level="1" type="Modify-Ability-1"/>
+	<record alias="Summoner_Summon_Sunflower_Lv61_Damage_Plus" id="26107057" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_BigSunflower_Lv21_Damage_Plus" id="26107058" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_BigSunflower_Lv1_Check" id="26107059" level="1" type="Modify-Ability-153"/>
+	<record alias="Summoner_Summon_BigSunflower_Lv2_flag" id="26107060" level="1" type="Modify-Ability-145"/>
+	<record alias="Summoner_Summon_BigSunflower_Lv2_flag_Dispel" id="26107061" level="1" type="dispel-type"/>
+	<record alias="Summoner_Summon_Photosynthesis_Full_flag" id="26107062" level="1" type="Modify-Ability-142"/>
+	<record alias="Summoner_Summon_Photosynthesis_flag_Lv1" attribute-1="클래스-8" id="26107063" level="1" type="Modify-Ability-84"/>
+	<record alias="Summoner_Summon_Photosynthesis_Full2_flag" id="26107064" level="1" type="Modify-Ability-142"/>
+	<record alias="Summoner_Summon_Photosynthesis_flag_Lv2" attribute-1="클래스-8" id="26107065" level="1" type="Modify-Ability-84"/>
+	<record alias="Summoner_Summon_Sunflower_Lv22_Damage" id="26106048" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Sunflower_Lv22_Drain" id="26106049" level="1" type="force-attack-sp-drain"/>
+	<record alias="Summoner_Summon_Sunflower_Lv62_Drain" id="26106050" level="1" type="force-attack-sp-drain"/>
+	<record alias="Summoner_Summon_Initialize_Cooltime_all" id="26106051" level="1" type="initialize-recycle-group"/>
+	<record alias="Summoner_Summon_Instant_Hornet_Flag" id="26101041" level="1" type="Modify-Ability-18"/>
+	<record alias="Summoner_Summon_Instant_Hornet_Flag_Dispel" id="26101042" level="1" type="dispel-type"/>
+	<record alias="Summoner_Summon_Hornet_0X00_SpeedDown_20p" id="26101043" level="1" type="Modify-Ability-201"/>
+	<record alias="Summoner_Summon_Hornet_0X00_SpeedDown_20p_EventCaller" id="26101044" level="2" type="Modify-Ability-201"/>
+	<record alias="Summoner_Summon_Hornet_0X00_SpeedDown_2p_Stack" id="26101045" level="1" type="Modify-Ability-202"/>
+	<record alias="Summoner_Summon_Sunflower_Lv1_MRT_11" id="26101048" level="1" type="modify-recycle-time"/>
+	<record alias="Summoner_Summon_SoulMask_Sunflower_Lv21_Damage" id="26101058" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_SoulMask_Sunflower_Lv21_Damage_Plus" id="26101059" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_SoulMask_Hornet_Lv1_Damage" id="26101060" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_SoulMask_Hornet_Lv1_Damage_Plus" id="26101061" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_SoulMask_Sunflower_MRT_3s" id="26101062" level="1" type="modify-recycle-time"/>
+	<record alias="Summoner_Summon_SoulMask_Hornet_MRT_3s" id="26101063" level="1" type="modify-recycle-time"/>
+	<record alias="Summoner_Summon_Ivy_0500_MoveBlock_sp_Transfer" attribute-1="이동불가" attribute-2="얼음" function-1="block-move" function-2="block-rotate" id="26105021" level="2" type="interval-sp-damage"/>
+	<record alias="Summoner_Summon_Ivy_DashBlock_8000ms" attribute-1="대시불가" function-1="block-hyper" id="26105011" level="1" type="dash-block"/>
+	<record alias="Summoner_Summon_Ivy_Lv52_Damage" id="16105010" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Ivy_Lv1_Damage" id="16105011" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Ivy_Lv1_MoveBlock" attribute-1="이동불가" attribute-2="얼음" function-1="block-move" function-2="block-rotate" id="16105012" level="1" type="interval-sp-damage"/>
+	<record alias="Summoner_Summon_Ivy_Lv1_MoveBlock_Target" attribute-1="이동불가" attribute-2="얼음" function-1="block-move" function-2="block-rotate" id="16105013" level="1" type="interval-sp-damage"/>
+	<record alias="Summoner_Summon_Ivy_Lv1_MoveBlock_SPDamage" attribute-1="이동불가" attribute-2="얼음" function-1="block-move" function-2="block-rotate" id="16105014" level="2" type="interval-sp-damage"/>
+	<record alias="Summoner_Summon_Ivy_Lv1_MoveBlock_SPDamage_Target" attribute-1="이동불가" attribute-2="얼음" function-1="block-move" function-2="block-rotate" id="16105015" level="2" type="interval-sp-damage"/>
+	<record alias="Summoner_Summon_Ivy_Recycle_Rdc_event" id="26109011" level="1" type="Modify-Ability-108"/>
+	<record alias="Summoner_Summon_Ivy_Lv1_Slow" attribute-1="감속" function-1="block-hyper" id="26105012" level="1" type="Modify-Ability-32"/>
+	<record alias="Summoner_Summon_Ivy_DD_Damage" id="26105014" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Ivy_SpinSkillBlock" id="26105015" level="1" type="Modify-Ability-175"/>
+	<record alias="Summoner_Summon_Ivy_Lv12_MoveBlock" attribute-1="이동불가" attribute-2="얼음" function-1="block-move" function-2="block-rotate" id="26105016" level="1" type="Modify-Ability-201"/>
+	<record alias="Summoner_Summon_Ivy_Lv12_MoveBlock_Show" attribute-1="감속" function-1="block-hyper" id="26105017" level="1" type="Modify-Ability-202"/>
+	<record alias="Summoner_Summon_Ivy_Lv12_Slow" attribute-1="감속" function-1="block-hyper" id="26105018" level="1" type="Modify-Ability-32"/>
+	<record alias="Summoner_Summon_Linked_attack_Lv1_Damage" id="16117011" level="1" type="melee-physical-attack"/>
+	<record alias="Summoner_Summon_Linked_escape_catch_unlink" id="16120011" level="1" type="unlink"/>
+	<record alias="Summoner_Summon_Linked_escape_inhalation_catch_unlink" id="16119011" level="1" type="unlink"/>
+	<record alias="Summoner_Summon_Linked_escape_inhalation_damage1" id="16119013" level="1" type="melee-physical-attack"/>
+	<record alias="Summoner_Summon_Linked_escape_inhalation_damage2" id="16119014" level="1" type="melee-physical-attack"/>
+	<record alias="Summoner_Summon_Linked_escape_inhalation_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="16119012" level="1" type="Modify-Ability-29"/>
+	<record alias="Summoner_Summon_Linked_escape_inhalation_unlink" id="16119015" level="1" type="unlink"/>
+	<record alias="Summoner_Summon_Linked_escape_mount_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="16123012" level="1" type="Modify-Ability-29"/>
+	<record alias="Summoner_Summon_Linked_escape_mount_unlink" id="16123011" level="1" type="unlink"/>
+	<record alias="Summoner_Summon_MorningGlory_0004_hp_heal" id="26108051" level="1" type="hp-heal"/>
+	<record alias="Summoner_Summon_MorningGlory_0005_damage_Rdc" id="26108052" level="1" type="Modify-Ability-38"/>
+	<record alias="Summoner_Summon_MorningGlory_Lv1_Flag" id="26108021" level="1" type="Modify-Ability-85"/>
+	<record alias="Summoner_Summon_MorningGlory_Lv1_Flag_Decal" id="26108023" level="1" type="Modify-Ability-85"/>
+	<record alias="Summoner_Summon_MorningGrory_0002_Deal" id="26108061" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_MorningGrory_0002_Sp_Heal" id="26108062" level="1" type="sp-heal"/>
+	<record alias="Summoner_Summon_MorningGrory_0050_Decal" id="26108082" level="1" type="Modify-Ability-85"/>
+	<record alias="Summoner_Summon_MorningGrory_0040_Int_Sp_Heal" attribute-1="치유" id="26108042" level="1" type="interval-sp-heal"/>
+	<record alias="Summoner_Summon_MorningGrory_0500_Decal" id="26108081" level="1" type="Modify-Ability-85"/>
+	<record alias="Summoner_Summon_MorningGrory_4000_Drain" id="26108011" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_MorningGrory_4000_Drain2" id="26108012" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_MorningGrory_5000_Drain" id="26108022" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_MorningGrory_Critical_Buff" id="26108073" level="1" type="Modify-Ability-102"/>
+	<record alias="Summoner_Summon_MorningGrory_Lv1000_AttackHeal" id="16108020" level="1" type="hp-heal"/>
+	<record alias="Summoner_Summon_MorningGrory_Lv1_Decal" id="16108019" level="1" type="Modify-Ability-85"/>
+	<record alias="Summoner_Summon_MorningGrory_Lv1_Drain" id="16108016" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_MorningGrory_Lv21_Drain" id="16108017" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_MorningGrory_Lv1000_SP_Heal" id="16108018" level="1" type="sp-heal"/>
+	<record alias="Summoner_Summon_MorningGrory_Lv1_Summoned_Hp_Heal" id="16108021" level="1" type="hp-heal"/>
+	<record alias="Summoner_Summon_MorningGrory_Lv1100_AttackDrain" id="16108024" level="1" type="Modify-Ability-85"/>
+	<record alias="Summoner_Summon_MorningGrory_Lv1100_AttackHeal" id="16108025" level="1" type="hp-heal"/>
+	<record alias="Summoner_Summon_MorningGrory_Lv1100_Drain" id="16108022" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_MorningGrory_Lv1100_SP_Heal" id="16108023" level="1" type="sp-heal"/>
+	<record alias="Summoner_Summon_MorningGrory_Lv4000_PartyHeal_4per" id="16108026" level="1" type="hp-heal"/>
+	<record alias="Summoner_Summon_MorningGrory_Lv1_Sp_Heal" id="16108028" level="1" type="sp-heal"/>
+	<record alias="Summoner_Summon_MorningGrory_Lv0400_PartySPHeal" id="16108027" level="1" type="sp-heal"/>
+	<record alias="Summoner_Summon_MorningGrory_PartyHeal_20per" id="16108029" level="1" type="hp-heal"/>
+	<record alias="Summoner_Summon_MorningGrory_SummonedHeal_20per" id="16108030" level="1" type="hp-heal"/>
+	<record alias="Summoner_Summon_MorningGrory_Lv1000_damage" id="16108031" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_NormalAttack_damage_Add" id="26108072" level="1" type="melee-physical-attack"/>
+	<record alias="Summoner_Summon_Pollen_0300_SmokeScreen_BlockDash" attribute-1="대시불가" function-1="block-hyper" id="26111032" level="1" type="dash-block"/>
+	<record alias="Summoner_Summon_Pollen_0300_SmokeScreen_BlockFire" function-1="block-parry" function-2="block-dodge" id="26111031" level="1" type="Modify-Ability-79"/>
+	<record alias="Summoner_Summon_Pollen_0500_Down_Extend" attribute-1="출혈" id="26111041" level="1" type="extend-effect"/>
+	<record alias="Summoner_Summon_Pollen_0500_Kneel_Extend" attribute-1="출혈" id="26111043" level="1" type="extend-effect"/>
+	<record alias="Summoner_Summon_Pollen_0500_Stun_Extend" attribute-1="출혈" id="26111042" level="1" type="extend-effect"/>
+	<record alias="Summoner_Summon_Pollen_Lv1_Smoke" id="26111082" level="1" type="smokescreen"/>
+	<record alias="Summoner_Summon_Pollen_0400_sp_Heal" id="26111044" level="1" type="sp-heal"/>
+	<record alias="Summoner_Summon_Pollen_Lv1_Hp_Heal" attribute-1="치유" id="16111014" level="1" type="hp-heal"/>
+	<record alias="Summoner_Summon_Pollen_Lv1_Icon" id="16111010" level="1" type="Modify-Ability-78"/>
+	<record alias="Summoner_Summon_Pollen_Lv1_immediately-exec" attribute-1="난무" id="16111016" level="1" type="immediately-exec"/>
+	<record alias="Summoner_Summon_Pollen_Lv1_immune_immediately-exec" id="16111017" level="1" type="Modify-Ability-121"/>
+	<record alias="Summoner_Summon_Pollen_Lv1_SmokeScreen" function-1="block-parry" function-2="block-dodge" id="16111012" level="1" type="Modify-Ability-79"/>
+	<record alias="Summoner_Summon_Pollen_Recycle_Init" id="26111080" level="1" type="initialize-recycle-group"/>
+	<record alias="Summoner_Summon_Pollen_Restoration_Invincible" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" function-3="block-move" function-4="block-rotate" id="26111021" level="1" type="Modify-Ability-4"/>
+	<record alias="Summoner_Summon_Pollen_Lv12_Target_Flag" id="26111036" level="1" type="Modify-Ability-79"/>
+	<record alias="Summoner_Summon_Pollen_Lv12_Damage" id="26111037" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Pollen_Lv12_Caster_Flag" id="26111038" level="1" type="Modify-Ability-115"/>
+	<record alias="Summoner_Summon_Pollen_LV22_Damage" id="26111039" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_AcerWind_Lv1_damage" id="26111070" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_AcerWind_Lv1_flag" id="26111071" level="1" type="Modify-Ability-48"/>
+	<record alias="Summoner_Summon_Rose_Lv21_damage" id="26101051" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Rose_Lv1_damage" id="16101011" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Rose_Lv1_DOT" attribute-1="맹독" id="16101012" level="1" type="interval-force-damage"/>
+	<record alias="Summoner_Summon_Rose_Lv1000_DOT" attribute-1="맹독" id="16101013" level="2" type="interval-force-damage"/>
+	<record alias="Summoner_Summon_StaffSmack_Lv1_Damage" id="16115011" level="1" type="melee-physical-attack"/>
+	<record alias="Summoner_Summon_Substitution_Lv1_Replace-Position" attribute-1="위치바꾸기" id="16114011" type="replace-position"/>
+	<record alias="Summoner_Summon_Substitution_Lv1_Skill_Cancle" function-1="block-skill" id="16114012" level="1" type="Modify-Ability-82"/>
+	<record alias="Summoner_Summon_Tear_Lv1_Cast" id="16100013" level="1" type="Modify-Ability-77"/>
+	<record alias="Summoner_Summon_Tear_Lv1_Cast_Cancel" id="16100014" level="1" type="cast-cancel"/>
+	<record alias="Summoner_Summon_Tear_Lv1_Move_Block" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-bounce" function-5="block-parry" id="16100012" level="1" type="Modify-Ability-77"/>
+	<record alias="Summoner_Summon_Tear_Lv1_Rotate_Block" function-1="block-rotate" id="16100011" level="1" type="binding-skill-step"/>
+	<record alias="Summoner_Summon_Thornbus_2000_Damage" id="26125011" level="1" type="melee-physical-attack-hate"/>
+	<record alias="Summoner_Summon_Thornbus_3000_Damage" id="26125015" level="1" type="melee-physical-attack-hate"/>
+	<record alias="Summoner_Summon_Thornbus_2000_Damage_2X" id="26125012" level="1" type="melee-physical-attack-hate"/>
+	<record alias="Summoner_Summon_Thornbus_3000_Damage_2X" id="26125016" level="1" type="melee-physical-attack-hate"/>
+	<record alias="Summoner_Summon_Thornbus_Lv1_Damage_2X" id="16110013" level="1" type="melee-physical-attack"/>
+	<record alias="Summoner_Summon_Thornbus_Lv1_Slow" attribute-1="감속" id="16110012" level="1" type="Modify-Ability-26"/>
+	<record alias="Summoner_Summon_Thornbus_Lv1_Flag" id="26110012" level="1" type="Modify-Ability-76"/>
+	<record alias="Summoner_Summon_Thornbus_Lv1_Damage" id="26110013" level="1" type="melee-physical-attack-hate"/>
+	<record alias="Summoner_Summon_Thornbus_Lv1_Damage_Plus" id="26110014" level="1" type="melee-physical-attack-hate"/>
+	<record alias="Summoner_Summon_Thornbus_Lv1_SP_Heal" id="26110015" level="1" type="sp-heal"/>
+	<record alias="Summoner_Summon_Thornbus_Lv21_Damage" id="26110016" level="1" type="melee-physical-attack-hate"/>
+	<record alias="Summoner_Summon_Thornbus_Lv21_Damage_Plus" id="26110017" level="1" type="melee-physical-attack-hate"/>
+	<record alias="Summoner_Summon_ChainIvy_Recycle_reduce_12s" id="26125013" level="1" type="modify-recycle-time"/>
+	<record alias="Summoner_Summon_Drain_Recycle_reduce_1s" id="26125014" level="1" type="modify-recycle-time"/>
+	<record alias="Summoner_Summon_Ivy_Lv1_MCT3_12s" id="26125020" level="1" type="modify-recycle-time"/>
+	<record alias="Summoner_Summon_Ivy_Lv1_MCT3_Caller" id="26125021" level="1" type="Modify-Ability-83"/>
+	<record alias="Summoner_Summon_ChainIvy_Lv13_Damage" id="26125022" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_ChainIvy_Lv23_Damage" id="26125023" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_ChainIvy_Lv13_Damage_Plus" id="26125024" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_ChainIvy_Lv23_Damage_Plus" id="26125025" level="1" type="force-attack"/>
+	<record alias="Summoner_SummondJob_Controller_Lv1" id="16003011" type="force-attack"/>
+	<record alias="Summoner_SummondJob_Defender_Lv1" id="16002011" type="force-attack"/>
+	<record alias="Summoner_SummondJob_Striker_Lv1" id="16001011" type="force-attack"/>
+	<record alias="Summoner_Summoned_Friend_Recycle_Init" id="26304031" level="1" type="initialize-recycle-group"/>
+	<record alias="Summoner_Summon_TimeBomb_Lv13_Damage" id="26202032" level="1" type="melee-physical-attack"/>
+	<record alias="Summoner_Summon_TimeBomb_Lv53_Damage_Plus" id="26202033" level="1" type="melee-physical-attack"/>
+	<record alias="Summoned_Summon_TimeBomb_CountDown_Show" id="26202034" level="1" type="Modify-Ability-149"/>
+	<record alias="Summoned_Summon_TurningSlash_MRT31_Plus_12s" id="26202035" level="1" type="modify-recycle-time"/>
+	<record alias="Summoned_Summon_TimeBomb_Recycle_Reduce_12s" id="26202036" level="1" type="modify-recycle-time"/>
+	<record alias="Summoned_Summon_Immune_Debuff_2000ms" function-1="immune-debuff" id="26202037" level="1" type="Modify-Ability-82"/>
+	<record alias="Summoner_Summon_BackwardRoll_Lv1_Immune_Debuff" function-1="immune-debuff" id="26202038" level="1" type="Modify-Ability-82"/>
+	<record alias="Summoned_Summon_Immune_Debuff_Interval_hp_heal" id="26202039" level="1" type="item-interval-hp-heal"/>
+	<record alias="Summoner_Summon_BackwardRoll_Lv1_Ivy" attribute-1="이동불가" attribute-2="얼음" function-1="block-move" function-2="block-rotate" id="26202041" level="1" type="Modify-Ability-201"/>
+	<record alias="Summoner_ThornVine_Item_Combo_Flag1" id="26501001" level="1" type="Modify-Ability-13"/>
+	<record alias="Summoner_ThornVine_Item_Combo_Flag2" id="26501002" level="1" type="Modify-Ability-14"/>
+	<record alias="Summoner_ThornVine_Item_Combo_Flag1_Stack" id="26501003" level="1" type="Modify-Ability-13"/>
+	<record alias="Summoner_ThornVine_Item_Combo_Flag2_Stack" id="26501004" level="1" type="Modify-Ability-14"/>
+	<record alias="Summoner_ThornVine_Item_Combo_Flag1_StackFull" id="26501005" level="2" type="Modify-Ability-13"/>
+	<record alias="Summoner_ThornVine_Item_Combo_Flag2_StackFull" id="26501006" level="2" type="Modify-Ability-14"/>
+	<record alias="Summoner_Hornet_Item_ChargeStack" id="26501007" level="1" type="Modify-Ability-13"/>
+	<record alias="Summoner_Hornet_Item_ChargeStackFull" id="26501008" level="2" type="Modify-Ability-13"/>
+	<record alias="Destroyer_Dispel_Modify_Ability_13" id="26501009" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Dispel_Modify_Ability_14" id="26501010" level="1" type="dispel-type"/>
+	<record alias="Summoner_Summon_ThornVine_Item1_Combo1_Var1_Damage" id="26501101" level="1" type="force-attack-hate"/>
+	<record alias="Summoner_Summon_ThornVine_Item1_Combo2_Var1_Damage" id="26501102" level="1" type="force-attack-hate"/>
+	<record alias="Summoner_Summon_ThornVine_Item1_Combo3_Var1_Damage" id="26501103" level="1" type="force-attack-hate"/>
+	<record alias="Summoner_Summon_ThornVine_Item1_Combo4_Var1_Damage" id="26501104" level="1" type="force-attack-hate"/>
+	<record alias="Summoner_Summon_ThornVine_Item1_Combo1_Var1_Damage_Add" id="26501105" level="1" type="force-attack-hate"/>
+	<record alias="Summoner_Summon_ThornVine_Item1_Combo1_Var2_Damage" id="26501106" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_ThornVine_Item1_Combo2_Var2_Damage" id="26501107" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_ThornVine_Item1_Combo3_Var2_Damage" id="26501108" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_ThornVine_Item1_Combo4_Var2_Damage" id="26501109" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_ThornVine_Item1_Combo1_Var2_Damage_Add" id="26501110" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_ThornVine_Item1_Combo1_Var3_Damage" id="26501111" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_ThornVine_Item1_Combo2_Var3_Damage" id="26501112" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_ThornVine_Item1_Combo3_Var3_Damage" id="26501113" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_ThornVine_Item1_Combo4_Var3_Damage" id="26501114" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_ThornVine_Item1_Combo1_Var3_Damage_Add" id="26501115" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Hornet_Item2_Var1_Basic_Damage" id="26513001" level="1" type="force-attack-hate"/>
+	<record alias="Summoner_Summon_Hornet_Item2_Var1_Charge_Damage" id="26513002" level="1" type="force-attack-hate"/>
+	<record alias="Summoner_Summon_Hornet_Item2_Var2_Basic_Damage" id="26513003" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Hornet_Item2_Var2_Charge_Damage" id="26513004" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Hornet_Item2_Var3_Basic_Damage" id="26513005" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Hornet_Item2_Var3_Charge_Damage" id="26513006" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_ThornVine_Item3_Var1_Damage" id="26532001" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_ThornVine_Item3_Var2_Damage" id="26532002" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_ThornVine_Item3_Var3_Damage" id="26532003" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_ThornVine_Item3_Var1_Init_RecycleTime" id="26532004" level="1" type="initialize-recycle-group"/>
+	<record alias="Summoner_Summon_ThornVine_Item3_Var2_Critical_100p" id="26532005" level="1" type="Modify-Ability-13"/>
+	<record alias="Summoner_Summon_ThornVine_Item3_Var3_Hp_Heal" id="26532006" level="1" type="hp-heal"/>
+	<record alias="Summoner_Summon_ThornVine_Item3_Sp_Heal" id="26532007" level="1" type="sp-heal"/>
+	<record alias="Summoner_Summon_Hornet_Item4_Var1_Damage" id="26535001" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Hornet_Item4_Var1_Damage_Big" id="26535002" level="1" type="force-attack-sp-drain"/>
+	<record alias="Summoner_Summon_Hornet_Item4_Var2_Damage" id="26535003" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Hornet_Item4_Var2_Damage_Big" id="26535004" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Hornet_Item4_Var3_Damage" id="26535005" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Hornet_Item4_Var3_Damage_Big" id="26535006" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Hornet_Item4_Var2_Immune_Abnormal" id="26535007" level="1" type="Modify-Ability-13"/>
+	<record alias="Summoner_Summon_Hornet_Item5_Var1_Damage" id="26544001" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Hornet_Item5_Var1_Damage_Big" id="26544002" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Hornet_Item5_Var2_Damage" id="26544003" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Hornet_Item5_Var2_Damage_Big" id="26544004" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Hornet_Item5_Var3_Damage" id="26544005" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Hornet_Item5_Var3_Damage_Big" id="26544006" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Hornet_Item5_Var1_Hp_Damage" id="26544007" level="1" type="hp-damage"/>
+	<record alias="Summoner_Summon_Hornet_Item5_Var2_Sp_Damage" id="26544008" level="1" type="sp-damage"/>
+	<record alias="Summoner_Summon_Hornet_Item5_Var3_HealPower_Reduce" id="26544009" level="1" type="Modify-Ability-13"/>
+	<record alias="Summoner_Summon_Backstep_Item6_Var1_Damage" id="26553001" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Backstep_Item6_Var2_Damage" id="26553002" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Backstep_Item6_Var3_Damage" id="26553003" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_Backstep_Item6_Var1_Immune_3000ms" attribute-1="클래스-17" function-1="block-dodge" function-2="block-parry" function-3="immune-damage" function-4="immune-debuff" id="26553004" level="1" type="Modify-Ability-13"/>
+	<record alias="Summoner_Summon_BackwardRoll_Item6_Var1_Immune_3000ms" attribute-1="클래스-17" function-1="block-dodge" function-2="block-parry" function-3="immune-damage" function-4="immune-debuff" id="26553005" level="1" type="Modify-Ability-13"/>
+	<record alias="Summoner_Summon_Backstep_Item6_Var3_Hp_Heal" id="26553006" level="1" type="hp-heal"/>
+	<record alias="Summoner_Summon_BackwardRoll_Item7_Var1_Immune_2000ms" attribute-1="클래스-17" function-1="block-dodge" function-2="block-parry" function-3="immune-damage" function-4="immune-debuff" id="26553007" level="1" type="Modify-Ability-13"/>
+	<record alias="Summoner_Summon_BackwardRoll_Item7_Var2_NotTargetable_2s" id="26553008" level="1" not-targetable="y" type="Modify-Ability-13"/>
+	<record alias="Summoner_Summon_BackwardRoll_Item7_Var3_Hp_Heal" id="26553009" level="1" type="hp-heal"/>
+	<record alias="Summoner_Summon_BackwardRoll_Item6_Var2_Stun_3s" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="26553010" level="1" type="stun"/>
+	<record alias="Summoner_Summon_BackwardRoll_hid_Item8_Var1_Ability_Enhanced" id="26553011" level="1" type="Modify-Ability-13"/>
+	<record alias="Summoner_Summon_BackwardRoll_hid_Item8_Var2_Ability_Enhanced" id="26553012" level="1" type="Modify-Ability-13"/>
+	<record alias="Summoner_Summon_BackwardRoll_hid_Item8_Var2_Event_Hp_heal" id="26553013" level="1" type="hp-heal"/>
+	<record alias="Summoner_Summon_BackwardRoll_hid_Item8_Var3_Ability_Enhanced" id="26553014" level="1" type="Modify-Ability-13"/>
+	<record alias="Summoner_Summon_BackwardRoll_hid_Item8_Var3_Sp_Heal" id="26553015" level="1" type="sp-heal"/>
+	<record alias="Summoner_Summon_BackwardRoll_hid_Item8_Var3_Sp_Damage" id="26553016" level="1" type="sp-damage"/>
+	<record alias="Summoner_Summon_Backstep_Item6_Var2_Event_Caller" id="26553017" level="1" type="Modify-Ability-13"/>
+	<record alias="Summoner_Summon_ThornVine_Item9_Damage" id="26589001" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_ThornVine_Item9_Damage_Big" id="26589002" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_ThornVine_Item9_AttackPower_Up" id="26589003" level="1" type="Modify-Ability-13"/>
+	<record alias="Summoner_Summon_SoulMask_Rose_0001_damage" id="26559001" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_SoulMask_Butterfly_0001_damage" id="26560001" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_SoulMask_Rose_0002_damage" id="26561001" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_SoulMask_Butterfly_0002_damage" id="26562001" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_SoulMask_Rose_0001_damage_Earth" id="26563001" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_SoulMask_Butterfly_0001_damage_Earth" id="26564001" level="1" type="force-attack"/>
+	<record alias="Test_Pierce_0001" id="26562002" level="1" type="grade"/>
+	<record alias="Summoner_Summon_MoonlightFall_Lv21_Damage" id="26401000" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_MoonlightFall_Lv1_Damage" id="26401001" level="1" type="force-attack"/>
+	<record alias="Summoner_Summon_WindFlower_Lv1_Buff" id="26589011" level="1" type="Modify-Ability-275"/>
+	<record alias="Summoner_Summon_WindFlower_Lv1_Recycle_Init" id="26589012" level="1" type="initialize-recycle-group"/>
+	<record alias="Summoner_Summon_EarthFlower_Lv1_Recycle_Init" id="26589013" level="1" type="initialize-recycle-group"/>
+	<record alias="Summoner_Summon_EarthFlower_Lv1_Buff" id="26589014" level="1" type="Modify-Ability-275"/>
+	<record alias="Summoner_Summon_EarthFlower_Lv1_Cooltime" id="26589015" level="11" type="Modify-Ability-275"/>
+	<record alias="Summoner_Common_Dispel_Defence" id="26589016" level="1" type="dispel-type"/>
+	<record alias="Summoner_Summon_BackwardRoll_Lv1_Immune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="16113013" level="1" type="Modify-Ability-122"/>
+	<record alias="Summoner_Summon_Foxtail_Lv1_immune_summoned" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="16109015" level="1" type="Modify-Ability-122"/>
+	<record alias="Summoner_Summon_Rose_Lv12_1damage_hp_drain_E1" id="26115001" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Rose_Lv12_2damage_hp_drain_E2" id="26115002" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Rose_Lv12_3damage_hp_drain_E3" id="26115003" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Rose_Lv12_4damage_hp_drain_E4" id="26115004" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Rose_Lv12_5damage_hp_drain_E5" id="26115005" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Butterfly_Lv12_1damage_hp_drain_E1" id="26115006" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Butterfly_Lv12_2damage_hp_drain_E2" id="26115007" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Butterfly_Lv12_3damage_hp_drain_E3" id="26115008" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Butterfly_Lv12_4damage_hp_drain_E4" id="26115009" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Butterfly_Lv12_5damage_hp_drain_E5" id="26115010" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Rose_Lv22_1damage_hp_drain_E1" id="26115011" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Rose_Lv22_2damage_hp_drain_E2" id="26115012" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Rose_Lv22_3damage_hp_drain_E3" id="26115013" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Rose_Lv22_4damage_hp_drain_E4" id="26115014" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Rose_Lv22_5damage_hp_drain_E5" id="26115015" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Butterfly_Lv22_1damage_hp_drain_E1" id="26115016" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Butterfly_Lv22_2damage_hp_drain_E2" id="26115017" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Butterfly_Lv22_3damage_hp_drain_E3" id="26115018" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Butterfly_Lv22_4damage_hp_drain_E4" id="26115019" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Butterfly_Lv22_5damage_hp_drain_E5" id="26115020" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Linked_escape_Lv1_heal" id="26115021" level="1" type="hp-heal"/>
+	<record alias="Summoned_Summon_breakaway_dispel" id="26115022" level="1" type="dispel-attribute"/>
+	<record alias="Summoned_Summon_Frostbite_Dispel" id="26115023" level="1" type="dispel-attribute"/>
+	<record alias="Summoner_MasterSkill_1_Lv1_Casting_Immune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="26115024" level="1" type="Modify-Ability-4"/>
+	<record alias="Summoner_MasterSkill_1_Lv1_Damage" id="26115025" level="1" type="force-attack"/>
+	<record alias="Summoner_MasterSkill_1_Lv21_Damage" id="26115026" level="1" type="force-attack"/>
+	<record alias="Summoner_MasterSkill_1_Lv1_Damage_Plus" id="26115027" level="1" type="force-attack"/>
+	<record alias="Summoner_MasterSkill_1_Lv21_Damage_Plus" id="26115028" level="1" type="force-attack"/>
+	<record alias="Summoner_MasterSkill_2_Lv1_Casting_Immune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="26115029" level="1" type="Modify-Ability-4"/>
+	<record alias="Summoner_MasterSkill_2_Lv1_Immune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="26115030" level="1" type="Modify-Ability-4"/>
+	<record alias="Summoner_MasterSkill_2_Lv1_Kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="26115031" level="1" type="kneel"/>
+	<record alias="Summoner_Summon_Foxtail_Lv1_Dash_Block" attribute-1="대시불가" function-1="block-hyper" id="26115032" level="1" type="dash-block"/>
+	<record alias="Summoner_Common_Dispel_Stun_Down_Kneel" id="26115033" level="1" type="dispel-attribute"/>
+	<record alias="Summoner_MasterSkill_2_Pre_Lv1_Flag" id="26115034" level="1" type="Modify-Ability-141"/>
+	<record alias="Summoner_MasterSkill_2_Lv1_Buff" function-1="immune-debuff" id="26115035" level="1" type="Modify-Ability-102"/>
+	<record alias="Summoner_MasterSkill_1_Lv1_Check_Caster" attribute-1="조건만족" id="26115036" level="1" type="Modify-Ability-174"/>
+	<record alias="Summoner_MasterSkill_1_Lv1_Check_Caster_Immune" attribute-1="조건만족" id="26115037" level="1" type="Modify-Ability-174"/>
+	<record alias="Summoner_MasterSkill_1_Lv1_Special" attribute-1="조건만족" id="26115038" level="1" type="increase-special-skill-gauge"/>
+	<record alias="Summoner_MasterSkill_2_Pre_Lv1_Flag_Dispel" id="26115039" level="1" type="dispel-type"/>
+	<record alias="Summoner_Summon_MoonlightFall_Lv1_BossAttack" id="26115040" level="1" type="Modify-Ability-126"/>
+	<record alias="Summoner_MasterSkill_1_Lv1_Check_Target" attribute-1="조건만족" id="26115041" level="1" type="Modify-Ability-290"/>
+	<record alias="Summoner_MasterSkill_1_Lv1_Check_Target_Immune" attribute-1="조건만족" id="26115042" level="1" type="Modify-Ability-290"/>
+	<record alias="Summoner_MasterSkill_1_Lv1_Dispel_Caster" id="26115043" level="1" type="dispel-type"/>
+	<record alias="Summoner_MasterSkill_1_Lv1_Dispel_Target" id="26115044" level="1" type="dispel-type"/>
+	<record alias="Summoner_Summon_Rose_Lv52_1damage_hp_drain_E1" id="26115045" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Rose_Lv52_2damage_hp_drain_E2" id="26115046" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Rose_Lv52_3damage_hp_drain_E3" id="26115047" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Rose_Lv52_4damage_hp_drain_E4" id="26115048" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Rose_Lv52_5damage_hp_drain_E5" id="26115049" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Butterfly_Lv52_1damage_hp_drain_E1" id="26115050" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Butterfly_Lv52_2damage_hp_drain_E2" id="26115051" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Butterfly_Lv52_3damage_hp_drain_E3" id="26115052" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Butterfly_Lv52_4damage_hp_drain_E4" id="26115053" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Butterfly_Lv52_5damage_hp_drain_E5" id="26115054" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Rose_Lv62_1damage_hp_drain_E1" id="26115055" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Rose_Lv62_2damage_hp_drain_E2" id="26115056" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Rose_Lv62_3damage_hp_drain_E3" id="26115057" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Rose_Lv62_4damage_hp_drain_E4" id="26115058" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Rose_Lv62_5damage_hp_drain_E5" id="26115059" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Butterfly_Lv62_1damage_hp_drain_E1" id="26115060" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Butterfly_Lv62_2damage_hp_drain_E2" id="26115061" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Butterfly_Lv62_3damage_hp_drain_E3" id="26115062" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Butterfly_Lv62_4damage_hp_drain_E4" id="26115063" level="1" type="force-attack-hp-drain"/>
+	<record alias="Summoner_Summon_Butterfly_Lv62_5damage_hp_drain_E5" id="26115064" level="1" type="force-attack-hp-drain"/>
+</table>

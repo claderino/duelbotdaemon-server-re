@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="SkillCastCondition3" version="1.30">
+	<record alias="SRA_R0_AnthroEntA_None_Natk" gather-range="ID_Bagic_Target" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_R0_AnthroEntA_None_MultiStab" gather-range="ID_Bagic_Laser_W0M50_F4M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_R0_AnthroEntA_None_HeavyStrike" gather-range="ID_Bagic_Laser_W0M50_F4M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_R0_AnthroEntA_None_LeafRush" gather-range="ID_Bagic_Target" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_R0_AnthroEntB_None_RearDash" gather-range="ID_Bagic_Target" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_R0_AnthroEntB_None_MultiShot" gather-range="ID_Bagic_Round_7M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_R0_AnthroEntB_None_StoneShot" gather-range="ID_Bagic_Target" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_R0_AnthroEntB_None_MagicShot" gather-range="ID_Bagic_Target" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_R0_AnthroEntC_None_MultiSmash" gather-range="ID_Bagic_Target" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_R0_AnthroEntC_None_Spin" gather-range="ID_Bagic_Round_5M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_R0_AnthroEntC_None_Throw" gather-range="ID_Bagic_Target" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_R0_AnthroEntC_None_VineZone" gather-range="ID_Bagic_Round_3M50" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_R0_AnthroEntD_None_Smash" gather-range="ID_Bagic_Round_5M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_R0_AnthroEntD_None_SmashDown" gather-range="ID_Bagic_Laser_W1M50_F5M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_R0_AnthroEntD_None_HeavySmash" gather-range="ID_Bagic_Round_6M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_R0_AnthroEntD_None_StoneThrow" gather-range="ID_Bagic_Round_2M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_N1_SpiderQueen_None_Jab" gather-range="ID_Bagic_Round_6M50" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_N1_SpiderQueen_None_Smash" gather-range="ID_Bagic_Laser_W3M_F7M" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_N1_SpiderQueen_None_SpiderCapture" gather-range="ID_Bagic_Round_10M" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_N1_SpiderQueen_None_SpiderWeb" gather-range="ID_Bagic_Target" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_N1_SpiderQueen_None_RushSmash" gather-range="ID_Bagic_Laser_W4M_F6M" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_N1_SpiderQueen_None_JumpDash" fail-caster-flag-1="burrow" gather-range="ID_Bagic_Round_6M50" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_N1_SpiderQueen_None_QueenHowl" gather-range="ID_Bagic_Round_20M" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_N1_SpiderQueen_None_QueenBloodyCapture" gather-range="ID_Bagic_Target" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_N1_SpiderQueen_None_QueenBloodyThrow" gather-range="ID_Bagic_Laser_W3M_F8M" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_N1_SpiderQueen_None_LandingSmash" gather-range="ID_Bagic_Round_100M" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_N1_SpiderQueen_None_PoisonBlow" gather-range="ID_Bagic_Round_5M" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_N1_SpiderQueen_None_PoisonWeb" gather-range="ID_Bagic_Round_4M" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_N1_SpiderQueen_None_EggFire" gather-range="ID_Bagic_Round_5M" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_N1_SpiderQueen_None_SpiderWeb_Lv2" gather-range="ID_Bagic_Round_8M" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_N1_SpiderQueen_None_SpinAttack" gather-range="ID_Bagic_Round_8M" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_N1_SpiderQueen_None_DeathTrap" gather-range="ID_Bagic_Target" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_N1_SpiderLeader_None_Jab" gather-range="ID_Bagic_Round_5M" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_N1_SpiderLeader_None_PoisonSmash" gather-range="ID_Bagic_Laser_W2M50_F5M" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_N1_SpiderLeader_None_PoisonBlow" gather-range="ID_Bagic_Laser_W2M50_F20M" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_N1_SpiderLeader_None_JumpDash" gather-range="ID_Bagic_Round_2M" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_N1_SpiderSmall_None_Jab" gather-range="ID_Bagic_Target" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_N1_SpiderSmall_None_Suicide" gather-range="ID_Bagic_Round_5M" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_N1_SpiderGochi_None_Inhalation" gather-range="ID_Bagic_Target" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_N1_SpiderQueen_None_Watch" gather-range="ID_Bagic_Target" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_N1_SpiderQueen_None_Inhalation" gather-range="ID_Bagic_Target" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_N1_SpiderLeader_None_Run" gather-range="ID_Bagic_Round_2M" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_N1_SpiderQueen_Check" gather-range="ID_Bagic_Target" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_N1_SpiderQueen_Check2" fail-caster-effect-attribute-1="보스-1" gather-range="ID_Bagic_Round_2M" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_N1_SpiderQueen_None_Burrow" fail-caster-flag-1="burrow" gather-range="ID_Bagic_Round_2M" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_HalfSmash" gather-range="ID_Bagic_Round_8M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_Uppercut" gather-range="ID_Bagic_Laser_W3M_F8M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_Amputation" gather-range="ID_Bagic_Round_12M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_Debone" gather-range="ID_Bagic_Round_10M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_GroundStrike" gather-range="ID_SRA_B1_AnthroEntMiddleBoss_GroundStrike" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_Rush" gather-range="ID_SRA_B1_AnthroEntMiddleBoss_Rush" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_GroundCut" gather-range="ID_SRA_B1_AnthroEntMiddleBoss_GroundCut" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_Watch" gather-range="ID_Bagic_Target" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_ShockWave" gather-range="ID_SRA_B1_AnthroEntMiddleBoss_ShockWave" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_Decapitation" gather-range="ID_Bagic_Round_80M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_Decapitation2" gather-range="ID_Bagic_Round_80M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_Blast" gather-range="ID_Bagic_Round_50M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_Summon" gather-range="ID_Bagic_Round_5M50" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_Social" gather-range="ID_Bagic_Round_50M" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B1_RootBall_BossRush" gather-range="ID_SRA_B1_RootBall_BossRush" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B1_Dummy_GroundStrike" gather-range="ID_Bagic_Round_5M50" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_Decapitation_NoTarget" fail-caster-effect-attribute-1="보스-1" gather-range="ID_Bagic_Round_80M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B1_RootBall_Boom" gather-range="ID_Bagic_Round_8M" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B1_AnthroEntMiddleBoss_Order" gather-range="ID_Bagic_Round_80M" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_Swing" gather-range="ID_Bagic_Round_10M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_Strike" gather-range="ID_Bagic_Laser_W3M50_F15M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_Stamp_R_Cast" gather-range="ID_Bagic_Round_60M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_Stamp_L_Cast" gather-range="ID_Bagic_Round_60M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_Thorns" gather-range="ID_SRA_B2_AnthroEntFinalBoss_Thorns" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_Entangle" gather-range="ID_Bagic_Round_16M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_GroundDash" gather-range="ID_Bagic_Round_8M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_EarthPower_R" gather-range="ID_Bagic_Round_60M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_EarthPower_L" gather-range="ID_Bagic_Round_60M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_EarthPower" gather-range="ID_Bagic_Round_60M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_MultiGround" gather-range="ID_Bagic_Round_264CM" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_MultiGround_Dummy" gather-range="ID_Bagic_Round_264CM" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_SummonFlower" gather-range="ID_Bagic_Target" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_SeedGround" gather-range="ID_Bagic_Round_4M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_Absorb" gather-range="ID_Bagic_Round_60M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_DeathForce" gather-range="ID_Bagic_Round_60M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_DeathForce_Berserk" gather-range="ID_Bagic_Round_100M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B2_AnthroEntFinalBoss_SummonFlower_Focus" gather-range="ID_Bagic_Round_100M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B2_LifeFlower_Explosion" gather-range="ID_Bagic_Round_3M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B2_LifeFlower_FireForce" gather-range="ID_Bagic_Target" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B2_DunjuFlower_Explosion" gather-range="ID_Bagic_Round_3M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B2_DunjuFlower_Warp" gather-range="ID_SRA_B2_DunjuFlower_Warp" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B2_DunjuFlower_FireForce" gather-range="ID_Bagic_Target" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SRA_B2_LifeFlower_Explosion_Target" gather-range="ID_Bagic_Target" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+</table>

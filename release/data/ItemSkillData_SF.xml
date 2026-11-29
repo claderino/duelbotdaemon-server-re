@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="ItemSkill" version="0.10">
+	<record alias="ItemSkill_SF_Violently_G1_Lv1_01" include-inheritance-skill="n" skill-id="30110" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_SF_Violently_G1_Lv1_02" include-inheritance-skill="n" skill-id="30111" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SF_Violently_G1_Lv1_03" include-inheritance-skill="n" skill-id="30112" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SF_Violently_G1_Lv1_04" include-inheritance-skill="y" skill-id="30110" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SF_Violently_G1_Lv2_01" include-inheritance-skill="n" skill-id="30110" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_SF_Violently_G1_Lv2_02" include-inheritance-skill="n" skill-id="30111" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SF_Violently_G1_Lv2_03" include-inheritance-skill="n" skill-id="30112" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SF_Violently_G1_Lv2_04" include-inheritance-skill="y" skill-id="30110" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SF_Violently_G1_Lv3_01" include-inheritance-skill="n" skill-id="30110" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_SF_Violently_G1_Lv3_02" include-inheritance-skill="n" skill-id="30111" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SF_Violently_G1_Lv3_03" include-inheritance-skill="n" skill-id="30112" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SF_Violently_G1_Lv3_04" include-inheritance-skill="y" skill-id="30110" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SF_Violently_G1_Lv4_01" include-inheritance-skill="n" skill-id="30110" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_SF_Violently_G1_Lv4_02" include-inheritance-skill="n" skill-id="30111" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SF_Violently_G1_Lv4_03" include-inheritance-skill="n" skill-id="30112" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SF_Violently_G1_Lv4_04" include-inheritance-skill="y" skill-id="30110" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SF_EnergyPunch_G2_Lv1_01" include-inheritance-skill="y" skill-id="30030"/>
+	<record alias="ItemSkill_SF_EnergyPunch_G2_Lv1_02" include-inheritance-skill="y" skill-id="30020" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_SF_EnergyPunch_G2_Lv1_03" include-inheritance-skill="y" skill-id="30020" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SF_EnergyPunch_G2_Lv1_04" include-inheritance-skill="y" skill-id="35140" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_EnergyPunch_G2_Lv1_05" include-inheritance-skill="y" skill-id="35140" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_EnergyPunch_G2_Lv1_06" include-inheritance-skill="y" skill-id="30070" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_EnergyPunch_G2_Lv1_07" include-inheritance-skill="y" skill-id="30070" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_EnergyPunch_G2_Lv2_01" include-inheritance-skill="y" skill-id="30030"/>
+	<record alias="ItemSkill_SF_EnergyPunch_G2_Lv2_02" include-inheritance-skill="y" skill-id="30020" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_SF_EnergyPunch_G2_Lv2_03" include-inheritance-skill="y" skill-id="30020" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SF_EnergyPunch_G2_Lv2_04" include-inheritance-skill="y" skill-id="35140" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_EnergyPunch_G2_Lv2_05" include-inheritance-skill="y" skill-id="35140" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_EnergyPunch_G2_Lv2_06" include-inheritance-skill="y" skill-id="30070" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_EnergyPunch_G2_Lv2_07" include-inheritance-skill="y" skill-id="30070" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_EnergyPunch_G2_Lv3_01" include-inheritance-skill="y" skill-id="30030"/>
+	<record alias="ItemSkill_SF_EnergyPunch_G2_Lv3_02" include-inheritance-skill="y" skill-id="30020" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_SF_EnergyPunch_G2_Lv3_03" include-inheritance-skill="y" skill-id="30020" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SF_EnergyPunch_G2_Lv3_04" include-inheritance-skill="y" skill-id="35140" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_EnergyPunch_G2_Lv3_05" include-inheritance-skill="y" skill-id="35140" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_EnergyPunch_G2_Lv3_06" include-inheritance-skill="y" skill-id="30070" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_EnergyPunch_G2_Lv3_07" include-inheritance-skill="y" skill-id="30070" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_EnergyPunch_G2_Lv4_01" include-inheritance-skill="y" skill-id="30030"/>
+	<record alias="ItemSkill_SF_EnergyPunch_G2_Lv4_02" include-inheritance-skill="y" skill-id="30020" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_SF_EnergyPunch_G2_Lv4_03" include-inheritance-skill="y" skill-id="30020" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SF_EnergyPunch_G2_Lv4_04" include-inheritance-skill="y" skill-id="35140" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_EnergyPunch_G2_Lv4_05" include-inheritance-skill="y" skill-id="35140" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_EnergyPunch_G2_Lv4_06" include-inheritance-skill="y" skill-id="30070" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_EnergyPunch_G2_Lv4_07" include-inheritance-skill="y" skill-id="30070" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_EnergyForce_G3_Lv1_01" include-inheritance-skill="y" skill-id="30180"/>
+	<record alias="ItemSkill_SF_EnergyForce_G3_Lv1_02" include-inheritance-skill="y" skill-id="30320"/>
+	<record alias="ItemSkill_SF_EnergyForce_G3_Lv1_03" include-inheritance-skill="y" skill-id="30340" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_EnergyForce_G3_Lv1_04" include-inheritance-skill="y" skill-id="30340" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_EnergyForce_G3_Lv2_01" include-inheritance-skill="y" skill-id="30180"/>
+	<record alias="ItemSkill_SF_EnergyForce_G3_Lv2_02" include-inheritance-skill="y" skill-id="30320"/>
+	<record alias="ItemSkill_SF_EnergyForce_G3_Lv2_03" include-inheritance-skill="y" skill-id="30340" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_EnergyForce_G3_Lv2_04" include-inheritance-skill="y" skill-id="30340" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_EnergyForce_G3_Lv3_01" include-inheritance-skill="y" skill-id="30180"/>
+	<record alias="ItemSkill_SF_EnergyForce_G3_Lv3_02" include-inheritance-skill="y" skill-id="30320"/>
+	<record alias="ItemSkill_SF_EnergyForce_G3_Lv3_03" include-inheritance-skill="y" skill-id="30340" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_EnergyForce_G3_Lv3_04" include-inheritance-skill="y" skill-id="30340" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_EnergyForce_G3_Lv4_01" include-inheritance-skill="y" skill-id="30180"/>
+	<record alias="ItemSkill_SF_EnergyForce_G3_Lv4_02" include-inheritance-skill="y" skill-id="30320"/>
+	<record alias="ItemSkill_SF_EnergyForce_G3_Lv4_03" include-inheritance-skill="y" skill-id="30340" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_EnergyForce_G3_Lv4_04" include-inheritance-skill="y" skill-id="30340" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_Nukeattack_B1_Lv1_01" include-inheritance-skill="y" skill-id="30110" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_SF_Nukeattack_B1_Lv1_02" include-inheritance-skill="n" skill-id="30111" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SF_Nukeattack_B1_Lv1_03" include-inheritance-skill="n" skill-id="30112" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SF_FrostEnergyball_B2_Lv1_01" include-inheritance-skill="y" skill-id="30120"/>
+	<record alias="ItemSkill_SF_FrostEnergyball_B2_Lv1_02" include-inheritance-skill="y" skill-id="30110" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SF_EarthLaser_B3_Lv1_01" include-inheritance-skill="y" skill-id="30170" skill-variation-id-1="11" skill-variation-id-2="12"/>
+	<record alias="ItemSkill_SF_Frostenergy_B3_Lv1_01" include-inheritance-skill="y" skill-id="30170" skill-variation-id-1="21" skill-variation-id-2="22"/>
+	<record alias="ItemSkill_SF_LeftSmashdash_B4_Lv1_01" include-inheritance-skill="y" skill-id="30080"/>
+	<record alias="ItemSkill_SF_LeftSmashdash_B4_Lv1_02" include-inheritance-skill="n" skill-id="30030"/>
+	<record alias="ItemSkill_SF_LeaveNuke_LB1_Lv1_01" include-inheritance-skill="n" item-sim-skill="SoulFighter_Attack_LeaveNuke_Lv1" skill-id="30110" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_SF_LeaveNuke_LB1_Lv1_02" include-inheritance-skill="n" item-sim-skill="SoulFighter_Attack_LeaveNuke_Lv1" skill-id="30111" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SF_LeaveNuke_LB1_Lv1_03" include-inheritance-skill="n" item-sim-skill="SoulFighter_Attack_LeaveNuke_Lv1" skill-id="30112" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SF_LeaveNuke_LB1_Lv1_04" include-inheritance-skill="y" skill-id="30020" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_SF_LeaveNuke_LB1_Lv1_05" include-inheritance-skill="y" skill-id="30040" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_LeaveNuke_LB1_Lv1_06" include-inheritance-skill="y" skill-id="35140" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_LeaveNuke_LB1_Lv1_07" include-inheritance-skill="y" skill-id="30070" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_FrostWind_LB1_Lv1_01" include-inheritance-skill="y" item-sim-skill="SoulFighter_Attack_FrostWind_Lv1" skill-id="30110" skill-variation-id-1="21" skill-variation-id-2="61"/>
+	<record alias="ItemSkill_SF_FrostWind_LB1_Lv1_02" include-inheritance-skill="y" item-sim-skill="SoulFighter_Attack_FrostWind_Lv2" skill-id="30110" skill-variation-id-1="22" skill-variation-id-2="62"/>
+	<record alias="ItemSkill_SF_FrostWind_LB1_Lv1_03" include-inheritance-skill="y" skill-id="30020" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SF_FrostWind_LB1_Lv1_04" include-inheritance-skill="y" skill-id="35140" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_FrostWind_LB1_Lv1_05" include-inheritance-skill="y" skill-id="30070" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW2_Lv1_01" include-inheritance-skill="y" skill-id="30020" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW2_Lv1_02" include-inheritance-skill="y" skill-id="30020" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW2_Lv1_03" include-inheritance-skill="y" skill-id="35140" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW2_Lv1_04" include-inheritance-skill="y" skill-id="35140" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW2_Lv1_05" include-inheritance-skill="y" skill-id="30070" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW2_Lv1_06" include-inheritance-skill="y" skill-id="30070" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW2_Lv2_01" include-inheritance-skill="y" skill-id="30020" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW2_Lv2_02" include-inheritance-skill="y" skill-id="30020" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW2_Lv2_03" include-inheritance-skill="y" skill-id="35140" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW2_Lv2_04" include-inheritance-skill="y" skill-id="35140" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW2_Lv2_05" include-inheritance-skill="y" skill-id="30070" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW2_Lv2_06" include-inheritance-skill="y" skill-id="30070" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW2_Lv3_01" include-inheritance-skill="y" skill-id="30020" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW2_Lv3_02" include-inheritance-skill="y" skill-id="30020" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW2_Lv3_03" include-inheritance-skill="y" skill-id="35140" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW2_Lv3_04" include-inheritance-skill="y" skill-id="35140" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW2_Lv3_05" include-inheritance-skill="y" skill-id="30070" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW2_Lv3_06" include-inheritance-skill="y" skill-id="30070" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW2_Lv4_01" include-inheritance-skill="y" skill-id="30020" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW2_Lv4_02" include-inheritance-skill="y" skill-id="30020" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW2_Lv4_03" include-inheritance-skill="y" skill-id="35140" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW2_Lv4_04" include-inheritance-skill="y" skill-id="35140" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW2_Lv4_05" include-inheritance-skill="y" skill-id="30070" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW2_Lv4_06" include-inheritance-skill="y" skill-id="30070" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW2_Lv5_01" include-inheritance-skill="y" skill-id="30020" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW2_Lv5_02" include-inheritance-skill="y" skill-id="30020" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW2_Lv5_03" include-inheritance-skill="y" skill-id="35140" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW2_Lv5_04" include-inheritance-skill="y" skill-id="35140" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW2_Lv5_05" include-inheritance-skill="y" skill-id="30070" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW2_Lv5_06" include-inheritance-skill="y" skill-id="30070" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW3_Lv1_01" include-inheritance-skill="y" skill-id="30020" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW3_Lv1_02" include-inheritance-skill="y" skill-id="30020" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW3_Lv1_03" include-inheritance-skill="y" skill-id="35140" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW3_Lv1_04" include-inheritance-skill="y" skill-id="35140" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW3_Lv1_05" include-inheritance-skill="y" skill-id="30070" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW3_Lv1_06" include-inheritance-skill="y" skill-id="30070" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW3_Lv2_01" include-inheritance-skill="y" skill-id="30020" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW3_Lv2_02" include-inheritance-skill="y" skill-id="30020" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW3_Lv2_03" include-inheritance-skill="y" skill-id="35140" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW3_Lv2_04" include-inheritance-skill="y" skill-id="35140" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW3_Lv2_05" include-inheritance-skill="y" skill-id="30070" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW3_Lv2_06" include-inheritance-skill="y" skill-id="30070" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW3_Lv3_01" include-inheritance-skill="y" skill-id="30020" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW3_Lv3_02" include-inheritance-skill="y" skill-id="30020" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW3_Lv3_03" include-inheritance-skill="y" skill-id="35140" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW3_Lv3_04" include-inheritance-skill="y" skill-id="35140" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW3_Lv3_05" include-inheritance-skill="y" skill-id="30070" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW3_Lv3_06" include-inheritance-skill="y" skill-id="30070" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW3_Lv4_01" include-inheritance-skill="y" skill-id="30020" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW3_Lv4_02" include-inheritance-skill="y" skill-id="30020" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW3_Lv4_03" include-inheritance-skill="y" skill-id="35140" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW3_Lv4_04" include-inheritance-skill="y" skill-id="35140" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW3_Lv4_05" include-inheritance-skill="y" skill-id="30070" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW3_Lv4_06" include-inheritance-skill="y" skill-id="30070" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW3_Lv5_01" include-inheritance-skill="y" skill-id="30020" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW3_Lv5_02" include-inheritance-skill="y" skill-id="30020" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW3_Lv5_03" include-inheritance-skill="y" skill-id="35140" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW3_Lv5_04" include-inheritance-skill="y" skill-id="35140" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW3_Lv5_05" include-inheritance-skill="y" skill-id="30070" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_PowerstepPunch_RW3_Lv5_06" include-inheritance-skill="y" skill-id="30070" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_EnergyPunch_S1_Lv1_01" include-inheritance-skill="y" skill-id="30050"/>
+	<record alias="ItemSkill_SF_LeftCounter_S2_Lv1_01" include-inheritance-skill="y" skill-id="30060"/>
+	<record alias="ItemSkill_SF_Violently_S3_Lv1_01" include-inheritance-skill="y" skill-id="30070"/>
+	<record alias="ItemSkill_SF_Forcebuff_S4_Lv1_01" include-inheritance-skill="y" skill-id="30140"/>
+	<record alias="ItemSkill_SF_DualstepPunch_S5_Lv1_01" include-inheritance-skill="y" skill-id="30040" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_Leftkick_S6_Lv1_01" include-inheritance-skill="n" skill-id="30040" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_Nukeattack_S7_Lv1_01" include-inheritance-skill="n" skill-id="30110" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_SF_Nukeattack_S7_Lv1_02" include-inheritance-skill="n" skill-id="30111" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SF_Nukeattack_S7_Lv1_03" include-inheritance-skill="n" skill-id="30112" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SF_Ironbody_S8_Lv1_01" include-inheritance-skill="y" skill-id="30120"/>
+	<record alias="ItemSkill_SF_Ironbody_S8_Lv1_02" include-inheritance-skill="y" skill-id="30130" skill-variation-id-1="11" skill-variation-id-2="21"/>
+	<record alias="ItemSkill_SF_ForceGather_S9_Lv1_01" include-inheritance-skill="y" skill-id="30120" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_FrostEnergyball_S10_Lv1_01" include-inheritance-skill="y" skill-id="30110" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SF_EnergyPunch_LS1_Lv1_01" include-inheritance-skill="y" skill-id="30050"/>
+	<record alias="ItemSkill_SF_LeftCounter_LS2_Lv1_01" include-inheritance-skill="y" skill-id="30060"/>
+	<record alias="ItemSkill_SF_Violently_LS3_Lv1_01" include-inheritance-skill="y" skill-id="30070"/>
+	<record alias="ItemSkill_SF_Forcebuff_LS4_Lv1_01" include-inheritance-skill="y" skill-id="30140"/>
+	<record alias="ItemSkill_SF_DualstepPunch_LS5_Lv1_01" include-inheritance-skill="y" skill-id="30040" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SF_Leftkick_LS6_Lv1_01" include-inheritance-skill="n" skill-id="30040" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SF_Nukeattack_LS7_Lv1_01" include-inheritance-skill="n" skill-id="30110" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_SF_Nukeattack_LS7_Lv1_02" include-inheritance-skill="n" skill-id="30111" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SF_Nukeattack_LS7_Lv1_03" include-inheritance-skill="n" skill-id="30112" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SF_Ironbody_LS8_Lv1_01" include-inheritance-skill="y" skill-id="30120"/>
+	<record alias="ItemSkill_SF_Ironbody_LS8_Lv1_02" include-inheritance-skill="y" skill-id="30130" skill-variation-id-1="11" skill-variation-id-2="21"/>
+</table>

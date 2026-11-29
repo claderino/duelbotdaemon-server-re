@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="ItemSkill" version="0.10">
+	<record alias="ItemSkill_DE_Wrath_G1_Lv1_01" include-inheritance-skill="y" skill-id="24020" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_DE_Wrath_G1_Lv1_02" include-inheritance-skill="y" skill-id="24020" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_DE_Wrath_G1_Lv1_03" include-inheritance-skill="y" skill-id="24590" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_DE_Wrath_G1_Lv1_04" include-inheritance-skill="y" skill-id="24590" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_DE_Wrath_G1_Lv2_01" include-inheritance-skill="y" skill-id="24020" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_DE_Wrath_G1_Lv2_02" include-inheritance-skill="y" skill-id="24020" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_DE_Wrath_G1_Lv2_03" include-inheritance-skill="y" skill-id="24590" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_DE_Wrath_G1_Lv2_04" include-inheritance-skill="y" skill-id="24590" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_DE_Wrath_G1_Lv3_01" include-inheritance-skill="y" skill-id="24020" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_DE_Wrath_G1_Lv3_02" include-inheritance-skill="y" skill-id="24020" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_DE_Wrath_G1_Lv3_03" include-inheritance-skill="y" skill-id="24590" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_DE_Wrath_G1_Lv3_04" include-inheritance-skill="y" skill-id="24590" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_DE_Wrath_G1_Lv4_01" include-inheritance-skill="y" skill-id="24020" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_DE_Wrath_G1_Lv4_02" include-inheritance-skill="y" skill-id="24020" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_DE_Wrath_G1_Lv4_03" include-inheritance-skill="y" skill-id="24590" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_DE_Wrath_G1_Lv4_04" include-inheritance-skill="y" skill-id="24590" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_DE_Great_Axe_Chop_G1_Lv1_01" include-inheritance-skill="y" skill-id="24038" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_DE_Great_Axe_Chop_G1_Lv1_02" include-inheritance-skill="y" skill-id="24038" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_DE_Great_Axe_Chop_G1_Lv1_03" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_DE_Great_Axe_Chop_G1_Lv1_04" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_DE_Great_Axe_Chop_G1_Lv2_01" include-inheritance-skill="y" skill-id="24038" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_DE_Great_Axe_Chop_G1_Lv2_02" include-inheritance-skill="y" skill-id="24038" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_DE_Great_Axe_Chop_G1_Lv2_03" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_DE_Great_Axe_Chop_G1_Lv2_04" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_DE_Great_Axe_Chop_G1_Lv3_01" include-inheritance-skill="y" skill-id="24038" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_DE_Great_Axe_Chop_G1_Lv3_02" include-inheritance-skill="y" skill-id="24038" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_DE_Great_Axe_Chop_G1_Lv3_03" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_DE_Great_Axe_Chop_G1_Lv3_04" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_DE_Great_Axe_Chop_G1_Lv4_01" include-inheritance-skill="y" skill-id="24038" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_DE_Great_Axe_Chop_G1_Lv4_02" include-inheritance-skill="y" skill-id="24038" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_DE_Great_Axe_Chop_G1_Lv4_03" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_DE_Great_Axe_Chop_G1_Lv4_04" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_DE_Typhoon_G3_Lv1_01" include-inheritance-skill="y" skill-id="24012"/>
+	<record alias="ItemSkill_DE_Typhoon_G3_Lv1_02" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_DE_Typhoon_G3_Lv1_03" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_DE_Typhoon_G3_Lv2_01" include-inheritance-skill="y" skill-id="24012"/>
+	<record alias="ItemSkill_DE_Typhoon_G3_Lv2_02" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_DE_Typhoon_G3_Lv2_03" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_DE_Typhoon_G3_Lv3_01" include-inheritance-skill="y" skill-id="24012"/>
+	<record alias="ItemSkill_DE_Typhoon_G3_Lv3_02" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_DE_Typhoon_G3_Lv3_03" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_DE_Typhoon_G3_Lv4_01" include-inheritance-skill="y" skill-id="24012"/>
+	<record alias="ItemSkill_DE_Typhoon_G3_Lv4_02" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_DE_Typhoon_G3_Lv4_03" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_DE_Fever_B1_Lv1_01" include-inheritance-skill="y" skill-id="24020" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_DE_Fever_B1_Lv1_02" include-inheritance-skill="y" skill-id="24590" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_DE_Swing_Strike_B2_Lv1_01" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_DE_Swing_Strike_B2_Lv1_02" include-inheritance-skill="y" skill-id="24038" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_DE_Fever_B3_Lv1_01" include-inheritance-skill="y" skill-id="24020"/>
+	<record alias="ItemSkill_DE_Fever_B3_Lv1_02" include-inheritance-skill="y" skill-id="24590"/>
+	<record alias="ItemSkill_DE_Countercrush_B4_Lv1_01" include-inheritance-skill="y" skill-id="24070"/>
+	<record alias="ItemSkill_DE_Explosion_LB1_Lv1_01" include-inheritance-skill="y" item-sim-skill="Destroyer_Protection_explosion_Lv1" skill-id="24090" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_DE_Explosion_LB1_Lv1_02" include-inheritance-skill="y" skill-id="24020" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_DE_Explosion_LB1_Lv1_03" include-inheritance-skill="y" skill-id="24590" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_DE_Explosion_LB1_Lv1_04" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_DE_Wind_LB2_Lv1_01" include-inheritance-skill="y" item-sim-skill="Destroyer_Protection_Wind_Lv1" skill-id="24100" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_DE_Wind_LB2_Lv1_02" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_DE_Wind_LB2_Lv1_03" include-inheritance-skill="y" skill-id="24038" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW2_Lv1_01" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW2_Lv1_02" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW2_Lv1_03" include-inheritance-skill="y" skill-id="24038" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW2_Lv1_04" include-inheritance-skill="y" skill-id="24038" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW2_Lv2_01" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW2_Lv2_02" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW2_Lv2_03" include-inheritance-skill="y" skill-id="24038" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW2_Lv2_04" include-inheritance-skill="y" skill-id="24038" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW2_Lv3_01" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW2_Lv3_02" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW2_Lv3_03" include-inheritance-skill="y" skill-id="24038" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW2_Lv3_04" include-inheritance-skill="y" skill-id="24038" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW2_Lv4_01" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW2_Lv4_02" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW2_Lv4_03" include-inheritance-skill="y" skill-id="24038" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW2_Lv4_04" include-inheritance-skill="y" skill-id="24038" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW2_Lv5_01" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW2_Lv5_02" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW2_Lv5_03" include-inheritance-skill="y" skill-id="24038" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW2_Lv5_04" include-inheritance-skill="y" skill-id="24038" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW3_Lv1_01" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW3_Lv1_02" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW3_Lv1_03" include-inheritance-skill="y" skill-id="24038" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW3_Lv1_04" include-inheritance-skill="y" skill-id="24038" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW3_Lv2_01" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW3_Lv2_02" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW3_Lv2_03" include-inheritance-skill="y" skill-id="24038" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW3_Lv2_04" include-inheritance-skill="y" skill-id="24038" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW3_Lv3_01" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW3_Lv3_02" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW3_Lv3_03" include-inheritance-skill="y" skill-id="24038" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW3_Lv3_04" include-inheritance-skill="y" skill-id="24038" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW3_Lv4_01" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW3_Lv4_02" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW3_Lv4_03" include-inheritance-skill="y" skill-id="24038" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW3_Lv4_04" include-inheritance-skill="y" skill-id="24038" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW3_Lv5_01" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW3_Lv5_02" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW3_Lv5_03" include-inheritance-skill="y" skill-id="24038" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_DE_Axe_Chop_RW3_Lv5_04" include-inheritance-skill="y" skill-id="24038" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_DE_Wrath_S1_Lv1_01" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_DE_HardWall_Rcombo_S2_Lv1_01" include-inheritance-skill="y" skill-id="24060" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="13" skill-variation-id-4="21" skill-variation-id-5="22" skill-variation-id-6="23" skill-variation-id-7="53" skill-variation-id-8="63"/>
+	<record alias="ItemSkill_DE_HardWall_Rcombo_S2_Lv1_02" include-inheritance-skill="y" skill-id="24060" skill-variation-id-1="51" skill-variation-id-2="61"/>
+	<record alias="ItemSkill_DE_HardWall_Rcombo_S2_Lv1_03" include-inheritance-skill="y" skill-id="24060" skill-variation-id-1="52" skill-variation-id-2="62"/>
+	<record alias="ItemSkill_DE_Catch_S3_Lv1_01" include-inheritance-skill="y" skill-id="24110"/>
+	<record alias="ItemSkill_DE_Typhoon_S4_Lv1_01" include-inheritance-skill="y" skill-id="24012"/>
+	<record alias="ItemSkill_DE_Typhoon_S4_Lv1_02" include-inheritance-skill="y" skill-id="24013"/>
+	<record alias="ItemSkill_DE_Typhoon_S4_Lv1_03" include-inheritance-skill="y" skill-id="24014"/>
+	<record alias="ItemSkill_DE_Typhoon_S4_Lv1_04" include-inheritance-skill="y" skill-id="24015"/>
+	<record alias="ItemSkill_DE_Countercrush_S5_Lv1_01" include-inheritance-skill="y" skill-id="24100" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_DE_Wrath_S6_Lv1_01" include-inheritance-skill="y" skill-id="24090" skill-variation-id-1="11" skill-variation-id-2="21"/>
+	<record alias="ItemSkill_DE_HardWall_S7_Lv1_01" include-inheritance-skill="y" skill-id="24070"/>
+	<record alias="ItemSkill_DE_Death_S8_Lv1_01" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_DE_Countercrush_S9_Lv1_01" include-inheritance-skill="y" skill-id="24100" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_DE_Stomping_S10_Lv1_01" include-inheritance-skill="y" skill-id="24070" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="23" skill-variation-id-4="61" skill-variation-id-5="62" skill-variation-id-6="63"/>
+	<record alias="ItemSkill_DE_Wrath_LS1_Lv1_01" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_DE_HardWall_Rcombo_LS2_Lv1_01" include-inheritance-skill="y" skill-id="24060" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="13" skill-variation-id-4="21" skill-variation-id-5="22" skill-variation-id-6="23" skill-variation-id-7="53" skill-variation-id-8="63"/>
+	<record alias="ItemSkill_DE_HardWall_Rcombo_LS2_Lv1_02" include-inheritance-skill="y" skill-id="24060" skill-variation-id-1="51" skill-variation-id-2="61"/>
+	<record alias="ItemSkill_DE_HardWall_Rcombo_LS2_Lv1_03" include-inheritance-skill="y" skill-id="24060" skill-variation-id-1="52" skill-variation-id-2="62"/>
+	<record alias="ItemSkill_DE_Catch_LS3_Lv1_02" include-inheritance-skill="y" skill-id="24110"/>
+	<record alias="ItemSkill_DE_Typhoon_LS4_Lv1_01" include-inheritance-skill="y" skill-id="24012"/>
+	<record alias="ItemSkill_DE_Typhoon_LS4_Lv1_02" include-inheritance-skill="y" skill-id="24013"/>
+	<record alias="ItemSkill_DE_Typhoon_LS4_Lv1_03" include-inheritance-skill="y" skill-id="24014"/>
+	<record alias="ItemSkill_DE_Typhoon_LS4_Lv1_04" include-inheritance-skill="y" skill-id="24015"/>
+	<record alias="ItemSkill_DE_Countercrush_LS5_Lv1_01" include-inheritance-skill="y" skill-id="24100" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_DE_Wrath_LS6_Lv1_01" include-inheritance-skill="y" skill-id="24090" skill-variation-id-1="11" skill-variation-id-2="21"/>
+	<record alias="ItemSkill_DE_HardWall_LS7_Lv1_01" include-inheritance-skill="y" skill-id="24070"/>
+	<record alias="ItemSkill_DE_Death_LS8_Lv1_01" include-inheritance-skill="y" skill-id="24030" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+</table>

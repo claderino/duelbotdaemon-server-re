@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="effect" version="0.237">
+	<record alias="MH_BladeMaster_Common_Q_damage0" id="55100000" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Common_Dispel_Stun" id="55100001" level="1" type="dispel-type"/>
+	<record alias="MH_BladeMaster_Common_Dispel_Kneel" id="55100002" level="1" type="dispel-type"/>
+	<record alias="MH_BladeMaster_Common_Dispel_Down" id="55100003" level="1" type="dispel-type"/>
+	<record alias="MH_BladeMaster_Common_Dispel_MidAir1" id="55100004" level="1" type="dispel-type"/>
+	<record alias="MH_BladeMaster_Common_Dispel_MidAir2" id="55100005" level="1" type="dispel-type"/>
+	<record alias="MH_BladeMaster_Common_Dispel_MidAir3" id="55100006" level="1" type="dispel-type"/>
+	<record alias="MH_BladeMaster_Common_MoveBlock_1000ms" function-1="block-move" function-2="block-rotate" id="55100007" level="1" type="Modify-Ability-1"/>
+	<record alias="MH_BladeMaster_Common_HateDown" id="55100008" level="1" type="set-min-hate"/>
+	<record alias="MH_BladeMaster_Common_ExecFlag" function-1="block-dodge" function-2="block-bounce" function-3="block-parry" id="55100009" level="1" type="Modify-Ability-1"/>
+	<record alias="MH_BladeMaster_Sword_Rushing_Wind_LV1_Damage" id="55100011" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Sword_Rushing_Wind_LV1_Knockback" attribute-1="넉백" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55100013" level="1" type="knockback"/>
+	<record alias="MH_BladeMaster_Sword_Rushing_Wind_LV1_Coma" attribute-1="행동불가" attribute-2="혼절" attribute-3="다운" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55100014" level="1" type="swoon"/>
+	<record alias="MH_BladeMaster_Sword_Rushing_Wind_LV1_Down" attribute-1="행동불가" attribute-2="다운" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55100015" level="1" type="down"/>
+	<record alias="MH_BladeMaster_Sword_blood_wind_damage" id="55100020" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Sword_blocking_LV1_Defence" function-1="block-dodge" function-2="front-perfect-parry" id="55100030" level="1" type="defence"/>
+	<record alias="MH_BladeMaster_Sword_crescent_slash_damage" id="55100040" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Sword_crescent_slash_down" attribute-1="행동불가" attribute-2="다운" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55100041" level="1" type="down"/>
+	<record alias="MH_BladeMaster_Sword_storm_wind_damage" id="55100050" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Batto_batto_damage" id="55100071" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Batto_batto_LV1_Kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55100072" level="1" type="kneel"/>
+	<record alias="MH_BladeMaster_Batto_mach_slash_LV1_Damage" id="55100110" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Batto_mach_slash_LV1_Kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55100111" level="1" type="kneel"/>
+	<record alias="MH_BladeMaster_Sword_stab_LV1_Damage" id="55101010" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Batto_full_moon_slash_Fast1_LV1_Damage" id="55101040" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Batto_full_moon_slash_Fast2_LV1_Damage" id="55101050" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Sword_turning_strike_LV1_Damage" id="55101060" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Sword_turning_strike_LV1_Down" attribute-1="행동불가" attribute-2="다운" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55101061" level="1" type="down"/>
+	<record alias="MH_BladeMaster_Sword_turning_strike_HM_LV1_Down" attribute-1="행동불가" attribute-2="다운" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55101062" level="1" type="down"/>
+	<record alias="MH_BladeMaster_Sword_rush_HM_LV1_Stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55101063" level="1" type="stun"/>
+	<record alias="MH_BladeMaster_Batto_Pierce_Short_LV1_Damage" id="55101080" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Batto_Pierce_Short_LV1_Stun" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55101081" level="1" type="stun"/>
+	<record alias="MH_BladeMaster_Batto_Pierce_Short_LV1_Kneel" attribute-1="행동불가" attribute-2="속박" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55101082" level="1" type="kneel"/>
+	<record alias="MH_BladeMaster_Batto_Pierce_Short_LV1_Tumbling" id="55101083" level="1" type="tumbling"/>
+	<record alias="MH_BladeMaster_Sword_FrontKick_LV1_Knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55101091" level="1" type="knockback"/>
+	<record alias="MH_BladeMaster_Sword_FrontKick_LV1_KnockbackDash" attribute-1="넉백대시" function-1="block-move" function-2="block-rotate" id="55101092" level="1" type="knockback"/>
+	<record alias="MH_BladeMaster_Sword_FrontKick_LV1_Damage" id="55101093" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Sword_FrontKick_LV1_Flag" id="55101094" level="1" type="modify-ability-50"/>
+	<record alias="MH_BladeMaster_Sword_FrontKick_LV1_Attribute" attribute-1="앞차기" id="55101095" level="1" type="Modify-Ability-41"/>
+	<record alias="MH_BladeMaster_Sword_FrontKick_LV1_Stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55101096" level="1" type="stun"/>
+	<record alias="MH_BladeMaster_Sword_FrontKick_LV1_Tumbling" id="55101097" level="1" type="tumbling"/>
+	<record alias="MH_BladeMaster_Batto_impact_LV1_Damage" id="55101100" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Sword_rush_LV1_damage" id="55101130" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Batto_crescent_slash_LV1_Damage" id="55101150" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Batto_crescent_slash_LV1_DashBlock1" attribute-1="대시불가" id="55101152" level="1" type="Modify-Ability-33"/>
+	<record alias="MH_BladeMaster_Batto_crescent_slash_LV1_Speed1" attribute-1="감속" function-1="block-hyper" id="55101155" level="1" type="Modify-Ability-32"/>
+	<record alias="MH_BladeMaster_Batto_six_combo_slash_LV1_Damage" id="55101160" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Sword_take_wing_LV1_MidAir" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55101200" level="1" type="midair-3"/>
+	<record alias="MH_BladeMaster_Sword_take_wing_LV1_Damage" id="55101201" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Sword_ascension_LV1_MidAir" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55101210" level="1" type="midair-3"/>
+	<record alias="MH_BladeMaster_Sword_ascension_LV1_Damage" id="55101211" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Sword_WindyMoonSlash_LV1_Damage" id="55101220" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Sword_WindyMoonSlash_LV1_Damage2" id="55101221" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Sword_WindyMoonSlash_LV1_KnockbackDash" attribute-1="넉백대시" function-1="block-move" function-2="block-rotate" id="55101222" level="1" type="knockback"/>
+	<record alias="MH_BladeMaster_Sword_WindyMoonSlash_LV1_Knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55101223" level="1" type="knockback"/>
+	<record alias="MH_BladeMaster_Sword_WindyMoonSlash_LV1_Coma" attribute-1="행동불가" attribute-2="혼절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55101224" level="1" type="swoon"/>
+	<record alias="MH_BladeMaster_Batto_air_six_combo_slash_LV1_midair" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55102010" level="1" type="midair-1"/>
+	<record alias="MH_BladeMaster_Batto_air_six_combo_slash_LV1_Damage" id="55102011" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Batto_air_six_combo_slash_LV1_Kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55102012" level="1" type="kneel"/>
+	<record alias="MH_BladeMaster_Batto_VitalSlash_LV1_DefenceDebuff" id="55102020" level="1" type="Modify-Ability-33"/>
+	<record alias="MH_BladeMaster_Batto_VitalSlash_LV1_Damage" id="55102021" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Batto_VitalSlash_LV1_KnockbackDash" attribute-1="넉백대시" function-1="block-move" function-2="block-rotate" id="55102022" level="1" type="knockback"/>
+	<record alias="MH_BladeMaster_Batto_VitalSlash_LV1_DefenceBlock" id="55102023" level="1" type="Modify-Ability-31"/>
+	<record alias="MH_BladeMaster_Sword_crippling_cut_LV1_Damage" id="55105000" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Sword_crippling_cut_LV1_Down" attribute-1="행동불가" attribute-2="다운" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55105001" level="1" type="Modify-Ability-29"/>
+	<record alias="MH_BladeMaster_Batto_Back_Dash_LV1_Tumbling" function-1="immune-damage" function-2="immune-debuff" id="55105010" level="1" type="tumbling"/>
+	<record alias="MH_BladeMaster_Batto_full_moon_slash_LV1_Damage" id="55105020" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Sword_counterattack_LV1_Dodge" function-1="immune-damage" function-2="immune-debuff" id="55105030" level="1" type="Modify-Ability-7"/>
+	<record alias="MH_BladeMaster_Sword_Upper_ShoulderCharge_LV1_Knockbackdash" attribute-1="넉백대시" function-1="block-move" function-2="block-rotate" id="55105040" level="1" type="knockback"/>
+	<record alias="MH_BladeMaster_Sword_Upper_ShoulderCharge_LV1_Knockback" attribute-1="행동불가" attribute-2="그로기" attribute-3="넉백" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55105041" level="1" type="knockback"/>
+	<record alias="MH_BladeMaster_Sword_Upper_ShoulderCharge_LV1_Damage" id="55105042" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Sword_flying_swallow_sword_LV1_Damage" id="55105050" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Sword_upper_slash_LV1_MidAir" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55105060" level="1" type="midair-1"/>
+	<record alias="MH_BladeMaster_Sword_upper_slash_LV1_Damage" id="55105061" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Sword_flying_swallow_sword_Q_damage" id="55105150" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_None_SkyBlade_damage" id="55105160" level="1" type="hp-damage"/>
+	<record alias="MH_BladeMaster_None_SkyBlade_Knockback" attribute-1="행동불가" attribute-2="넉백" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55105161" level="1" type="knockback"/>
+	<record alias="MH_BladeMaster_None_SkyBlade_Coma" attribute-1="행동불가" attribute-2="혼절" attribute-3="다운" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55105162" level="1" type="swoon"/>
+	<record alias="MH_BladeMaster_Sword_stamp_LV1_Damage" id="55106000" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Sword_legslash_LV1_Damage" id="55106070" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Common_AirState_800ms" attribute-1="공중" function-1="block-parry" function-2="block-dodge" id="55108001" level="1" type="Modify-Ability-21"/>
+	<record alias="MH_BladeMaster_Common_AirState_1300ms" attribute-1="공중" function-1="block-parry" function-2="block-dodge" id="55108002" level="1" type="Modify-Ability-21"/>
+	<record alias="MH_BladeMaster_Sword_turning_strike_LV3_damage" id="55108010" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Batto_six_combo_slash_C_Damage" id="55108011" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Batto_mach_slash_C_Damage" id="55108012" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Batto_mach_slash_C_Kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55108013" level="1" type="kneel"/>
+	<record alias="Test_Knockback_2M" attribute-1="행동불가" attribute-2="넉백" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55109001" level="1" type="knockback"/>
+	<record alias="Test_Knockback_3M" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55109002" level="1" type="knockback"/>
+	<record alias="Test_Knockback_5M" attribute-1="행동불가" attribute-2="넉백" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55109003" level="1" type="knockback"/>
+	<record alias="Test_Knockback_11M" attribute-1="행동불가" attribute-2="넉백" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55109004" level="1" type="knockback"/>
+	<record alias="Test_DownFront" attribute-1="행동불가" attribute-2="다운" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55109005" level="1" type="down"/>
+	<record alias="Test_DownBack" attribute-1="행동불가" attribute-2="다운" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55109006" level="1" type="down"/>
+	<record alias="Test_Kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55109007" level="1" type="kneel"/>
+	<record alias="Test_MidAir1" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55109008" level="1" type="midair-1"/>
+	<record alias="Test_Knockback_3M_toKneel" attribute-1="행동불가" attribute-2="속박" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55109010" level="1" type="kneel"/>
+	<record alias="Test_Knockback_5M_toDownBack" attribute-1="행동불가" attribute-2="다운" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55109011" level="1" type="down"/>
+	<record alias="Test_Knockback_11M_toDownFront" attribute-1="행동불가" attribute-2="다운" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55109012" level="1" type="down"/>
+	<record alias="Test_MidAir1_toDown" attribute-1="행동불가" attribute-2="다운" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55109013" level="1" type="down"/>
+	<record alias="MH_BladeMaster_Sword_full_moon_slash_LV2_Damage" id="55108014" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Batto_six_combo_slash_C_Lv2_Damage" id="55108015" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Sword_stab_Lv21_Damage" id="55109090" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Sword_stab_Lv21_Kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55109091" level="1" type="kneel"/>
+	<record alias="MH_BladeMaster_None_SwordShot_Lv1_damage" id="55109100" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Sword_mach_slash_LV1_Damage" id="55109110" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Sword_rush_LV2_Damage" id="55109120" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Batto_six_combo_slash_Lv2_Damage" id="55109130" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Batto_Pierce_Short_LV1_Tumbling2" id="55109140" level="1" type="tumbling"/>
+	<record alias="MH_BladeMaster_None_SkyWave_damage" id="55109170" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_None_SkyWave_kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55109171" level="1" type="kneel"/>
+	<record alias="MH_BladeMaster_None_SkySword_damage" id="55109150" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_None_Dash_damage" id="55109190" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_None_LowSlash_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="55109160" level="1" type="down"/>
+	<record alias="MH_BladeMaster_None_LowSlash_damage" id="55109161" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_None_SwordDance_damage" id="55109180" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_None_SwordDance_air" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="55109181" level="1" type="midair-1"/>
+	<record alias="MH_BladeMaster_None_SwordDance_knockback_1M" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" id="55109182" level="1" type="knockback"/>
+	<record alias="MH_BladeMaster_None_SpecialSword_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="55109220" level="1" type="knockback"/>
+	<record alias="MH_BladeMaster_None_SpecialSword_damage" id="55109221" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_None_SpecialSword_midair" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55109222" level="1" type="midair-1"/>
+	<record alias="MH_BladeMaster_Batto_six_combo_slash_LV21_Damage1" id="55109230" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Batto_six_combo_slash_LV21_Damage2" id="55109231" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Batto_six_combo_slash_LV21_Damage3" id="55109232" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Batto_six_combo_slash_LV21_Damage4" id="55109233" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Batto_six_combo_slash_LV21_Damage5" id="55109234" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Sword_stab_LV12_Damage" id="55109260" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Sword_stab_Counter_Flag" id="55109250" level="1" type="Modify-Ability-141"/>
+	<record alias="MH_BladeMaster_Sword_stab_Counter_Flag_Dispel" id="55109251" level="1" type="dispel-type"/>
+	<record alias="MH_BladeMaster_Sword_blocking_LV2_Defence" function-1="block-dodge" function-2="front-perfect-parry" id="55109240" level="1" type="defence"/>
+	<record alias="MH_BladeMaster_Sword_blocking_LV2_Defence_block_ready" id="55109270" level="1" type="Modify-Ability-141"/>
+	<record alias="MH_BladeMaster_Sword_blocking_LV2_Defence_block" function-1="block-skill" id="55109271" level="1" type="defence"/>
+	<record alias="MH_BladeMaster_Sword_turning_strike_LV2_Damage" id="55109280" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Sword_turning_strike_LV2_Down" attribute-1="행동불가" attribute-2="다운" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55109281" level="1" type="down"/>
+	<record alias="MH_BladeMaster_Sword_rush_LV21_Damage" id="55109290" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Sword_Upper_Hack_LV1_Damage" id="55109330" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Sword_Upper_Hack_LV1_Knockbackdash1" attribute-1="넉백대시" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55109331" level="1" type="knockback"/>
+	<record alias="MH_BladeMaster_Sword_Upper_Hack_LV1_Show_Hit" id="55109332" level="1" type="Modify-Ability-30"/>
+	<record alias="MH_BladeMaster_Sword_Upper_Hack_LV1_Show_Parry" id="55109333" level="1" type="Modify-Ability-30"/>
+	<record alias="MH_BladeMaster_Sword_Upper_Hack_LV1_Show_Counter" id="55109334" level="1" type="Modify-Ability-30"/>
+	<record alias="MH_BladeMaster_Sword_Upper_Hack_LV1_Knockback2" attribute-1="넉백대시" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55109335" level="1" type="knockback"/>
+	<record alias="MH_BladeMaster_Sword_Upper_Hack_LV1_Knockback3" attribute-1="넉백대시" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55109336" level="1" type="knockback"/>
+	<record alias="MH_BladeMaster_Sword_Upper_ShoulderCharge_LV2_Kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55109340" level="1" type="kneel"/>
+	<record alias="MH_BladeMaster_Sword_Upper_ShoulderCharge_LV2_Damage" id="55109341" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Batto_VitalSlash_LV2_Damage" id="55109350" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Batto_Batto_Norm_Lv3_Damage" id="55109360" level="1" type="melee-physical-attack"/>
+	<record alias="MH_BladeMaster_Batto_Pierce_Short_LV1_Tumbling3" id="55109440" level="1" type="tumbling"/>
+	<record alias="MH_BladeMaster_Batto_VitalSlash_Batto_Lv1_Damage" id="55109370" level="1" type="melee-physical-attack"/>
+</table>

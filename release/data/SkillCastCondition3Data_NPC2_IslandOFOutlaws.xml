@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="SkillCastCondition3" version="1.30">
+	<record alias="SW_IO_B5_YeonHwaLin_BlindFire" gather-range="ID_IO_B5_YeonHwaLin_BlindFire" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SW_IO_B5_YeonHwaLin_BackStep" gather-range="PVE_Caster_T_CMax3000_FMax3000_EMax3000" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SW_IO_B5_Dummy_AnchorRush" gather-range="ID_IO_B5_YeonHwaLin_AnchorRush" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SW_IO_B5_Dummy_TurretWave" gather-range="ID_MH_MS3_B5_Soyangsang_BackHack_Wave" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SW_IO_B5_Dummy_HeelStamp_explosion_1" gather-range="ID_SW_IO_B5_Dummy_HeelStamp_explosion_1" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SW_IO_B5_Dummy_HeelStamp_explosion_2" gather-range="ID_SW_IO_B5_Dummy_HeelStamp_explosion_2" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SW_IO_B5_Dummy_HeelStamp_explosion_3" gather-range="ID_SW_IO_B5_Dummy_HeelStamp_explosion_3" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SW_IO_B5_Cat_DanceAttack" gather-range="Common_Caster_Laser_F400" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SW_IO_B5_Cat_HammerSpin" gather-range="Common_D0_R400" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SW_IO_B5_Cat_UpperCut" gather-range="Common_Target_D496_Dir360" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SW_IO_B5_Cat_Flap" gather-range="Common_Target_D496_Dir360" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SW_IO_B5_Cat_Press" gather-range="Common_Target_D496_Dir360" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SW_IO_B5_Cat_Crouch" gather-range="Common_Target_Link_R400" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SW_IO_B5_Cat_RearDash" gather-range="Common_Target_D296_Dir360" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SW_IO_B1_SoulFighter_Attack_MidAir_Lv1" gather-range="Common_Target_D304" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SW_IO_B1_SoulFighter_Attack_LeftstepPunch" gather-range="Common_Caster_Laser_F304" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SW_IO_B1_SoulFighter_Attack_RightstepPunch" gather-range="Common_Caster_Laser_F304" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SW_IO_B3_Dummy_LowWave" gather-range="ID_SW_IO_B3_Dummy_LowWave" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SW_IO_B3_Dummy_HighWave" gather-range="PVE_Caster_Laser_CMax3000_Width400_Dis100_BDis_104" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SW_IO_B4_DongJinA_ChargeShot" gather-range="PVE_Caster_Laser_CMax3000_Width200_Dis1600_H1000" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="SW_IO_B4_DongJinA_CrossPunch" gather-range="ID_Bagic_Laser_W1M50_F10M_B10M" move-type="free" success-target-dead-state="not-dead-restoration" target-type="all"/>
+</table>

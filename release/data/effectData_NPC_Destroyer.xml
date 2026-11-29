@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="effect" version="0.237">
+	<record alias="MH_Destroyer_Common_dispel_midair1" id="55130001" level="1" type="dispel-type"/>
+	<record alias="MH_Destroyer_Common_dispel_down" id="55130002" level="1" type="dispel-type"/>
+	<record alias="MH_Destroyer_Common_dispel_stun" id="55130003" level="1" type="dispel-type"/>
+	<record alias="MH_Destroyer_Common_dispel_kneel" id="55130004" level="1" type="dispel-type"/>
+	<record alias="MH_Destroyer_Common_dispel_midair2" id="55130005" level="1" type="dispel-type"/>
+	<record alias="MH_Destroyer_Common_dispel_midair3" id="55130006" level="1" type="dispel-type"/>
+	<record alias="MH_Destroyer_Common_SkillBlock" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55130007" level="1" type="Modify-Ability-51"/>
+	<record alias="MH_Destroyer_Destruction_Shock_damage" id="55130010" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Destruction_Destruction_damage" id="55130020" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Destruction_Earthquake_damage" id="55130030" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Destruction_Earthquake_kneel" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55130031" level="1" type="kneel"/>
+	<record alias="MH_Destroyer_Destruction_Ruination_damage" id="55130040" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Destruction_Ruination_castspeedup" id="55130041" level="1" type="modify-cast-speed"/>
+	<record alias="MH_Destroyer_Destruction_Ruination_dashknockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55130042" level="1" type="knockback"/>
+	<record alias="MH_Destroyer_Destruction_Thunderbolt_damage" id="55130050" level="1" type="shout-physical-attack"/>
+	<record alias="MH_Destroyer_Destruction_Thunderbolt_shock_old" id="55130051" level="1" type="buff-parry"/>
+	<record alias="MH_Destroyer_Destruction_Threat_blunt" attribute-1="감속" function-1="block-jump" id="55130060" level="1" type="dull"/>
+	<record alias="MH_Destroyer_Destruction_Threat_damage" id="55130061" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Destruction_Threat_immune" attribute-1="행동불가" id="55130062" level="1" type="immune-attribute"/>
+	<record alias="MH_Destroyer_Protection_Judgement_damage" id="55130070" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_Punishment_damage" id="55130080" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_Raging_Wind_damage" id="55130090" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_Nemesis_damage" id="55130100" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_Nemesis_desire" id="55130101" level="1" type="desire-increase"/>
+	<record alias="MH_Destroyer_Protection_Nemesis_defendup" id="55130102" level="1" type="buff-max-hp"/>
+	<record alias="MH_Destroyer_Protection_Axe_Chop_damage" id="55130110" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_Axe_Chop_damagePLUS" id="55130111" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Destruction_Earthquake_LV2_damage" id="55130120" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Destruction_Earthquake_LV2_kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="55130121" level="1" type="kneel"/>
+	<record alias="MH_Destroyer_Destruction_Earthquake_LV3_damage" id="55130130" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Destruction_Earthquake_LV3_kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="55130131" level="1" type="kneel"/>
+	<record alias="MH_Destroyer_Protection_Punishment_damage_lv2" id="55130140" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_Punishment_defenddown_lv2" attribute-1="불" function-1="block-jump" id="55130141" level="1" type="stagger"/>
+	<record alias="MH_Destroyer_Destruction_Thunderbolt_LV2_damage" id="55130150" level="1" type="shout-physical-attack"/>
+	<record alias="MH_Destroyer_Destruction_Thunderbolt_shock_old2" id="55130151" level="1" type="buff-parry"/>
+	<record alias="MH_Destroyer_Destruction_Thunderbolt_LV3_damage" id="55130160" level="1" type="shout-physical-attack"/>
+	<record alias="MH_Destroyer_Destruction_Thunderbolt_shock_old3" id="55130161" level="1" type="buff-parry"/>
+	<record alias="MH_Destroyer_Destruction_Threat_LV2_blunt" attribute-1="감속" function-1="block-jump" id="55130170" level="1" type="dull"/>
+	<record alias="MH_Destroyer_Destruction_Threat_LV2_damage" id="55130171" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Destruction_Threat_LV2_immune" attribute-1="행동불가" id="55130172" level="1" type="immune-attribute"/>
+	<record alias="MH_Destroyer_Destruction_Threat_LV3_blunt" attribute-1="감속" function-1="block-jump" id="55130180" level="1" type="dull"/>
+	<record alias="MH_Destroyer_Destruction_Threat_LV3_damage" id="55130181" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Destruction_Threat_LV3_immune" attribute-1="행동불가" id="55130182" level="1" type="immune-attribute"/>
+	<record alias="MH_Destroyer_Protection_Punishment_damage_lv3" id="55130190" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_Punishment_defenddown_lv3" attribute-1="불" function-1="block-jump" id="55130191" level="1" type="stagger"/>
+	<record alias="MH_Destroyer_Protection_Raging_Wind_LV2_damage" id="55130200" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_Raging_Wind_LV3_damage" id="55130210" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_Axe_Chop_knockback" attribute-1="넉백" function-1="block-move" function-2="block-rotate" function-3="block-parry" function-4="block-dodge" id="55130220" level="1" type="knockback"/>
+	<record alias="MH_Destroyer_Protection_Axe_Chop_knockback_void" attribute-1="넉백" function-1="block-move" function-2="block-rotate" id="55130222" level="1" type="knockback"/>
+	<record alias="MH_Destroyer_Protection_Axe_Chop_knockback_to_Kneel" attribute-1="넉백" function-1="block-move" function-2="block-rotate" function-3="block-parry" function-4="block-dodge" id="55130223" level="1" type="knockback"/>
+	<record alias="MH_Destroyer_Protection_Axe_Chop_Kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55130224" level="1" type="kneel"/>
+	<record alias="MH_Destroyer_Protection_Axe_Chop_LV3_damage" id="55130230" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_Axe_Chop_LV3_damagePLUS" id="55130231" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_KickKnockback_damage" id="55130240" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_KickKnockback_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55130241" level="1" type="knockback"/>
+	<record alias="MH_Destroyer_Protection_KickKnockback_kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55130242" level="1" type="kneel"/>
+	<record alias="MH_Destroyer_Protection_KickKnockback_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55130243" level="1" type="down"/>
+	<record alias="MH_Destroyer_Protection_KickKnockback_casting" function-1="block-parry" id="55130244" level="1" type="binding-skill-step"/>
+	<record alias="MH_Destroyer_Protection_KickKnockback_knockbackdash" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" id="55130245" level="1" type="knockback"/>
+	<record alias="MH_Destroyer_Protection_KickKnockback_Lv2_damage" id="55130250" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_KickKnockback_Lv2_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55130251" level="1" type="knockback"/>
+	<record alias="MH_Destroyer_Protection_KickKnockback_Lv2_kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55130252" level="1" type="kneel"/>
+	<record alias="MH_Destroyer_Protection_KickKnockback_Lv2_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55130253" level="1" type="down"/>
+	<record alias="MH_Destroyer_Protection_KickKnockback_Lv2_casting" function-1="block-parry" id="55130254" level="1" type="binding-skill-step"/>
+	<record alias="MH_Destroyer_Protection_KickKnockback_Lv2_knockbackdash" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" id="55130255" level="1" type="knockback"/>
+	<record alias="MH_Destroyer_Protection_KickKnockback_Lv3_damage" id="55130260" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_KickKnockback_Lv3_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55130261" level="1" type="knockback"/>
+	<record alias="MH_Destroyer_Protection_KickKnockback_Lv3_kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55130262" level="1" type="kneel"/>
+	<record alias="MH_Destroyer_Protection_KickKnockback_Lv3_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55130263" level="1" type="down"/>
+	<record alias="MH_Destroyer_Protection_KickKnockback_Lv3_casting" function-1="block-parry" id="55130264" level="1" type="binding-skill-step"/>
+	<record alias="MH_Destroyer_Protection_KickKnockback_Lv3_knockbackdash" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" id="55130265" level="1" type="knockback"/>
+	<record alias="MH_Destroyer_Protection_Judgement_Lv1_damage" id="55131010" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_Judgement_Lv1_moveblock" function-1="block-move" id="55131011" level="1" type="buff-parry"/>
+	<record alias="MH_Destroyer_Destruction_Destruction_Lv1_damage" id="55131020" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Destruction_Destruction_Lv1_moveblock" function-1="block-move" id="55131021" level="1" type="buff-parry"/>
+	<record alias="MH_Destroyer_Destruction_Destruction_Lv1_damage2" id="55131022" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_Axe_Chop_Lv1_damage" id="55131030" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_Axe_Chop_Lv1_downdamage" id="55131031" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_Axe_Chop_Lv1_moveblock" function-1="block-move" id="55131032" level="1" type="buff-parry"/>
+	<record alias="MH_Destroyer_Destruction_Earthquake_Lv1_hidden_moveblock" function-1="block-move" function-2="block-rotate" id="55131040" level="1" type="buff-parry"/>
+	<record alias="MH_Destroyer_Destruction_Earthquake_Lv1_damage" id="55131041" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Destruction_Earthquake_Lv1_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55131042" level="1" type="down"/>
+	<record alias="MH_Destroyer_Protection_Raging_Wind_Lv1_damage" id="55131050" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Destruction_Raging_Wind_Lv1_damage" id="55131054" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_HardWall_Raging_Wind_Lv1_damage" id="55131055" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_HardWall_Raging_Wind_noCasting_damage" id="55131056" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_Raging_Wind_Lv1_speeddown" id="55131051" level="1" type="modify-move-speed"/>
+	<record alias="MH_Destroyer_Protection_Raging_Wind_parryblock" function-1="block-parry" function-2="block-dodge" id="55131052" level="1" type="Modify-Ability-28"/>
+	<record alias="MH_Destroyer_Destruction_Fury_Visual" id="55131053" level="1" type="buff-parry"/>
+	<record alias="MH_Destroyer_Protection_Raging_Wind_parryblock_3500ms" function-1="block-parry" function-2="block-dodge" id="55131057" level="1" type="Modify-Ability-28"/>
+	<record alias="MH_Destroyer_Protection_Earthquake_Lv1_damage" id="55131059" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_Earthquake_stagger" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55131060" level="1" type="swoon"/>
+	<record alias="MH_Destroyer_Protection_HardWall_Lv1_defense" function-1="immune-damage" function-2="block-move" function-3="block-rotate" function-4="front-perfect-parry" id="55131061" level="1" type="defence"/>
+	<record alias="MH_Destroyer_Protection_HardWall_Lv1_cancel" id="55131062" level="1" type="dispel-type"/>
+	<record alias="MH_Destroyer_Protection_HardWall_perfectParry_tumbling" attribute-1="넉백" attribute-2="행동불가" function-1="block-parry" function-2="block-dodge" id="55131063" level="1" type="tumbling"/>
+	<record alias="MH_Destroyer_Protection_HardWall_Lv1_defense2" function-1="immune-damage" function-2="block-move" function-3="block-rotate" function-4="front-perfect-parry" id="55131064" level="1" type="defence"/>
+	<record alias="MH_Destroyer_HardWall_Shoulder_Tackle_Lv1_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55131069" level="1" type="knockback"/>
+	<record alias="MH_Destroyer_HardWall_Shoulder_Tackle_Lv1_knockback_stun" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55131070" level="1" type="knockback"/>
+	<record alias="MH_Destroyer_HardWall_Shoulder_Tackle_Lv1_stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="55131071" level="1" type="stun"/>
+	<record alias="MH_Destroyer_Destruction_ExplosionRage_Lv1_stancechange" id="55131072" level="1" type="stance"/>
+	<record alias="MH_Destroyer_HardWall_Shoulder_Tackle_Lv1_damage" id="55131073" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_RageChange_Lv1_stancechange" id="55131090" level="1" type="stance"/>
+	<record alias="MH_Destroyer_Protection_RageChange_Lv1_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55131091" level="1" type="knockback"/>
+	<record alias="MH_Destroyer_Protection_Revenge_Lv1_damage" id="55131100" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_Revenge_Lv1_kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="55131101" level="1" type="kneel"/>
+	<record alias="MH_Destroyer_Protection_Rage_Lv1_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55131110" level="1" type="down"/>
+	<record alias="MH_Destroyer_Destruction_Chargedash_Lv1_damage" id="55131120" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Destruction_Chargedash_Lv1_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55131122" level="1" type="knockback"/>
+	<record alias="MH_Destroyer_Protection_KickKnockback_Lv1_damage" id="55131131" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_KickKnockback_Lv1_knockback" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55131132" level="1" type="knockback"/>
+	<record alias="MH_Destroyer_Protection_KickKnockback_Lv1_down" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="55131133" level="1" type="down"/>
+	<record alias="MH_Destroyer_Protection_KickKnockback_Lv1_dash" id="55131134" level="1" type="tumbling"/>
+	<record alias="MH_Destroyer_Protection_KickKnockback_Lv1_knockback_parry" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55131135" level="1" type="knockback"/>
+	<record alias="MH_Destroyer_Destruction_Chargedash_Lv1_stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="55131136" level="1" type="stun"/>
+	<record alias="MH_Destroyer_Protection_Nemesis_Lv1_damage" id="55131140" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_Nemesis_Lv1_moveblock" function-1="block-move" id="55131141" level="1" type="buff-parry"/>
+	<record alias="MH_Destroyer_Protection_Trampledown_Lv1_damage" id="55131142" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Catch_link" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" function-5="block-jump" id="55131150" level="1" type="link"/>
+	<record alias="MH_Destroyer_Catch_Lv1_detach" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55131151" level="1" type="seal-military-arts"/>
+	<record alias="MH_Destroyer_Catch_Lv1_dispel" id="55131152" level="1" type="dispel-attribute"/>
+	<record alias="MH_Destroyer_Catch_Lv1_Flag" function-1="block-parry" function-2="block-dodge" function-3="block-jump" id="55131153" level="1" type="binding-skill-step"/>
+	<record alias="MH_Destroyer_Catch_Lv1_moveblock" function-1="block-move" id="55131154" level="1" type="binding-skill-step"/>
+	<record alias="MH_Destroyer_Catch_Lv1_unlink" id="55131155" level="1" type="unlink"/>
+	<record alias="MH_Destroyer_Catch_Headbutt_damage" id="55131156" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Catch_Headbutt_down" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="55131157" level="1" type="down"/>
+	<record alias="MH_Destroyer_Catch_Headbutt_Lv1_kneel_show" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="55131158" level="1" type="Modify-Ability-42"/>
+	<record alias="MH_Destroyer_Protection_CounterCrush_Lv1_moveblock" function-1="block-move" id="55131160" level="1" type="buff-parry"/>
+	<record alias="MH_Destroyer_Protection_Countercrush_Lv1_Damage" id="55131161" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_Countercrush_Lv1_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55131162" level="1" type="knockback"/>
+	<record alias="MH_Destroyer_Protection_Countercrush_Counter_Lv1_kneel_short" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="55131163" level="1" type="kneel"/>
+	<record alias="MH_Destroyer_Protection_Countercrush_Counter_Lv1_kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="55131164" level="1" type="kneel"/>
+	<record alias="MH_Destroyer_Protection_CounterUppercut_Lv1_Damage" id="55131165" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_CounterUppercut_Lv1_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55131166" level="1" type="knockback"/>
+	<record alias="MH_Destroyer_Protection_CounterUppercut_Lv1_midair" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55131181" level="1" type="midair-1"/>
+	<record alias="MH_Destroyer_Destruction_Raging_Wind_Bounce" function-1="front-bounce" id="55131192" level="1" type="Modify-Ability-10"/>
+	<record alias="MH_Destroyer_Protection_RageChange_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55131193" level="1" type="knockback"/>
+	<record alias="MH_Destroyer_Protection_RageChange_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="55131194" level="1" type="down"/>
+	<record alias="MH_Destroyer_Protection_RageChange_knockback_void" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" id="55131195" level="1" type="knockback"/>
+	<record alias="MH_Destroyer_Protection_KneelKick_Lv1_damage" id="55131200" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_KneelKick_knockbackdash" attribute-1="넉백대시" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" id="55131201" level="1" type="knockback"/>
+	<record alias="MH_Destroyer_Protection_KneelKick_Lv1_kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="55131202" level="1" type="kneel"/>
+	<record alias="MH_Destroyer_Catch_link_long" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" function-5="block-jump" id="55131203" level="1" type="link"/>
+	<record alias="MH_Destroyer_Catch_Headbutt_Boss_Damage" id="55131204" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_Swing_Strike_tumbling" function-1="block-move" function-2="block-rotate" id="55131205" level="1" type="tumbling"/>
+	<record alias="MH_Destroyer_Protection_Swing_Strike_Lv1_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55131206" level="1" type="knockback"/>
+	<record alias="MH_Destroyer_Protection_Swing_Strike_Lv1_down" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55131207" level="1" type="down"/>
+	<record alias="MH_Destroyer_Common_ParryDodgeBlock_600ms" function-1="block-dodge" function-2="block-parry" id="55131208" level="1" type="Modify-Ability-28"/>
+	<record alias="MH_Destroyer_Destruction_AnkleCutOff_Lv1_Damage" id="55131209" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Destruction_AnkleCutOff_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55131210" level="1" type="down"/>
+	<record alias="MH_Destroyer_Catch_Raging_Wind_knockback" attribute-1="넉백" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55131211" level="1" type="knockback"/>
+	<record alias="MH_Destroyer_Catch_Raging_Wind_damage" id="55131212" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Destruction_DestructionCircle_Bounce" function-1="front-bounce" id="55131213" level="1" type="Modify-Ability-10"/>
+	<record alias="MH_Destroyer_Protection_DestructionCircle_E1_damage" id="55131214" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_DestructionCircle_E2_knockbackdash" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55131215" level="1" type="knockback"/>
+	<record alias="MH_Destroyer_Protection_DestructionCircle_E2_knockbackdash_void" attribute-1="넉백" function-1="block-move" function-2="block-rotate" id="55131216" level="1" type="knockback"/>
+	<record alias="MH_Destroyer_Common_MultiImmune_600ms" function-1="block-parry" function-2="block-dodge" id="55131217" level="1" type="Modify-Ability-9"/>
+	<record alias="MH_Destroyer_Destruction_Raging_Wind_casting_damage" id="55131218" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_HardWall_Ironflood_Knockback" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55131301" level="1" type="knockback"/>
+	<record alias="MH_Destroyer_Hardwall_Ironflood_Damage" id="55131302" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Hardwall_Ironflood_Defence1" function-1="front-perfect-parry" id="55131303" level="1" type="defence"/>
+	<record alias="MH_Destroyer_Hardwall_Ironflood_Defence2" function-1="block-move" function-2="block-rotate" function-3="front-perfect-parry" id="55131304" level="1" type="defence"/>
+	<record alias="MH_Destroyer_Protection_Rising_Raging_Wind_Lv1_damage" id="55131401" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_BackDash_tumbling" function-1="block-move" function-2="block-rotate" id="55131410" level="1" type="tumbling"/>
+	<record alias="MH_Destroyer_Protection_KneelKick_knockbackdash_Kneel" attribute-1="넉백대시" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" id="55131411" level="1" type="knockback"/>
+	<record alias="MH_Destroyer_Protection_KneelKick_Kneel_1500ms" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="55131412" level="1" type="kneel"/>
+	<record alias="MH_Destroyer_Dispel_DashBlock" id="55131413" level="1" type="dispel-type"/>
+	<record alias="MH_Destroyer_Destruction_Earthquake_Named_Damage" id="55131540" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Destruction_AnkleCutOff_Named_Damage" id="55131550" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Destruction_AnkleCutOff_Named_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55131551" level="1" type="down"/>
+	<record alias="MH_Destroyer_Protection_Axe_Chop_Named_Damage" id="55131560" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_Judgement_Named_Damage" id="55131570" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Destruction_Destruction_Named_Damage" id="55131580" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_Swing_Strike_Named_Knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55131590" level="1" type="knockback"/>
+	<record alias="MH_Destroyer_Protection_Swing_Strike_Named_Down" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55131591" level="1" type="down"/>
+	<record alias="MH_Destroyer_Protection_Swing_Strike_Named_Damage" id="55131592" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_CounterCrush_Named_Damage" id="55131600" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Destruction_Chargedash_Named_Damage" id="55131610" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Destruction_Chargedash_Named_Stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="55131611" level="1" type="stun"/>
+	<record alias="MH_Destroyer_Protection_RageChange_Named_Knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55131620" level="1" type="knockback"/>
+	<record alias="MH_Destroyer_Protection_RageChange_Named_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="55131621" level="1" type="down"/>
+	<record alias="MH_Destroyer_Protection_RageChange_Named_Damage" id="55131622" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_RageChange_Named_Buff" id="55131623" level="1" type="Modify-Ability-148"/>
+	<record alias="MH_Destroyer_HardWall_Raging_Wind_Named_Damage" id="55131650" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_BackDash_Earthquake_Named_Stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="55131660" level="1" type="stun"/>
+	<record alias="MH_Destroyer_Protection_BackDash_Earthquake_Named_Damage" id="55131661" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_BackDash_Earthquake_Named_Immune" function-1="block-parry" function-2="block-dodge" id="55131662" level="1" type="Modify-Ability-9"/>
+	<record alias="MH_Destroyer_Protection_BackDash_Earthquake_Named_Tumbling" id="55131663" level="1" type="tumbling"/>
+	<record alias="MH_Destroyer_Protection_Stomping_Repeat_Named_Damage" id="55131670" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_RageChange2_Named_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55131671" level="1" type="knockback"/>
+	<record alias="MH_Destroyer_Protection_RageChange2_Named__down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="55131672" level="1" type="down"/>
+	<record alias="MH_Destroyer_Protection_Axe_Chop_Basic_damage" id="55131690" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Common_MoveBlock_Binding_200ms" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-parry" function-5="block-jump" id="55131691" level="1" type="Modify-Ability-28"/>
+	<record alias="MH_Destroyer_AxeChop_Combo_flag_800ms" id="55131692" level="1" type="Modify-Ability-16"/>
+	<record alias="MH_Destroyer_Protection_Earthquake_Fly_RotateBlock_500ms" function-1="block-rotate" id="55131700" level="1" type="Modify-Ability-28"/>
+	<record alias="MH_Destroyer_Common_Block_Hyper" function-1="block-hyper" id="55131701" level="1" type="Modify-Ability-52"/>
+	<record alias="MH_Destroyer_Protection_Earthquake_Basic_damage" id="55131702" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_Earthquake_Basic_stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="55131703" level="1" type="stun"/>
+	<record alias="MH_Destroyer_Logic_Flag_Not_Catched_Dispel" id="55131704" level="1" type="dispel-attribute"/>
+	<record alias="MH_Destroyer_Logic_Flag_Check" attribute-1="조건만족" id="55131710" level="1" type="Modify-Ability-108"/>
+	<record alias="MH_Destroyer_Logic_Flag_Dispel" id="55131711" level="1" type="dispel-attribute"/>
+	<record alias="MH_Destroyer_Protection_Capture_Dmg" id="55131712" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Destroyer_Protection_Capture_pull_secondTarget" attribute-1="행동불가" attribute-2="위치바꾸기" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-bounce" function-5="block-parry" function-6="block-skill" id="55131713" level="1" type="recall-to-caster"/>
+	<record alias="MH_Destroyer_Protection_Capture_pull_secondTarget_noShow" attribute-1="행동불가" attribute-2="위치바꾸기" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-bounce" function-5="block-parry" function-6="block-skill" id="55131714" level="1" type="recall-to-caster"/>
+	<record alias="MH_Destroyer_Destruction_RagingWind_0300_damage_per_repeat" id="55131750" level="1" type="melee-physical-attack"/>
+</table>

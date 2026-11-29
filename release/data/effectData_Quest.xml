@@ -1,0 +1,423 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="effect" version="0.237">
+	<record alias="Quest_Crescent205_Stun_detach" id="70008" level="1" type="buff-max-hp"/>
+	<record alias="Quest_ChunggakAttack109_Death" id="70012" level="1" type="instantaneous-death"/>
+	<record alias="Quest_453_Death" id="70021" level="1" type="hp-damage"/>
+	<record alias="Quest_426_death2" id="70028" level="1" type="instantaneous-death"/>
+	<record alias="Quest_382_flag" id="70032" level="1" type="buff-max-hp"/>
+	<record alias="Quest_238_fire" id="70038" level="1" type="hp-damage"/>
+	<record alias="Quest_532_inhalationpull" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="70040" level="1" type="knockback"/>
+	<record alias="Quest_Heal_Test_Lv1_HPheal" id="70042" level="1" type="hp-heal"/>
+	<record alias="Quest_Heal_Test_Lv2_Hpheal" id="70043" level="1" type="hp-heal"/>
+	<record alias="Quest_136_damage" id="70044" level="1" type="hp-damage"/>
+	<record alias="Quest_296_hate" id="70045" level="1" type="desire-increase"/>
+	<record alias="Quest_457_damage" id="70046" level="1" type="hp-damage"/>
+	<record alias="Quest_296_debuff" id="70047" level="1" type="buff-max-hp"/>
+	<record alias="Quest_CommonTutorial_mountCritical" id="6000000" level="1" type="modify-ability-70"/>
+	<record alias="Quest_504_damage" id="60000500" level="1" type="hp-damage"/>
+	<record alias="Quest_519_damage" id="60000510" level="1" type="hp-damage"/>
+	<record alias="Quest_659_flag" id="62000510" level="1" type="buff-max-hp"/>
+	<record alias="Quest_603_death" id="62000581" level="1" type="instantaneous-death"/>
+	<record alias="Quest_735_dispel" id="62000650" level="1" type="dispel-attribute"/>
+	<record alias="Quest_849_debufftest" attribute-1="퀘스트-1" id="62000681" level="1" type="buff-max-hp"/>
+	<record alias="Quest_802_damage" id="62000710" level="1" type="hp-damage"/>
+	<record alias="Quest_609_damage" id="62000720" level="1" type="hp-damage"/>
+	<record alias="Quest_303_bleed" attribute-1="불" id="6200033" level="1" type="interval-hp-damage"/>
+	<record alias="Quest_303_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="6200034" level="1" type="stun"/>
+	<record alias="Quest_Mukhwa_scar" attribute-1="퀘스트-2" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="6200035" level="1" type="Modify-Ability-24"/>
+	<record alias="Quest_538_damage" id="6200036" level="1" type="hp-damage"/>
+	<record alias="Quest_538_kneel" attribute-1="퀘스트-2" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="6200037" level="1" type="Modify-Ability-24"/>
+	<record alias="Quest_538_heal" id="6200038" level="1" type="interval-hp-heal"/>
+	<record alias="Quest_904_damage" id="6200039" level="1" type="hp-damage"/>
+	<record alias="Quest_904_kneel" attribute-1="퀘스트-2" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="6200040" level="1" type="Modify-Ability-24"/>
+	<record alias="Quest_904_heal" id="6200041" level="1" type="interval-hp-heal"/>
+	<record alias="Quest_suwal_Q_heal" id="6200042" level="1" type="hp-heal"/>
+	<record alias="Quest_929_damage" id="6200043" level="1" type="hp-damage"/>
+	<record alias="Quest_929_kneel" attribute-1="퀘스트-2" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="6200044" level="1" type="Modify-Ability-24"/>
+	<record alias="Quest_929_heal" id="6200045" level="1" type="interval-hp-heal"/>
+	<record alias="Quest_Mukhwa_damage" id="6200046" level="1" type="hp-damage"/>
+	<record alias="Quest_907_Speeddown" function-1="block-hyper" id="6200047" level="1" type="modify-move-speed"/>
+	<record alias="Quest_974_Stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="6200048" level="1" type="stun"/>
+	<record alias="Quest_1191_bleed" attribute-1="불" id="6200049" level="1" type="interval-hp-damage"/>
+	<record alias="Quest_1194_bleed" attribute-1="불" id="6200050" level="1" type="hp-damage"/>
+	<record alias="Quest_1194_powerup" id="6200051" level="1" type="buff-max-hp"/>
+	<record alias="Quest_908_powerup" id="6200052" level="1" type="buff-max-hp"/>
+	<record alias="Quest_908_DOT" id="6200053" level="1" type="interval-hp-damage"/>
+	<record alias="Quest_1015_shock" attribute-1="퀘스트-1" id="6200054" level="1" type="interval-hp-damage"/>
+	<record alias="Quest_1016_DOT" id="6200055" level="1" type="interval-hp-damage"/>
+	<record alias="Quest_1246_damage" id="6200056" level="1" type="interval-hp-damage"/>
+	<record alias="Quest_1246_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="6200057" level="1" type="knockback"/>
+	<record alias="Quest_903_DOT" id="6200058" level="1" type="interval-hp-damage"/>
+	<record alias="Quest_906_damage" id="6200059" level="1" type="hp-damage"/>
+	<record alias="Quest_906_DOT" id="6200060" level="1" type="interval-hp-damage"/>
+	<record alias="Quest_909_flag" id="6200061" level="1" type="hp-damage"/>
+	<record alias="Quest_Common_DOT_Poison_Lv39_instant" attribute-1="독" id="6200062" level="1" type="hp-damage"/>
+	<record alias="Quest_Common_DOT_Poison_Lv39_bleeding" attribute-1="독" id="6200063" level="1" type="interval-hp-damage"/>
+	<record alias="Quest_1086_show" id="6200064" level="1" type="hp-damage"/>
+	<record alias="Quest_suwal_Q_show" id="6200065" level="1" type="hp-damage"/>
+	<record alias="Quest_919_SinSi_HillBreath_damage" id="6200066" level="1" type="melee-physical-attack"/>
+	<record alias="Quest_1256_bleed" attribute-1="불" id="6200100" level="1" type="interval-hp-damage"/>
+	<record alias="Quest_901_kneel" attribute-1="퀘스트-2" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="6200101" level="1" type="Modify-Ability-24"/>
+	<record alias="Quest_901_damage" id="6200102" level="1" type="hp-damage"/>
+	<record alias="Quest_906_Range1_damage" id="6200103" level="1" type="force-attack"/>
+	<record alias="Quest_906_Range2_damage" id="6200104" level="1" type="force-attack"/>
+	<record alias="Quest_915_kneel" attribute-1="퀘스트-2" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="6200105" level="1" type="Modify-Ability-24"/>
+	<record alias="Quest_915_damage" id="6200106" level="1" type="hp-damage"/>
+	<record alias="Quest_928_Earthquake_damage" id="6200107" level="1" type="melee-physical-attack"/>
+	<record alias="Quest_928_Earthquake_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="6200108" level="1" type="knockback"/>
+	<record alias="Quest_928_Earthquake_knockback_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="6200109" level="1" type="down"/>
+	<record alias="Quest_Mukhwa_DispelAttribute" id="6200110" level="1" type="dispel-attribute"/>
+	<record alias="Quest_309_damage" id="6200111" level="1" type="interval-hp-damage"/>
+	<record alias="Quest_309_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="6200112" level="1" type="knockback"/>
+	<record alias="Quest_376_bleed" attribute-1="불" id="6200113" level="1" type="interval-hp-damage"/>
+	<record alias="Quest_310_kneel" attribute-1="퀘스트-2" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="6200114" level="1" type="Modify-Ability-24"/>
+	<record alias="Quest_310_DOT" id="6200115" level="1" type="interval-hp-damage"/>
+	<record alias="Quest_Ball_Success" id="6200116" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_Ball_Fail" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="6200117" level="1" type="stun"/>
+	<record alias="Quest_Mokujin_Suiside_caster_damage" id="6200118" level="1" type="hp-damage"/>
+	<record alias="Quest_160_bleed" attribute-1="불" attribute-2="퀘스트-2" id="6200119" level="1" type="interval-hp-damage"/>
+	<record alias="Quest_161_Power" id="6200120" level="1" type="Modify-Ability-136"/>
+	<record alias="Quest_162_IntervalHeal" id="6200121" level="1" type="interval-hp-heal"/>
+	<record alias="Quest_163_Power" id="6200122" level="1" type="Modify-Ability-136"/>
+	<record alias="Quest_164_Suiside_caster_damage" id="6200123" level="1" type="hp-damage"/>
+	<record alias="Quest_166_heal" id="6200124" level="1" type="hp-heal"/>
+	<record alias="Quest_166_Power" id="6200125" level="1" type="Modify-Ability-136"/>
+	<record alias="Quest_167_CountShow" id="6200126" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_168_flag" id="6200127" level="1" type="interval-hp-damage"/>
+	<record alias="Quest_169_MukHwa_Inhalation_dispelattribute" id="6200128" level="1" type="dispel-attribute"/>
+	<record alias="Quest_169_MukHwa_Inhalation_pull" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200129" level="1" type="knockback"/>
+	<record alias="Quest_169_MukHwa_Inhalation_inhalation" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200130" level="1" type="link"/>
+	<record alias="Quest_169_MukHwa_seal_unlink" id="6200131" level="1" type="unlink"/>
+	<record alias="Quest_169_MukHwa_seal_magneticseal" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200132" level="1" type="Modify-Ability-24"/>
+	<record alias="Quest_169_MukHwa_seal_damage" id="6200133" level="1" type="hp-damage"/>
+	<record alias="Quest_170_instant" attribute-1="독" id="6200134" level="1" type="hp-damage"/>
+	<record alias="Quest_170_DOT" attribute-1="독" id="6200135" level="1" type="interval-hp-damage"/>
+	<record alias="Quest_172_MukHwa" attribute-1="퀘스트-2" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="6200136" level="1" type="Modify-Ability-24"/>
+	<record alias="Quest_175_Mukhwa_DispelAttribute" id="6200137" level="1" type="dispel-attribute"/>
+	<record alias="Quest_174_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="6200138" level="1" type="down"/>
+	<record alias="Quest_173_web" attribute-1="공중" attribute-2="행동불가" attribute-3="거미줄" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="6200139" level="1" type="midair-1"/>
+	<record alias="Quest_173_dispelweb" id="6200140" level="1" type="dispel-type"/>
+	<record alias="Quest_177_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="6200141" level="1" type="knockback"/>
+	<record alias="ME_CH_GatlingGunWoman_None_GunLowFire_damage_Q" id="6200142" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_GatlingGunWoman_None_BulletFireJump_damage_Q" id="6200143" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_GatlingGunWoman_None_BulletFireJump_knockback_Q" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200144" level="1" type="knockback"/>
+	<record alias="ME_CH_GatlingGunWoman_None_GunLowFire_kneel_Q" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="6200145" level="1" type="kneel"/>
+	<record alias="ME_CH_GatlingGunWoman_None_BulletRapidFire_damage_Q" id="6200146" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_GatlingGunWoman_None_BulletRapidFire_Simdamage_Q" id="6200147" level="1" type="melee-physical-attack"/>
+	<record alias="Quest_178_seal_unlink" id="6200148" level="1" type="unlink"/>
+	<record alias="Quest_178_seal_magneticseal" attribute-1="퀘스트-2" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200149" level="1" type="Modify-Ability-24"/>
+	<record alias="Quest_178_seal_magneticseal_DispelAttribute" id="6200150" level="1" type="dispel-attribute"/>
+	<record alias="ME_CH_GatlingGunWoman_None_Gun1_damage_Q" id="6200151" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_GatlingGunWoman_None_GunFire_damage_Q" id="6200152" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_GatlingGunWoman_None_GunDash_damage_Q" id="6200153" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_GatlingGunWoman_None_GunDash_knockback_Q" attribute-1="넉백" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-skill" function-5="block-parry" id="6200154" level="1" type="knockback"/>
+	<record alias="ME_CH_GatlingGunWoman_None_GunDash_Knockback2_Q" attribute-1="행동불가" attribute-2="그로기" attribute-3="넉백" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200155" level="1" type="knockback"/>
+	<record alias="ME_CH_GatlingGunWoman_None_GunAirFire1_damage_Q" id="6200156" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_GatlingGunWoman_None_GunDivingFire_damage_Q" id="6200157" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_GatlingGunWoman_None_AirDash_damage_Q" id="6200158" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_GatlingGunWoman_None_BulletBomb_Q_damage" id="6200159" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_GatlingGunWoman_None_BulletBomb_Q_Simdamage" id="6200160" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_GatlingGunWoman_None_BulletRapidFire_Q_damage" id="6200161" level="1" type="melee-physical-attack"/>
+	<record alias="ME_CH_GatlingGunWoman_None_BulletRapidFire_Q_Simdamage" id="6200162" level="1" type="melee-physical-attack"/>
+	<record alias="Quest_180_Kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="6200163" level="1" type="kneel"/>
+	<record alias="Quest_180_DispelKneel" id="6200164" level="1" type="dispel-type"/>
+	<record alias="Quest_187_Kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="6200165" level="1" type="kneel"/>
+	<record alias="Quest_187_DispelKneel" id="6200166" level="1" type="dispel-type"/>
+	<record alias="Quest_192_show" id="6200167" level="1" type="hp-damage"/>
+	<record alias="Quest_188_TakGi_Red" id="6200168" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_185_Range1_Show" id="6200169" level="1" type="force-attack"/>
+	<record alias="Quest_188_Kneel" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="6200170" level="1" type="kneel"/>
+	<record alias="Quest_188_DispelKneel" id="6200171" level="1" type="dispel-type"/>
+	<record alias="Quest_189_Show" attribute-1="퀘스트-2" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="6200172" level="1" type="Modify-Ability-24"/>
+	<record alias="Quest_189_DispelShow" id="6200173" level="1" type="dispel-type"/>
+	<record alias="Quest_906_Range1_damage_Epic6" id="6200174" level="1" type="force-attack"/>
+	<record alias="Quest_190_Show" attribute-1="퀘스트-2" id="6200175" level="1" type="Modify-Ability-24"/>
+	<record alias="Quest_190_DispelShow" id="6200176" level="1" type="dispel-type"/>
+	<record alias="Quest_191_show" id="6200177" level="1" type="hp-damage"/>
+	<record alias="MH_CH_Destroyer_Hardwall_IronCannon_Knockback_Epic6" attribute-1="넉백" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="6200178" level="1" type="knockback"/>
+	<record alias="MH_CH_Destroyer_Hardwall_IronCannon_Knockback_void_Epic6" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" id="6200179" level="1" type="knockback"/>
+	<record alias="MH_CH_Destroyer_Hardwall_IronCannon_Damage_Epic6" id="6200180" level="1" type="melee-physical-attack"/>
+	<record alias="MH_CH_Destroyer_Hardwall_IronCannon_Kneel_Epic6" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="6200181" level="1" type="kneel"/>
+	<record alias="MH_CH_ForceMasterBoss_Deal_fire_blast_damage_Epic6" id="6200182" level="1" type="force-attack"/>
+	<record alias="MH_CH_ForceMasterBoss_Deal_embers_Epic6" attribute-1="불" id="6200183" level="1" type="embers"/>
+	<record alias="MH_CH_ForceMasterBoss_Deal_embers_spread_damage_Epic6" id="6200184" level="1" type="force-attack"/>
+	<record alias="MH_CH_AssassinBoss_Disturb_Flashbang_flash_Epic6" id="6200185" level="1" type="flash"/>
+	<record alias="MH_CH_ForceMasterBoss_Deal_grenade_damage_Epic6" id="6200186" level="1" type="force-attack"/>
+	<record alias="MH_CH_ForceMasterBoss_Deal_grenade_midair1_Epic6" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200187" level="1" type="midair-1"/>
+	<record alias="Quest_ForceMaster_energy_protection_modifydamage" id="6200188" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_ForceMaster_energy_protection_common_fire_miss" id="6200189" level="1" type="magnetic-seal"/>
+	<record alias="Quest_179_Protection_Show_start" id="6200190" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_179_Protection_Show" id="6200191" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_179_Protection_Show_end" id="6200192" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_HeukChang_A" id="6200193" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_Julia_spawn" id="6200194" level="1" type="Modify-Ability-24"/>
+	<record alias="Quest_GeukMa_Burn" id="6200195" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_GeukMa_Show" id="6200196" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_TakgiKneel" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="immune-debuff" id="6200197" level="1" type="Modify-Ability-136"/>
+	<record alias="Quest_HeukRyongGyo_Mark" attribute-1="퀘스트-3" id="6200198" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_195_Effect_Heal" attribute-1="치유" id="6200199" level="1" type="interval-sp-heal"/>
+	<record alias="ME_SnakeSoldier_MultiGround_EventB_damage" id="6200200" level="1" type="melee-physical-attack"/>
+	<record alias="Quest_196_Kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="6200201" level="1" type="kneel"/>
+	<record alias="Quest_196_DispelKneel" id="6200202" level="1" type="dispel-type"/>
+	<record alias="ME_DemonShadowD_Range_Epic6_damage" id="6200203" level="1" type="melee-physical-attack"/>
+	<record alias="ME_Julia_None_Show_Epic6_E1_01_Show" id="6200204" level="1" type="melee-physical-attack"/>
+	<record alias="Quest_197_Kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" function-7="immune-debuff" function-8="immune-damage" id="6200205" level="1" type="kneel"/>
+	<record alias="Quest_197_DispelKneel" id="6200206" level="1" type="dispel-type"/>
+	<record alias="Quest_198_Kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" function-7="immune-debuff" function-8="immune-damage" id="6200207" level="1" type="kneel"/>
+	<record alias="Quest_198_DispelKneel" id="6200208" level="1" type="dispel-type"/>
+	<record alias="Quest_195_Effect_Heal_30" attribute-1="치유" id="6200209" level="1" type="interval-sp-heal"/>
+	<record alias="SnakeSoldier_flag_Q3" attribute-1="퀘스트-3" id="6200210" level="1" type="melee-physical-attack"/>
+	<record alias="Quest_knockback_11m_Kneel" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" function-7="immune-damage" id="6200211" level="1" type="knockback"/>
+	<record alias="Quest_Common_Down_Front_End_Show" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="6200212" level="1" type="down"/>
+	<record alias="Quest_Kneel_Knockback" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="6200213" level="1" type="kneel"/>
+	<record alias="Quest_Epic6_Dot" attribute-1="퀘스트-2" id="6200214" level="1" type="interval-hp-damage"/>
+	<record alias="Quest_Epic6_Dot_Dispel" id="6200215" level="1" type="dispel-attribute"/>
+	<record alias="Q_YuRanM_None_CaptureSlash_damage" id="6200216" level="1" type="melee-physical-attack"/>
+	<record alias="Q_YuRanM_None_CaptureSlash_kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200217" level="1" type="kneel"/>
+	<record alias="GatlingGunWoman_None_BulletDoubleFire1_Q_damage" attribute-1="퀘스트-3" id="6200218" level="1" type="melee-physical-attack"/>
+	<record alias="GatlingGunWoman_None_BulletDoubleFire1_Q_Simdamage" attribute-1="퀘스트-3" id="6200219" level="1" type="melee-physical-attack"/>
+	<record alias="GatlingGunWoman_None_Debuff" id="6200220" level="1" type="Modify-Ability-137"/>
+	<record alias="GatlingGunWoman_SelfDebuff_Q3" attribute-1="퀘스트-3" id="6200221" level="1" type="melee-physical-attack"/>
+	<record alias="GatlingGunWoman_Kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="6200222" level="1" type="kneel"/>
+	<record alias="GatlingGunWoman_DispelKneel" id="6200223" level="1" type="dispel-type"/>
+	<record alias="Quest_Ryu_DispelKneel" id="6200224" level="1" type="dispel-type"/>
+	<record alias="Quest_SnakeSoldier_Counter_damage" id="6200225" level="1" type="force-attack"/>
+	<record alias="Quest_Ryu_DispelKneel_Show" attribute-1="퀘스트-3" id="6200226" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_Epic6_ShowDamage" id="6200227" level="1" type="melee-physical-attack"/>
+	<record alias="Quest_Dispelghost" id="6200228" level="1" type="dispel-type"/>
+	<record alias="Event_PilebunkerEmpire_None_Capture_link" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200229" level="1" type="link"/>
+	<record alias="Event_UryongLeader_Capture_CN_Kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200230" level="1" type="kneel"/>
+	<record alias="Quest_1431_Kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" function-7="immune-debuff" function-8="immune-damage" id="6200231" level="1" type="kneel"/>
+	<record alias="Quest_TanPoSa_DodgeBuff" attribute-1="퀘스트-2" id="6200232" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_TanPoSa_DodgeBuff_Dispel" id="6200233" level="1" type="dispel-attribute"/>
+	<record alias="Quest_JoJangWon_CountShow_5" id="6200234" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_JoJangWon_Knockback_5M_Push" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="6200235" level="1" type="knockback"/>
+	<record alias="Quest_JoJangWon_down" attribute-1="다운" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="6200236" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_KangRyuSi_Regen" attribute-1="퀘스트-2" id="6200237" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_KangRyuSi_Regen_Dispel" id="6200238" level="1" type="dispel-attribute"/>
+	<record alias="Quest_ForceMaster_Deal_rapid_cooling_fastfreezing" attribute-1="행동불가" attribute-2="얼음" attribute-3="얼음감옥" function-1="immune-damage" function-2="immune-debuff" function-3="block-move" function-4="block-rotate" function-5="block-skill" id="6200239" level="1" type="fast-freezing"/>
+	<record alias="Quest_ForceMaster_Deal_rapid_cooling_fastfreezing_DispelKneel" id="6200240" level="1" type="dispel-type"/>
+	<record alias="Quest_debuffzone_death" id="6200241" level="1" type="instantaneous-death"/>
+	<record alias="Quest_Iorak_None_BombThrow_damage" id="6200242" level="1" type="melee-physical-attack"/>
+	<record alias="Quest_Common_defend_Buff" id="6200243" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_GuGuBung_ChainLightning_damage" id="6200244" level="1" type="melee-physical-attack"/>
+	<record alias="Quest_GuGuBung_ChainLightning_stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="6200245" level="1" type="stun"/>
+	<record alias="Quest_GuGuBung_ChainLightning_slow" attribute-1="보스-1" function-1="block-hyper" id="6200246" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_GuGuBung_ChainLightning_kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="6200247" level="1" type="kneel"/>
+	<record alias="MH_ForceMaster_Rage_Buff" id="6200248" level="1" type="Modify-Ability-137"/>
+	<record alias="MH_ForceMaster_Rage_Invincible" function-1="block-dodge" function-2="block-parry" function-3="immune-damage" function-4="immune-debuff" id="6200249" level="1" type="Modify-Ability-24"/>
+	<record alias="Quest_Musin_epic" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="6200250" level="1" type="Modify-Ability-24"/>
+	<record alias="Quest_Musin_epic_effect" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="6200251" level="1" type="Modify-Ability-222"/>
+	<record alias="Quest_Musin_epic_effect2" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="6200252" level="1" type="Modify-Ability-222"/>
+	<record alias="Quest_GuGuBung_Destruction_Thunderbolt2_damage" id="6200253" level="1" type="melee-physical-attack"/>
+	<record alias="Quest_GuGuBung_SP_debuff" id="6200254" level="1" type="interval-sp-heal"/>
+	<record alias="Quest_HongDan_flash" id="6200255" level="1" type="flash"/>
+	<record alias="Quest_HongDan_kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200256" level="1" type="kneel"/>
+	<record alias="Quest_GuGuBung_Q3_check" attribute-1="퀘스트-3" id="6200257" level="1" type="Modify-Ability-24"/>
+	<record alias="Quest_PC_SP_debuff" function-1="block-hyper" id="6200258" level="1" type="interval-sp-damage"/>
+	<record alias="Quest_PC_Atk_debuff" id="6200259" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_GuGuBung_Destruction_Fury_damage_lv1" id="6200260" level="1" type="melee-physical-attack"/>
+	<record alias="Quest_GuGuBung_Destruction_Fury_damage_lv2" id="6200261" level="1" type="melee-physical-attack"/>
+	<record alias="Quest_GuGuBung_Protection_Earthquake_damage" id="6200262" level="1" type="melee-physical-attack"/>
+	<record alias="Quest_GuGuBung_Deal_magnetic_energyVam_damage1" function-1="block-rotate" function-2="block-move" id="6200263" level="1" type="force-attack"/>
+	<record alias="Quest_GuGuBung_Deal_magnetic_energyVam_damage2" function-1="block-rotate" function-2="block-move" id="6200264" level="1" type="force-attack"/>
+	<record alias="Quest_GuGuBung_Protection_Raging_Wind_damage" id="6200265" level="1" type="melee-physical-attack"/>
+	<record alias="Quest_GuGuBung_Destruction_Thunderbolt_damage" id="6200266" level="1" type="melee-physical-attack"/>
+	<record alias="Quest_Noeok_Gadget_damage" id="6200267" level="1" type="hp-damage"/>
+	<record alias="Quest_GuGuBung_State_2" id="6200268" level="1" type="Modify-Ability-222"/>
+	<record alias="Quest_NoeokBarrie_defendup_lv1" function-1="immune-damage" id="6200269" level="1" type="Modify-Ability-72"/>
+	<record alias="Quest_NoeokBarrie_defendup_lv2" function-1="immune-damage" id="6200270" level="1" type="Modify-Ability-72"/>
+	<record alias="Quest_Noeok_debuff" id="6200271" level="1" type="Modify-Ability-137"/>
+	<record alias="ME_RuneMechaTransform_NoeOk_Missile_Sim_damage" id="6200272" level="1" type="melee-physical-attack"/>
+	<record alias="Quest_Assassin_Disturb_Hide" attribute-1="은신" id="6200273" level="1" type="hide"/>
+	<record alias="Quest_KangRyu_MukHwa_seal_unlink" id="6200274" level="1" type="unlink"/>
+	<record alias="Quest_KangRyu_MukHwa_seal_magneticseal" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200275" level="1" type="Modify-Ability-24"/>
+	<record alias="Quest_KangRyu_MukHwa_seal_damage" id="6200276" level="1" type="hp-damage"/>
+	<record alias="Quest_KangRyu_LongDuration_Hide" attribute-1="은신" function-1="block-skill" id="6200277" level="1" type="hide"/>
+	<record alias="Quest_KangRyu_LongDuration_Kneel" attribute-1="퀘스트-2" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200278" level="1" type="Modify-Ability-24"/>
+	<record alias="Quest_KangRyu_MukHwa_seal_Heal" id="6200279" level="1" type="hp-heal"/>
+	<record alias="Quest_KangRyu_LongDuration_Kneel_Dispel" id="6200280" level="1" type="dispel-attribute"/>
+	<record alias="Quest_1233_Inhalation_dispelattribute" id="6200281" level="1" type="dispel-attribute"/>
+	<record alias="Quest_1233_Inhalation_pull" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200282" level="1" type="knockback"/>
+	<record alias="Quest_1233_Inhalation_inhalation" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200283" level="1" type="link"/>
+	<record alias="Quest_1233_seal_unlink" id="6200284" level="1" type="unlink"/>
+	<record alias="Quest_1233_seal_magneticseal" attribute-1="퀘스트-2" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200285" level="1" type="Modify-Ability-24"/>
+	<record alias="Quest_1233_seal_magneticseal_DispelAttribute" id="6200286" level="1" type="dispel-attribute"/>
+	<record alias="Quest_GuGuBung_ChainLightning_ReactToDown_Flag" attribute-1="보스-2" function-1="block-hyper" id="6200287" level="1" type="Modify-Ability-136"/>
+	<record alias="Quest_GuGuBung_InstantaneousDeath" id="6200288" level="1" type="instantaneous-death"/>
+	<record alias="Quest_PaCheon_Flashbang" id="6200289" level="1" type="flash"/>
+	<record alias="Quest_PaCheon_Ghost" attribute-1="퀘스트-1" id="6200290" level="1" type="ghost"/>
+	<record alias="Quest_PaCheon_Ghost_dispel" id="6200291" level="1" type="dispel-attribute"/>
+	<record alias="Quest_PaCheon_SkillBlock" attribute-1="퀘스트-3" attribute-2="행동불가" attribute-3="얼음" attribute-4="얼음감옥" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200292" level="1" type="Modify-Ability-24"/>
+	<record alias="Quest_PaCheon_SkillBlock_dispel" id="6200293" level="1" type="dispel-attribute"/>
+	<record alias="Quest_PaCheon_SkillBlock_show" attribute-1="퀘스트-3" id="6200294" level="1" type="Modify-Ability-72"/>
+	<record alias="Quest_PaCheon_SkillBlock_heal" attribute-1="회복" id="6200295" level="1" type="hp-heal"/>
+	<record alias="Quest_PaCheon_Kneel_15sec" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200296" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_PaCheon_magnetic_seal_Q_magneticseal" attribute-1="행동불가" attribute-2="얼음" attribute-3="얼음감옥" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200297" level="1" type="Modify-Ability-24"/>
+	<record alias="Quest_PaCheon_Deal_fast_energy_missile_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200298" level="1" type="knockback"/>
+	<record alias="Quest_PaCheon_KungfuMaster_RageChange_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="6200299" level="1" type="knockback"/>
+	<record alias="Quest_PaCheon_Attack_Pounding_First_skillblock" id="6200300" level="1" type="Modify-Ability-136"/>
+	<record alias="Quest_PaCheon_Attack_StrongAttack_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="6200301" level="1" type="knockback"/>
+	<record alias="Quest_PaCheon_KungfuMaster_Crushground_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="6200302" level="1" type="stun"/>
+	<record alias="Quest_PaCheon_KungfuMaster_FlyTakedown_knockback" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="6200303" level="1" type="knockback"/>
+	<record alias="Quest_PaCheon_Dummy_Knockback_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="6200304" level="1" type="knockback"/>
+	<record alias="Quest_PaCheon_Dummy_Knockback_kneel" attribute-1="퀘스트-2" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200305" level="1" type="Modify-Ability-24"/>
+	<record alias="Quest_PaCheon_Dummy_Knockback_dispel" id="6200306" level="1" type="dispel-attribute"/>
+	<record alias="Quest_PaCheon_Inhalation_Air" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="6200307" level="1" type="midair-1"/>
+	<record alias="Quest_PaCheon_Inhalation_RecalltoCaster" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="6200308" level="1" type="recall-to-caster"/>
+	<record alias="Quest_PaCheon_Inhalation_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="6200309" level="1" type="down"/>
+	<record alias="Quest_PaCheon_Inhalation_flag" attribute-1="퀘스트-3" id="6200310" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_PaCheon_ForceMaster_Ground_G_dot" id="6200311" level="1" type="Modify-Ability-72"/>
+	<record alias="Quest_PaCheon_ForceMaster_Ground_G_immune" id="6200312" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_PaCheon_ForceMaster_Ground_G_damage" attribute-1="퀘스트-3" id="6200313" level="1" type="hp-damage"/>
+	<record alias="Quest_PaCheon_ForceMaster_Ground_G_debuff" attribute-1="퀘스트-3" id="6200314" level="1" type="interval-hp-damage"/>
+	<record alias="Quest_PaCheon_ForceMaster_Ground_G_dispel" id="6200315" level="1" type="dispel-attribute"/>
+	<record alias="Quest_PaCheon_ForceMaster_Ground_G_heal" attribute-1="회복" attribute-2="퀘스트-2" id="6200316" level="1" type="hp-heal"/>
+	<record alias="Quest_PaCheon_ForceMaster_Ground_G_heal_immune" attribute-1="퀘스트-2" id="6200317" level="1" type="Modify-Ability-136"/>
+	<record alias="Quest_PaCheon_Ghost_long" attribute-1="퀘스트-1" id="6200318" level="1" type="ghost"/>
+	<record alias="Quest_PaCheon_Dummy_Knockback_show" id="6200319" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_PaCheon_NotTargetable" id="6200320" level="1" not-targetable="y" type="Modify-Ability-172"/>
+	<record alias="Quest_PaCheon_BlockRotate" function-1="block-rotate" id="6200321" level="1" not-targetable="y" type="Modify-Ability-137"/>
+	<record alias="Quest_PaCheon_Invincible" attribute-1="무적" function-1="immune-debuff" function-2="immune-damage" id="6200322" level="1" type="invincible"/>
+	<record alias="Quest_PaCheon_KungfuMaster_Uppercut_air" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="6200323" level="1" type="midair-1"/>
+	<record alias="Quest_PaCheon_DeadlyEffect" id="6200324" level="1" type="instantaneous-death"/>
+	<record alias="Quest_PaCheon_Protection_Show" id="6200325" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_Epic7_Warlock_Spell_RangeMoveBlock_kneel" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200330" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_Epic7_Warlock_Spell_RangeMoveBlock" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200331" level="1" type="modify-ability-210"/>
+	<record alias="Quest_Epic7_Warlock_Spell_RangeMoveBlock_dispel" id="6200332" level="1" type="dispel-type"/>
+	<record alias="Quest_Epic7_GhostMode_change" id="6200340" level="1" type="ghost"/>
+	<record alias="Quest_Epic7_GhostMode_change_show" id="6200341" level="1" type="Modify-Ability-70"/>
+	<record alias="Quest_Epic7_GhostMode_dispel" id="6200342" level="1" type="dispel-type"/>
+	<record alias="Quest_Epic7_GhostMode_Hide_flag" id="6200343" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_Epic7_GhostMode_Hide_NPC" attribute-1="퀘스트-3" id="6200344" level="1" type="Modify-Ability-69"/>
+	<record alias="Quest_Epic7_Common_unlink" id="6200345" level="1" type="unlink"/>
+	<record alias="Quest_Epic7_Long_Kneel_GunhyangShow" attribute-1="퀘스트-2" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200346" level="1" type="Modify-Ability-24"/>
+	<record alias="Quest_Epic7_Long_swoon" attribute-1="퀘스트-2" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="6200347" level="1" type="swoon"/>
+	<record alias="Quest_Epic7_knockback_15m" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="6200348" level="1" type="knockback"/>
+	<record alias="Quest_Epic7_ME_Wolf_Bark" attribute-1="퀘스트-3" id="6200349" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_Epic7_Knockback_11M_Rolling" attribute-1="넉백" attribute-2="행동불가" attribute-3="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="6200350" level="1" type="knockback"/>
+	<record alias="Quest_Epic7_Down_Front_End_Show" attribute-1="행동불가" attribute-2="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="6200351" level="1" type="down"/>
+	<record alias="Quest_Epic7_Down" attribute-1="퀘스트-3" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200352" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_Epic7_Sword_blocking_immune" attribute-1="퀘스트-3" id="6200353" level="1" type="Modify-Ability-70"/>
+	<record alias="Quest_Epic7_Sword_immune_1" attribute-1="소울" function-1="immune-damage" function-2="immune-debuff" id="6200354" level="1" type="Modify-Ability-197"/>
+	<record alias="Quest_Epic7_Sword_immune_2" function-1="immune-damage" function-2="immune-debuff" id="6200355" level="1" type="Modify-Ability-197"/>
+	<record alias="Quest_Epic7_Sword_immune_3" function-1="immune-damage" function-2="immune-debuff" id="6200356" level="1" type="Modify-Ability-197"/>
+	<record alias="Quest_Epic7_Sword_immune_4" function-1="immune-damage" function-2="immune-debuff" id="6200357" level="1" type="Modify-Ability-197"/>
+	<record alias="Quest_Epic7_Sword_immune_5" function-1="immune-damage" function-2="immune-debuff" id="6200358" level="1" type="Modify-Ability-197"/>
+	<record alias="Quest_Epic7_Sword_immune_6" function-1="immune-damage" function-2="immune-debuff" id="6200359" level="1" type="Modify-Ability-197"/>
+	<record alias="Quest_Epic7_kneel" attribute-1="퀘스트-3" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200360" level="1" type="Modify-Ability-24"/>
+	<record alias="Quest_Epic7_Electricity_Stun" attribute-1="퀘스트-3" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="6200361" level="1" type="Modify-Ability-24"/>
+	<record alias="Quest_Epic7_ForceMaster_Deal_rapid_cooling_fastfreezing" attribute-1="행동불가" attribute-2="얼음" attribute-3="얼음감옥" function-1="immune-damage" function-2="immune-debuff" function-3="block-move" function-4="block-rotate" function-5="block-skill" id="6200362" level="1" type="fast-freezing"/>
+	<record alias="Quest_Epic7_BladeMaster_Sworld_Flying_swallow_Damage" id="6200363" level="1" type="melee-physical-attack"/>
+	<record alias="Quest_Epic7_BladeMaster_Sworld_Flying_swallow_stun1" attribute-1="위치바꾸기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200364" level="1" type="Modify-Ability-27"/>
+	<record alias="Quest_Epic7_BladeMaster_Sworld_Flying_swallow_stun2" attribute-1="위치바꾸기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200365" level="1" type="Modify-Ability-27"/>
+	<record alias="Quest_Epic7_BladeMaster_Sworld_Flying_swallow_stun3" attribute-1="위치바꾸기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200366" level="1" type="Modify-Ability-27"/>
+	<record alias="Quest_Epic7_BladeMaster_Sworld_Flying_swallow_stun4" attribute-1="위치바꾸기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200367" level="1" type="Modify-Ability-27"/>
+	<record alias="Quest_Epic7_BladeMaster_Sworld_Flying_swallow_Inhalation" attribute-1="행동불가" attribute-2="위치바꾸기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="6200368" level="1" type="recall-to-caster"/>
+	<record alias="Quest_Epic7_BladeMaster_Sworld_Flying_swallow_Inhalation_End" attribute-1="행동불가" attribute-2="그로기" attribute-3="위치바꾸기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="6200369" level="1" type="kneel"/>
+	<record alias="Quest_Epic7_Dummy_Poison_Lv1_Icon" id="6200370" level="1" type="Modify-Ability-72"/>
+	<record alias="Quest_Epic7_GhostMode_Hide_flag2" id="6200371" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_Epic7_GhostMode_Hide_NPC2" attribute-1="퀘스트-3" id="6200372" level="1" type="Modify-Ability-69"/>
+	<record alias="Quest_Epic7_Dummy_Poison_Show" id="6200373" level="1" type="Modify-Ability-172"/>
+	<record alias="Quest_Epic7_GunHyang_None_crash_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200374" level="1" type="down"/>
+	<record alias="Quest_Epic7_ForceMaster_Deal_common_FireBit_3" id="6200375" level="1" type="modify-ability-126"/>
+	<record alias="Quest_Epic7_ForceMaster_Deal_common_IceBit_3" id="6200376" level="1" type="Modify-Ability-127"/>
+	<record alias="Quest_Epic7_GhostMode_Hide_flag3" id="6200377" level="1" type="Modify-Ability-70"/>
+	<record alias="Quest_Epic7_GhostMode_Interval_damage" id="6200378" level="1" type="interval-hp-damage"/>
+	<record alias="Job_Quest_Critical_100" id="6200379" level="1" type="modify-ability-131"/>
+	<record alias="Job_Quest_Critical_100_dispel" id="6200380" level="1" type="dispel-type"/>
+	<record alias="Quest_Tutorial_Warlock_MoveBlock" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="6200381" level="1" type="modify-ability-70"/>
+	<record alias="Quest_Tutorial_Warlock_MoveBlock_dispel" id="6200382" level="1" type="dispel-type"/>
+	<record alias="Quest_Tutorial_Warlock_RangeMoveBlock_Fx" id="6200383" level="1" type="hp-damage"/>
+	<record alias="Quest_Epic7_PrisonBoss_SelfHeal" attribute-1="이동불가" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" function-7="immune-damage" function-8="immune-debuff" id="6200384" level="1" type="interval-hp-heal"/>
+	<record alias="Job_Quest_CH_WC_Ghost_0001_cold_blast_freezing" attribute-1="얼음" function-1="block-move" function-2="block-rotate" id="6200385" level="1" type="frostbite"/>
+	<record alias="Quest_Epic7_Common_Burrow" id="6200386" level="1" type="burrow"/>
+	<record alias="Quest_ME_Dongjina_None_SlidingAttack_Kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="6200387" level="1" type="kneel"/>
+	<record alias="Quest_ME_Dongjina_None_AerialAttack_MidAir" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200388" level="1" type="midair-1"/>
+	<record alias="Job_Quest_Instant_Heal_100" id="6200389" level="1" type="hp-heal"/>
+	<record alias="Quest_Epic7_GunHyang_None_SwordExplosion_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="6200390" level="1" type="knockback"/>
+	<record alias="Quest_Tutorial_Yuran_Hide_On" id="6200391" level="1" type="modify-ability-70"/>
+	<record alias="Quest_Tutorial_Yuran_Bomb_Fx" id="6200392" level="1" type="hp-damage"/>
+	<record alias="Quest_Tutorial_Yuran_Cloning_Fx" id="6200393" level="1" type="modify-ability-70"/>
+	<record alias="Quest_Epic7_Dokgogum_ImmuneAttribute_7000ms" id="6200394" level="1" type="modify-ability-28"/>
+	<record alias="Quest_Epic7_PC_kneel" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200395" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_Tutorial_Frostbite_Fx" id="6200396" level="1" type="Modify-Ability-8"/>
+	<record alias="Quest_Epic7_ME_SB_BlackDragon_0017_kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200397" level="1" type="Modify-Ability-137"/>
+	<record alias="Event_TX_AttractionCheck_5000ms" attribute-1="퀘스트-1" id="6200398" level="1" type="modify-ability-260"/>
+	<record alias="Event_TX_AttractionReward_Ability_1hr" id="6200399" level="2" type="modify-ability-260"/>
+	<record alias="Quest_ME_BelliedFrog_None_Range_Stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="6200400" level="1" type="stun"/>
+	<record alias="Event_TX_Snowman_None_Fall_SkillBlock" attribute-1="퀘스트-3" function-1="block-move" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-rotate" id="6200401" level="1" type="Modify-Ability-140"/>
+	<record alias="Event_TX_Snowman_None_Fall_SkillBlock_down" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="6200402" level="1" type="down"/>
+	<record alias="Event_TX_Snowman_None_Fall_SkillBlock_down_EndShow" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="6200403" level="1" type="down"/>
+	<record alias="Event_TX_EnterZoneEffect_Defense" id="6200404" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_Epic7_ME_SnowmanC_KangRyu_IceShot_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="6200405" level="1" type="knockback"/>
+	<record alias="MH_GunHyang_None_HendredGround2_damage" id="6200406" level="1" type="melee-physical-attack"/>
+	<record alias="Quest_Epic7_MH_ForceMaster_Deal_magnetic_energy_Lv1_inhalation" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200407" level="1" type="link"/>
+	<record alias="Quest_Epic7_MH_ForceMaster_Deal_magnetic_energy_dispelattribute" id="6200408" level="1" type="dispel-attribute"/>
+	<record alias="Quest_Epic7_MH_ForceMaster_Deal_magnetic_energyfront_Lv1_pull" attribute-1="흡공" attribute-2="넉백" attribute-3="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200409" level="1" type="recall-to-caster"/>
+	<record alias="Quest_Epic7_ME_SnowmanC_KangRyu_Knockback_Push_End_Show" attribute-1="행동불가" attribute-2="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="6200410" level="1" type="down"/>
+	<record alias="Quest_Epic7_Sword_immune_dispel" id="6200411" level="1" type="dispel-type"/>
+	<record alias="Quest_Epic7_ME_SnowmanC_KangRyu_Capture_inhalation" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200412" level="1" type="link"/>
+	<record alias="Quest_Epic7_ME_SnowmanC_KangRyu_Capture_dispelattribute" id="6200413" level="1" type="dispel-attribute"/>
+	<record alias="Quest_Epic7_ME_SnowmanC_KangRyu_Capture_RecalltoCaster" attribute-1="흡공" attribute-2="넉백" attribute-3="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200414" level="1" type="recall-to-caster"/>
+	<record alias="Quest_Epic7_NotTargetable" id="6200415" level="1" not-targetable="y" type="Modify-Ability-197"/>
+	<record alias="Quest_Epic7_NotTargetable_dispel" id="6200416" level="1" type="dispel-type"/>
+	<record alias="Quest_Epic7_Zombie_Poison_Show" id="6200417" level="1" type="Modify-Ability-172"/>
+	<record alias="Quest_Epic7_Approch_Range_Show" id="6200418" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_Epic7_Approch_Range_Show_dispel" id="6200419" level="1" type="dispel-type"/>
+	<record alias="Quest_Epic7_BonePrison_SP_Trans_buff" attribute-1="퀘스트-3" id="6200420" level="1" type="Modify-Ability-137"/>
+	<record alias="Event_TX_Long_Swoon" attribute-1="퀘스트-2" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="6200421" level="1" type="swoon"/>
+	<record alias="Event_TX_knockback_15m" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="6200422" level="1" type="knockback"/>
+	<record alias="Quest_Epic7_Common_Stun_5000" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="6200423" level="1" type="stun"/>
+	<record alias="Event_TX_BigFootBoss_Enraged_1st_Stage_Stack" id="6200424" level="1" type="Modify-Ability-136"/>
+	<record alias="Event_TX_BigFootBoss_Enraged_2nd_Stage_Stack" id="6200425" level="2" type="Modify-Ability-136"/>
+	<record alias="Event_TX_BigFootBoss_Enraged_3nd_Stage" id="6200426" level="3" type="Modify-Ability-136"/>
+	<record alias="Event_TX_TreeDummy_FeedBack_Effect" id="6200427" level="1" type="melee-physical-attack"/>
+	<record alias="Quest_ME_FishmanABomb_Flag" attribute-1="퀘스트-3" id="6200428" level="1" type="Modify-Ability-137"/>
+	<record alias="Event_TX_Deer_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200429" level="1" type="down"/>
+	<record alias="Quest_Epic7_Lightning_Stun_2000" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="6200430" level="1" type="stun"/>
+	<record alias="Quest_Epic7_Lightning_Shield" attribute-1="퀘스트-3" id="6200431" level="1" type="Modify-Ability-151"/>
+	<record alias="Quest_PaCheon_magnetic_energy_dispelattribute" id="6200432" level="1" type="dispel-attribute"/>
+	<record alias="Quest_PaCheon_magnetic_energyfront_Q_pull" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200433" level="1" type="knockback"/>
+	<record alias="Quest_PaCheon_magnetic_energy_Q_inhalation" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200434" level="1" type="link"/>
+	<record alias="Quest_BloodWind_MuRim_Brave_Stack" attribute-1="퀘스트-5" id="6200435" level="1" type="modify-ability-260"/>
+	<record alias="Quest_BloodWind_MuRim_Valor" attribute-1="퀘스트-5" id="6200436" level="2" type="modify-ability-260"/>
+	<record alias="Quest_BloodWind_HonCheon_Brave_Stack" attribute-1="퀘스트-5" id="6200437" level="1" type="modify-ability-260"/>
+	<record alias="Quest_BloodWind_HonCheon_Valor" attribute-1="퀘스트-5" id="6200438" level="2" type="modify-ability-260"/>
+	<record alias="TX_BloodWind_ForceMaster_SelfRevival" function-1="immune-debuff" function-2="immune-damage" function-3="block-move" function-4="block-rotate" function-5="block-skill" function-6="block-dodge" function-7="block-bounce" function-8="block-parry" id="6200439" level="1" type="interval-hp-heal"/>
+	<record alias="TX_BloodWind_SelfRevival_End" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="6200440" level="1" type="Modify-Ability-69"/>
+	<record alias="Quest_Epic7_Assassin_Disturb_Flashbang_Power_Flash" id="6200441" level="1" type="flash"/>
+	<record alias="Quest_Epic7_Assassin_Disturb_SmokeScreen_Hide" attribute-1="퀘스트-4" attribute-2="은신" id="6200442" level="1" type="hide"/>
+	<record alias="Quest_Epic7_ME_JinTaePyeong_None_Destroy_Knockback_Immune" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="6200443" level="1" type="knockback"/>
+	<record alias="Quest_Epic7_ME_JinTaePyeong_None_Destroy_down" attribute-1="다운" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" function-7="immune-debuff" id="6200444" level="1" type="down"/>
+	<record alias="Quest_Epic7_ME_JinTaePyeong_None_Destroy_down_dispel" id="6200445" level="1" type="dispel-type"/>
+	<record alias="Quest_Epic7_ME_JinTaePyeong_None_Destroy_damage" id="6200446" level="1" type="hp-damage"/>
+	<record alias="Quest_Epic7_Common_kneel_20sec" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-bounce" function-5="block-parry" id="6200447" level="1" type="kneel"/>
+	<record alias="Quest_Epic7_Common_kneel_10sec" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-bounce" function-5="block-parry" id="6200448" level="1" type="kneel"/>
+	<record alias="Quest_Epic7_Common_SkillBlock_5sec" function-1="block-skill" id="6200449" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_Epic7_Common_SkillBlock_10sec" function-1="block-skill" id="6200450" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_Epic7_Common_kneel_30min" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="6200451" level="1" type="kneel"/>
+	<record alias="Quest_Epic7_Common_kneel_dispel" id="6200452" level="1" type="dispel-type"/>
+	<record alias="Quest_Epic7_ME_SaintWildboar_None_Rush_hon_Knockback" attribute-1="넉백" attribute-2="행동불가" attribute-3="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="6200453" level="1" type="knockback"/>
+	<record alias="Quest_Epic7_ME_SaintWildboar_None_Rush_hon_Tumbling" id="6200454" level="1" type="tumbling"/>
+	<record alias="Quest_Epic7_Common_kneel_10min" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="6200455" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_Epic7_Common_damage_60000" id="6200456" level="1" type="hp-damage"/>
+	<record alias="Quest_Epic7_Warlock_Spell_AbsoluteDefense_Lv1_buff" function-1="immune-damage" function-2="immune-debuff" id="6200457" level="1" type="Modify-Ability-137"/>
+	<record alias="Quest_Epic7_Warlock_Spell_AbsoluteDefense_Lv1_buff_dispel" id="6200458" level="1" type="dispel-type"/>
+	<record alias="Quest_Epic8_Warlock_Spell_GroundSupport_Heal" attribute-1="치유" id="6200459" level="1" type="hp-heal"/>
+	<record alias="Quest_Epic8_Warlock_Spell_PipeHeal_Heal" attribute-1="치유" id="6200460" level="1" type="hp-heal"/>
+	<record alias="Epicquest_Speed_Up_40sec" id="6200461" level="1" type="modify-move-speed"/>
+	<record alias="Epicquest_Speed_Up_60sec" id="6200462" level="1" type="modify-move-speed"/>
+	<record alias="Epicquest_Speed_Up_80sec" id="6200463" level="1" type="modify-move-speed"/>
+	<record alias="Epicquest_Speed_Up_100sec" id="6200464" level="1" type="modify-move-speed"/>
+	<record alias="Epicquest_Speed_Up_120sec" id="6200465" level="1" type="modify-move-speed"/>
+	<record alias="Epicquest_Speed_Up_160sec" id="6200466" level="1" type="modify-move-speed"/>
+	<record alias="Epicquest_Speed_Up_40sec_Detach" id="6200467" level="1" type="modify-move-speed"/>
+	<record alias="Epicquest_Speed_Up_60sec_Detach" id="6200468" level="1" type="modify-move-speed"/>
+	<record alias="Epicquest_Speed_Up_80sec_Detach" id="6200469" level="1" type="modify-move-speed"/>
+	<record alias="Epicquest_Speed_Up_100sec_Detach" id="6200470" level="1" type="modify-move-speed"/>
+	<record alias="Epicquest_Speed_Up_120sec_Detach" id="6200471" level="1" type="modify-move-speed"/>
+	<record alias="Epicquest_Speed_Up_160sec_Detach" id="6200472" level="1" type="modify-move-speed"/>
+	<record alias="Quest_Epic8_FireArrow_Explosion_Show" id="6200473" level="1" type="hp-damage"/>
+	<record alias="Epicquest_Speed_Up_180sec" id="6200474" level="1" type="modify-move-speed"/>
+	<record alias="Epicquest_Speed_Up_180sec_Detach" id="6200475" level="1" type="modify-move-speed"/>
+</table>

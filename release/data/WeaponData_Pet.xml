@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="ItemData" release-side="duelbot" type="item" version="1.316">
+	<record alias="Test_Grocery_PetFood_0001" id="12001" level="1" type="grocery"/>
+	<record alias="Test_Grocery_PetFood_0002" id="12002" level="1" type="grocery"/>
+	<record alias="Test_Pet_Type1_0001" id="12003" level="1" skill-modify-by-equipment-1="SwordMaster_Modify_Weapon_T2_Legendary" type="weapon" weapon-type="pet-1"/>
+	<record alias="Test_Pet_Type1_0002" id="12004" level="1" skill-modify-by-equipment-1="SwordMaster_Modify_Weapon_T2_Legendary" type="weapon" weapon-type="pet-1"/>
+	<record alias="Test_Pet_Type1_0003" id="12005" level="1" skill-modify-by-equipment-1="SwordMaster_Modify_Weapon_T2_Legendary" type="weapon" weapon-type="pet-1"/>
+	<record alias="Test_Pet_Type1_0004" id="12006" level="1" skill-modify-by-equipment-1="SwordMaster_Modify_Weapon_T2_Legendary" type="weapon" weapon-type="pet-1"/>
+	<record alias="Test_Pet_Type1_0005" id="12007" level="1" skill-modify-by-equipment-1="SwordMaster_Modify_Weapon_T2_Legendary" type="weapon" weapon-type="pet-1"/>
+	<record alias="Test_Pet_Type1_0006" id="12008" level="1" skill-modify-by-equipment-1="SwordMaster_Modify_Weapon_T2_Legendary" type="weapon" weapon-type="pet-1"/>
+	<record alias="Test_Pet_Type1_0007" id="12009" level="1" skill-modify-by-equipment-1="SwordMaster_Modify_Weapon_T2_Legendary" type="weapon" weapon-type="pet-1"/>
+	<record alias="Test_Pet_Type1_0008" id="12010" level="1" skill-modify-by-equipment-1="SwordMaster_Modify_Weapon_T2_Legendary" type="weapon" weapon-type="pet-1"/>
+	<record alias="Test_Pet_Type1_0009" id="12011" level="1" skill-modify-by-equipment-1="SwordMaster_Modify_Weapon_T2_Legendary" type="weapon" weapon-type="pet-1"/>
+	<record alias="Test_Pet_Type2_0001" id="12012" level="1" skill-modify-by-equipment-1="SwordMaster_Modify_Weapon_T2_Legendary" type="weapon" weapon-type="pet-1"/>
+	<record alias="Test_Pet_Type2_0002" id="12013" level="1" skill-modify-by-equipment-1="SwordMaster_Modify_Weapon_T2_Legendary" type="weapon" weapon-type="pet-1"/>
+	<record alias="Test_Pet_Type2_0003" id="12014" level="1" skill-modify-by-equipment-1="SwordMaster_Modify_Weapon_T2_Legendary" type="weapon" weapon-type="pet-1"/>
+	<record alias="Test_Pet_Type2_0004" id="12015" level="1" skill-modify-by-equipment-1="SwordMaster_Modify_Weapon_T2_Legendary" type="weapon" weapon-type="pet-1"/>
+	<record alias="Test_Pet_Type2_0005" id="12016" level="1" skill-modify-by-equipment-1="SwordMaster_Modify_Weapon_T2_Legendary" type="weapon" weapon-type="pet-1"/>
+	<record alias="Test_Pet_Type2_0006" id="12017" level="1" skill-modify-by-equipment-1="SwordMaster_Modify_Weapon_T2_Legendary" type="weapon" weapon-type="pet-1"/>
+	<record alias="Test_Pet_Type2_0007" id="12018" level="1" skill-modify-by-equipment-1="SwordMaster_Modify_Weapon_T2_Legendary" type="weapon" weapon-type="pet-1"/>
+	<record alias="Test_Pet_Type2_0008" id="12019" level="1" skill-modify-by-equipment-1="SwordMaster_Modify_Weapon_T2_Legendary" type="weapon" weapon-type="pet-1"/>
+	<record alias="Test_Pet_Type2_0009" id="12020" level="1" skill-modify-by-equipment-1="SwordMaster_Modify_Weapon_T2_Legendary" type="weapon" weapon-type="pet-1"/>
+	<record alias="Test_Pet_Type3_0001" id="12021" level="1" skill-modify-by-equipment-1="SwordMaster_Modify_Weapon_T2_Legendary" type="weapon" weapon-type="pet-1"/>
+	<record alias="Test_Pet_Type3_0002" id="12022" level="1" skill-modify-by-equipment-1="SwordMaster_Modify_Weapon_T2_Legendary" type="weapon" weapon-type="pet-1"/>
+	<record alias="Test_Pet_Type3_0003" id="12023" level="1" skill-modify-by-equipment-1="SwordMaster_Modify_Weapon_T2_Legendary" type="weapon" weapon-type="pet-1"/>
+	<record alias="Test_Pet_Type3_0004" id="12024" level="1" skill-modify-by-equipment-1="SwordMaster_Modify_Weapon_T2_Legendary" type="weapon" weapon-type="pet-1"/>
+	<record alias="Test_Pet_Type3_0005" id="12025" level="1" skill-modify-by-equipment-1="SwordMaster_Modify_Weapon_T2_Legendary" type="weapon" weapon-type="pet-1"/>
+	<record alias="Test_Pet_Type3_0006" id="12026" level="1" skill-modify-by-equipment-1="SwordMaster_Modify_Weapon_T2_Legendary" type="weapon" weapon-type="pet-1"/>
+	<record alias="Test_Pet_Type3_0007" id="12027" level="1" skill-modify-by-equipment-1="SwordMaster_Modify_Weapon_T2_Legendary" type="weapon" weapon-type="pet-1"/>
+	<record alias="Test_Pet_Type3_0008" id="12028" level="1" skill-modify-by-equipment-1="SwordMaster_Modify_Weapon_T2_Legendary" type="weapon" weapon-type="pet-1"/>
+	<record alias="Test_Pet_Type3_0009" id="12029" level="1" skill-modify-by-equipment-1="SwordMaster_Modify_Weapon_T2_Legendary" type="weapon" weapon-type="pet-1"/>
+	<record alias="Test_Pet_Type4_0007" id="12030" level="1" skill-modify-by-equipment-1="SwordMaster_Modify_Weapon_T2_Legendary" type="weapon" weapon-type="pet-1"/>
+	<record alias="Test_Pet_Type4_0008" id="12031" level="1" skill-modify-by-equipment-1="SwordMaster_Modify_Weapon_T2_Legendary" type="weapon" weapon-type="pet-1"/>
+	<record alias="Test_Pet_Type4_0009" id="12032" level="1" skill-modify-by-equipment-1="SwordMaster_Modify_Weapon_T2_Legendary" type="weapon" weapon-type="pet-1"/>
+</table>

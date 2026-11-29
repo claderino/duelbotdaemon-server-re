@@ -1,0 +1,49 @@
+# Verification — DuelBotDaemon reconstruction
+
+All tests used private copies under `C:\serverside_re\duelbot\tests\` and test ports
+**22700** (original) / **22701** (reconstruction). Production ports 22400/32400
+were never bound; production PID 25828 stayed alive.
+
+| # | Test | Result | Evidence |
+|---|------|--------|----------|
+| 1 | `--version` output | PASS | 35 lines, `Compare-Object` empty; `tests/orig_version.txt` vs `tests/release_version.txt` |
+| 2 | Production config byte-identity | PASS | SHA-256 `85566499…4B5177` for both `release\duelbotd.config.xml` and `D:\service\DuelbotDaemon\bin\duelbotd.config.xml` |
+| 3 | Startup log records | PASS | `Daemon.cpp:483/484`, 31 config lines, `DuelBotThreadManager.cpp:86`, `DuelBotGameSessionHandler.cpp:253`, `DuelBotDaemon.cpp:304/305/343/370/385/1054/1058`, `Daemon.cpp:530` all match line-for-line after normalization |
+| 4 | Wire differential (14 scenarios) | PASS | `tests/run_diff.py`: 14/14 byte-identical replies (see §below) |
+| 5 | Runtime log multiset | PASS | `tests/diff_logs2.py`: 146 vs 146 records, 0 only-original, 0 only-reconstruction |
+| 6 | Release EXE smoke test | PASS | `release\DuelBotDaemon.exe --text --conf=tests\ours\config` bound 22701, replied `06000200791e` to a valid hello, `loading time: 15032` (original 14688) |
+| 7 | Port isolation | PASS | `Get-NetTCPConnection -State Listen` showed only 22700/22701 for test processes |
+
+## Wire scenarios (all byte-identical)
+
+```
+hello-ok          06000200791e
+hello-badver      060003000300
+hello-badprop     060003000300
+hello-badcluster  060003000400
+hello-short       060003000200
+unauth-cmd2/3     (no reply)
+ping-ok           06000200791e,0e0005000100000000000000791e
+ping-badcluster   06000200791e,0e00050002000000000000000f27
+create-brain      hello + cmd8 notify with brain id (fresh process: id 1)
+cmd10/11/20 empty, badcmd: matching logs/replies
+```
+
+## Known differences / open items
+
+* One `DuelBotThread.cpp:162 unload duelbot brain` record is emitted one line
+  earlier than in the original (record multiset is identical).
+* Brain ids are a fresh in-process counter; a long-running oracle naturally has a
+  higher counter than a freshly started reconstruction.
+* The proprietary AI decisions inside `AIAgentDLL.dll` are not reimplemented;
+  the daemon-side lifecycle, data/DLL loading, CLI, logs and wire protocol are.
+* Fragmented brain-sync payload semantics beyond the observed ack behaviour are
+  marked UNVERIFIED in `REPORT_wire_protocol.md`.
+
+## Reproduction
+
+```
+python tests/run_diff.py
+python tests/diff_logs2.py \
+  'tests\oracle\log\duelbot-daemon*.log' 'tests\ours\log\duelbot-daemon*.log'
+```

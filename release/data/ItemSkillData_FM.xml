@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="ItemSkill" version="0.10">
+	<record alias="ItemSkill_FM_fire_bit_missile_G1_Lv1_01" include-inheritance-skill="y" skill-id="22203"/>
+	<record alias="ItemSkill_FM_fire_bit_missile_G1_Lv1_02" include-inheritance-skill="y" skill-id="22204"/>
+	<record alias="ItemSkill_FM_fire_bit_missile_G1_Lv1_03" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52" skill-variation-id-5="13" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_FM_fire_bit_missile_G1_Lv1_04" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_FM_fire_bit_missile_G1_Lv1_05" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_FM_fire_bit_missile_G1_Lv1_06" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_FM_fire_bit_missile_G1_Lv2_01" include-inheritance-skill="y" skill-id="22203"/>
+	<record alias="ItemSkill_FM_fire_bit_missile_G1_Lv2_02" include-inheritance-skill="y" skill-id="22204"/>
+	<record alias="ItemSkill_FM_fire_bit_missile_G1_Lv2_03" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52" skill-variation-id-5="13" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_FM_fire_bit_missile_G1_Lv2_04" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_FM_fire_bit_missile_G1_Lv2_05" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_FM_fire_bit_missile_G1_Lv2_06" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_FM_fire_bit_missile_G1_Lv3_01" include-inheritance-skill="y" skill-id="22203"/>
+	<record alias="ItemSkill_FM_fire_bit_missile_G1_Lv3_02" include-inheritance-skill="y" skill-id="22204"/>
+	<record alias="ItemSkill_FM_fire_bit_missile_G1_Lv3_03" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52" skill-variation-id-5="13" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_FM_fire_bit_missile_G1_Lv3_04" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_FM_fire_bit_missile_G1_Lv3_05" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_FM_fire_bit_missile_G1_Lv3_06" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_FM_fire_bit_missile_G1_Lv4_01" include-inheritance-skill="y" skill-id="22203"/>
+	<record alias="ItemSkill_FM_fire_bit_missile_G1_Lv4_02" include-inheritance-skill="y" skill-id="22204"/>
+	<record alias="ItemSkill_FM_fire_bit_missile_G1_Lv4_03" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52" skill-variation-id-5="13" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_FM_fire_bit_missile_G1_Lv4_04" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_FM_fire_bit_missile_G1_Lv4_05" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_FM_fire_bit_missile_G1_Lv4_06" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_FM_energy_bit_missile_G2_Lv1_01" include-inheritance-skill="y" skill-id="22205"/>
+	<record alias="ItemSkill_FM_energy_bit_missile_G2_Lv1_02" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52" skill-variation-id-5="13" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_FM_energy_bit_missile_G2_Lv1_03" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_FM_energy_bit_missile_G2_Lv1_04" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_FM_energy_bit_missile_G2_Lv1_05" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_FM_energy_bit_missile_G2_Lv2_01" include-inheritance-skill="y" skill-id="22205"/>
+	<record alias="ItemSkill_FM_energy_bit_missile_G2_Lv2_02" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52" skill-variation-id-5="13" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_FM_energy_bit_missile_G2_Lv2_03" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_FM_energy_bit_missile_G2_Lv2_04" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_FM_energy_bit_missile_G2_Lv2_05" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_FM_energy_bit_missile_G2_Lv3_01" include-inheritance-skill="y" skill-id="22205"/>
+	<record alias="ItemSkill_FM_energy_bit_missile_G2_Lv3_02" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52" skill-variation-id-5="13" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_FM_energy_bit_missile_G2_Lv3_03" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_FM_energy_bit_missile_G2_Lv3_04" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_FM_energy_bit_missile_G2_Lv3_05" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_FM_energy_bit_missile_G2_Lv4_01" include-inheritance-skill="y" skill-id="22205"/>
+	<record alias="ItemSkill_FM_energy_bit_missile_G2_Lv4_02" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52" skill-variation-id-5="13" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_FM_energy_bit_missile_G2_Lv4_03" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_FM_energy_bit_missile_G2_Lv4_04" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_FM_energy_bit_missile_G2_Lv4_05" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_FM_energy_bit_missile_S1_Lv1_01" include-inheritance-skill="y" skill-id="22205"/>
+	<record alias="ItemSkill_FM_energy_missile_S2_Lv1_01" include-inheritance-skill="y" skill-id="22002" skill-variation-id-1="13" skill-variation-id-2="53"/>
+	<record alias="ItemSkill_FM_energy_missile_S2_Lv1_02" include-inheritance-skill="y" skill-id="22002" skill-variation-id-1="23" skill-variation-id-2="63"/>
+	<record alias="ItemSkill_FM_energy_missile_S2_Lv1_03" include-inheritance-skill="y" skill-id="22108" skill-variation-id-1="11" skill-variation-id-2="21"/>
+	<record alias="ItemSkill_FM_energy_wall_S3_Lv1_01" include-inheritance-skill="n" skill-id="22208" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="13" skill-variation-id-4="21" skill-variation-id-5="22" skill-variation-id-6="23"/>
+	<record alias="ItemSkill_FM_frost_spread_S4_Lv1_01" include-inheritance-skill="y" skill-id="22202" skill-variation-id-1="13" skill-variation-id-2="23"/>
+	<record alias="ItemSkill_FM_fire_ball_S5_Lv1_01" include-inheritance-skill="y" skill-id="22107" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="21" skill-variation-id-5="61" skill-variation-id-6="22"/>
+	<record alias="ItemSkill_FM_fire_ball_S5_Lv1_02" include-inheritance-skill="y" skill-id="22107" skill-variation-id-1="52" skill-variation-id-2="62"/>
+	<record alias="ItemSkill_FM_energy_cyclone_S6_Lv1_01" include-inheritance-skill="y" skill-id="22108" skill-variation-id-1="11" skill-variation-id-2="21"/>
+	<record alias="ItemSkill_FM_fire_meteor_B1_Lv1_01" include-inheritance-skill="y" skill-id="22201"/>
+	<record alias="ItemSkill_FM_energy_cyclone_B2_Lv1_01" include-inheritance-skill="y" skill-id="22108" skill-variation-id-1="11" skill-variation-id-2="21"/>
+	<record alias="ItemSkill_FM_fire_bit_missile_B3_Lv1_01" include-inheritance-skill="y" skill-id="22203"/>
+	<record alias="ItemSkill_FM_energy_bit_missile_B4_Lv1_01" include-inheritance-skill="y" skill-id="22205"/>
+	<record alias="ItemSkill_FM_Deal_energy_bomb2_LB1_Lv1_01" include-inheritance-skill="y" item-sim-skill="ForceMaster_Deal_energy_bomb2_Item_Lv1" skill-id="22005" skill-variation-id-1="13" skill-variation-id-2="53"/>
+	<record alias="ItemSkill_FM_Deal_energy_bomb_LB2_Lv1_01" include-inheritance-skill="y" item-sim-skill="ForceMaster_Deal_energy_bomb_Item_Lv2" skill-id="22005" skill-variation-id-1="23" skill-variation-id-2="63"/>
+	<record alias="ItemSkill_FM_fire_blast_RW2_Lv1_01" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52" skill-variation-id-5="13" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_FM_fire_blast_RW2_Lv1_02" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_FM_fire_blast_RW2_Lv1_03" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_FM_fire_blast_RW2_Lv1_04" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_FM_fire_blast_RW2_Lv2_01" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52" skill-variation-id-5="13" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_FM_fire_blast_RW2_Lv2_02" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_FM_fire_blast_RW2_Lv2_03" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_FM_fire_blast_RW2_Lv2_04" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_FM_fire_blast_RW2_Lv3_01" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52" skill-variation-id-5="13" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_FM_fire_blast_RW2_Lv3_02" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_FM_fire_blast_RW2_Lv3_03" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_FM_fire_blast_RW2_Lv3_04" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_FM_fire_blast_RW2_Lv4_01" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52" skill-variation-id-5="13" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_FM_fire_blast_RW2_Lv4_02" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_FM_fire_blast_RW2_Lv4_03" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_FM_fire_blast_RW2_Lv4_04" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_FM_fire_blast_RW2_Lv5_01" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52" skill-variation-id-5="13" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_FM_fire_blast_RW2_Lv5_02" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_FM_fire_blast_RW2_Lv5_03" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_FM_fire_blast_RW2_Lv5_04" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_FM_fire_blast_RW3_Lv1_01" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52" skill-variation-id-5="13" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_FM_fire_blast_RW3_Lv1_02" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_FM_fire_blast_RW3_Lv1_03" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_FM_fire_blast_RW3_Lv1_04" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_FM_fire_blast_RW3_Lv2_01" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52" skill-variation-id-5="13" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_FM_fire_blast_RW3_Lv2_02" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_FM_fire_blast_RW3_Lv2_03" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_FM_fire_blast_RW3_Lv2_04" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_FM_fire_blast_RW3_Lv3_01" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52" skill-variation-id-5="13" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_FM_fire_blast_RW3_Lv3_02" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_FM_fire_blast_RW3_Lv3_03" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_FM_fire_blast_RW3_Lv3_04" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_FM_fire_blast_RW3_Lv4_01" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52" skill-variation-id-5="13" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_FM_fire_blast_RW3_Lv4_02" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_FM_fire_blast_RW3_Lv4_03" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_FM_fire_blast_RW3_Lv4_04" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_FM_fire_blast_RW3_Lv5_01" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52" skill-variation-id-5="13" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_FM_fire_blast_RW3_Lv5_02" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_FM_fire_blast_RW3_Lv5_03" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_FM_fire_blast_RW3_Lv5_04" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_FM_energy_bit_missile_LS1_Lv1_01" include-inheritance-skill="y" skill-id="22205"/>
+	<record alias="ItemSkill_FM_energy_missile_LS2_Lv1_01" include-inheritance-skill="y" skill-id="22002" skill-variation-id-1="13" skill-variation-id-2="53"/>
+	<record alias="ItemSkill_FM_energy_missile_LS2_Lv1_02" include-inheritance-skill="y" skill-id="22002" skill-variation-id-1="23" skill-variation-id-2="63"/>
+	<record alias="ItemSkill_FM_energy_missile_LS2_Lv1_03" include-inheritance-skill="y" skill-id="22108" skill-variation-id-1="11" skill-variation-id-2="21"/>
+	<record alias="ItemSkill_FM_energy_wall_LS3_Lv1_01" include-inheritance-skill="n" skill-id="22208" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="13" skill-variation-id-4="21" skill-variation-id-5="22" skill-variation-id-6="23"/>
+	<record alias="ItemSkill_FM_frost_spread_LS4_Lv1_01" include-inheritance-skill="y" skill-id="22202" skill-variation-id-1="13" skill-variation-id-2="23"/>
+	<record alias="ItemSkill_FM_fire_ball_LS5_Lv1_01" include-inheritance-skill="y" skill-id="22107" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="21" skill-variation-id-5="61" skill-variation-id-6="22"/>
+	<record alias="ItemSkill_FM_fire_ball_LS5_Lv1_02" include-inheritance-skill="y" skill-id="22107" skill-variation-id-1="52" skill-variation-id-2="62"/>
+	<record alias="ItemSkill_FM_energy_cyclone_LS6_Lv1_01" include-inheritance-skill="y" skill-id="22108" skill-variation-id-1="11" skill-variation-id-2="21"/>
+	<record alias="ItemSkill_FM_fire_ball_instant_S7_Lv1_01" include-inheritance-skill="y" skill-id="22000"/>
+	<record alias="ItemSkill_FM_fire_ball_instant_LS7_Lv1_01" include-inheritance-skill="y" skill-id="22000"/>
+	<record alias="ItemSkill_FM_frost_Ground_S8_Lv1_01" include-inheritance-skill="y" skill-id="22106" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_FM_frost_Ground_S8_Lv1_02" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="21" skill-variation-id-2="61"/>
+	<record alias="ItemSkill_FM_frost_Ground_S8_Lv1_03" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_FM_frost_Ground_LS8_Lv1_01" include-inheritance-skill="y" skill-id="22106" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_FM_frost_Ground_LS8_Lv1_02" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="21" skill-variation-id-2="61"/>
+	<record alias="ItemSkill_FM_frost_Ground_LS8_Lv1_03" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_FM_fire_ball_G3_Lv1_01" include-inheritance-skill="y" skill-id="22107" skill-variation-id-1="12" skill-variation-id-2="22"/>
+	<record alias="ItemSkill_FM_fire_ball_G3_Lv1_02" include-inheritance-skill="y" skill-id="22107" skill-variation-id-1="52" skill-variation-id-2="62"/>
+	<record alias="ItemSkill_FM_fire_ball_G3_Lv1_03" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52" skill-variation-id-5="13" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_FM_fire_ball_G3_Lv1_04" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_FM_fire_ball_G3_Lv1_05" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_FM_fire_ball_G3_Lv1_06" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_FM_fire_ball_G3_Lv2_01" include-inheritance-skill="y" skill-id="22107" skill-variation-id-1="12" skill-variation-id-2="22"/>
+	<record alias="ItemSkill_FM_fire_ball_G3_Lv2_02" include-inheritance-skill="y" skill-id="22107" skill-variation-id-1="52" skill-variation-id-2="62"/>
+	<record alias="ItemSkill_FM_fire_ball_G3_Lv2_03" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52" skill-variation-id-5="13" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_FM_fire_ball_G3_Lv2_04" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_FM_fire_ball_G3_Lv2_05" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_FM_fire_ball_G3_Lv2_06" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_FM_fire_ball_G3_Lv3_01" include-inheritance-skill="y" skill-id="22107" skill-variation-id-1="12" skill-variation-id-2="22"/>
+	<record alias="ItemSkill_FM_fire_ball_G3_Lv3_02" include-inheritance-skill="y" skill-id="22107" skill-variation-id-1="52" skill-variation-id-2="62"/>
+	<record alias="ItemSkill_FM_fire_ball_G3_Lv3_03" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52" skill-variation-id-5="13" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_FM_fire_ball_G3_Lv3_04" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_FM_fire_ball_G3_Lv3_05" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_FM_fire_ball_G3_Lv3_06" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_FM_fire_ball_G3_Lv4_01" include-inheritance-skill="y" skill-id="22107" skill-variation-id-1="12" skill-variation-id-2="22"/>
+	<record alias="ItemSkill_FM_fire_ball_G3_Lv4_02" include-inheritance-skill="y" skill-id="22107" skill-variation-id-1="52" skill-variation-id-2="62"/>
+	<record alias="ItemSkill_FM_fire_ball_G3_Lv4_03" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52" skill-variation-id-5="13" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_FM_fire_ball_G3_Lv4_04" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_FM_fire_ball_G3_Lv4_05" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_FM_fire_ball_G3_Lv4_06" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_FM_fire_ball_G3_Lv5_01" include-inheritance-skill="y" skill-id="22107" skill-variation-id-1="12" skill-variation-id-2="22"/>
+	<record alias="ItemSkill_FM_fire_ball_G3_Lv5_02" include-inheritance-skill="y" skill-id="22107" skill-variation-id-1="52" skill-variation-id-2="62"/>
+	<record alias="ItemSkill_FM_fire_ball_G3_Lv5_03" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52" skill-variation-id-5="13" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_FM_fire_ball_G3_Lv5_04" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_FM_fire_ball_G3_Lv5_05" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_FM_fire_ball_G3_Lv5_06" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_FM_fire_bit_missile_S9_Lv1_01" include-inheritance-skill="y" skill-id="22203"/>
+	<record alias="ItemSkill_FM_Deal_energy_blackhole_S10_Lv1_01" include-inheritance-skill="y" skill-id="22005" skill-variation-id-1="23" skill-variation-id-2="63"/>
+	<record alias="ItemSkill_FM_cold_IceBlast_S10_Lv1_02" include-inheritance-skill="y" skill-id="22003" skill-variation-id-1="21" skill-variation-id-2="61"/>
+	<record alias="ItemSkill_FM_cold_IceBlast_S10_Lv1_03" include-inheritance-skill="y" skill-id="22307" skill-variation-id-1="21"/>
+</table>

@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="effect" version="0.237">
+	<record alias="ME_Common_None_HateDown" id="59000001" level="1" type="set-min-hate"/>
+	<record alias="ME_Common_None_HateUP" id="59000002" level="1" type="set-max-hate"/>
+	<record alias="ME_Dummy_None_Fire_block" attribute-1="무적" function-1="block-move" function-2="block-rotate" function-3="immune-damage" id="59000003" level="1" type="invincible"/>
+	<record alias="ME_FireGorillaA_None_sound" id="59000004" level="1" type="Modify-ability-71"/>
+	<record alias="ME_FireGorillaA_None_effect1" id="59000005" level="1" type="Modify-ability-71"/>
+	<record alias="ME_FireGorillaA_None_effect2" id="59000006" level="1" type="Modify-ability-71"/>
+	<record alias="ME_FireGorillaA_None_effect3" id="59000007" level="1" type="Modify-ability-71"/>
+	<record alias="ME_Dummy_None_Cannon_DecalShow" id="59000008" level="1" type="Modify-ability-71"/>
+	<record alias="ME_Dummy_None_Cannon_damage2" id="59000009" level="1" type="melee-physical-attack"/>
+	<record alias="ME_Dummy_None_Cannon_damage_first" id="59000010" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Common_None_feedback_KnockbackA" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-dodge" id="59000011" level="1" type="knockback"/>
+	<record alias="ME_Common_Kneel_End_Show" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59000012" level="1" type="kneel"/>
+	<record alias="ME_Common_Down_Front_End_Show" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59000013" level="1" type="down"/>
+	<record alias="ME_Common_Knockback_Push_End_Show" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59000014" level="1" type="down"/>
+	<record alias="MH_Common_None_feedback_KnockbackC" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59000015" level="1" type="knockback"/>
+	<record alias="ME_Common_None_ImmuneDebuff" id="59000016" level="1" type="Modify-ability-1"/>
+	<record alias="ME_Common_None_Stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59000017" level="1" type="stun"/>
+	<record alias="ME_Common_None_Unlink" id="59000018" level="1" type="unlink"/>
+	<record alias="ME_Common_None_DispelDebuff" id="59000019" level="1" type="dispel-debuff"/>
+	<record alias="ME_Common_None_Debuff_Immune" function-1="block-parry" function-2="block-dodge" function-3="immune-debuff" id="59000020" level="1" type="Modify-Ability-4"/>
+	<record alias="ME_Common_None_Block_Immune" function-1="block-parry" function-2="block-dodge" id="59000021" level="1" type="Modify-Ability-4"/>
+	<record alias="ME_Common_None_Rotate_block" function-1="block-move" function-2="block-rotate" id="59000022" level="1" type="Modify-Ability-1"/>
+	<record alias="ME_Common_None_Debuff_Immune_3sec" function-1="block-parry" function-2="block-dodge" function-3="immune-debuff" id="59000023" level="1" type="Modify-Ability-4"/>
+	<record alias="ME_Common_None_Lightning_Shock" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59000024" level="1" type="stun"/>
+	<record alias="ME_Dummy_None_Cannon_stun" attribute-1="속박" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" id="59000026" level="1" type="stun"/>
+	<record alias="MH_Common_None_feedback_KnockbackC_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59000027" level="1" type="down"/>
+	<record alias="ME_HT_Musingwan_ElevatorCamshake" id="59000028" level="1" type="Modify-ability-71"/>
+	<record alias="ME_HT_Musingwan_ElevatorCamshakeDust" id="59000029" level="1" type="Modify-ability-71"/>
+	<record alias="ME_Common_None_CountShow_3" id="59000030" level="1" type="hp-damage"/>
+	<record alias="ME_Common_None_CountShow_5" id="59000031" level="1" type="hp-damage"/>
+	<record alias="ME_Common_None_CountShow_7" id="59000032" level="1" type="hp-damage"/>
+	<record alias="ME_Common_None_CountShow_10" id="59000033" level="1" type="hp-damage"/>
+	<record alias="ME_Common_None_ShowTest" id="59000034" level="1" type="Modify-ability-140"/>
+	<record alias="ME_Common_None_ShowTest2" id="59000035" level="1" type="Modify-ability-140"/>
+	<record alias="ME_Common_None_DetectHide" id="59000036" level="1" type="detect-hiding"/>
+	<record alias="MH_Common_Fireforce" id="59000037" level="1" type="modify-ability-25"/>
+	<record alias="MH_Common_Coldforce" id="59000038" level="1" type="modify-ability-25"/>
+	<record alias="MH_Common_Dispel_Down" id="59000039" level="1" type="dispel-type"/>
+	<record alias="MH_Common_Dispel_Stun" id="59000040" level="1" type="dispel-type"/>
+	<record alias="MH_Common_Dispel_Kneel" id="59000041" level="1" type="dispel-type"/>
+	<record alias="MH_Common_Immune_PoinCharge" id="59000042" level="1" type="immune-attribute"/>
+	<record alias="MH_Common_MoveBlock_200ms" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="59000043" level="1" type="Modify-Ability-1"/>
+	<record alias="MH_Common_None_feedback_KnockbackD" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59000044" level="1" type="knockback"/>
+	<record alias="MH_Common_None_feedback_KnockbackD_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59000045" level="1" type="down"/>
+	<record alias="MH_Common_Dispel_midair1" id="59000046" level="1" type="dispel-type"/>
+	<record alias="MH_Common_Dispel_midair2" id="59000047" level="1" type="dispel-type"/>
+	<record alias="MH_Common_Dispel_midair3" id="59000048" level="1" type="dispel-type"/>
+	<record alias="MH_Common_SpeedDown_40" attribute-1="감속" function-1="block-hyper" id="59000049" level="1" type="Modify-Ability-32"/>
+	<record alias="MH_Common_Suicide" id="59000050" level="1" type="instantaneous-death"/>
+	<record alias="MH_Common_Deal_embers" attribute-1="불" id="59000051" level="1" type="embers"/>
+	<record alias="MH_Common_Deal_burn" attribute-1="불" id="59000052" level="1" type="burn"/>
+	<record alias="MH_Common_Deal_Dispel_Coldforce" id="59000053" level="1" type="dispel-type"/>
+	<record alias="MH_Common_Deal_Dispel_Fireforce" id="59000054" level="1" type="dispel-type"/>
+	<record alias="MH_Common_Deal_embers_explosion" id="59000055" level="1" type="embers-explosion"/>
+	<record alias="MH_Common_Magnetic_energy_common_enddelay" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59000056" level="1" type="modify-ability-65"/>
+	<record alias="ME_Common_None_CountShow_5_2" id="59000057" level="1" type="hp-damage"/>
+	<record alias="ME_Common_None_CountShow_5_3" id="59000058" level="1" type="hp-damage"/>
+	<record alias="MH_Common_Frostbite" attribute-1="감속" attribute-2="얼음" function-1="block-hyper" id="59000059" level="1" type="Modify-Ability-8"/>
+	<record alias="MH_Common_Freezing" attribute-1="이동불가" attribute-2="얼음" function-1="block-move" function-2="block-rotate" id="59000060" level="1" type="frostbite"/>
+	<record alias="MH_Common_Air" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59000061" level="1" type="midair-1"/>
+	<record alias="MH_Common_AirDown" attribute-1="다운" attribute-2="행동불가" attribute-3="도망" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59000062" level="1" type="down"/>
+	<record alias="MH_Common_Catch_Headbutt_Kneel_Show" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="59000063" level="1" type="stagger"/>
+	<record alias="MH_Common_PoisonExplosion" id="59000064" level="1" type="poison-explosion"/>
+	<record alias="ME_Common_CasterFlag_Q3" attribute-1="퀘스트-3" id="59000065" level="1" type="Modify-ability-71"/>
+	<record alias="MH_common_dungeon_TestShow" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-parry" id="59000066" level="1" type="Modify-ability-71"/>
+	<record alias="MH_common_CasterSkillBlock" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59000067" level="1" type="Modify-Ability-1"/>
+	<record alias="MH_Common_Immune_MoveBlock_5500ms" id="59000068" level="1" type="modify-ability-4"/>
+	<record alias="MH_Common_Immune_MoveBlock_3500ms" id="59000069" level="1" type="modify-ability-4"/>
+	<record alias="MH_Common_Immune_MoveBlock_3000ms" id="59000070" level="1" type="modify-ability-4"/>
+	<record alias="MH_Common_Immune_MoveBlock_2000ms" id="59000071" level="1" type="modify-ability-4"/>
+	<record alias="MH_Common_Immune_MoveBlock_2500ms" id="59000072" level="1" type="modify-ability-4"/>
+	<record alias="MH_Common_Immune_MoveBlock_1100ms" id="59000073" level="1" type="modify-ability-4"/>
+	<record alias="MH_Common_Deal_embers_50" attribute-1="불" id="59000074" level="1" type="embers"/>
+	<record alias="ME_Dummy_None_Ground_Fire_damage" id="59000075" level="1" type="force-attack"/>
+	<record alias="ME_Dummy_None_Ground_Ice_damage" id="59000076" level="1" type="force-attack"/>
+	<record alias="ME_Dummy_None_Ground_Poison_damage" id="59000077" level="1" type="force-attack"/>
+	<record alias="MH_Common_None_Ghost_Fire_Human" id="59000078" level="1" type="Modify-ability-71"/>
+	<record alias="MH_Common_None_Ghost_Ice_Human" id="59000079" level="1" type="Modify-ability-71"/>
+	<record alias="MH_Common_None_Ghost_Poison_Human" id="59000080" level="1" type="Modify-ability-71"/>
+	<record alias="MH_Common_None_Ghost_Ice_MudSoldier" id="59000081" level="1" type="Modify-ability-71"/>
+	<record alias="ME_Common_None_Ghost_Ice_PotAxParty" id="59000082" level="1" type="Modify-ability-71"/>
+	<record alias="ME_Common_None_Ghost_Poison_Spider" id="59000083" level="1" type="Modify-ability-71"/>
+	<record alias="ME_ID_Nucleus_None_Fire1_damage" id="59000084" level="1" type="melee-physical-attack"/>
+	<record alias="ME_ID_Nucleus_None_Fire2_damage" id="59000085" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Common_Frostbite_10sec" attribute-1="감속" attribute-2="얼음" function-1="block-hyper" id="59000086" level="1" type="Modify-Ability-8"/>
+	<record alias="MH_Common_None_Kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59000087" level="1" type="kneel"/>
+	<record alias="MH_Common_None_rapid_cooling_fastfreezing" attribute-1="행동불가" attribute-2="얼음" attribute-3="얼음감옥" function-1="immune-damage" function-2="immune-debuff" function-3="block-move" function-4="block-rotate" function-5="block-skill" id="59000088" level="1" type="fast-freezing"/>
+	<record alias="MH_Common_None_Recall_to_Caster" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59000089" level="1" type="recall-to-caster"/>
+	<record alias="MH_Common_None_ParryDodgeBlock_2500ms" function-1="block-dodge" function-2="block-parry" id="59000090" level="1" type="Modify-Ability-1"/>
+	<record alias="MH_Common_Dispel_enddelay" id="59000091" level="1" type="dispel-type"/>
+	<record alias="ME_ID_Nucleus_None_Explosion_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59000092" level="1" type="knockback"/>
+	<record alias="MH_Common_speedup" id="59000093" level="1" type="Modify-Ability-39"/>
+	<record alias="MH_Common_Dispel_speedup" id="59000094" level="1" type="dispel-type"/>
+	<record alias="MH_Common_None_feedback_KnockbackC_Hon" attribute-1="넉백" attribute-2="행동불가" attribute-3="낙인저항-8" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59000095" level="1" type="knockback"/>
+	<record alias="MH_Common_None_feedback_KnockbackC_Down_Hon" attribute-1="다운" attribute-2="행동불가" attribute-3="낙인저항-8" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59000096" level="1" type="down"/>
+	<record alias="MH_Common_None_feedback_KnockbackD_Hon" attribute-1="넉백" attribute-2="행동불가" attribute-3="낙인저항-8" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59000097" level="1" type="knockback"/>
+	<record alias="MH_Common_None_feedback_KnockbackD_Down_Hon" attribute-1="다운" attribute-2="행동불가" attribute-3="낙인저항-8" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59000098" level="1" type="down"/>
+	<record alias="MH_Common_Parry_Dodge_Block_500ms" function-1="block-parry" function-2="block-dodge" id="59000101" level="1" type="modify-ability-28"/>
+	<record alias="MH_Common_Parry_Dodge_Block_1000ms" function-1="block-parry" function-2="block-dodge" id="59000102" level="1" type="modify-ability-28"/>
+	<record alias="MH_Common_Parry_Dodge_Block_1500ms" function-1="block-parry" function-2="block-dodge" id="59000103" level="1" type="modify-ability-28"/>
+	<record alias="MH_Common_Parry_Dodge_Block_2000ms" function-1="block-parry" function-2="block-dodge" id="59000104" level="1" type="modify-ability-28"/>
+	<record alias="MH_Common_Parry_Dodge_Block_2500ms" function-1="block-parry" function-2="block-dodge" id="59000105" level="1" type="modify-ability-28"/>
+	<record alias="MH_Common_Parry_Dodge_Block_3000ms" function-1="block-parry" function-2="block-dodge" id="59000106" level="1" type="modify-ability-28"/>
+	<record alias="MH_Common_Parry_Dodge_Block_3500ms" function-1="block-parry" function-2="block-dodge" id="59000107" level="1" type="modify-ability-28"/>
+	<record alias="MH_Common_Parry_Dodge_Block_4000ms" function-1="block-parry" function-2="block-dodge" id="59000108" level="1" type="modify-ability-28"/>
+	<record alias="MH_Common_Parry_Dodge_Block_4500ms" function-1="block-parry" function-2="block-dodge" id="59000109" level="1" type="modify-ability-28"/>
+	<record alias="MH_Common_Parry_Dodge_Block_5000ms" function-1="block-parry" function-2="block-dodge" id="59000110" level="1" type="modify-ability-28"/>
+	<record alias="ME_Common_Dungeon_Buff_SouthChungGak_6P" attribute-1="보스저항-5" id="59000150" level="1" type="Modify-ability-120"/>
+	<record alias="ME_Common_Dungeon_Buff_HeaSangMuDom_6P" attribute-1="보스저항-5" id="59000151" level="1" type="Modify-ability-120"/>
+	<record alias="ME_Common_Dungeon_Buff_EastChungGakA_6p" attribute-1="보스저항-5" id="59000152" level="1" type="Modify-ability-120"/>
+	<record alias="ME_Common_Dungeon_Buff_EastChungGakB_6p" attribute-1="보스저항-5" id="59000153" level="1" type="Modify-ability-120"/>
+	<record alias="ME_Common_Dungeon_Buff_EulUmChanggo_6p" attribute-1="보스저항-5" id="59000154" level="1" type="Modify-ability-120"/>
+	<record alias="ME_Common_Dungeon_Buff_TempleOfStorm_6p" attribute-1="보스저항-5" id="59000155" level="1" type="Modify-ability-120"/>
+	<record alias="ME_Common_Dungeon_Buff_NightmareOfGueMunGwan_6p" attribute-1="보스저항-5" id="59000156" level="1" type="Modify-ability-120"/>
+	<record alias="ME_Common_Dungeon_Buff_YetiCave_6p" attribute-1="보스저항-5" id="59000157" level="1" type="Modify-ability-120"/>
+	<record alias="ME_Common_Dungeon_Buff_PalaceOfSnow_6p" attribute-1="보스저항-5" id="59000158" level="1" type="Modify-ability-120"/>
+	<record alias="ME_Common_Dungeon_Buff_Labyrinth_6p" attribute-1="보스저항-5" id="59000159" level="1" type="Modify-ability-120"/>
+	<record alias="ME_Common_Dungeon_Buff_Whanmadan_6p" attribute-1="보스저항-5" id="59000160" level="1" type="Modify-ability-120"/>
+	<record alias="ME_Common_Dungeon_Buff_HaeJukSun_6p" attribute-1="보스저항-5" id="59000161" level="1" type="Modify-ability-120"/>
+	<record alias="ME_Common_Dungeon_Buff_WavesOfNightmare_6p" attribute-1="보스저항-5" id="59000162" level="1" type="Modify-ability-120"/>
+	<record alias="ME_Common_Dungeon_Buff_AltarOfRevival_6p" attribute-1="보스저항-5" id="59000163" level="1" type="Modify-ability-120"/>
+	<record alias="ME_Common_Dungeon_Buff_HeaSangMuDom_50Lv_6P" attribute-1="보스저항-5" id="59000164" level="1" type="Modify-ability-120"/>
+	<record alias="ME_Common_Dungeon_Buff_Dun_ChunMyungJiWii_6P" attribute-1="보스저항-5" id="59000165" level="1" type="Modify-ability-120"/>
+	<record alias="ME_Common_Dungeon_Buff_BongNaSung_6P" attribute-1="보스저항-5" id="59000166" level="1" type="Modify-ability-120"/>
+	<record alias="ME_Common_Dungeon_Buff_SecretHall_6P" attribute-1="보스저항-5" id="59000167" level="1" type="Modify-ability-120"/>
+	<record alias="ME_Common_Dungeon_Difficulty_Type_1" attribute-1="퀘스트-3" id="59000168" level="1" type="Modify-ability-120"/>
+	<record alias="ME_Common_Dungeon_Buff_TreeVill_6P" attribute-1="보스저항-5" id="59000169" level="1" type="Modify-ability-120"/>
+	<record alias="ME_Common_Dungeon_Buff_HookCanyon_6P" attribute-1="보스저항-5" id="59000170" level="1" type="Modify-ability-120"/>
+	<record alias="MH_Common_Move_Parry_Dodge_Block_500ms" function-1="block-parry" function-2="block-dodge" function-3="block-move" id="59000201" level="1" type="modify-ability-28"/>
+	<record alias="MH_Common_Move_Parry_Dodge_Block_1000ms" function-1="block-parry" function-2="block-dodge" function-3="block-move" id="59000202" level="1" type="modify-ability-28"/>
+	<record alias="MH_Common_Move_Parry_Dodge_Block_1500ms" function-1="block-parry" function-2="block-dodge" function-3="block-move" id="59000203" level="1" type="modify-ability-28"/>
+	<record alias="MH_Common_Move_Parry_Dodge_Block_2000ms" function-1="block-parry" function-2="block-dodge" function-3="block-move" id="59000204" level="1" type="modify-ability-28"/>
+	<record alias="MH_Common_Move_Parry_Dodge_Block_2500ms" function-1="block-parry" function-2="block-dodge" function-3="block-move" id="59000205" level="1" type="modify-ability-28"/>
+	<record alias="MH_Common_Move_Parry_Dodge_Block_3000ms" function-1="block-parry" function-2="block-dodge" function-3="block-move" id="59000206" level="1" type="modify-ability-28"/>
+	<record alias="MH_Common_Move_Parry_Dodge_Block_3500ms" function-1="block-parry" function-2="block-dodge" function-3="block-move" id="59000207" level="1" type="modify-ability-28"/>
+	<record alias="MH_Common_Move_Parry_Dodge_Block_4000ms" function-1="block-parry" function-2="block-dodge" function-3="block-move" id="59000208" level="1" type="modify-ability-28"/>
+	<record alias="MH_Common_Move_Parry_Dodge_Block_4500ms" function-1="block-parry" function-2="block-dodge" function-3="block-move" id="59000209" level="1" type="modify-ability-28"/>
+	<record alias="MH_Common_Move_Parry_Dodge_Block_5000ms" function-1="block-parry" function-2="block-dodge" function-3="block-move" id="59000210" level="1" type="modify-ability-28"/>
+	<record alias="MH_Common_Immune_MoveBlock_500ms" id="59000211" level="1" type="modify-ability-4"/>
+	<record alias="MH_Common_Immune_MoveBlock_800ms" id="59000212" level="1" type="modify-ability-4"/>
+	<record alias="MH_Common_Immune_MoveBlock_SpeedDown" id="59000213" level="1" type="Modify-Ability-4"/>
+	<record alias="MH_Common_Immune_SpeedDown_5000ms" id="59000214" level="1" type="modify-ability-9"/>
+	<record alias="MH_Common_Bleeding_JEA_Name_19" attribute-1="독" id="59002000" level="7" type="bleeding"/>
+	<record alias="MH_Common_Bleeding_SUA_Regular_43" attribute-1="독" id="59002001" level="9" type="bleeding"/>
+	<record alias="MH_Common_Bleeding_SUA_Name_44" attribute-1="독" id="59002002" level="9" type="bleeding"/>
+	<record alias="MH_Common_Bleeding_SUA_Boss_45" attribute-1="독" id="59002003" level="9" type="bleeding"/>
+	<record alias="MH_Common_Bleeding_SUB_Boss_45" attribute-1="독" id="59002004" level="9" type="bleeding"/>
+	<record alias="MH_Common_Bleeding_SUB_Name_44" attribute-1="독" id="59002005" level="9" type="bleeding"/>
+	<record alias="MH_Common_Bleeding_SUB_Regular_43" attribute-1="독" id="59002006" level="9" type="bleeding"/>
+	<record alias="MH_Common_Bleeding_SUP_Regular_43" attribute-1="독" id="59002007" level="9" type="bleeding"/>
+	<record alias="MH_Common_Bleeding_SUP_Name_44" attribute-1="독" id="59002008" level="9" type="bleeding"/>
+	<record alias="MH_Common_Bleeding_SUP_Boss_45" attribute-1="독" id="59002009" level="9" type="bleeding"/>
+	<record alias="MH_Common_Bleeding_SUP2_Name_44" attribute-1="독" id="59002010" level="9" type="bleeding"/>
+	<record alias="ME_ID2_Snow_Totem_Area360Heal_heal" attribute-1="회복" id="59000270" level="1" type="hp-heal"/>
+	<record alias="ME_ID2_Snow_ImmuneAll_keep" function-1="immune-damage" function-2="immune-debuff" id="59000271" level="1" type="invincible"/>
+	<record alias="ME_ID2_Snow_Death_frostbite" id="59000272" level="1" type="instantaneous-death"/>
+	<record alias="ME_ID2_Snow_Totem_speedup_speed" id="59000280" level="1" type="modify-move-speed"/>
+	<record alias="ME_ID2_Snow_ImmuneAll_keep_dispel" id="59000281" level="1" type="dispel-type"/>
+	<record alias="MH_Common_None_Dispel_Modify_140" id="59000282" level="1" type="dispel-type"/>
+	<record alias="MH_Common_None_Dispel_Modify_69" id="59000283" level="1" type="dispel-type"/>
+	<record alias="MH_Common_None_Dispel_Modify_70" id="59000284" level="1" type="dispel-type"/>
+	<record alias="MH_Common_None_Dispel_Modify_71" id="59000285" level="1" type="dispel-type"/>
+	<record alias="MH_Common_None_Dispel_Modify_72" id="59000286" level="1" type="dispel-type"/>
+	<record alias="MH_Common_Dispel_Fastfreezing" id="59000287" level="1" type="dispel-type"/>
+	<record alias="MH_Common_None_Dispel_Interval_hp_damage" id="59000288" level="1" type="dispel-type"/>
+	<record alias="ME_Common_Dungeon_Difficulty_Type_1_TreeVill" id="59000180" level="1" type="Modify-ability-120"/>
+	<record alias="ME_Common_Dungeon_Difficulty_Type_1_HeukRyongGyo" id="59000181" level="1" type="Modify-ability-120"/>
+	<record alias="ME_Common_Dungeon_Difficulty_Type_1_HeaSangMuDom_50Lv" id="59000182" level="1" type="Modify-ability-120"/>
+	<record alias="ME_Common_Dungeon_Difficulty_Type_1_PaCheon_blacksmith" id="59000183" level="1" type="Modify-ability-120"/>
+	<record alias="ME_Common_Dungeon_Difficulty_Type_1_BuyuDOng" id="59000184" level="1" type="Modify-ability-120"/>
+	<record alias="ME_Common_Dungeon_Difficulty_Type_1_BeopGiPlant" id="59000185" level="1" type="Modify-ability-120"/>
+	<record alias="ME_Common_Dungeon_Difficulty_Type_1_SecretHall" id="59000186" level="1" type="Modify-ability-120"/>
+	<record alias="ME_Common_Dungeon_Difficulty_Type_1_HookCanyon" id="59000187" level="1" type="Modify-ability-120"/>
+</table>

@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="effect" version="0.237">
+	<record alias="ME_BED_B1_ChainKnuckleBoss_DashCrush_Parry" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" id="59025060" level="1" type="stun"/>
+	<record alias="ME_BED_B1_ChainKnuckleBoss_DashCrush_Finish" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" id="59025061" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_BED_B1_ChainKnuckleBoss_Barrier" attribute-1="퀘스트-3" id="59025062" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_BED_B1_ChainKnuckleBoss_DOT_damage" attribute-1="출혈" id="59025063" level="1" type="interval-hp-damage"/>
+	<record alias="ME_BED_B1_ChainKnuckleBoss_DashCrush_Flag" attribute-1="퀘스트-3" id="59025064" level="1" type="modify-ability-140"/>
+	<record alias="ME_BED_B1_ChainKnuckleBoss_None_StormSaw_flag" attribute-1="퀘스트-3" id="59025070" level="1" type="modify-ability-72"/>
+	<record alias="ME_BED_B1_ChainKnuckleBoss_ChargeOn_Cond" attribute-1="퀘스트-3" id="59025080" level="1" type="modify-ability-71"/>
+	<record alias="ME_BED_B1_ChainKnuckleBoss_OverCharge_Flag" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" function-6="block-bounce" id="59025081" level="1" type="down"/>
+	<record alias="ME_BED_B1_ChainKnuckleBoss_ChargeOn_Abnormal_S" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" function-6="block-bounce" id="59025082" level="1" type="modify-ability-172"/>
+	<record alias="ME_BED_B1_ChainKnuckleBoss_ChargeOn_Abnormal_L" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" function-6="block-bounce" id="59025083" level="1" type="modify-ability-172"/>
+	<record alias="ME_BED_B1_ChainKnuckleBoss_ChargeOn_Abnormal_E" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" function-6="block-bounce" id="59025084" level="1" type="modify-ability-172"/>
+	<record alias="ME_BED_B1_ChainKnuckleBoss_ChargeOn_SpHeal" attribute-1="치유" id="59025085" level="1" type="sp-heal"/>
+	<record alias="ME_BED_B1_ChainKnuckleBoss_OverCharge_Kneel" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59025086" level="1" type="kneel"/>
+	<record alias="ME_BED_B1_ChainKnuckleBoss_ChargeOn_SpHeal_Icon" id="59025087" level="1" type="Modify-Ability-136"/>
+	<record alias="ME_BED_B1_ChainKnuckleBoss_ChargeOn_CriBuff" id="59025088" level="1" type="Modify-Ability-72"/>
+	<record alias="ME_BED_B1_ChainKnuckleBoss_ChargeOn_SumBuff" id="59025089" level="1" type="Modify-Ability-138"/>
+	<record alias="ME_BED_B1_ChainKnuckleBoss_SawBlade_Parry" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" id="59025140" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_BED_B1_ChainKnuckleBoss_SawBlade_Finish" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" id="59025141" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_BED_B1_ChainKnuckleBoss_SawBlade_flag" attribute-1="퀘스트-3" id="59025142" level="1" type="modify-ability-138"/>
+	<record alias="ME_BED_B1_ChainKnuckleBoss_SawBlade_flag_PC" attribute-1="퀘스트-3" id="59025143" level="1" type="modify-ability-70"/>
+	<record alias="ME_BED_B1_ChainKnuckleBoss_SawWhirlwind_flag" attribute-1="퀘스트-3" id="59025144" level="1" type="modify-ability-138"/>
+	<record alias="ME_BED_B1_ChainKnuckleBoss_None_StormSaw_pull" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" id="59025145" level="1" type="knockback"/>
+	<record alias="ME_BED_B2_MachineCockpit_None_SpeedRush_Finish" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" id="59025350" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_BED_B2_MachineCockpit_None_PowerTrans_flag" attribute-1="퀘스트-3" id="59025360" level="1" type="modify-ability-138"/>
+	<record alias="ME_BED_B2_MachineCockpit_None_PowerTrans_immune" attribute-1="퀘스트-3" function-1="immune-debuff" id="59025361" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_BED_B2_MachineCockpit_None_Repair_flag" attribute-1="퀘스트-3" function-1="block-move" id="59025370" level="1" type="modify-ability-140"/>
+	<record alias="ME_BED_B2_KillerMachine_None_CrackExplosion_flag" attribute-1="퀘스트-3" id="59025371" level="1" type="modify-ability-140"/>
+	<record alias="ME_BED_B2_KillerMachine_None_CrackExplosion_flag2" attribute-1="퀘스트-3" id="59025372" level="1" type="modify-ability-71"/>
+	<record alias="ME_BED_B2_KillerMachine_None_CrackExplosion_flag3" attribute-1="퀘스트-3" id="59025373" level="1" type="modify-ability-72"/>
+	<record alias="ME_BED_B2_KillerMachine_None_CrackExplosion_Fail_flag" attribute-1="퀘스트-3" id="59025374" level="2" type="modify-ability-71"/>
+	<record alias="ME_BED_B2_KillerMachine_None_CrackExplosion_End_flag" attribute-1="퀘스트-3" id="59025375" level="2" type="modify-ability-72"/>
+	<record alias="ME_BED_B2_KillerMachine_None_CrackExplosion_Buff1" attribute-1="퀘스트-3" id="59025376" level="1" type="modify-ability-173"/>
+	<record alias="ME_BED_B2_KillerMachine_None_CrackExplosion_Buff2" attribute-1="퀘스트-3" id="59025377" level="1" type="modify-ability-172"/>
+	<record alias="ME_BED_B2_KillerMachine_None_CrackExplosion_Buff3" attribute-1="퀘스트-3" id="59025378" level="2" type="modify-ability-172"/>
+	<record alias="ME_BED_B2_KillerMachine_CrackExplosion_Buff_Check" attribute-1="퀘스트-3" id="59025379" level="1" type="modify-ability-136"/>
+	<record alias="ME_BED_B2_KillerMachine_None_Stun_1sec" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59025380" level="1" type="stun"/>
+	<record alias="ME_BED_B2_KillerMachine_None_Stun_2sec" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59025381" level="1" type="stun"/>
+	<record alias="ME_BED_B2_KillerMachine_None_Stun_3sec" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59025382" level="1" type="stun"/>
+	<record alias="ME_BED_B2_KillerMachine_None_Stun_4sec" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59025383" level="1" type="stun"/>
+	<record alias="ME_BED_B2_KillerMachine_None_Stun_5sec" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59025384" level="1" type="stun"/>
+	<record alias="ME_BED_B2_KillerMachine_None_Stun_6sec" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59025385" level="1" type="stun"/>
+	<record alias="ME_BED_B2_KillerMachine_None_Stun_7sec" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59025386" level="1" type="stun"/>
+	<record alias="ME_BED_B2_KillerMachine_None_Stun_8sec" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59025387" level="1" type="stun"/>
+	<record alias="ME_BED_B2_KillerMachine_None_Stun_9sec" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59025388" level="1" type="stun"/>
+	<record alias="ME_BED_B2_KillerMachine_None_Stun_10sec" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59025389" level="1" type="stun"/>
+	<record alias="ME_BED_B2_KillerMachine_None_CrackExplosion_Buff2_Check" attribute-1="퀘스트-3" id="59025390" level="1" type="modify-ability-139"/>
+	<record alias="ME_BED_R0_Dummy_None_DMZ_HitShow" attribute-1="퀘스트-3" id="59025400" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_BED_B1_ChainKnuckleBoss_ChargeOn_finish" attribute-1="퀘스트-3" id="59025470" level="1" type="modify-ability-138"/>
+	<record alias="ME_BED_B1_ChainKnuckleBoss_ChargeOn_2_finish" attribute-1="퀘스트-3" id="59025471" level="1" type="modify-ability-138"/>
+	<record alias="ME_BED_B1_ChainKnuckleBoss_ChargeOn_3_finish" attribute-1="퀘스트-3" id="59025472" level="1" type="modify-ability-138"/>
+	<record alias="ME_BED_B1_ChainKnuckleBoss_ChargeOn_1_immune" attribute-1="퀘스트-3" id="59025473" level="1" type="modify-ability-173"/>
+	<record alias="ME_BED_B1_ChainKnuckleBoss_ChargeOn_2_immune" attribute-1="퀘스트-3" id="59025474" level="1" type="modify-ability-173"/>
+	<record alias="ME_BED_B1_ChainKnuckleBoss_ChargeOn_3_immune" attribute-1="퀘스트-3" id="59025475" level="1" type="modify-ability-173"/>
+	<record alias="ME_BED_B1_ChainKnuckleBoss_ChargeOn_4_immune" attribute-1="퀘스트-3" id="59025476" level="1" type="modify-ability-136"/>
+	<record alias="ME_BED_B2_KillerMachine_BlindState" attribute-1="퀘스트-3" id="59025420" level="1" type="modify-ability-69"/>
+	<record alias="ME_BED_B2_KillerMachine_Charge_1" attribute-1="퀘스트-3" id="59025421" level="1" type="modify-ability-70"/>
+	<record alias="ME_BED_B2_KillerMachine_Charge_2" attribute-1="퀘스트-3" id="59025422" level="1" type="modify-ability-70"/>
+	<record alias="ME_BED_B2_KillerMachine_Charge_3" attribute-1="퀘스트-3" id="59025423" level="1" type="modify-ability-70"/>
+	<record alias="ME_BED_B2_KillerMachine_Borehole_Signal" attribute-1="퀘스트-3" id="59025424" level="1" type="modify-ability-70"/>
+	<record alias="ME_BED_B2_KillerMachine_None_ArtificialEarthquake1_flag" attribute-1="퀘스트-3" id="59025425" level="1" type="modify-ability-172"/>
+	<record alias="ME_BED_B2_KillerMachine_None_ArtificialEarthquake2_flag" attribute-1="퀘스트-3" id="59025426" level="1" type="modify-ability-172"/>
+	<record alias="ME_BED_B2_KillerMachine_None_ArtificialEarthquake3_flag" attribute-1="퀘스트-3" id="59025427" level="1" type="modify-ability-172"/>
+	<record alias="ME_BED_B2_KillerMachine_None_StrongEarthquake_flag" attribute-1="퀘스트-3" id="59025428" level="1" type="modify-ability-172"/>
+	<record alias="ME_BED_B2_MachineCockpit_None_DestroyBeam_flag" attribute-1="퀘스트-3" id="59025429" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_BED_B2_KillerMachine_None_CrackExplosion_Castflag" attribute-1="퀘스트-3" id="59025430" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_BED_B2_KillerMachine_Charge_1_decal" attribute-1="퀘스트-3" id="59025431" level="1" type="modify-ability-173"/>
+	<record alias="ME_BED_B2_KillerMachine_Charge_2_decal" attribute-1="퀘스트-3" id="59025432" level="1" type="modify-ability-173"/>
+	<record alias="ME_BED_B2_KillerMachine_Charge_3_decal" attribute-1="퀘스트-3" id="59025433" level="1" type="modify-ability-173"/>
+	<record alias="ME_BED_R0_Dummy_None_Poison_99_flag" attribute-1="퀘스트-3" id="59025630" level="1" type="modify-ability-172"/>
+	<record alias="ME_BED_R0_Dummy_None_Ember_99_flag" attribute-1="퀘스트-3" id="59025631" level="1" type="modify-ability-172"/>
+	<record alias="ME_BED_R0_Dummy_None_Frost_99_flag" attribute-1="퀘스트-3" id="59025632" level="1" type="modify-ability-172"/>
+	<record alias="ME_BED_R0_Dummy_None_Lightning_99_flag" attribute-1="퀘스트-3" id="59025633" level="1" type="modify-ability-172"/>
+	<record alias="ME_BED_B1_Common_Dispel_modify-ability-173" attribute-1="퀘스트-3" id="59025640" level="1" type="dispel-type"/>
+	<record alias="ME_BED_R0_Dummy_None_BuffArea_Buff" attribute-1="퀘스트-3" id="59025641" level="1" type="modify-ability-173"/>
+	<record alias="ME_BED_B1_Common_Dispel_modify-ability-172" attribute-1="퀘스트-3" id="59025642" level="1" type="dispel-type"/>
+	<record alias="ME_BED_R0_Kangsi_None_Buff_1" attribute-1="퀘스트-3" function-1="immune-debuff" id="59025643" level="1" type="modify-ability-172"/>
+	<record alias="ME_BED_R0_Dummy_None_DodgeShow_Blue" attribute-1="퀘스트-3" id="59025644" level="1" type="modify-ability-71"/>
+	<record alias="ME_BED_R0_Dummy_None_DodgeShow_Red" attribute-1="퀘스트-3" id="59025645" level="1" type="modify-ability-71"/>
+	<record alias="MH_BED_R0_ForceMaster_None_FireCircle_Decal" attribute-1="퀘스트-3" id="59025646" level="1" type="modify-ability-71"/>
+	<record alias="MH_BED_R0_ForceMaster_None_IceCircle_Decal" attribute-1="퀘스트-3" id="59025647" level="1" type="modify-ability-71"/>
+	<record alias="ME_BED_B1_Common_Dispel_modify-ability-70" attribute-1="퀘스트-3" id="59025648" level="1" type="dispel-type"/>
+	<record alias="ME_BED_R0_Nucleus_None_Inhalation_Recall2Caster" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59025670" level="1" type="recall-to-caster"/>
+	<record alias="ME_BED_R0_Nucleus_None_Inhalation_Recall2Caster_End" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59025671" level="1" type="stun"/>
+	<record alias="ME_BED_B1_Common_Dispel_burrow" attribute-1="퀘스트-3" id="59025672" level="1" type="dispel-type"/>
+	<record alias="ME_BED_R0_Dummy_None_SmokeScreen_Smokescreen" attribute-1="퀘스트-3" id="59025700" level="1" type="smokescreen"/>
+	<record alias="ME_BED_R0_Dummy_None_Immune_Buff_1" attribute-1="퀘스트-3" function-1="immune-debuff" function-2="immune-damage" id="59025701" level="1" type="modify-ability-172"/>
+	<record alias="ME_BED_N1_Minou_None_powerup" attribute-1="퀘스트-3" id="59025702" level="1" type="Modify-Ability-172"/>
+	<record alias="ME_BED_N3_GolemLeader_None_Summon_immune" attribute-1="퀘스트-3" function-1="immune-debuff" id="59025703" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_BED_N4_DokebiGonNamed_FireStack_embers" attribute-1="불" id="59025770" level="1" type="embers"/>
+	<record alias="ME_BED_N4_DokebiGonNamed_FireStack_explosion" id="59025771" level="1" type="embers-explosion"/>
+	<record alias="ME_BED_B1_ChainKnuckleBoss_StormSaw_Recall2Caster" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59025772" level="1" type="recall-to-caster"/>
+	<record alias="ME_BED_B2_KillerMachine_DMZ_DOT" attribute-1="퀘스트-3" id="59025773" level="1" type="interval-hp-damage"/>
+	<record alias="MH_BED_R0_ForceMaster_SelfRevival" attribute-1="퀘스트-3" function-1="immune-debuff" function-2="immune-damage" function-3="block-move" function-4="block-rotate" function-5="block-skill" function-6="block-dodge" function-7="block-bounce" function-8="block-parry" id="59025774" level="1" type="interval-hp-heal"/>
+	<record alias="MH_BED_R0_ForceMaster_SelfRevival_Dispel" attribute-1="퀘스트-3" id="59025775" level="1" type="dispel-type"/>
+	<record alias="MH_BED_R0_ForceMaster_SelfRevival_End" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59025776" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_BED_R0_DokebiGonNamed_Immune_Buff_1" attribute-1="퀘스트-3" id="59025777" level="1" type="modify-ability-172"/>
+	<record alias="ME_BED_B2_MachineCockpit_None_Repair_stun" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59025778" level="1" type="stun"/>
+	<record alias="MH_BED_R0_ForceMaster_SelfRevival_2" attribute-1="퀘스트-3" function-1="immune-debuff" function-2="immune-damage" function-3="block-move" function-4="block-rotate" function-5="block-skill" function-6="block-dodge" function-7="block-bounce" function-8="block-parry" id="59025779" level="1" type="interval-hp-heal"/>
+	<record alias="ME_BED_R0_Dummy_None_LaserWave_CastShow" attribute-1="퀘스트-3" id="59025870" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_BED_R0_Dummy_None_LaserWave_CastShow2" attribute-1="퀘스트-3" id="59025871" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_BED_B2_KillerMachine_None_BlindPunchRush_Parry" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59025872" level="1" type="stun"/>
+	<record alias="ME_BED_N5_GeoGeoBoong_None_Kneel" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59025873" level="1" type="kneel"/>
+	<record alias="ME_BED_B2_KillerMachine_None_BlindBorehole_flag" attribute-1="퀘스트-3" id="59025874" level="1" type="Modify-Ability-135"/>
+	<record alias="ME_BED_B2_KillerMachine_None_BoreholeDrop_flag" attribute-1="퀘스트-3" id="59025875" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_BED_B2_KillerMachine_None_BoreholeDrop_Target" attribute-1="퀘스트-3" id="59025876" level="1" type="Modify-Ability-138"/>
+	<record alias="ME_BED_B2_KillerMachine_None_BoreholeDrop_Target2" attribute-1="퀘스트-3" id="59025877" level="1" type="Modify-Ability-138"/>
+	<record alias="ME_BED_B2_KillerMachine_BoreholeDrop_Target21" attribute-1="퀘스트-3" id="59025878" level="1" type="Modify-Ability-138"/>
+	<record alias="ME_BED_B2_KillerMachine_None_BoreholeDrop_Target3" attribute-1="퀘스트-3" id="59025879" level="1" type="Modify-Ability-138"/>
+	<record alias="ME_BED_B2_KillerMachine_BoreholeDrop_Target31" attribute-1="퀘스트-3" id="59025880" level="1" type="Modify-Ability-138"/>
+	<record alias="ME_BED_B2_KillerMachine_BoreholeDrop_Target32" attribute-1="퀘스트-3" id="59025881" level="1" type="Modify-Ability-138"/>
+	<record alias="ME_BED_B2_KillerMachine_None_BoreholeDrop_Target4" attribute-1="퀘스트-3" id="59025882" level="1" type="Modify-Ability-138"/>
+	<record alias="ME_BED_B2_KillerMachine_BoreholeDrop_Target41" attribute-1="퀘스트-3" id="59025883" level="1" type="Modify-Ability-138"/>
+	<record alias="ME_BED_B2_KillerMachine_BoreholeDrop_Target42" attribute-1="퀘스트-3" id="59025884" level="1" type="Modify-Ability-138"/>
+	<record alias="ME_BED_B2_KillerMachine_BoreholeDrop_Target43" attribute-1="퀘스트-3" id="59025885" level="1" type="Modify-Ability-138"/>
+	<record alias="ME_BED_R0_Dummy_None_Ground_Poison_DOT" attribute-1="독" id="59026090" level="9" type="bleeding"/>
+	<record alias="ME_BED_R0_Dummy_None_DMZ_damage" id="59026091" level="1" type="hp-damage"/>
+	<record alias="ME_BED_B1_ChainKnuckleBoss_None_ChargeOn_1_Cast" attribute-1="퀘스트-3" id="59026092" level="1" type="Modify-Ability-135"/>
+	<record alias="ME_BED_B1_ChainKnuckleBoss_None_ChargeOn_2_Cast" attribute-1="퀘스트-3" id="59026093" level="1" type="Modify-Ability-135"/>
+	<record alias="ME_BED_B1_ChainKnuckleBoss_None_ChargeOn_3_Cast" attribute-1="퀘스트-3" id="59026094" level="1" type="Modify-Ability-135"/>
+	<record alias="ME_BED_R0_Kangsi_None_Buff_2" attribute-1="퀘스트-3" id="59026095" level="1" type="interval-hp-heal"/>
+	<record alias="ME_BED_B1_Common_Dispel_interval-hp-heal" attribute-1="퀘스트-3" id="59026096" level="1" type="dispel-type"/>
+	<record alias="ME_BED_B2_MachineCockpit_Flag_NPCstate_3" attribute-1="퀘스트-3" id="59026097" level="1" type="modify-ability-136"/>
+	<record alias="ME_ID2_Common_Dispel_Debuff" attribute-1="퀘스트-3" id="59026098" level="1" type="dispel-debuff"/>
+</table>

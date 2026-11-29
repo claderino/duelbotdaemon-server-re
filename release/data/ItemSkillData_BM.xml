@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="ItemSkill" version="0.10">
+	<record alias="ItemSkill_BK_LightningSoulBlade_G1_Lv1_01" include-inheritance-skill="y" skill-id="20603" skill-variation-id-1="11" skill-variation-id-2="21"/>
+	<record alias="ItemSkill_BK_LightningSoulBlade_G1_Lv1_02" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_LightningSoulBlade_G1_Lv1_03" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_LightningSoulBlade_G1_Lv1_04" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_LightningSoulBlade_G1_Lv1_05" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_LightningSoulBlade_G1_Lv2_01" include-inheritance-skill="y" skill-id="20603" skill-variation-id-1="11" skill-variation-id-2="21"/>
+	<record alias="ItemSkill_BK_LightningSoulBlade_G1_Lv2_02" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_LightningSoulBlade_G1_Lv2_03" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_LightningSoulBlade_G1_Lv2_04" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_LightningSoulBlade_G1_Lv2_05" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_LightningSoulBlade_G1_Lv3_01" include-inheritance-skill="y" skill-id="20603" skill-variation-id-1="11" skill-variation-id-2="21"/>
+	<record alias="ItemSkill_BK_LightningSoulBlade_G1_Lv3_02" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_LightningSoulBlade_G1_Lv3_03" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_LightningSoulBlade_G1_Lv3_04" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_LightningSoulBlade_G1_Lv3_05" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_LightningSoulBlade_G1_Lv4_01" include-inheritance-skill="y" skill-id="20603" skill-variation-id-1="11" skill-variation-id-2="21"/>
+	<record alias="ItemSkill_BK_LightningSoulBlade_G1_Lv4_02" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_LightningSoulBlade_G1_Lv4_03" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_LightningSoulBlade_G1_Lv4_04" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_LightningSoulBlade_G1_Lv4_05" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_mach_slash_G2_Lv1_01" include-inheritance-skill="y" skill-id="20202"/>
+	<record alias="ItemSkill_BK_mach_slash_G2_Lv1_02" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_mach_slash_G2_Lv1_03" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_mach_slash_G2_Lv1_04" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_mach_slash_G2_Lv1_05" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_mach_slash_G2_Lv2_01" include-inheritance-skill="y" skill-id="20202"/>
+	<record alias="ItemSkill_BK_mach_slash_G2_Lv2_02" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_mach_slash_G2_Lv2_03" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_mach_slash_G2_Lv2_04" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_mach_slash_G2_Lv2_05" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_mach_slash_G2_Lv3_01" include-inheritance-skill="y" skill-id="20202"/>
+	<record alias="ItemSkill_BK_mach_slash_G2_Lv3_02" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_mach_slash_G2_Lv3_03" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_mach_slash_G2_Lv3_04" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_mach_slash_G2_Lv3_05" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_mach_slash_G2_Lv4_01" include-inheritance-skill="y" skill-id="20202"/>
+	<record alias="ItemSkill_BK_mach_slash_G2_Lv4_02" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_mach_slash_G2_Lv4_03" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_mach_slash_G2_Lv4_04" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_mach_slash_G2_Lv4_05" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_LightningSoulBlade_S1_Lv1_01" include-inheritance-skill="y" skill-id="20603"/>
+	<record alias="ItemSkill_BK_VitalSlash_S1_Lv1_01" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_VitalSlash_S1_Lv1_02" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_VitalSlash_S1_Lv1_03" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_VitalSlash_S1_Lv1_04" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_Swallow_S3_Lv1_01" include-inheritance-skill="y" skill-id="20104" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53" skill-variation-id-5="21" skill-variation-id-6="61" skill-variation-id-7="23" skill-variation-id-8="63"/>
+	<record alias="ItemSkill_BK_Pierce_S4_Lv1_01" include-inheritance-skill="y" skill-id="20212"/>
+	<record alias="ItemSkill_BK_FlyingSword_recycle_S5_Lv1_01" include-inheritance-skill="y" skill-id="20202"/>
+	<record alias="ItemSkill_BK_Batto_Spheal_S5_Lv1_02" include-inheritance-skill="y" skill-id="20200"/>
+	<record alias="ItemSkill_BK_TS_Spheal1_B1_Lv1_01" include-inheritance-skill="y" skill-id="20202" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62" skill-variation-id-5="23" skill-variation-id-6="63"/>
+	<record alias="ItemSkill_BK_TS_Spheal2_B1_Lv1_01" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_TS_Spheal3_B1_Lv1_01" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_TS_FD_recycle_OO_B1_Lv1_02" include-inheritance-skill="y" skill-id="20202" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52" skill-variation-id-5="13" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_BK_TS_FD_recycle2_OO_B1_Lv1_02" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_TS_FD_recycle3_OO_B1_Lv1_02" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_5hit_recycle_B1_Lv1_03" include-inheritance-skill="y" skill-id="20205"/>
+	<record alias="ItemSkill_BK_5hit_ADD1_B1_Lv1_04" include-inheritance-skill="y" skill-id="20205"/>
+	<record alias="ItemSkill_BK_VitaSlash_b2_Lv1_01_1" include-inheritance-skill="y" item-sim-skill="BladeMaster_Sword_lightningDragon_Lv1" skill-id="20138" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="23" skill-variation-id-4="61" skill-variation-id-5="62" skill-variation-id-6="63"/>
+	<record alias="ItemSkill_BK_VitaSlash_b2_Lv1_01_2" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_VitaSlash_b2_Lv1_01_3" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_FireDragon_b2_Lv1_02_1" include-inheritance-skill="y" skill-id="20138" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="13" skill-variation-id-4="51" skill-variation-id-5="52" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_BK_FireDragon_b2_Lv1_02_2" include-inheritance-skill="y" item-sim-skill="BladeMaster_Sword_fireDragon_Lv1" skill-id="20233" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_FireDragon_b2_Lv1_02_3" include-inheritance-skill="y" item-sim-skill="BladeMaster_Sword_fireDragon_Lv1" skill-id="20400" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_Vita_RW2_Lv1_01_E1_Dmg" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_Vita_RW2_Lv1_02_E1_Dmg" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_Vita_RW2_Lv1_03_E1_Dmg" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_Vita_RW2_Lv1_04_E1_Dmg" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_Vita_RW2_Lv2_01_E1_Dmg" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_Vita_RW2_Lv2_02_E1_Dmg" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_Vita_RW2_Lv2_03_E1_Dmg" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_Vita_RW2_Lv2_04_E1_Dmg" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_Vita_RW2_Lv3_01_E1_Dmg" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_Vita_RW2_Lv3_02_E1_Dmg" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_Vita_RW2_Lv3_03_E1_Dmg" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_Vita_RW2_Lv3_04_E1_Dmg" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_Vita_RW2_Lv4_01_E1_Dmg" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_Vita_RW2_Lv4_02_E1_Dmg" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_Vita_RW2_Lv4_03_E1_Dmg" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_Vita_RW2_Lv4_04_E1_Dmg" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_Vita_RW2_Lv5_01_E1_Dmg" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_Vita_RW2_Lv5_02_E1_Dmg" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_Vita_RW2_Lv5_03_E1_Dmg" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_Vita_RW2_Lv5_04_E1_Dmg" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_Vita_RW3_Lv1_01_E1_Dmg" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_Vita_RW3_Lv1_02_E1_Dmg" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_Vita_RW3_Lv1_03_E1_Dmg" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_Vita_RW3_Lv1_04_E1_Dmg" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_Vita_RW3_Lv2_01_E1_Dmg" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_Vita_RW3_Lv2_02_E1_Dmg" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_Vita_RW3_Lv2_03_E1_Dmg" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_Vita_RW3_Lv2_04_E1_Dmg" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_Vita_RW3_Lv3_01_E1_Dmg" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_Vita_RW3_Lv3_02_E1_Dmg" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_Vita_RW3_Lv3_03_E1_Dmg" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_Vita_RW3_Lv3_04_E1_Dmg" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_Vita_RW3_Lv4_01_E1_Dmg" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_Vita_RW3_Lv4_02_E1_Dmg" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_Vita_RW3_Lv4_03_E1_Dmg" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_Vita_RW3_Lv4_04_E1_Dmg" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_Vita_RW3_Lv5_01_E1_Dmg" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_Vita_RW3_Lv5_02_E1_Dmg" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_Vita_RW3_Lv5_03_E1_Dmg" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_Vita_RW3_Lv5_04_E1_Dmg" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_LightningSoulBlade_LS1_Lv1_01" include-inheritance-skill="y" skill-id="20603"/>
+	<record alias="ItemSkill_BK_VitalSlash_LS1_Lv1_01" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_VitalSlash_LS1_Lv1_02" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_VitalSlash_LS1_Lv1_03" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_VitalSlash_LS1_Lv1_04" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_Swallow_LS3_Lv1_01" include-inheritance-skill="y" skill-id="20104" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52" skill-variation-id-5="21" skill-variation-id-6="61" skill-variation-id-7="22" skill-variation-id-8="62"/>
+	<record alias="ItemSkill_BK_Pierce_LS4_Lv1_01" include-inheritance-skill="y" skill-id="20211"/>
+	<record alias="ItemSkill_BK_FlyingSword_recycle_LS5_Lv1_01" include-inheritance-skill="y" skill-id="20202"/>
+	<record alias="ItemSkill_BK_Batto_Spheal_LS5_Lv1_02" include-inheritance-skill="y" skill-id="20201"/>
+	<record alias="ItemSkill_BK_SoulBlade_S7_Lv1_01" include-inheritance-skill="y" skill-id="20601"/>
+	<record alias="ItemSkill_BK_mach_slash_S8_Lv1_01" include-inheritance-skill="y" skill-id="20202" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52" skill-variation-id-5="13" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_BK_SoulBlade_LS7_Lv1_01" include-inheritance-skill="y" skill-id="20601"/>
+	<record alias="ItemSkill_BK_mach_slash_LS8_Lv1_01" include-inheritance-skill="y" skill-id="20202" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="12" skill-variation-id-4="52" skill-variation-id-5="13" skill-variation-id-6="53"/>
+	<record alias="ItemSkill_BK_Bubble_G3_Lv1_01" include-inheritance-skill="y" skill-id="20106" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_BK_Bubble_G3_Lv1_02" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_Bubble_G3_Lv1_03" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_Bubble_G3_Lv1_04" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_Bubble_G3_Lv1_05" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_Bubble_G3_Lv2_01" include-inheritance-skill="y" skill-id="20106" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_BK_Bubble_G3_Lv2_02" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_Bubble_G3_Lv2_03" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_Bubble_G3_Lv2_04" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_Bubble_G3_Lv2_05" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_Bubble_G3_Lv3_01" include-inheritance-skill="y" skill-id="20106" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_BK_Bubble_G3_Lv3_02" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_Bubble_G3_Lv3_03" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_Bubble_G3_Lv3_04" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_Bubble_G3_Lv3_05" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_Bubble_G3_Lv4_01" include-inheritance-skill="y" skill-id="20106" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_BK_Bubble_G3_Lv4_02" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_Bubble_G3_Lv4_03" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_Bubble_G3_Lv4_04" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_Bubble_G3_Lv4_05" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_strike_cut_S9_Lv1_01" include-inheritance-skill="y" skill-id="20515"/>
+	<record alias="ItemSkill_BK_strike_cut_S9_Lv1_02" include-inheritance-skill="y" skill-id="20602"/>
+	<record alias="ItemSkill_BK_strike_cut_S10_Lv1_01" include-inheritance-skill="y" skill-id="20515"/>
+	<record alias="ItemSkill_BK_strike_cut_S10_Lv1_02" include-inheritance-skill="y" skill-id="20602"/>
+	<record alias="ItemSkill_BK_strike_cut_S10_Lv1_03" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_strike_cut_S10_Lv1_04" include-inheritance-skill="y" skill-id="20233" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_BK_strike_cut_S10_Lv1_05" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_BK_strike_cut_S10_Lv1_06" include-inheritance-skill="y" skill-id="20400" skill-variation-id-1="21"/>
+</table>

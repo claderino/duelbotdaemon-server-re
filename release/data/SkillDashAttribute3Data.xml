@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="SkillDashAttribute3" version="0.3">
+	<record alias="Dash_M0" dash-type="dash"/>
+	<record alias="Dash_M8" dash-type="dash"/>
+	<record alias="Dash_M24" dash-type="dash"/>
+	<record alias="Dash_M40" dash-type="dash"/>
+	<record alias="Dash_M80" dash-type="dash"/>
+	<record alias="Dash_M104" dash-type="dash"/>
+	<record alias="Dash_M112" dash-type="dash"/>
+	<record alias="Dash_M120" dash-type="dash"/>
+	<record alias="Dash_M144" dash-type="dash"/>
+	<record alias="Dash_M200" dash-type="dash"/>
+	<record alias="Dash_M240" dash-type="dash"/>
+	<record alias="Dash_M304" dash-type="dash"/>
+	<record alias="LeftDash_M0" dash-type="left-dash"/>
+	<record alias="LeftDash_M96" dash-type="left-dash"/>
+	<record alias="LeftDash_M104" dash-type="left-dash"/>
+	<record alias="LeftDash_M144" dash-type="left-dash"/>
+	<record alias="LeftDash_M200" dash-type="left-dash"/>
+	<record alias="LeftDash_M800" dash-type="left-dash"/>
+	<record alias="RightDash_M0" dash-type="right-dash"/>
+	<record alias="RightDash_M104" dash-type="right-dash"/>
+	<record alias="RightDash_M800" dash-type="right-dash"/>
+	<record alias="RearDash_M0" dash-type="rear-dash"/>
+	<record alias="RearDash_M0_NoRadius" dash-type="rear-dash"/>
+	<record alias="RearDash_M80" dash-type="rear-dash"/>
+	<record alias="RearDash_M104" dash-type="rear-dash"/>
+	<record alias="RearDash_M120" dash-type="rear-dash"/>
+	<record alias="RearDash_M144" dash-type="rear-dash"/>
+	<record alias="RearDash_M200" dash-type="rear-dash"/>
+	<record alias="RearDash_M648" dash-type="rear-dash"/>
+	<record alias="RearDash_M400" dash-type="rear-dash"/>
+	<record alias="ZeroPointDash_M0" dash-type="zero-point-dash"/>
+	<record alias="None"/>
+</table>

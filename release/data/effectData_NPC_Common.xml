@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="effect" version="0.237">
+	<record alias="Effect_NPC_Common_Inhalation_Link" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="58001000" level="1" type="link"/>
+	<record alias="Effect_NPC_Common_DispelAttribute_ActionBlock" attribute-1="퀘스트-3" id="58001001" level="1" type="dispel-attribute"/>
+	<record alias="Effect_NPC_Common_Knockback_Boss" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="58001002" level="1" type="knockback"/>
+	<record alias="Effect_NPC_Common_Knockback_Boss_End_Show" attribute-1="행동불가" attribute-2="다운" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="58001003" level="1" type="down"/>
+	<record alias="Effect_NPC_Common_Extend_Down" id="58001004" level="1" type="extend-effect"/>
+	<record alias="Effect_NPC_Common_Dispel_Frostbite" attribute-1="퀘스트-3" id="58001005" level="1" type="dispel-type"/>
+</table>

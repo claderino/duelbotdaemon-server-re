@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="effect" version="0.237">
+	<record alias="ME_ID2_Common_Modify_Ability_69_Signal" attribute-1="퀘스트-3" id="59026500" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_ID2_Common_Modify_Ability_70_Signal" attribute-1="퀘스트-3" id="59026501" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_ID2_Common_Modify_Ability_71_Signal" attribute-1="퀘스트-3" id="59026502" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_ID2_Common_Modify_Ability_72_Signal" attribute-1="퀘스트-3" id="59026503" level="1" type="Modify-Ability-72"/>
+	<record alias="ME_ID2_Common_Modify_Ability_135_Signal" attribute-1="퀘스트-3" id="59026504" level="1" type="Modify-Ability-135"/>
+	<record alias="ME_ID2_Common_Modify_Ability_136_Signal" attribute-1="퀘스트-3" id="59026505" level="1" type="Modify-Ability-136"/>
+	<record alias="ME_ID2_Common_Modify_Ability_138_Signal" attribute-1="퀘스트-3" id="59026506" level="1" type="Modify-Ability-138"/>
+	<record alias="ME_ID2_Common_Modify_Ability_139_Signal" attribute-1="퀘스트-3" id="59026507" level="1" type="Modify-Ability-139"/>
+	<record alias="ME_ID2_Common_Modify_Ability_140_Signal" attribute-1="퀘스트-3" id="59026508" level="1" type="Modify-Ability-140"/>
+	<record alias="ME_ID2_Common_Modify_Ability_172_Signal" attribute-1="퀘스트-3" id="59026509" level="1" type="Modify-Ability-172"/>
+	<record alias="ME_ID2_Common_Modify_Ability_173_Signal" attribute-1="퀘스트-3" id="59026510" level="1" type="Modify-Ability-173"/>
+	<record alias="ME_ID2_Common_Dispel_Modify_Ability_69" attribute-1="퀘스트-3" id="59026511" level="1" type="dispel-type"/>
+	<record alias="ME_ID2_Common_Dispel_Modify_Ability_70" attribute-1="퀘스트-3" id="59026512" level="1" type="dispel-type"/>
+	<record alias="ME_ID2_Common_Dispel_Modify_Ability_71" attribute-1="퀘스트-3" id="59026513" level="1" type="dispel-type"/>
+	<record alias="ME_ID2_Common_Dispel_Modify_Ability_72" attribute-1="퀘스트-3" id="59026514" level="1" type="dispel-type"/>
+	<record alias="ME_ID2_Common_Dispel_Modify_Ability_132" attribute-1="퀘스트-3" id="59026515" level="1" type="dispel-type"/>
+	<record alias="ME_ID2_Common_Dispel_Modify_Ability_133" attribute-1="퀘스트-3" id="59026516" level="1" type="dispel-type"/>
+	<record alias="ME_ID2_Common_Dispel_Modify_Ability_135" attribute-1="퀘스트-3" id="59026517" level="1" type="dispel-type"/>
+	<record alias="ME_ID2_Common_Dispel_Modify_Ability_136" attribute-1="퀘스트-3" id="59026518" level="1" type="dispel-type"/>
+	<record alias="ME_ID2_Common_Dispel_Modify_Ability_138" attribute-1="퀘스트-3" id="59026519" level="1" type="dispel-type"/>
+	<record alias="ME_ID2_Common_Dispel_Modify_Ability_139" attribute-1="퀘스트-3" id="59026520" level="1" type="dispel-type"/>
+	<record alias="ME_ID2_Common_Dispel_Modify_Ability_140" attribute-1="퀘스트-3" id="59026521" level="1" type="dispel-type"/>
+	<record alias="ME_ID2_Common_Dispel_Modify_Ability_172" attribute-1="퀘스트-3" id="59026522" level="1" type="dispel-type"/>
+	<record alias="ME_ID2_Common_Dispel_Modify_Ability_173" attribute-1="퀘스트-3" id="59026523" level="1" type="dispel-type"/>
+	<record alias="ME_ID2_Common_CasterSkillBlock" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59026524" level="1" type="Modify-Ability-1"/>
+	<record alias="ME_ID2_Common_Dispel_Detect_hiding" attribute-1="퀘스트-3" id="59026525" level="1" type="dispel-type"/>
+	<record alias="ME_ID2_Common_Dispel_interval-hp-damage" attribute-1="퀘스트-3" id="59026526" level="1" type="dispel-type"/>
+	<record alias="ME_ID2_Common_Dispel_poison" attribute-1="퀘스트-3" id="59026527" level="1" type="dispel-type"/>
+	<record alias="ME_ID2_Common_Exhaustion" attribute-1="퀘스트-3" id="59026528" level="1" type="instantaneous-death"/>
+	<record alias="ME_ID2_Common_Inhalation_Pull_Start" attribute-1="위치바꾸기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59026529" level="1" type="stun"/>
+	<record alias="ME_ID2_Common_Inhalation_Pull" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59026530" level="1" type="knockback"/>
+	<record alias="ME_ID2_Common_Inhalation_Pull_End" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59026531" level="1" type="stun"/>
+	<record alias="ME_ID2_Common_Inhalation_Pull_End_Kneel" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59026532" level="1" type="kneel"/>
+	<record alias="ME_ID2_Common_Inhalation_Extend_Link" attribute-1="흡공" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59026533" level="1" type="extend-link"/>
+	<record alias="ME_ID2_Common_Inhalation_Unlink" id="59026534" level="1" type="unlink"/>
+	<record alias="ME_ID2_Common_Catch_Unlink" id="59026535" level="1" type="unlink"/>
+	<record alias="ME_ID2_Common_Inhalation_Catch_Unlink" id="59026536" level="1" type="unlink"/>
+	<record alias="ME_ID2_Common_Mount_Unlink" id="59026537" level="1" type="unlink"/>
+	<record alias="ME_ID2_Common_Dispel_bleeding" attribute-1="퀘스트-3" id="59026538" level="1" type="dispel-type"/>
+	<record alias="ME_ID2_Common_Dispel_Modify_Ability_4" attribute-1="퀘스트-3" id="59026539" level="1" type="dispel-type"/>
+	<record alias="ME_ID2_Common_Inhalation_RecalltoCaster" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59026540" level="1" type="recall-to-caster"/>
+	<record alias="ME_ID2_Common_Knockback_Boss" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59026541" level="1" type="knockback"/>
+	<record alias="ME_ID2_Common_Suicide_After_30Sec" attribute-1="퀘스트-3" id="59026542" level="1" type="Modify-Ability-173"/>
+	<record alias="ME_ID2_Common_Boss_Berserk_Immune" attribute-1="퀘스트-3" function-1="immune-debuff" function-2="immune-damage" id="59026543" level="9" type="Modify-Ability-4"/>
+	<record alias="ME_ID2_Common_Dispel_defence" attribute-1="퀘스트-3" id="59026544" level="1" type="dispel-type"/>
+	<record alias="ME_BEF_B1_BonePrison_BonePrisonIn_pull" attribute-1="보스-2" function-1="block-move" function-2="block-rotate" function-3="block-skill" id="59031000" level="1" type="recall-to-caster"/>
+	<record alias="ME_BEF_B1_BonePrison_BonePrisonIn_pull_end" function-1="block-move" function-2="block-rotate" function-3="block-skill" id="59031001" level="1" type="stun"/>
+	<record alias="ME_BEF_B1_BonePrison_BonePrisonIn_Capture" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59031002" level="1" type="Modify-Ability-173"/>
+	<record alias="ME_BEF_B1_CrocodileSharkTribeC2_Osteoporosis" attribute-1="퀘스트-3" id="59031003" level="1" type="Modify-Ability-172"/>
+	<record alias="ME_BEF_B1_BonePrison_CountShow_10sec" attribute-1="퀘스트-3" id="59031004" level="1" type="Modify-ability-140"/>
+	<record alias="ME_BEF_B1_CrocodileSharkTribeC2_BoneDash_Cond" attribute-1="퀘스트-3" id="59031005" level="1" type="Modify-Ability-138"/>
+	<record alias="ME_BEF_B1_CrocodileSharkTribeC2_BoneDash_Parry" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" id="59031006" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_BEF_B1_CrocodileSharkTribeC2_BoneDash_Finish" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" id="59031007" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_BEF_B1_CrocodileSharkTribeC2_BonePrison_Kneel" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59031008" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_BEF_B1_CrocodileSharkTribeC2_BoneDash_Parry2" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" id="59031009" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_BEF_B1_CrocodileSharkTribeC2_EarBlock" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59031010" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_BEF_B1_MaGolKa_PC_Buff1" id="59031011" level="1" type="Modify-Ability-139"/>
+	<record alias="ME_BEF_B1_BoneMaskBigALeader_TakgiKneel" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="immune-debuff" function-6="immune-damage" id="59031012" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_BEF_B1_Dummy_TakGi_Hole_Show" attribute-1="퀘스트-3" id="59031013" level="1" type="Modify-Ability-136"/>
+	<record alias="ME_BEF_B1_Dummy_TakGi_Hole_Show2" attribute-1="퀘스트-3" id="59031014" level="1" type="Modify-Ability-136"/>
+	<record alias="ME_BEF_N2_Named_TakgiKneel_End" attribute-1="퀘스트-3" id="59031015" level="1" type="Modify-Ability-135"/>
+	<record alias="ME_BEF_N2_Named_HeukRyongGyo_Mark" attribute-1="퀘스트-3" id="59031016" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_BEF_N2_Named_Takgi_Spelling" attribute-1="퀘스트-3" id="59031017" level="1" type="Modify-Ability-173"/>
+	<record alias="ME_BEF_N2_Named_TakgiKneel_A" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="immune-debuff" function-6="immune-damage" id="59031018" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_BEF_N1_BiChunHan_Barrier" attribute-1="퀘스트-3" id="59031019" level="1" type="Modify-Ability-138"/>
+	<record alias="ME_BEF_N2_EunGwangYi_Barrier" attribute-1="퀘스트-3" id="59031020" level="1" type="Modify-Ability-139"/>
+	<record alias="ME_BEF_N3_HeukSamAn_Barrier" attribute-1="퀘스트-3" id="59031021" level="1" type="Modify-Ability-140"/>
+	<record alias="ME_BEF_N4_AngSiJok_Barrier" attribute-1="퀘스트-3" id="59031022" level="1" type="Modify-Ability-172"/>
+	<record alias="ME_BEF_B2_ZaKan_PC_DemonBuff" attribute-1="보스-1" id="59031023" level="1" type="Modify-Ability-172"/>
+	<record alias="ME_BEF_B2_ZaKan_PC_DemonBuff2" id="59031024" level="1" type="Modify-Ability-140"/>
+	<record alias="ME_BEF_B2_ZaKan_PC_DemonBuff3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59031025" level="2" type="interval-hp-damage"/>
+	<record alias="ME_BEF_B2_ZaKan_Grab_inhalation" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59031026" level="1" type="link"/>
+	<record alias="ME_BEF_B2_ZaKan_Grab_unlink" id="59031027" level="1" type="unlink"/>
+	<record alias="ME_BEF_B2_ZaKan_SpellExplosion_Air" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59031028" level="1" type="midair-1"/>
+	<record alias="ME_BEF_B2_ZaKan_Grab_extend-link" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59031029" level="1" type="extend-link"/>
+	<record alias="ME_BEF_B2_ZaKan_Spell_Stance_Change" attribute-1="퀘스트-3" id="59031030" level="1" type="stance"/>
+	<record alias="ME_BEF_B2_ZaKan_Sword_Stance_Change" attribute-1="퀘스트-3" id="59031031" level="1" type="stance"/>
+	<record alias="ME_BEF_B2_ZaKan_PC_DemonBuff4" id="59031032" level="1" type="Modify-Ability-139"/>
+	<record alias="ME_BEF_B2_ZaKan_PC_DemonBuff5" id="59031033" level="2" type="Modify-Ability-139"/>
+	<record alias="ME_BEF_B2_ZaKan_Stance_Spell_1" attribute-1="퀘스트-3" id="59031034" level="1" type="Modify-Ability-138"/>
+	<record alias="ME_BEF_B2_ZaKan_Stance_Spell_2" attribute-1="퀘스트-3" id="59031035" level="1" type="Modify-Ability-138"/>
+	<record alias="ME_BEF_B2_ZaKan_Stance_Sword_1" attribute-1="퀘스트-3" id="59031036" level="1" type="Modify-Ability-138"/>
+	<record alias="ME_BEF_B2_ZaKan_Gadget_Drop_Signal" attribute-1="퀘스트-3" id="59031037" level="1" type="Modify-Ability-172"/>
+	<record alias="ME_BEF_B2_ZaKan_SP_Heal" attribute-1="치유" id="59031038" level="1" type="sp-heal"/>
+	<record alias="ME_BEF_B2_ZaKan_PC_CountBuff" id="59031039" level="1" type="Modify-Ability-135"/>
+	<record alias="ME_BEF_B2_ZaKan_DetectHide" attribute-1="퀘스트-3" id="59031040" level="1" type="detect-hiding"/>
+	<record alias="ME_BEF_B5_Dummy_Barrier_Buff_buff" attribute-1="퀘스트-3" id="59031041" level="1" type="modify-ability-172"/>
+	<record alias="ME_BEF_B5_Dummy_Barrier_Buff_debuff" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="immune-debuff" id="59031042" level="1" type="Modify-Ability-172"/>
+	<record alias="ME_BEF_B5_Dummy_Barrier_Buff_debuff2" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="immune-debuff" id="59031043" level="2" type="Modify-Ability-172"/>
+	<record alias="ME_BEF_B5_Dummy_Barrier_Buff_buff2" attribute-1="퀘스트-3" function-1="immune-debuff" function-2="immune-damage" id="59031044" level="1" type="Modify-Ability-140"/>
+	<record alias="ME_BEF_B5_Dummy_Barrier_Cond" attribute-1="퀘스트-3" id="59031045" level="1" type="Modify-Ability-138"/>
+	<record alias="ME_BEF_B3_DemonSnake_BlueBuff_PC" attribute-1="보스-1" id="59031046" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_BEF_B3_DemonSnake_BlueBuff_PC_6P" attribute-1="보스-1" id="59031047" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_BEF_B3_DemonSnake_Blue_DOT" id="59031048" level="1" type="interval-hp-damage"/>
+	<record alias="ME_BEF_B3_DemonSnake_Blue_Samahwa" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59031049" level="1" type="interval-hp-damage"/>
+	<record alias="ME_BEF_B3_DemonSnake_Blue_DamegeShield" attribute-1="퀘스트-3" id="59031050" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_BEF_B3_DemonSnake_Blue_Shield_Damage" attribute-1="보스-2" id="59031051" level="1" type="force-attack"/>
+	<record alias="ME_BEF_B3_DemonSnake_RedBuff_PC" attribute-1="보스-1" id="59031052" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_BEF_B3_DemonSnake_RedBuff_PC_6P" attribute-1="보스-1" id="59031053" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_BEF_B3_DemonSnake_Red_DOT" id="59031054" level="1" type="interval-hp-damage"/>
+	<record alias="ME_BEF_B3_DemonSnake_Red_Samahwa" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59031055" level="1" type="interval-hp-damage"/>
+	<record alias="ME_BEF_B3_DemonSnake_Red_DamegeShield" attribute-1="퀘스트-3" id="59031056" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_BEF_B3_DemonSnake_Red_Shield_Damage" attribute-1="보스-3" id="59031057" level="1" type="force-attack"/>
+	<record alias="ME_BEF_B3_DemonSnake_BlueBuff_PC_Summoned" attribute-1="보스-1" id="59031058" level="1" type="Modify-Ability-136"/>
+	<record alias="ME_BEF_B3_DemonSnake_Gaze_DOT" attribute-1="출혈" id="59031059" level="9" type="bleeding"/>
+	<record alias="ME_BEF_B3_DemonSnake_Heal_NPC" attribute-1="퀘스트-3" id="59031060" level="1" type="hp-heal"/>
+	<record alias="ME_BEF_B3_DemonSnake_Takgi_Spelling" attribute-1="퀘스트-3" id="59031061" level="1" type="Modify-Ability-135"/>
+	<record alias="ME_BEF_B3_DemonSnake_SelfRevival" attribute-1="퀘스트-3" function-1="immune-debuff" function-2="immune-damage" function-3="block-move" function-4="block-rotate" function-5="block-skill" function-6="block-dodge" function-7="block-bounce" function-8="block-parry" id="59031062" level="1" type="interval-hp-heal"/>
+	<record alias="ME_BEF_B3_DemonSnake_SelfRevival_Loop" attribute-1="퀘스트-3" function-1="immune-debuff" function-2="immune-damage" function-3="block-move" function-4="block-rotate" function-5="block-skill" function-6="block-dodge" function-7="block-bounce" function-8="block-parry" id="59031063" level="1" type="interval-hp-heal"/>
+	<record alias="ME_BEF_B3_DemonSnake_SelfRevival_End" attribute-1="퀘스트-3" function-1="immune-debuff" function-2="immune-damage" function-3="block-move" function-4="block-rotate" function-5="block-skill" function-6="block-dodge" function-7="block-bounce" function-8="block-parry" id="59031064" level="1" type="interval-hp-heal"/>
+	<record alias="ME_BEF_B3_DemonSnake_SelfRevival_heal" attribute-1="퀘스트-3" id="59031065" level="1" type="hp-heal"/>
+	<record alias="ME_BEF_B3_DemonSnake_SelfRevival2" attribute-1="퀘스트-3" function-1="immune-debuff" function-2="immune-damage" function-3="block-move" function-4="block-rotate" function-5="block-skill" function-6="block-dodge" function-7="block-bounce" function-8="block-parry" id="59031066" level="1" type="interval-hp-heal"/>
+	<record alias="ME_BEF_B3_DemonSnake_SelfRevival_Loop2" attribute-1="퀘스트-3" function-1="immune-debuff" function-2="immune-damage" function-3="block-move" function-4="block-rotate" function-5="block-skill" function-6="block-dodge" function-7="block-bounce" function-8="block-parry" id="59031067" level="1" type="interval-hp-heal"/>
+	<record alias="ME_BEF_B3_DemonSnake_SelfRevival_End2" attribute-1="퀘스트-3" function-1="immune-debuff" function-2="immune-damage" function-3="block-move" function-4="block-rotate" function-5="block-skill" function-6="block-dodge" function-7="block-bounce" function-8="block-parry" id="59031068" level="1" type="interval-hp-heal"/>
+	<record alias="ME_BEF_B3_DemonSnake_Ready_Blue" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59031069" level="1" type="Modify-Ability-135"/>
+	<record alias="ME_BEF_B3_DemonSnake_Ready_Red" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59031070" level="1" type="Modify-Ability-135"/>
+	<record alias="ME_BEF_B3_DemonSnake_Ready_End_Blue" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59031071" level="1" type="Modify-Ability-135"/>
+	<record alias="ME_BEF_B3_DemonSnake_Ready_End_Red" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59031072" level="1" type="Modify-Ability-135"/>
+	<record alias="ME_BEF_B3_DemonSnake_Hatedown_Icon" attribute-1="퀘스트-3" id="59031073" level="1" type="Modify-Ability-140"/>
+	<record alias="ME_BEF_B3_DemonSnake_Hatedown2_Icon" attribute-1="퀘스트-3" id="59031074" level="1" type="Modify-Ability-140"/>
+	<record alias="ME_BEF_B3_DemonSnake_Rage_Cond" attribute-1="퀘스트-3" id="59031075" level="1" type="Modify-Ability-138"/>
+	<record alias="ME_BEF_B3_DemonSnake_Blue_Break" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-parry" function-6="immune-debuff" id="59031076" level="1" type="Modify-Ability-135"/>
+	<record alias="ME_BEF_B3_DemonSnake_Red_Break" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-parry" function-6="immune-debuff" id="59031077" level="1" type="Modify-Ability-135"/>
+	<record alias="ME_BEF_B3_DemonSnake_Blue_BreakEnd" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-parry" function-6="immune-debuff" id="59031078" level="1" type="Modify-Ability-135"/>
+	<record alias="ME_BEF_B3_DemonSnake_Red_BreakEnd" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-parry" function-6="immune-debuff" id="59031079" level="1" type="Modify-Ability-135"/>
+	<record alias="ME_BEF_B3_GatlingGunWoman_IceBomb_sleepfreeze" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59031080" level="1" type="modify-ability-44"/>
+	<record alias="ME_BEF_B4_DemonChungGak_Punish_inhalation" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59031081" level="1" type="link"/>
+	<record alias="ME_BEF_B4_DemonChungGak_Punish_Down" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59031082" level="1" type="Modify-Ability-136"/>
+	<record alias="ME_BEF_B4_DemonChungGak_CatchThrow_inhalation" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59031083" level="1" type="link"/>
+	<record alias="ME_BEF_B4_DemonChungGak_Gaze_Buff" id="59031084" level="1" type="Modify-Ability-139"/>
+	<record alias="ME_BEF_B4_DemonChungGak_Gaze_Kneel" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59031085" level="1" type="Modify-Ability-139"/>
+	<record alias="ME_BEF_B4_DemonChungGak_Falling_Thorn_Start" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59031086" level="1" type="Modify-Ability-139"/>
+	<record alias="ME_BEF_B4_DemonChungGak_Falling_Thorn_End" attribute-1="퀘스트-3" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59031087" level="1" type="kneel"/>
+	<record alias="ME_BEF_B4_DemonChungGak_SelfHeal_heal" attribute-1="퀘스트-3" id="59031088" level="1" type="hp-heal"/>
+	<record alias="ME_BEF_B4_DemonChungGak_SpeedRush_Parry" attribute-1="퀘스트-3" function-1="block-parry" function-2="block-dodge" function-3="block-skill" function-4="block-move" id="59031089" level="1" type="stun"/>
+	<record alias="ME_BEF_B4_DemonChungGak_SpeedRush_Finish" attribute-1="퀘스트-3" function-1="block-parry" function-2="block-dodge" function-3="block-skill" function-4="block-move" id="59031090" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_BEF_B4_DemonChungGak_ArmorThornRush_Parry" attribute-1="퀘스트-3" function-1="block-parry" function-2="block-dodge" function-3="block-skill" function-4="block-move" id="59031091" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_BEF_B4_DemonChungGak_ArmorThornRush_Finish" attribute-1="퀘스트-3" function-1="block-parry" function-2="block-dodge" function-3="block-skill" function-4="block-move" id="59031092" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_BEF_B4_DemonChungGak_Kneel_Loop_Show" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59031093" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_BEF_B4_DemonChungGak_DemonBuff" id="59031094" level="1" type="Modify-Ability-173"/>
+	<record alias="ME_BEF_B4_DemonChungGak_DemonDOT" id="59031095" level="1" type="interval-hp-damage"/>
+	<record alias="ME_BEF_B4_DemonChungGak_StackPoison" id="59031096" level="1" type="poison"/>
+	<record alias="ME_BEF_B4_DemonChungGak_StackPoison_Explosion" id="59031097" level="1" type="poison-explosion"/>
+	<record alias="ME_BEF_B4_DemonChungGak_StackPoison_6P" id="59031098" level="1" type="poison"/>
+	<record alias="ME_BEF_B4_DemonChungGak_ThornExplosion_DOT" id="59031099" level="1" type="interval-hp-damage"/>
+	<record alias="ME_BEF_B4_DemonChungGak_ThornDisappear" attribute-1="퀘스트-3" id="59031100" level="2" type="Modify-Ability-138"/>
+	<record alias="ME_BEF_B4_DemonChungGak_ThornBuff" attribute-1="퀘스트-3" id="59031101" level="1" type="Modify-Ability-135"/>
+	<record alias="ME_BEF_B4_Dummy_Smokescreen" id="59031102" level="1" type="smokescreen"/>
+	<record alias="ME_BEF_B4_Dummy_MurkyVaporization_Flag" id="59031103" level="1" type="Modify-Ability-140"/>
+	<record alias="ME_BEF_B4_Dummy_MurkyVaporization_Heal" id="59031104" level="1" type="hp-heal"/>
+	<record alias="ME_BEF_B4_Dummy_Murky_SpeedDown" attribute-1="감속" function-1="block-hyper" id="59031105" level="1" type="Modify-Ability-32"/>
+	<record alias="ME_BEF_B4_Dummy_Murky_Puddle1" attribute-1="퀘스트-3" id="59031106" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_BEF_B4_Dummy_Murky_Puddle2" attribute-1="퀘스트-3" id="59031107" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_BEF_B4_Dummy_Murky_Puddle3" attribute-1="퀘스트-3" id="59031108" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_BEF_B4_Dummy_Murky_Green_Show" attribute-1="퀘스트-3" id="59031109" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_BEF_B4_Dummy_Murky_Red_Show" attribute-1="퀘스트-3" id="59031110" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_BEF_B4_BonePrison_JailFist_Capture" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="immune-debuff" id="59031111" level="1" type="Modify-Ability-72"/>
+	<record alias="ME_BEF_B4_UnbalanceZombieB_LongDistanceHeal_Heal" attribute-1="퀘스트-3" id="59031112" level="1" type="hp-heal"/>
+	<record alias="ME_BEF_B4_UnbalanceZombieB_Air" attribute-1="공중" attribute-2="퀘스트-3" attribute-3="보스-1" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59031113" level="1" type="midair-1"/>
+	<record alias="ME_BEF_B4_UnbalanceZombieB_AirDown" attribute-1="다운" attribute-2="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59031114" level="1" type="down"/>
+	<record alias="ME_BEF_B4_UnbalanceZombieB_Immune_Buff" attribute-1="퀘스트-3" function-1="immune-damage" id="59031115" level="1" type="modify-ability-172"/>
+	<record alias="ME_BEF_B5_HellZone_DeathThunder_Cast" id="59031116" level="1" type="Modify-Ability-172"/>
+	<record alias="ME_BEF_B5_HellZone_DeathThunder_Exec" id="59031117" level="1" type="instantaneous-death"/>
+	<record alias="ME_BEF_B5_HellZone_PVP_PC_Buff" id="59031118" level="1" type="Modify-Ability-173"/>
+	<record alias="ME_BEF_B5_HellZone_PVP_PC_Buff2" id="59031119" level="1" type="Modify-Ability-135"/>
+	<record alias="ME_BEF_B5_HellZone_PVP_PC_Buff3" id="59031120" level="1" type="Modify-Ability-136"/>
+	<record alias="ME_BEF_B4_UnbalanceZombieB_Defensive_Debuff" attribute-1="퀘스트-3" id="59031121" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_BEF_B4_UnbalanceZombieB_Fever_Check" attribute-1="퀘스트-3" id="59031122" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_BEF_B4_UnbalanceZombieB_FeverTime" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59031123" level="1" type="kneel"/>
+	<record alias="ME_BEF_B4_UnbalanceZombieB_Fever_Check2" attribute-1="퀘스트-3" id="59031124" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_BEF_B4_UnbalanceZombieB_FeverTime2" attribute-1="퀘스트-3" id="59031125" level="1" type="Modify-Ability-72"/>
+	<record alias="ME_BEF_B4_UnbalanceZombieB_FeverTime_SPHeal" attribute-1="치유" id="59031126" level="1" type="sp-heal"/>
+	<record alias="ME_BEF_B4_UnbalanceZombieB_FeverTime_Buff" id="59031127" level="1" type="Modify-Ability-135"/>
+	<record alias="ME_BEF_B5_HellZone_Respawn_Debuff" id="59031128" level="1" type="Modify-Ability-140"/>
+	<record alias="ME_BEF_B4_DemonChungGak_HPendbuff" id="59031129" level="1" type="Modify-Ability-136"/>
+	<record alias="ME_BEF_B5_HellZone_DemonNPC_Buff_Icon" id="59031130" level="1" type="modify-ability-132"/>
+	<record alias="ME_BEF_B4_DemonChungGak_Kneel_Show" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="immune-debuff" function-6="immune-damage" id="59031131" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_BEF_B4_DemonChungGak_Kneel_Show_End" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="immune-debuff" function-6="immune-damage" id="59031132" level="2" type="Modify-Ability-70"/>
+	<record alias="ME_BEF_B6_Dummy_Meteofall_sim_Signal" attribute-1="퀘스트-1" id="59031133" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_BEF_B5_HellZone_PVP_Refine" id="59031134" level="1" type="Modify-Ability-138"/>
+	<record alias="ME_BEF_B4_DemonChungGak_Gadget1" attribute-1="보스대쉬" id="59031135" level="1" type="Modify-Ability-132"/>
+	<record alias="ME_BEF_B4_DemonChungGak_Gadget2" id="59031136" level="1" type="Modify-Ability-133"/>
+	<record alias="ME_ID2_Common_Force_Damage_50" id="59031137" level="1" type="force-attack"/>
+	<record alias="ME_ID2_Common_Force_Damage_60" id="59031138" level="1" type="force-attack"/>
+	<record alias="ME_ID2_Common_Melee_Damage_50" id="59031139" level="1" type="melee-physical-attack"/>
+	<record alias="ME_ID2_Common_Melee_Damage_60" id="59031140" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEF_B4_DemonChungGak_DemonDOT_6P" id="59031141" level="1" type="interval-hp-damage"/>
+	<record alias="ME_BEF_B6_Dummy_Meteofall_sim_Yulsa_knockback" attribute-1="행동불가" attribute-2="넉백" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59031142" level="1" type="knockback"/>
+	<record alias="ME_BEF_B6_UnbalanceZombie_Capture_Yulsa_R2C" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59031143" level="1" type="recall-to-caster"/>
+	<record alias="ME_BEF_B6_UnbalanceZombie_Capture_Yulsa_link" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59031144" level="1" type="link"/>
+	<record alias="ME_BEF_B5_HellZone_HP_Heal" id="59031145" level="2" type="interval-hp-heal"/>
+	<record alias="ME_ID2_Common_Force_Damage_10" id="59031146" level="1" type="force-attack"/>
+	<record alias="ME_ID2_Common_Force_Damage_20" id="59031147" level="1" type="force-attack"/>
+	<record alias="ME_ID2_Common_Force_Damage_30" id="59031148" level="1" type="force-attack"/>
+	<record alias="ME_ID2_Common_Force_Damage_40" id="59031149" level="1" type="force-attack"/>
+	<record alias="ME_ID2_Common_Melee_Damage_10" id="59031150" level="1" type="melee-physical-attack"/>
+	<record alias="ME_ID2_Common_Melee_Damage_20" id="59031151" level="1" type="melee-physical-attack"/>
+	<record alias="ME_ID2_Common_Melee_Damage_30" id="59031152" level="1" type="melee-physical-attack"/>
+	<record alias="ME_ID2_Common_Melee_Damage_40" id="59031153" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEF_B2_Zakan_Armdisappear" attribute-1="퀘스트-3" id="59031200" level="2" type="Modify-Ability-138"/>
+	<record alias="ME_BEF_B2_Zakan_Magi_Explosion" id="59031201" level="1" type="interval-hp-damage"/>
+	<record alias="ME_BEF_B2_Zakan_Magi_DOT" id="59031202" level="1" type="interval-hp-damage"/>
+	<record alias="ME_BEF_B2_Zakan_PC_Magi_Tester" id="59031203" level="1" type="Modify-Ability-139"/>
+	<record alias="ME_BEF_B2_Zakan_PC_Magi_Overcome" id="59031204" level="1" type="Modify-Ability-140"/>
+	<record alias="ME_BEF_B2_Zakan_Magi_Grab" attribute-1="퀘스트-3" id="59031205" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_BEF_B2_Zakan_Magi_Grab_Easy" attribute-1="퀘스트-3" id="59031223" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_BEF_B2_Zakan_Magi_Grab_EndDamage" attribute-1="퀘스트-3" id="59031206" level="1" type="hp-damage"/>
+	<record alias="ME_BEF_B2_Zakan_Magi_Grab_EndDamage_Easy" attribute-1="퀘스트-3" id="59031221" level="1" type="hp-damage"/>
+	<record alias="ME_BEF_B2_Zakan_PC_Magi_Overcome_Buff" id="59031207" level="1" type="Modify-Ability-136"/>
+	<record alias="ME_BEF_B2_Zakan_PC_Magi_Bleeding" id="59031208" level="1" type="interval-hp-damage"/>
+	<record alias="ME_BEF_B2_Zakan_PC_Magi_Bleeding_Easy" id="59031222" level="1" type="interval-hp-damage"/>
+	<record alias="ME_BEF_B2_Zakan_PC_Air" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59031209" level="1" type="midair-1"/>
+	<record alias="ME_BEF_B2_ZaKan_BlackWind_Tumbling" id="59031210" level="1" type="tumbling"/>
+	<record alias="ME_BEF_B2_ZaKan_ShadowWalk_back_tumbling" function-1="immune-damage" function-2="immune-debuff" id="59031211" level="1" type="tumbling"/>
+	<record alias="ME_BEF_B2_ZaKan_NAtk1_fast_Condition" attribute-1="퀘스트-3" id="59031212" level="1" type="Modify-Ability-139"/>
+	<record alias="ME_BEF_B2_ZaKan_SpellSuction_Pull" attribute-1="위치바꾸기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59031213" level="1" type="knockback"/>
+	<record alias="ME_BEF_B2_ZaKan_SpellSuction_Pull_Kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59031214" level="1" type="kneel"/>
+	<record alias="ME_BEF_B2_ZaKan_SpellSuction_heal" attribute-1="퀘스트-3" id="59031215" level="1" type="hp-heal"/>
+	<record alias="ME_BEF_B2_Zakan_PC_Magi_Overcome_Regen" id="59031216" level="1" type="Modify-Ability-133"/>
+	<record alias="ME_BEF_B2_Zakan_PC_Magi_PoisonExplosion" id="59031217" level="1" type="poison-explosion"/>
+	<record alias="ME_BEF_B2_Zakan_PC_Magi_Poison" id="59031218" level="1" type="poison"/>
+	<record alias="ME_BEF_B2_ZaKan_SpellExplosion_MoveBlock" attribute-1="이동불가" attribute-2="보스-2" function-1="block-move" function-2="block-rotate" id="59031219" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_BEF_B2_ZaKan_SpellSuction_Immune" attribute-1="퀘스트-3" function-1="immune-debuff" id="59031220" level="1" type="Modify-Ability-4"/>
+	<record alias="ME_BEF_B7_Buka_PC_Punish" id="59031300" level="1" type="Modify-Ability-132"/>
+	<record alias="ME_BEF_B7_Buka_PC_Judge" id="59031301" level="1" type="Modify-Ability-133"/>
+	<record alias="ME_BEF_B7_Buka_PowerShield" attribute-1="퀘스트-3" id="59031302" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_BEF_B7_Buka_Break_Vocal" attribute-1="퀘스트-3" attribute-2="보스-1" id="59031303" level="1" type="Modify-Ability-138"/>
+	<record alias="ME_BEF_B7_Buka_Break_Shoulder" attribute-1="퀘스트-3" attribute-2="보스-2" id="59031304" level="1" type="Modify-Ability-139"/>
+	<record alias="ME_BEF_B7_Buka_Break_Legs" attribute-1="퀘스트-3" attribute-2="보스-3" id="59031305" level="1" type="Modify-Ability-140"/>
+	<record alias="ME_BEF_B7_Buka_Break_Osteoporosis" attribute-1="퀘스트-3" attribute-2="보스-1" attribute-3="보스-2" attribute-4="보스-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59031306" level="1" type="kneel"/>
+	<record alias="ME_BEF_B7_Buka_Break_Osteoporosis_Aftershock" attribute-1="퀘스트-3" attribute-2="보스-1" attribute-3="보스-2" attribute-4="보스-3" id="59031307" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_BEF_B1_MaGolKa_Buffwave_buff1" id="59031320" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_BEF_B1_MaGolKa_Buffwave_buff2" id="59031321" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_BEF_B1_MaGolKa_SP_Trans_buff" attribute-1="퀘스트-3" id="59031322" level="1" type="Modify-Ability-72"/>
+	<record alias="ME_BEF_B1_MaGolKa_IceFireMable_Sound" attribute-1="퀘스트-3" id="59031323" level="1" type="Modify-Ability-132"/>
+	<record alias="ME_BEF_B3_DemonSnake_Line_MoveBlock" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="59031324" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_BEF_B1_MaGolKa_Poison_bleeding" attribute-1="독" id="59031325" level="9" type="bleeding"/>
+	<record alias="ME_BEF_B1_Common_DamageShield" id="59031326" level="1" type="Modify-Ability-173"/>
+	<record alias="ME_BEF_B1_Common_DamageShield2" id="59031327" level="1" type="Modify-Ability-173"/>
+	<record alias="ME_BEF_B1_Common_DamageShield_Damage" id="59031328" level="1" type="force-attack"/>
+	<record alias="ME_BEF_B1_Common_DamageShield_Damage2" id="59031329" level="1" type="force-attack"/>
+	<record alias="ME_BEF_B1_MaGolKa_IceFireMable_fastfreezing" attribute-1="행동불가" attribute-2="얼음" attribute-3="얼음감옥" function-1="immune-damage" function-2="immune-debuff" function-3="block-move" function-4="block-rotate" function-5="block-skill" id="59031330" level="1" type="fast-freezing"/>
+	<record alias="ME_BEF_B1_MaGolKa_SP_Trans_Heal" attribute-1="퀘스트-3" id="59031331" level="1" type="hp-heal"/>
+	<record alias="ME_BEF_B7_Buka_Ground_Sound" attribute-1="퀘스트-3" id="59031332" level="1" type="Modify-Ability-132"/>
+	<record alias="ME_BEF_N2_Named_HeukRyongGyo_Mark_Sound" attribute-1="퀘스트-3" id="59031333" level="1" type="Modify-Ability-132"/>
+	<record alias="ME_BEF_B7_Buka_PC_fastfreezing" attribute-1="보스-3" function-1="immune-damage" function-2="immune-debuff" function-3="block-move" function-4="block-rotate" function-5="block-skill" id="59031334" level="1" type="Modify-Ability-72"/>
+	<record alias="ME_BEF_B7_Buka_PC_embers" attribute-1="보스-2" id="59031335" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_BEF_B7_Buka_PC_ashes" id="59031336" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_BEF_B7_Buka_PC_fastfreezing_Buff" id="59031337" level="1" type="Modify-Ability-136"/>
+	<record alias="MH_MS3_B5_Soyangsang_EightPike_Finish" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" id="59032830" level="1" type="Modify-Ability-70"/>
+	<record alias="MH_MS3_B5_Soyangsang_Purler_inhalation" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59032831" level="1" type="link"/>
+	<record alias="MH_MS3_B5_Soyangsang_EightPike_bounce" attribute-1="퀘스트-3" attribute-2="보스-1" function-1="front-bounce" function-2="back-bounce" id="59032832" level="1" type="Modify-Ability-10"/>
+	<record alias="MH_MS3_B5_Soyangsang_EightPike_Parry" attribute-1="퀘스트-3" function-1="block-parry" function-2="block-dodge" function-3="block-skill" function-4="block-move" id="59032833" level="1" type="stun"/>
+	<record alias="MH_MS3_B5_Soyangsang_Catch_inhalation" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59032834" level="1" type="link"/>
+	<record alias="MH_MS3_B5_Soyangsang_Throw_inhalation" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59032835" level="1" type="link"/>
+	<record alias="MH_MS3_B5_Soyangsang_Throw_Knockback_Boss" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59032836" level="1" type="knockback"/>
+	<record alias="MH_MS3_B5_Soyangsang_Throw_Knockback_End" attribute-1="다운" attribute-2="행동불가" attribute-3="혼절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59032837" level="1" type="swoon"/>
+	<record alias="MH_MS3_B5_Soyangsang_PowerUp" attribute-1="퀘스트-3" attribute-2="보스-2" function-1="immune-damage" function-2="immune-debuff" id="59032838" level="2" type="Modify-Ability-139"/>
+	<record alias="MH_MS3_B5_Soyangsang_Fury_Cond" attribute-1="퀘스트-3" function-1="immune-debuff" id="59032839" level="1" type="Modify-Ability-139"/>
+	<record alias="MH_MS3_B5_Soyangsang_PowerUp_passive" attribute-1="퀘스트-3" id="59032840" level="1" type="Modify-Ability-140"/>
+	<record alias="MH_MS3_B5_Soyangsang_EightPike_bounce_dispel" attribute-1="퀘스트-3" id="59032841" level="1" type="dispel-type"/>
+	<record alias="MH_MS3_B5_Soyangsang_EightPike_bounce_block" attribute-1="퀘스트-3" id="59032842" level="1" type="Modify-Ability-138"/>
+	<record alias="MH_MS3_B5_Soyangsang_Purler_DM" id="59032843" level="1" type="Modify-Ability-135"/>
+	<record alias="MH_MS3_B5_Soyangsang_Purler_DM2" id="59032844" level="1" type="Modify-Ability-72"/>
+	<record alias="MH_MS3_B5_Soyangsang_EightPike_Tumbling" id="59032845" level="1" type="tumbling"/>
+	<record alias="MH_MS3_B5_Soyangsang_BackHack_Wave_DOT" id="59032846" level="1" type="interval-hp-damage"/>
+	<record alias="MH_MS3_B5_Soyangsang_Abaddon_SpeedDown" attribute-1="감속" function-1="block-hyper" id="59032847" level="1" type="Modify-Ability-32"/>
+	<record alias="MH_MS3_B2_Warlock_RangeMoveBlock_Dashblock" attribute-1="대시불가" function-1="block-hyper" id="59049000" level="1" type="dash-block"/>
+	<record alias="MH_MS3_B2_Warlock_RangeMoveBlock_MoveBlock" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="59049001" level="1" type="Modify-Ability-69"/>
+	<record alias="MH_MS3_B2_Warlock_Counter_Defence" function-1="block-dodge" function-2="block-parry" function-3="front-perfect-parry" id="59049002" level="1" type="defence"/>
+	<record alias="ME_ID2_Common_Air_Long" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59049003" level="1" type="midair-1"/>
+	<record alias="MH_MS3_B2_Warlock_Talisman_Show" id="59049004" level="1" type="Modify-Ability-136"/>
+	<record alias="MH_MS3_B2_Warlock_Summoned_SoulMask_PowerUp" attribute-1="퀘스트-3" id="59049005" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_ID2_Common_Percent_Damage_100_NoMassage" id="59049006" level="1" type="hp-damage"/>
+	<record alias="ME_ID2_Common_Catch_Extend_Link" attribute-1="흡공" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59049007" level="1" type="extend-link"/>
+	<record alias="ME_ID2_Common_InhalationCatch_Extend_Link" attribute-1="흡공" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59049008" level="1" type="extend-link"/>
+	<record alias="ME_MS3_B4_Fatman_Immune" attribute-1="퀘스트-3" function-1="immune-damage" function-2="immune-debuff" id="59049500" level="1" type="Modify-Ability-172"/>
+	<record alias="ME_MS3_B4_Fatman_GoldWeb" attribute-1="얼어붙음" id="59049501" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_MS3_B4_Fatman_GoldStatue" attribute-1="행동불가" function-1="immune-damage" function-2="immune-debuff" function-3="block-move" function-4="block-rotate" function-5="block-skill" id="59049502" level="1" type="Modify-Ability-140"/>
+	<record alias="ME_MS3_B4_Fatman_GoldGloss" attribute-1="얼어붙음" id="59049503" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_MS3_B4_Fatman_Invincible_Gold" attribute-1="퀘스트-3" id="59049504" level="1" type="Modify-Ability-140"/>
+	<record alias="ME_MS3_B4_Fatman_SilverWeb" attribute-1="멍해짐" id="59049505" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_MS3_B4_Fatman_SilverStatue" attribute-1="행동불가" function-1="immune-damage" function-2="immune-debuff" function-3="block-move" function-4="block-rotate" function-5="block-skill" id="59049506" level="1" type="Modify-Ability-139"/>
+	<record alias="ME_MS3_B4_Fatman_SilverGloss" attribute-1="멍해짐" id="59049507" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_MS3_B4_Fatman_Invincible_Silver" attribute-1="퀘스트-3" id="59049508" level="1" type="Modify-Ability-139"/>
+	<record alias="ME_MS3_B4_Fatman_Choke_inhalation" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59049509" level="1" type="link"/>
+	<record alias="MH_MS3_B1_Assassin_BackStep_tumbling" function-1="immune-damage" function-2="immune-debuff" id="59049510" level="1" type="tumbling"/>
+	<record alias="MH_MS3_B1_Assassin_DetectHide" id="59049511" level="1" type="detect-hiding"/>
+</table>

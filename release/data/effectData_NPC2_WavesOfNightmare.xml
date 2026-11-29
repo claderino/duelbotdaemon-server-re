@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="effect" version="0.237">
+	<record alias="MH_BEG_R0_Common_None_Explosion_Die_Show" id="59030010" level="1" type="hp-damage"/>
+	<record alias="MH_BEG_R0_Common_None_SelfDie" id="59030011" level="1" type="hp-damage"/>
+	<record alias="ME_BEE_B1_FireGorillaA_None_Attack_Flag" attribute-1="멍해짐" id="59027000" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_BEE_B1_FireGorillaA_None_SpHeal" id="59027001" level="1" type="sp-heal"/>
+	<record alias="ME_BEE_B1_FireGorillaA_None_SPDamage" id="59027002" level="1" type="sp-damage"/>
+	<record alias="ME_BEE_B1_FireGorillaA_None_TakgiDebuff" attribute-1="감속" attribute-2="보스-1" function-1="block-hyper" id="59027003" level="1" type="interval-hp-damage"/>
+	<record alias="ME_BEE_B1_FireGorillaA_None_TakgiDebuff_DispelShow" id="59027004" level="1" type="Modify-ability-139"/>
+	<record alias="ME_BEE_B1_FireGorillaA_None_TakgiPrison_PC" attribute-1="이동불가" function-1="block-move" id="59027005" level="1" type="Modify-ability-140"/>
+	<record alias="ME_BEE_B1_FireGorillaA_None_TakgiPrison_kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59027006" level="1" type="kneel"/>
+	<record alias="ME_BEE_B1_FireGorillaA_None_TakgiDebuff_Dispel" id="59027007" level="1" type="dispel-type"/>
+	<record alias="ME_BEE_B1_FireGorillaA_None_Immune_Gadget" id="59027008" level="1" type="Modify-Ability-135"/>
+	<record alias="ME_BEE_B1_FireGorillaA_None_TakgiPrison_NPC" function-1="block-move" id="59027011" level="1" type="interval-hp-damage"/>
+	<record alias="ME_BEE_B1_FireGorillaA_None_TakgiPrison_kneel_NPC" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59027012" level="1" type="kneel"/>
+	<record alias="ME_BEE_B1_FireGorillaA_None_TakgiPrison_Dispel" id="59027013" level="1" type="dispel-type"/>
+	<record alias="ME_BEE_B1_FireGorillaA_None_Laser_Rotate_block" function-1="block-move" function-2="block-rotate" id="59027061" level="1" type="Modify-Ability-1"/>
+	<record alias="ME_BEE_B1_FireGorillaA_None_Explosion_Pull" attribute-1="행동불가" attribute-2="넉백" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-bounce" function-5="block-parry" id="59027101" level="1" type="recall-to-caster"/>
+	<record alias="ME_BEE_B1_FireGorillaA_None_Explosion_Pull_kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59027102" level="1" type="kneel"/>
+	<record alias="ME_BEE_B1_FireGorillaA_None_Explosion_Pull_NPC" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-bounce" function-5="block-parry" id="59027103" level="1" type="recall-to-caster"/>
+	<record alias="ME_BEE_B1_FireGorillaA_None_Explosion_Pull_kneel_NPC" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59027104" level="1" type="kneel"/>
+	<record alias="ME_BEE_B1_FireGorillaA_None_FlameShock_Knockback2M" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59027120" level="1" type="knockback"/>
+	<record alias="ME_BEE_B1_FireGorillaA_None_Burrow_Show" id="59027160" level="1" type="Modify-ability-140"/>
+	<record alias="ME_BEE_B1_FireGorillaA_None_Victim" attribute-1="얼어붙음" id="59027170" level="1" type="Modify-Ability-72"/>
+	<record alias="ME_BEE_B1_FireGorillaA_None_Victim2" attribute-1="얼어붙음" id="59027171" level="1" type="Modify-Ability-72"/>
+	<record alias="ME_BEE_B1_FireGorillaA_None_Victim_Dispel" id="59027172" level="1" type="dispel-type"/>
+	<record alias="ME_BEE_B1_FireGorillaA_None_Victim_Signal" attribute-1="이동불가" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" id="59027174" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_BEE_B1_FireGorillaA_None_CatchThrow2_Link" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59027176" level="1" type="link"/>
+	<record alias="ME_BEE_B1_FireGorillaA_None_TakgiHole_Q3" attribute-1="퀘스트-3" id="59027180" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_BEE_B1_DarkAura_None_SpawnZoneSignal_Show" id="59027210" level="1" type="modify-ability-69"/>
+	<record alias="ME_BEE_B1_DarkAura_None_SpawnZoneSignal_dispel" attribute-1="퀘스트-3" id="59027211" level="1" type="dispel-type"/>
+	<record alias="ME_BEE_N1_Totem_None_FireGround_Defend" id="59027600" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_BEE_N1_Totem_None_FireGround_embers" attribute-1="불" id="59027601" level="1" type="embers"/>
+	<record alias="ME_BEE_N1_Totem_None_FireGround_embers_explo" id="59027602" level="1" type="hp-damage"/>
+	<record alias="MH_BEE_R0_Common_SelfRevival" function-1="immune-debuff" function-2="immune-damage" function-3="block-move" function-4="block-rotate" function-5="block-skill" function-6="block-dodge" function-7="block-bounce" function-8="block-parry" id="59027645" level="1" type="interval-hp-heal"/>
+	<record alias="MH_BEE_R0_Common_SelfRevival_End" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59027646" level="1" type="Modify-Ability-69"/>
+	<record alias="MH_BEE_R0_Common_SelfRevival_Captain" attribute-1="퀘스트-3" function-1="immune-debuff" function-2="immune-damage" function-3="block-move" function-4="block-rotate" function-5="block-skill" function-6="block-dodge" function-7="block-bounce" function-8="block-parry" id="59027647" level="1" type="interval-hp-heal"/>
+	<record alias="MH_BEE_R0_Common_SelfRevival_End_Captain" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59027648" level="1" type="Modify-Ability-69"/>
+	<record alias="MH_BEE_R0_Common_SelfRevival_Social" attribute-1="퀘스트-3" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59027649" level="1" type="Modify-Ability-69"/>
+	<record alias="MH_BEE_N1_Destroyer_Protection_RageChange_Provoke" id="59027650" level="1" type="provocation"/>
+	<record alias="ME_BEE_B1_Zombie_Immune_MoveBlock_SpeedDown" function-1="immune-debuff" id="59027681" level="1" type="Modify-Ability-4"/>
+	<record alias="ME_BEE_B1_Zombie_None_Provoke" id="59027682" level="1" type="provocation"/>
+	<record alias="ME_BEE_B1_Zombie_None_Q3" attribute-1="퀘스트-3" id="59027683" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_BEE_B1_Zombie_None_Explosion_Flag" attribute-1="멍해짐" id="59027684" level="1" type="Modify-ability-140"/>
+	<record alias="MH_BEE_R0_Common_None_HateSpread_damage" id="59027730" level="1" type="hp-damage"/>
+	<record alias="ME_BEE_R0_DemonShadowB_None_SelfDestruct_caster_damage" id="59027760" level="1" type="hp-damage"/>
+	<record alias="ME_BEE_R0_DemonShadowB_None_SelfDestruct_damage" id="59027761" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEE_R0_DemonShadowB_None_SelfDestruct_end" id="59027762" level="1" type="Modify-ability-132"/>
+	<record alias="ME_BEE_N1_DemonShadowB_None_SelfDestruct_Big_damage" id="59027770" level="1" type="melee-physical-attack"/>
+	<record alias="ME_BEE_N1_DemonShadowB_None_CountShow" id="59027771" level="1" type="Modify-ability-70"/>
+	<record alias="ME_BEE_R0_CrocodileSharkTribeDSorcerer_Buff" attribute-1="퀘스트-3" id="59027801" level="1" type="modify-ability-69"/>
+	<record alias="ME_BEE_R0_CrocodileSharkTribeDSorcerer_Buff2" attribute-1="퀘스트-3" id="59027802" level="1" type="modify-ability-70"/>
+	<record alias="ME_BEE_R0_CrocodileSharkTribeDSorcerer_Buff3" attribute-1="퀘스트-3" id="59027803" level="1" type="modify-ability-71"/>
+	<record alias="ME_BEE_R0_CrocodileSharkTribeDSorcerer_Heal1" attribute-1="회복" id="59027804" level="1" type="hp-heal"/>
+	<record alias="ME_BEE_R0_CrocodileSharkTribeDSorcerer_HealPower" id="59027805" level="1" type="modify-ability-72"/>
+	<record alias="ME_BEE_R0_CrocodileSharkTribeDSorcerer_Heal4" attribute-1="회복" id="59027806" level="1" type="hp-heal"/>
+	<record alias="ME_BEE_B2_UnbalanceZombie_None_CountShow_5" id="59027839" level="1" type="Modify-ability-70"/>
+	<record alias="ME_BEE_N1_DemonShadowCBig_None_Capture1_360_Link" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59027870" level="1" type="link"/>
+	<record alias="ME_BEE_B2_UnbalanceZombie_None_Fury_Damage" id="59027830" level="1" type="hp-damage"/>
+	<record alias="ME_BEE_B2_UnbalanceZombie_None_Fury_Damage2" id="59027831" level="1" type="hp-damage"/>
+	<record alias="ME_BEE_B2_UnbalanceZombie_None_Fury_Damage3" id="59027832" level="1" type="hp-damage"/>
+</table>

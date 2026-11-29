@@ -1,0 +1,6 @@
+$COMBOSKILL_INTERFACE_VERSION=1
+
+# AIAgent에서 사용하는 콤보 스킬 데이터 파일
+
+# Combo Skill Action
+# id	permit	description		tick:id, ...

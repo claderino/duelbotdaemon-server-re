@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="ItemSkill" version="0.10">
+	<record alias="ItemSkill_AS_SummonPoint_G1_Lv1_01" include-inheritance-skill="n" skill-id="25214" skill-variation-id-1="13" skill-variation-id-2="53" skill-variation-id-3="23" skill-variation-id-4="63"/>
+	<record alias="ItemSkill_AS_HeartStab_G1_Lv1_01" include-inheritance-skill="n" skill-id="25370"/>
+	<record alias="ItemSkill_AS_HeartStab_G1_Lv1_02" include-inheritance-skill="n" skill-id="25266"/>
+	<record alias="ItemSkill_AS_HeartStab_Hide_G1_Lv1_01" include-inheritance-skill="n" skill-id="25371"/>
+	<record alias="ItemSkill_AS_HeartStab_Hide_G1_Lv1_02" include-inheritance-skill="n" skill-id="25366"/>
+	<record alias="ItemSkill_AS_SummonPoint_G1_Lv2_01" include-inheritance-skill="n" skill-id="25214" skill-variation-id-1="13" skill-variation-id-2="53" skill-variation-id-3="23" skill-variation-id-4="63"/>
+	<record alias="ItemSkill_AS_HeartStab_G1_Lv2_01" include-inheritance-skill="n" skill-id="25370"/>
+	<record alias="ItemSkill_AS_HeartStab_G1_Lv2_02" include-inheritance-skill="n" skill-id="25266"/>
+	<record alias="ItemSkill_AS_HeartStab_Hide_G1_Lv2_01" include-inheritance-skill="n" skill-id="25371"/>
+	<record alias="ItemSkill_AS_HeartStab_Hide_G1_Lv2_02" include-inheritance-skill="n" skill-id="25366"/>
+	<record alias="ItemSkill_AS_SummonPoint_G1_Lv3_01" include-inheritance-skill="n" skill-id="25214" skill-variation-id-1="13" skill-variation-id-2="53" skill-variation-id-3="23" skill-variation-id-4="63"/>
+	<record alias="ItemSkill_AS_HeartStab_G1_Lv3_01" include-inheritance-skill="n" skill-id="25370"/>
+	<record alias="ItemSkill_AS_HeartStab_G1_Lv3_02" include-inheritance-skill="n" skill-id="25266"/>
+	<record alias="ItemSkill_AS_HeartStab_Hide_G1_Lv3_01" include-inheritance-skill="n" skill-id="25371"/>
+	<record alias="ItemSkill_AS_HeartStab_Hide_G1_Lv3_02" include-inheritance-skill="n" skill-id="25366"/>
+	<record alias="ItemSkill_AS_SummonPoint_G1_Lv4_01" include-inheritance-skill="n" skill-id="25214" skill-variation-id-1="13" skill-variation-id-2="53" skill-variation-id-3="23" skill-variation-id-4="63"/>
+	<record alias="ItemSkill_AS_HeartStab_G1_Lv4_01" include-inheritance-skill="n" skill-id="25370"/>
+	<record alias="ItemSkill_AS_HeartStab_G1_Lv4_02" include-inheritance-skill="n" skill-id="25266"/>
+	<record alias="ItemSkill_AS_HeartStab_Hide_G1_Lv4_01" include-inheritance-skill="n" skill-id="25371"/>
+	<record alias="ItemSkill_AS_HeartStab_Hide_G1_Lv4_02" include-inheritance-skill="n" skill-id="25366"/>
+	<record alias="ItemSkill_AS_PoisonBreath_G2_Lv1_01" include-inheritance-skill="y" skill-id="25012" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="21" skill-variation-id-4="22"/>
+	<record alias="ItemSkill_AS_LightningSlash_G2_Lv1_01" include-inheritance-skill="y" skill-id="25034" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_AS_LightningDagger_G2_Lv1_01" include-inheritance-skill="y" skill-id="25142" skill-variation-id-1="11" skill-variation-id-2="21"/>
+	<record alias="ItemSkill_AS_PoisonBreath_G2_Lv2_01" include-inheritance-skill="y" skill-id="25012" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="21" skill-variation-id-4="22"/>
+	<record alias="ItemSkill_AS_LightningSlash_G2_Lv2_01" include-inheritance-skill="y" skill-id="25034" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_AS_LightningDagger_G2_Lv2_01" include-inheritance-skill="y" skill-id="25142" skill-variation-id-1="11" skill-variation-id-2="21"/>
+	<record alias="ItemSkill_AS_PoisonBreath_G2_Lv3_01" include-inheritance-skill="y" skill-id="25012" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="21" skill-variation-id-4="22"/>
+	<record alias="ItemSkill_AS_LightningSlash_G2_Lv3_01" include-inheritance-skill="y" skill-id="25034" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_AS_LightningDagger_G2_Lv3_01" include-inheritance-skill="y" skill-id="25142" skill-variation-id-1="11" skill-variation-id-2="21"/>
+	<record alias="ItemSkill_AS_PoisonBreath_G2_Lv4_01" include-inheritance-skill="y" skill-id="25012" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="21" skill-variation-id-4="22"/>
+	<record alias="ItemSkill_AS_LightningSlash_G2_Lv4_01" include-inheritance-skill="y" skill-id="25034" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_AS_LightningDagger_G2_Lv4_01" include-inheritance-skill="y" skill-id="25142" skill-variation-id-1="11" skill-variation-id-2="21"/>
+	<record alias="ItemSkill_AS_Mine_S1_Lv1_01" include-inheritance-skill="y" skill-id="25006" skill-variation-id-1="13" skill-variation-id-2="23"/>
+	<record alias="ItemSkill_AS_Mine_S1_Lv1_02" include-inheritance-skill="y" skill-id="25006" skill-variation-id-1="11" skill-variation-id-2="21"/>
+	<record alias="ItemSkill_AS_PoisonBreath_S2_Lv1_01" include-inheritance-skill="y" skill-id="25012" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="21" skill-variation-id-4="22"/>
+	<record alias="ItemSkill_AS_HeartStab_S2_Lv1_01" include-inheritance-skill="y" skill-id="25003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_AS_LightningStab_S2_Lv1_01" include-inheritance-skill="y" skill-id="25034" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_AS_SideStep_S3_Lv1_01" include-inheritance-skill="y" skill-id="25024"/>
+	<record alias="ItemSkill_AS_BloodyStep_S4_Lv1_01" include-inheritance-skill="y" skill-id="25045"/>
+	<record alias="ItemSkill_AS_PoisonHeartStab_S5_Lv1_01" include-inheritance-skill="y" skill-id="25052"/>
+	<record alias="ItemSkill_AS_ShadowDrain_S6_Lv1_01" include-inheritance-skill="y" skill-id="25111" skill-variation-id-1="13" skill-variation-id-2="23"/>
+	<record alias="ItemSkill_AS_PoisonBreath_B1_Lv1_01" include-inheritance-skill="y" skill-id="25012" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="21" skill-variation-id-4="22"/>
+	<record alias="ItemSkill_AS_LightningSlash_B1_Lv1_01" include-inheritance-skill="y" skill-id="25034" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_AS_TimeBomb_B2_Lv1_01" include-inheritance-skill="y" skill-id="25128"/>
+	<record alias="ItemSkill_AS_HeartStab_B2_Lv1_01" include-inheritance-skill="y" skill-id="25103" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_AS_HeartStab_B2_Lv1_02" include-inheritance-skill="y" skill-id="25365"/>
+	<record alias="ItemSkill_AS_Mine_B3_Lv1_01" include-inheritance-skill="n" skill-id="25006" skill-variation-id-1="13" skill-variation-id-2="23"/>
+	<record alias="ItemSkill_AS_PoisonHeartStab_B3_Lv1_01" include-inheritance-skill="y" skill-id="25052"/>
+	<record alias="ItemSkill_AS_SummonPoint_B4_Lv1_01" include-inheritance-skill="n" skill-id="25214" skill-variation-id-1="13" skill-variation-id-2="53" skill-variation-id-3="23" skill-variation-id-4="63"/>
+	<record alias="ItemSkill_AS_HeartStab_B4_Lv4_01" include-inheritance-skill="y" skill-id="25103" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_AS_HeartStab_B4_Lv4_02" include-inheritance-skill="y" skill-id="25365"/>
+	<record alias="ItemSkill_AS_HeartStab_B4_Lv4_03" include-inheritance-skill="y" skill-id="25003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_AS_HeartStab_B4_Lv4_04" include-inheritance-skill="y" skill-id="25265"/>
+	<record alias="ItemSkill_AS_PoisonBreath_LB1_Lv1_01" include-inheritance-skill="y" skill-id="25012" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="21" skill-variation-id-4="22"/>
+	<record alias="ItemSkill_AS_HeartStab_LB1_Lv1_01" include-inheritance-skill="y" item-sim-skill="Assassin_Disturb_DarkStem_Lv1" skill-id="25003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_AS_HeartStab_LB1_Lv1_02" include-inheritance-skill="y" item-sim-skill="Assassin_Disturb_DarkStem_Lv1" skill-id="25265"/>
+	<record alias="ItemSkill_AS_TimeBomb_LB2_Lv1_01" include-inheritance-skill="y" skill-id="25128"/>
+	<record alias="ItemSkill_AS_HeartStab_LB2_Lv1_01" include-inheritance-skill="y" item-sim-skill="Assassin_Hide_LightningStem_Lv2" skill-id="25103" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="11" skill-variation-id-4="51"/>
+	<record alias="ItemSkill_AS_HeartStab_LB2_Lv1_02" include-inheritance-skill="y" item-sim-skill="Assassin_Hide_LightningStem_Lv2" skill-id="25365"/>
+	<record alias="ItemSkill_AS_HeartStab_RW2_Lv1_01" include-inheritance-skill="y" skill-id="25103" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_AS_HeartStab_RW2_Lv1_02" include-inheritance-skill="y" skill-id="25365"/>
+	<record alias="ItemSkill_AS_HeartStab_RW2_Lv1_03" include-inheritance-skill="y" skill-id="25003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_AS_HeartStab_RW2_Lv1_04" include-inheritance-skill="y" skill-id="25265"/>
+	<record alias="ItemSkill_AS_HeartStab_RW2_Lv2_01" include-inheritance-skill="y" skill-id="25103" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_AS_HeartStab_RW2_Lv2_02" include-inheritance-skill="y" skill-id="25365"/>
+	<record alias="ItemSkill_AS_HeartStab_RW2_Lv2_03" include-inheritance-skill="y" skill-id="25003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_AS_HeartStab_RW2_Lv2_04" include-inheritance-skill="y" skill-id="25265"/>
+	<record alias="ItemSkill_AS_HeartStab_RW2_Lv3_01" include-inheritance-skill="y" skill-id="25103" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_AS_HeartStab_RW2_Lv3_02" include-inheritance-skill="y" skill-id="25365"/>
+	<record alias="ItemSkill_AS_HeartStab_RW2_Lv3_03" include-inheritance-skill="y" skill-id="25003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_AS_HeartStab_RW2_Lv3_04" include-inheritance-skill="y" skill-id="25265"/>
+	<record alias="ItemSkill_AS_HeartStab_RW2_Lv4_01" include-inheritance-skill="y" skill-id="25103" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_AS_HeartStab_RW2_Lv4_02" include-inheritance-skill="y" skill-id="25365"/>
+	<record alias="ItemSkill_AS_HeartStab_RW2_Lv4_03" include-inheritance-skill="y" skill-id="25003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_AS_HeartStab_RW2_Lv4_04" include-inheritance-skill="y" skill-id="25265"/>
+	<record alias="ItemSkill_AS_HeartStab_RW2_Lv5_01" include-inheritance-skill="y" skill-id="25103" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_AS_HeartStab_RW2_Lv5_02" include-inheritance-skill="y" skill-id="25365"/>
+	<record alias="ItemSkill_AS_HeartStab_RW2_Lv5_03" include-inheritance-skill="y" skill-id="25003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_AS_HeartStab_RW2_Lv5_04" include-inheritance-skill="y" skill-id="25265"/>
+	<record alias="ItemSkill_AS_HeartStab_RW3_Lv1_01" include-inheritance-skill="y" skill-id="25103" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_AS_HeartStab_RW3_Lv1_02" include-inheritance-skill="y" skill-id="25365"/>
+	<record alias="ItemSkill_AS_HeartStab_RW3_Lv1_03" include-inheritance-skill="y" skill-id="25003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_AS_HeartStab_RW3_Lv1_04" include-inheritance-skill="y" skill-id="25265"/>
+	<record alias="ItemSkill_AS_HeartStab_RW3_Lv2_01" include-inheritance-skill="y" skill-id="25103" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_AS_HeartStab_RW3_Lv2_02" include-inheritance-skill="y" skill-id="25365"/>
+	<record alias="ItemSkill_AS_HeartStab_RW3_Lv2_03" include-inheritance-skill="y" skill-id="25003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_AS_HeartStab_RW3_Lv2_04" include-inheritance-skill="y" skill-id="25265"/>
+	<record alias="ItemSkill_AS_HeartStab_RW3_Lv3_01" include-inheritance-skill="y" skill-id="25103" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_AS_HeartStab_RW3_Lv3_02" include-inheritance-skill="y" skill-id="25365"/>
+	<record alias="ItemSkill_AS_HeartStab_RW3_Lv3_03" include-inheritance-skill="y" skill-id="25003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_AS_HeartStab_RW3_Lv3_04" include-inheritance-skill="y" skill-id="25265"/>
+	<record alias="ItemSkill_AS_HeartStab_RW3_Lv4_01" include-inheritance-skill="y" skill-id="25103" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_AS_HeartStab_RW3_Lv4_02" include-inheritance-skill="y" skill-id="25365"/>
+	<record alias="ItemSkill_AS_HeartStab_RW3_Lv4_03" include-inheritance-skill="y" skill-id="25003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_AS_HeartStab_RW3_Lv4_04" include-inheritance-skill="y" skill-id="25265"/>
+	<record alias="ItemSkill_AS_HeartStab_RW3_Lv5_01" include-inheritance-skill="y" skill-id="25103" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_AS_HeartStab_RW3_Lv5_02" include-inheritance-skill="y" skill-id="25365"/>
+	<record alias="ItemSkill_AS_HeartStab_RW3_Lv5_03" include-inheritance-skill="y" skill-id="25003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_AS_HeartStab_RW3_Lv5_04" include-inheritance-skill="y" skill-id="25265"/>
+	<record alias="ItemSkill_AS_Mine_LS1_Lv1_01" include-inheritance-skill="y" skill-id="25006" skill-variation-id-1="13" skill-variation-id-2="23"/>
+	<record alias="ItemSkill_AS_Mine_LS1_Lv1_02" include-inheritance-skill="y" skill-id="25006" skill-variation-id-1="11" skill-variation-id-2="21"/>
+	<record alias="ItemSkill_AS_PoisonBreath_LS2_Lv1_01" include-inheritance-skill="y" skill-id="25012" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="21" skill-variation-id-4="22"/>
+	<record alias="ItemSkill_AS_HeartStab_LS2_Lv1_01" include-inheritance-skill="y" skill-id="25003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_AS_LightningStab_LS2_Lv1_01" include-inheritance-skill="y" skill-id="25034" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_AS_SideStep_LS3_Lv1_01" include-inheritance-skill="y" skill-id="25024"/>
+	<record alias="ItemSkill_AS_BloodyStep_LS4_Lv1_01" include-inheritance-skill="y" skill-id="25045"/>
+	<record alias="ItemSkill_AS_PoisonHeartStab_LS5_Lv1_01" include-inheritance-skill="y" skill-id="25052"/>
+	<record alias="ItemSkill_AS_ShadowDrain_LS6_Lv1_01" include-inheritance-skill="y" skill-id="25111" skill-variation-id-1="13" skill-variation-id-2="23"/>
+	<record alias="ItemSkill_AS_SummonPoint_S7_Lv1_01" include-inheritance-skill="n" skill-id="25214" skill-variation-id-1="13" skill-variation-id-2="53" skill-variation-id-3="23" skill-variation-id-4="63"/>
+	<record alias="ItemSkill_AS_HeartStab_S7_Lv1_01" include-inheritance-skill="y" skill-id="25103" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_AS_HeartStab_S7_Lv1_02" include-inheritance-skill="y" skill-id="25365"/>
+	<record alias="ItemSkill_AS_HeartStab_S7_Lv1_03" include-inheritance-skill="y" skill-id="25003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_AS_HeartStab_S7_Lv1_04" include-inheritance-skill="y" skill-id="25265"/>
+	<record alias="ItemSkill_AS_SummonPoint_LS7_Lv1_01" include-inheritance-skill="n" skill-id="25214" skill-variation-id-1="13" skill-variation-id-2="53" skill-variation-id-3="23" skill-variation-id-4="63"/>
+	<record alias="ItemSkill_AS_HeartStab_LS7_Lv1_01" include-inheritance-skill="y" skill-id="25103" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_AS_HeartStab_LS7_Lv1_02" include-inheritance-skill="y" skill-id="25365"/>
+	<record alias="ItemSkill_AS_HeartStab_LS7_Lv1_03" include-inheritance-skill="y" skill-id="25003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_AS_HeartStab_LS7_Lv1_04" include-inheritance-skill="y" skill-id="25265"/>
+	<record alias="ItemSkill_AS_PoisonBreath_S8_Lv1_01" include-inheritance-skill="y" skill-id="25012" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="21" skill-variation-id-4="22"/>
+	<record alias="ItemSkill_AS_HeartStab_S8_Lv1_01" include-inheritance-skill="y" skill-id="25103" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_AS_HeartStab_S8_Lv1_02" include-inheritance-skill="y" skill-id="25365"/>
+	<record alias="ItemSkill_AS_HeartStab_S8_Lv1_03" include-inheritance-skill="y" skill-id="25003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_AS_HeartStab_S8_Lv1_04" include-inheritance-skill="y" skill-id="25265"/>
+	<record alias="ItemSkill_AS_PoisonBreath_LS8_Lv1_01" include-inheritance-skill="y" skill-id="25012" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="21" skill-variation-id-4="22"/>
+	<record alias="ItemSkill_AS_HeartStab_LS8_Lv1_01" include-inheritance-skill="y" skill-id="25103" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_AS_HeartStab_LS8_Lv1_02" include-inheritance-skill="y" skill-id="25365"/>
+	<record alias="ItemSkill_AS_HeartStab_LS8_Lv1_03" include-inheritance-skill="y" skill-id="25003" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_AS_HeartStab_LS8_Lv1_04" include-inheritance-skill="y" skill-id="25265"/>
+	<record alias="ItemSkill_AS_WoodBlock_G3_Lv1_01" include-inheritance-skill="n" skill-id="25005"/>
+	<record alias="ItemSkill_AS_HeartStab_G3_Lv1_01" include-inheritance-skill="n" skill-id="25370"/>
+	<record alias="ItemSkill_AS_HeartStab_G3_Lv1_02" include-inheritance-skill="n" skill-id="25266"/>
+	<record alias="ItemSkill_AS_HeartStab_G3_Lv1_03" include-inheritance-skill="n" skill-id="25371"/>
+	<record alias="ItemSkill_AS_HeartStab_G3_Lv1_04" include-inheritance-skill="n" skill-id="25366"/>
+	<record alias="ItemSkill_AS_WoodBlock_G3_Lv2_01" include-inheritance-skill="n" skill-id="25005"/>
+	<record alias="ItemSkill_AS_HeartStab_G3_Lv2_01" include-inheritance-skill="n" skill-id="25370"/>
+	<record alias="ItemSkill_AS_HeartStab_G3_Lv2_02" include-inheritance-skill="n" skill-id="25266"/>
+	<record alias="ItemSkill_AS_HeartStab_G3_Lv2_03" include-inheritance-skill="n" skill-id="25371"/>
+	<record alias="ItemSkill_AS_HeartStab_G3_Lv2_04" include-inheritance-skill="n" skill-id="25366"/>
+	<record alias="ItemSkill_AS_WoodBlock_G3_Lv3_01" include-inheritance-skill="n" skill-id="25005"/>
+	<record alias="ItemSkill_AS_HeartStab_G3_Lv3_01" include-inheritance-skill="n" skill-id="25370"/>
+	<record alias="ItemSkill_AS_HeartStab_G3_Lv3_02" include-inheritance-skill="n" skill-id="25266"/>
+	<record alias="ItemSkill_AS_HeartStab_G3_Lv3_03" include-inheritance-skill="n" skill-id="25371"/>
+	<record alias="ItemSkill_AS_HeartStab_G3_Lv3_04" include-inheritance-skill="n" skill-id="25366"/>
+	<record alias="ItemSkill_AS_WoodBlock_G3_Lv4_01" include-inheritance-skill="n" skill-id="25005"/>
+	<record alias="ItemSkill_AS_HeartStab_G3_Lv4_01" include-inheritance-skill="n" skill-id="25370"/>
+	<record alias="ItemSkill_AS_HeartStab_G3_Lv4_02" include-inheritance-skill="n" skill-id="25266"/>
+	<record alias="ItemSkill_AS_HeartStab_G3_Lv4_03" include-inheritance-skill="n" skill-id="25371"/>
+	<record alias="ItemSkill_AS_HeartStab_G3_Lv4_04" include-inheritance-skill="n" skill-id="25366"/>
+	<record alias="ItemSkill_AS_WoodBlock_G3_Lv5_01" include-inheritance-skill="n" skill-id="25005"/>
+	<record alias="ItemSkill_AS_HeartStab_G3_Lv5_01" include-inheritance-skill="n" skill-id="25370"/>
+	<record alias="ItemSkill_AS_HeartStab_G3_Lv5_02" include-inheritance-skill="n" skill-id="25266"/>
+	<record alias="ItemSkill_AS_HeartStab_G3_Lv5_03" include-inheritance-skill="n" skill-id="25371"/>
+	<record alias="ItemSkill_AS_HeartStab_G3_Lv5_04" include-inheritance-skill="n" skill-id="25366"/>
+	<record alias="ItemSkill_AS_SummonPoint_S9_Lv1_01" include-inheritance-skill="n" skill-id="25214" skill-variation-id-1="13" skill-variation-id-2="53" skill-variation-id-3="23" skill-variation-id-4="63"/>
+	<record alias="ItemSkill_AS_DarkSlash_S9_Lv1_01" include-inheritance-skill="y" skill-id="25034" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_AS_LightningDagger_S9_Lv1_01" include-inheritance-skill="y" skill-id="25142" skill-variation-id-1="11" skill-variation-id-2="21"/>
+	<record alias="ItemSkill_AS_PoisonSlash_S10_Lv1_01" include-inheritance-skill="y" skill-id="25007" skill-variation-id-1="13" skill-variation-id-2="53" skill-variation-id-3="23" skill-variation-id-4="63"/>
+</table>

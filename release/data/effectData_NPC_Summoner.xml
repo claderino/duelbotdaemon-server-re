@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="effect" version="0.237">
+	<record alias="MH_Summoned_Summon_Tackle_Lv1" id="55162001" type="force-attack"/>
+	<record alias="MH_Summoned_Summon_NormalAttack1_Lv1_Damage" id="55162011" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Summoned_Summon_TurningSlash_Lv1_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55162021" level="1" type="down"/>
+	<record alias="MH_Summoned_Summon_TurningSlash_Lv1_Damage" id="55162022" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Summoned_Summon_NormalAttack2_Lv1_Damage" id="55162041" type="force-attack"/>
+	<record alias="MH_Summoned_Summon_NormalAttack3_Lv1_Damage" id="55162051" type="force-attack"/>
+	<record alias="MH_Summoned_Summon_HammerImpact_Lv1_Damage" id="55162111" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Summoned_Summon_HammerImpact_Lv1_embers_explosion" id="55162112" level="1" type="embers-explosion"/>
+	<record alias="MH_Summoned_Summon_HammerImpact_Lv1_Stun" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="55162113" level="1" type="stun"/>
+	<record alias="MH_Summoned_Summon_BurningFist_Lv1_Damage" id="55162141" level="1" type="melee-physical-attack"/>
+	<record alias="MH_Summoned_Summon_BurningFist_Lv1_embers" attribute-1="불" id="55162142" level="1" type="embers"/>
+</table>

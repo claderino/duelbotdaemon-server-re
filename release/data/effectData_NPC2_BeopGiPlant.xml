@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="effect" version="0.237">
+	<record alias="ME_GWB_B2_IronBoxer_DeathAttack_Blue" attribute-1="보스-1" id="59050171" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_GWB_B2_IronBoxer_DeathAttack_Yellow" attribute-1="보스-2" id="59050172" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_GWB_B2_IronBoxer_DeathAttack_Red" attribute-1="보스-3" id="59050173" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_GWB_B2_IronBoxer_DeathAttack_Block" id="59050174" level="1" type="Modify-Ability-72"/>
+	<record alias="ME_GWB_B2_IronBoxer_Straight_Move1" attribute-1="퀘스트-3" id="59050176" level="1" type="tumbling"/>
+	<record alias="ME_GWB_B2_IronBoxer_Straight_Move2" attribute-1="퀘스트-3" id="59050177" level="1" type="tumbling"/>
+	<record alias="ME_GWB_B2_IronBoxer_DeathAttack_Blue_DOT" id="59050178" level="1" type="interval-hp-damage"/>
+	<record alias="ME_GWB_B2_IronBoxer_Shadow_buff" attribute-1="퀘스트-3" id="59050179" level="1" type="Modify-Ability-135"/>
+	<record alias="ME_GWB_B2_IronBoxer_Shadow_3Stack" attribute-1="퀘스트-3" id="59050180" level="1" type="Modify-Ability-136"/>
+	<record alias="ME_GWB_B2_IronBoxer_BossBarrier_Blue" attribute-1="퀘스트-3" function-1="immune-debuff" id="59050181" level="1" type="Modify-Ability-138"/>
+	<record alias="ME_GWB_B2_IronBoxer_BossBarrier_Yellow" attribute-1="퀘스트-3" function-1="immune-debuff" id="59050182" level="1" type="Modify-Ability-139"/>
+	<record alias="ME_GWB_B2_IronBoxer_BossBarrier_Red" attribute-1="퀘스트-3" function-1="immune-debuff" id="59050183" level="1" type="Modify-Ability-140"/>
+	<record alias="ME_GWB_B2_IronBoxer_BossBarrier_Blue_Stun" attribute-1="보스-1" function-1="block-move" function-2="block-rotate" function-3="block-dodge" id="59050184" level="1" type="knockback"/>
+	<record alias="ME_GWB_B2_IronBoxer_BossBarrier_Blue_Stun_damage" attribute-1="보스-1" id="59050185" level="1" type="force-attack"/>
+	<record alias="ME_GWB_B2_IronBoxer_BossBarrier_Yellow_Stun" attribute-1="보스-2" function-1="block-move" function-2="block-rotate" function-3="block-dodge" id="59050186" level="1" type="knockback"/>
+	<record alias="ME_GWB_B2_IronBoxer_BossBarrier_Yellow_Stun_damage" attribute-1="보스-2" id="59050187" level="1" type="force-attack"/>
+	<record alias="ME_GWB_B2_IronBoxer_BossBarrier_Red_Stun" attribute-1="보스-3" function-1="block-move" function-2="block-rotate" function-3="block-dodge" id="59050188" level="1" type="knockback"/>
+	<record alias="ME_GWB_B2_IronBoxer_BossBarrier_Red_Stun_damage" attribute-1="보스-3" id="59050189" level="1" type="force-attack"/>
+	<record alias="ME_GWB_B2_IronBoxer_Barrier_Blue_Dispel" attribute-1="퀘스트-3" id="59050190" level="1" type="Modify-Ability-132"/>
+	<record alias="ME_GWB_B2_IronBoxer_Barrier_Yellow_Dispel" attribute-1="퀘스트-3" id="59050191" level="1" type="Modify-Ability-172"/>
+	<record alias="ME_GWB_B2_IronBoxer_Barrier_Red_Dispel" attribute-1="퀘스트-3" id="59050192" level="1" type="Modify-Ability-173"/>
+	<record alias="ME_GWB_B2_IronBoxer_ShadowBarrier_Blue" attribute-1="퀘스트-3" id="59050193" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_GWB_B2_IronBoxer_ShadowBarrier_Yellow" attribute-1="퀘스트-3" id="59050194" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_GWB_B2_IronBoxer_ShadowBarrier_Red" attribute-1="퀘스트-3" id="59050195" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_GWB_B2_IronBoxer_BossBarrier_Power" attribute-1="퀘스트-3" id="59050196" level="1" type="Modify-Ability-133"/>
+	<record alias="ME_GWB_B2_IronBoxer_BossBarrier_Power2" attribute-1="퀘스트-3" id="59050197" level="2" type="Modify-Ability-133"/>
+	<record alias="ME_GWB_B2_IronBoxer_ShadowBarrier_BlueLight" attribute-1="퀘스트-3" function-1="immune-damage" function-2="immune-debuff" id="59050198" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_GWB_B2_IronBoxer_ShadowBarrier_YellowLight" attribute-1="퀘스트-3" function-1="immune-damage" function-2="immune-debuff" id="59050199" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_GWB_B2_IronBoxer_ShadowBarrier_RedLight" attribute-1="퀘스트-3" function-1="immune-damage" function-2="immune-debuff" id="59050200" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_GWB_B2_IronBoxer_ShadowBarrier_BluePower" attribute-1="퀘스트-3" id="59050201" level="1" type="Modify-Ability-138"/>
+	<record alias="ME_GWB_B2_IronBoxer_ShadowBarrier_YellowPower" attribute-1="퀘스트-3" id="59050202" level="1" type="Modify-Ability-139"/>
+	<record alias="ME_GWB_B2_IronBoxer_ShadowBarrier_RedPower" attribute-1="퀘스트-3" id="59050203" level="1" type="Modify-Ability-140"/>
+	<record alias="ME_GWB_B2_IronBoxer_Shadow_3Stack_after" attribute-1="퀘스트-3" id="59050204" level="1" type="Modify-Ability-132"/>
+	<record alias="ME_GWB_B1_MechGorilla_MultiAttack_ElectricBuff" id="59050461" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_GWB_B1_MechGorilla_MultiAttack_OverElectricBuff" id="59050462" level="3" type="Modify-Ability-71"/>
+	<record alias="ME_GWB_B1_MechGorilla_MultiAttack_ElectricBuff2" id="59050463" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_GWB_B1_MechGorilla_MultiAttack_ElectricBuff_Easy" id="59050436" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_GWB_B1_MechGorilla_MultiAttack_OverElectricBuff_Easy" id="59050437" level="3" type="Modify-Ability-71"/>
+	<record alias="ME_GWB_B1_MechGorilla_ElecBomb_ElectricShield" id="59050411" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_GWB_B1_MechGorilla_ElecBomb_Bomb_Debuff" id="59050412" level="1" type="Modify-Ability-72"/>
+	<record alias="ME_GWB_B1_MechGorilla_Catch_inhalation" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59050413" level="1" type="link"/>
+	<record alias="ME_GWB_B1_MechGorilla_ChainShock_Range_fx" id="59050414" level="1" type="Modify-Ability-136"/>
+	<record alias="ME_GWB_B1_MechGorilla_SmashTornado_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" id="59050415" level="1" type="knockback"/>
+	<record alias="ME_GWB_B1_MechGorilla_SmashTornado_damage" id="59050416" level="1" type="melee-physical-attack"/>
+	<record alias="ME_GWB_B1_MechGorilla_SmashTornado_dispelattribute" id="59050417" level="1" type="dispel-attribute"/>
+	<record alias="ME_GWB_B1_MechGorilla_SmashTornado_air" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59050418" level="1" type="midair-1"/>
+	<record alias="ME_GWB_B1_MechGorilla_SmashTornado_E2_air" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59050419" level="1" type="midair-1"/>
+	<record alias="ME_GWB_B1_MechGorilla_SmashTornado_E3_air" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59050420" level="1" type="midair-1"/>
+	<record alias="ME_GWB_B1_MechGorilla_SmashTornado_E4_air" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59050421" level="1" type="midair-1"/>
+	<record alias="ME_GWB_B1_MechGorilla_ChainShock_Stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59050422" level="1" type="Modify-Ability-135"/>
+	<record alias="ME_GWB_B1_MechGorilla_ChainShock_FirstStun" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59050423" level="1" type="stun"/>
+	<record alias="ME_GWB_B1_MechGorilla_ChainShock_SelfStun" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59050424" level="1" type="Modify-Ability-135"/>
+	<record alias="ME_GWB_B1_MechGorilla_ChainShock_SelfKneel" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59050425" level="1" type="kneel"/>
+	<record alias="ME_GWB_B1_MechGorilla_ElecStick_Idle" attribute-1="퀘스트-3" id="59050426" level="1" type="Modify-Ability-140"/>
+	<record alias="ME_GWB_R1_RuneMechaTransformDown_Request_Heal" id="59050427" level="1" type="hp-heal"/>
+	<record alias="ME_GWB_R1_RuneMechaRepair_CountShow_7" attribute-1="퀘스트-3" id="59050428" level="1" type="Modify-Ability-135"/>
+	<record alias="ME_GWB_R1_RuneMechaCharge_PowerTrans_Heal" id="59050429" level="1" type="hp-heal"/>
+	<record alias="ME_GWB_B1_MechGorilla_MultiAttack_Electricdamage1" id="59050430" level="1" type="force-attack"/>
+	<record alias="ME_GWB_B1_MechGorilla_MultiAttack_Electricdamage2" id="59050431" level="1" type="force-attack"/>
+	<record alias="ME_GWB_B1_MechGorilla_MultiAttack_Electricdamage3" id="59050432" level="1" type="force-attack"/>
+	<record alias="ME_GWB_N2_RuneMechaTransform_Focus_Target" id="59050433" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_GWB_B2_IronBoxer_WatchAttack_Provoke" id="59050434" level="1" type="provocation"/>
+	<record alias="ME_GWB_B2_IronBoxer_BossBarrier_Blue_Stun_after" id="59050435" level="1" type="Modify-Ability-133"/>
+</table>

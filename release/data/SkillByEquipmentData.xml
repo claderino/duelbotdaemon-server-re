@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="skill-by-equipment" version="0.10">
+	<record alias="SwordMaster_Item_Batto_Pierce_LV1_Test" block-skill3-id-1="27404" skill3-id-1="27995"/>
+	<record alias="ForceMaster_Deal_fire_ball_Item_NukeCombo_Var1" block-skill3-id-1="22107" skill3-id-1="22700"/>
+	<record alias="ForceMaster_Deal_fire_ball_Item_NukeCombo_Var2" block-skill3-id-1="22107" skill3-id-1="22708"/>
+	<record alias="ForceMaster_Deal_fire_ball_Item_NukeCombo_Var3" block-skill3-id-1="22107" skill3-id-1="22716"/>
+	<record alias="ForceMaster_Deal_energy_cyclone_Item_MainDeal_Var1" block-skill3-id-1="22001" skill3-id-1="22800"/>
+	<record alias="ForceMaster_Deal_energy_cyclone_Item_MainDeal_Var2" block-skill3-id-1="22001" skill3-id-1="22804"/>
+	<record alias="ForceMaster_Deal_energy_cyclone_Item_MainDeal_Var3" block-skill3-id-1="22001" skill3-id-1="22808"/>
+	<record alias="ForceMaster_Deal_fire_ball_Item_ShoutSP_Var1" block-skill3-id-1="22107" skill3-id-1="22730"/>
+	<record alias="ForceMaster_Deal_fire_ball_Item_ShoutSP_Var2" block-skill3-id-1="22107" skill3-id-1="22732"/>
+	<record alias="ForceMaster_Deal_fire_ball_Item_ShoutSP_Var3" block-skill3-id-1="22107" skill3-id-1="22734"/>
+	<record alias="ForceMaster_Deal_energy_cyclone_Item_MainDealNuke_Var1" block-skill3-id-1="22001" skill3-id-1="22820"/>
+	<record alias="ForceMaster_Deal_energy_cyclone_Item_MainDealNuke_Var2" block-skill3-id-1="22001" skill3-id-1="22822"/>
+	<record alias="ForceMaster_Deal_energy_cyclone_Item_MainDealNuke_Var3" block-skill3-id-1="22001" skill3-id-1="22824"/>
+	<record alias="ForceMaster_Deal_energy_cyclone_Item_MainDealProb_Var1" block-skill3-id-1="22001" skill3-id-1="22830"/>
+	<record alias="ForceMaster_Deal_energy_cyclone_Item_MainDealProb_Var2" block-skill3-id-1="22001" skill3-id-1="22832"/>
+	<record alias="ForceMaster_Deal_energy_cyclone_Item_MainDealProb_Var3" block-skill3-id-1="22001" skill3-id-1="22834"/>
+	<record alias="ForceMaster_Deal_Escape_Item_EscapeBackRoll_Var1" block-skill3-id-1="22209" block-skill3-id-2="22302" skill3-id-1="22900" skill3-id-2="22905"/>
+	<record alias="ForceMaster_Deal_Escape_Item_EscapeBackRoll_Var2" block-skill3-id-1="22209" block-skill3-id-2="22302" skill3-id-1="22906" skill3-id-2="22911"/>
+	<record alias="ForceMaster_Deal_Escape_Item_EscapeBackRoll_Var3" block-skill3-id-1="22209" block-skill3-id-2="22302" skill3-id-1="22912" skill3-id-2="22917"/>
+	<record alias="ForceMaster_Down_BackwardRoll_Item_BackRoll_Var1" block-skill3-id-1="22302" skill3-id-1="22918"/>
+	<record alias="ForceMaster_Down_BackwardRoll_Item_BackRoll_Var2" block-skill3-id-1="22302" skill3-id-1="22919"/>
+	<record alias="ForceMaster_Down_BackwardRoll_Item_BackRoll_Var3" block-skill3-id-1="22302" skill3-id-1="22920"/>
+	<record alias="ForceMaster_Deal_Breakaway_Item_Breakaway_Var1" block-skill3-id-1="22300" skill3-id-1="22950"/>
+	<record alias="ForceMaster_Deal_Breakaway_Item_Breakaway_Var2" block-skill3-id-1="22300" skill3-id-1="22953"/>
+	<record alias="ForceMaster_Deal_Breakaway_Item_Breakaway_Var3" block-skill3-id-1="22300" skill3-id-1="22956"/>
+	<record alias="ForceMaster_Deal_fire_ball_Item_KillBuff_Var1" block-skill3-id-1="22107" skill3-id-1="22740"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill_Var1" block-skill3-id-1="25007" skill3-id-1="25055"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill_Var2" block-skill3-id-1="25007" skill3-id-1="25059"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill_Var3" block-skill3-id-1="25007" skill3-id-1="25063"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_Var1" block-skill3-id-1="25003" block-skill3-id-2="25103" skill3-id-1="25070"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_Var2" block-skill3-id-1="25003" block-skill3-id-2="25103" skill3-id-1="25076"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_Var3" block-skill3-id-1="25003" block-skill3-id-2="25103" skill3-id-1="25082"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill_ShoutSP_Var1" block-skill3-id-1="25007" skill3-id-1="25260"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill_ShoutSP_Var2" block-skill3-id-1="25007" skill3-id-1="25261"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill_ShoutSP_Var3" block-skill3-id-1="25007" skill3-id-1="25262"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_MainDealNuke_Var1" block-skill3-id-1="25003" block-skill3-id-2="25103" skill3-id-1="25150"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_MainDealNuke_Var2" block-skill3-id-1="25003" block-skill3-id-2="25103" skill3-id-1="25152"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_MainDealNuke_Var3" block-skill3-id-1="25003" block-skill3-id-2="25103" skill3-id-1="25154"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_MainDealProb_Var1" block-skill3-id-1="25003" block-skill3-id-2="25103" skill3-id-1="25160"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_MainDealProb_Var2" block-skill3-id-1="25003" block-skill3-id-2="25103" skill3-id-1="25162"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_MainDealProb_Var3" block-skill3-id-1="25003" block-skill3-id-2="25103" skill3-id-1="25164"/>
+	<record alias="Assassin_Disturb_HideEscape_ItemSkill_Down_Var1" block-skill3-id-1="25019" block-skill3-id-2="25030" skill3-id-1="25170" skill3-id-2="25176"/>
+	<record alias="Assassin_Disturb_HideEscape_ItemSkill_Down_Var2" block-skill3-id-1="25019" block-skill3-id-2="25030" skill3-id-1="25177" skill3-id-2="25183"/>
+	<record alias="Assassin_Disturb_HideEscape_ItemSkill_Down_Var3" block-skill3-id-1="25019" block-skill3-id-2="25030" skill3-id-1="25184" skill3-id-2="25190"/>
+	<record alias="Assassin_Disturb_Down_BackStep_ItemSkill_Var1" block-skill3-id-1="25030" skill3-id-1="25230"/>
+	<record alias="Assassin_Disturb_Down_BackStep_ItemSkill_Var2" block-skill3-id-1="25030" skill3-id-1="25231"/>
+	<record alias="Assassin_Disturb_Down_BackStep_ItemSkill_Var3" block-skill3-id-1="25030" skill3-id-1="25232"/>
+	<record alias="Assassin_Disturb_BackStep_ItemSkill_Var1" block-skill3-id-1="25022" skill3-id-1="25240"/>
+	<record alias="Assassin_Disturb_BackStep_ItemSkill_Var2" block-skill3-id-1="25022" skill3-id-1="25241"/>
+	<record alias="Assassin_Disturb_BackStep_ItemSkill_Var3" block-skill3-id-1="25022" skill3-id-1="25242"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill_KillBuff_Var1" block-skill3-id-1="25007" skill3-id-1="25250"/>
+	<record alias="KungfuMaster_Attack_HeavyPunch_Item1_V1" block-skill3-id-1="21108" skill3-id-1="21900"/>
+	<record alias="KungfuMaster_Attack_HeavyPunch_Item1_V2" block-skill3-id-1="21108" skill3-id-1="21700"/>
+	<record alias="KungfuMaster_Attack_HeavyPunch_Item1_V3" block-skill3-id-1="21108" skill3-id-1="21800"/>
+	<record alias="KungfuMaster_Attack_PowerfulAttack_Item1_V1" block-skill3-id-1="21111" skill3-id-1="21910"/>
+	<record alias="KungfuMaster_Attack_PowerfulAttack_Item1_V2" block-skill3-id-1="21111" skill3-id-1="21912"/>
+	<record alias="KungfuMaster_Attack_PowerfulAttack_Item1_V3" block-skill3-id-1="21111" skill3-id-1="21914"/>
+	<record alias="KungfuMaster_Attack_HeavyPunch_Item2_V1" block-skill3-id-1="21108" skill3-id-1="21920"/>
+	<record alias="KungfuMaster_Attack_HeavyPunch_Item2_V2" block-skill3-id-1="21108" skill3-id-1="21720"/>
+	<record alias="KungfuMaster_Attack_HeavyPunch_Item2_V3" block-skill3-id-1="21108" skill3-id-1="21820"/>
+	<record alias="KungfuMaster_Attack_PowerfulAttack_Item2_V1" block-skill3-id-1="21111" skill3-id-1="21930"/>
+	<record alias="KungfuMaster_Attack_PowerfulAttack_Item2_V2" block-skill3-id-1="21111" skill3-id-1="21730"/>
+	<record alias="KungfuMaster_Attack_PowerfulAttack_Item2_V3" block-skill3-id-1="21111" skill3-id-1="21830"/>
+	<record alias="KungfuMaster_Attack_PowerfulAttack_Item3_V1" block-skill3-id-1="21111" skill3-id-1="21940"/>
+	<record alias="KungfuMaster_Attack_PowerfulAttack_Item3_V2" block-skill3-id-1="21111" skill3-id-1="21942"/>
+	<record alias="KungfuMaster_Attack_PowerfulAttack_Item3_V3" block-skill3-id-1="21111" skill3-id-1="21944"/>
+	<record alias="KungfuMaster_Attack_DownBackStep_Item1_V1" block-skill3-id-1="21205" block-skill3-id-2="21133" skill3-id-1="21951" skill3-id-2="21950"/>
+	<record alias="KungfuMaster_Attack_DownBackStep_Item1_V2" block-skill3-id-1="21205" block-skill3-id-2="21133" skill3-id-1="21751" skill3-id-2="21750"/>
+	<record alias="KungfuMaster_Attack_DownBackStep_Item1_V3" block-skill3-id-1="21205" block-skill3-id-2="21133" skill3-id-1="21851" skill3-id-2="21850"/>
+	<record alias="KungfuMaster_Attack_DownBackStep_Item2_V1" block-skill3-id-1="21133" skill3-id-1="21958"/>
+	<record alias="KungfuMaster_Attack_DownBackStep_Item2_V2" block-skill3-id-1="21133" skill3-id-1="21758"/>
+	<record alias="KungfuMaster_Attack_DownBackStep_Item2_V3" block-skill3-id-1="21133" skill3-id-1="21858"/>
+	<record alias="KungfuMaster_Attack_BackStep_Item1_V1" block-skill3-id-1="21107" skill3-id-1="21960"/>
+	<record alias="KungfuMaster_Attack_BackStep_Item1_V2" block-skill3-id-1="21107" skill3-id-1="21760"/>
+	<record alias="KungfuMaster_Attack_BackStep_Item1_V3" block-skill3-id-1="21107" skill3-id-1="21860"/>
+	<record alias="KungfuMaster_Attack_HeavyPunch_Item3" block-skill3-id-1="21108" skill3-id-1="21970"/>
+	<record alias="BladeMaster_Sword_mach_slash_Item1_V1" block-skill3-id-1="20202" skill3-id-1="20900"/>
+	<record alias="BladeMaster_Sword_mach_slash_Item1_V2" block-skill3-id-1="20202" skill3-id-1="20800"/>
+	<record alias="BladeMaster_Sword_mach_slash_Item1_V3" block-skill3-id-1="20202" skill3-id-1="20700"/>
+	<record alias="BladeMaster_Sword_stab_Item1_V1" block-skill3-id-1="20103" skill3-id-1="20910"/>
+	<record alias="BladeMaster_Sword_stab_Item1_V2" block-skill3-id-1="20103" skill3-id-1="20912"/>
+	<record alias="BladeMaster_Sword_stab_Item1_V3" block-skill3-id-1="20103" skill3-id-1="20914"/>
+	<record alias="BladeMaster_Sword_mach_slash_Item2_V1" block-skill3-id-1="20202" skill3-id-1="20920"/>
+	<record alias="BladeMaster_Sword_mach_slash_Item2_V2" block-skill3-id-1="20202" skill3-id-1="20720"/>
+	<record alias="BladeMaster_Sword_mach_slash_Item2_V3" block-skill3-id-1="20202" skill3-id-1="20820"/>
+	<record alias="BladeMaster_Sword_stab_Item2_V1" block-skill3-id-1="20103" skill3-id-1="20930"/>
+	<record alias="BladeMaster_Sword_stab_Item2_V2" block-skill3-id-1="20103" skill3-id-1="20730"/>
+	<record alias="BladeMaster_Sword_stab_Item2_V3" block-skill3-id-1="20103" skill3-id-1="20830"/>
+	<record alias="BladeMaster_Sword_stab_Item3_V1" block-skill3-id-1="20103" skill3-id-1="20940"/>
+	<record alias="BladeMaster_Sword_stab_Item3_V2" block-skill3-id-1="20103" skill3-id-1="20942"/>
+	<record alias="BladeMaster_Sword_stab_Item3_V3" block-skill3-id-1="20103" skill3-id-1="20944"/>
+	<record alias="BladeMaster_Sword_BackwardRoll_Item1_V1" block-skill3-id-1="20111" block-skill3-id-2="20107" skill3-id-1="20951" skill3-id-2="20950"/>
+	<record alias="BladeMaster_Sword_BackwardRoll_Item1_V2" block-skill3-id-1="20111" block-skill3-id-2="20107" skill3-id-1="20751" skill3-id-2="20750"/>
+	<record alias="BladeMaster_Sword_BackwardRoll_Item1_V3" block-skill3-id-1="20111" block-skill3-id-2="20107" skill3-id-1="20851" skill3-id-2="20850"/>
+	<record alias="BladeMaster_Sword_BackwardRoll_Item2_V1" block-skill3-id-1="20107" skill3-id-1="20958"/>
+	<record alias="BladeMaster_Sword_BackwardRoll_Item2_V2" block-skill3-id-1="20107" skill3-id-1="20758"/>
+	<record alias="BladeMaster_Sword_BackwardRoll_Item2_V3" block-skill3-id-1="20107" skill3-id-1="20858"/>
+	<record alias="BladeMaster_Sword_back_dash_Item1_V1" block-skill3-id-1="20132" skill3-id-1="20960"/>
+	<record alias="BladeMaster_Sword_back_dash_Item1_V2" block-skill3-id-1="20132" skill3-id-1="20860"/>
+	<record alias="BladeMaster_Sword_back_dash_Item1_V3" block-skill3-id-1="20132" skill3-id-1="20760"/>
+	<record alias="BladeMaster_Sword_mach_slash_Item3" block-skill3-id-1="20202" skill3-id-1="20970"/>
+	<record alias="SwordMaster_Sword_Lightning_slash_Item_NukeCombo_Var1" block-skill3-id-1="27126" skill3-id-1="27600"/>
+	<record alias="SwordMaster_Sword_Lightning_slash_Item_NukeCombo_Var2" block-skill3-id-1="27126" skill3-id-1="27608"/>
+	<record alias="SwordMaster_Sword_Lightning_slash_Item_NukeCombo_Var3" block-skill3-id-1="27126" skill3-id-1="27616"/>
+	<record alias="SwordMaster_Sword_vertical_cut_R_Item_MainDeal_Var1" block-skill3-id-1="27104" skill3-id-1="27650"/>
+	<record alias="SwordMaster_Sword_vertical_cut_R_Item_MainDeal_Var2" block-skill3-id-1="27104" skill3-id-1="27654"/>
+	<record alias="SwordMaster_Sword_vertical_cut_R_Item_MainDeal_Var3" block-skill3-id-1="27104" skill3-id-1="27658"/>
+	<record alias="SwordMaster_Sword_Lightning_slash_Item_ShoutSP_Var1" block-skill3-id-1="27126" skill3-id-1="27624"/>
+	<record alias="SwordMaster_Sword_Lightning_slash_Item_ShoutSP_Var2" block-skill3-id-1="27126" skill3-id-1="27626"/>
+	<record alias="SwordMaster_Sword_Lightning_slash_Item_ShoutSP_Var3" block-skill3-id-1="27126" skill3-id-1="27628"/>
+	<record alias="SwordMaster_Sword_vertical_cut_R_Item_MainDealNuke_Var1" block-skill3-id-1="27104" skill3-id-1="27662"/>
+	<record alias="SwordMaster_Sword_vertical_cut_R_Item_MainDealNuke_Var2" block-skill3-id-1="27104" skill3-id-1="27664"/>
+	<record alias="SwordMaster_Sword_vertical_cut_R_Item_MainDealNuke_Var3" block-skill3-id-1="27104" skill3-id-1="27666"/>
+	<record alias="SwordMaster_Sword_vertical_cut_R_Item_MainDealProb_Var1" block-skill3-id-1="27104" skill3-id-1="27668"/>
+	<record alias="SwordMaster_Sword_vertical_cut_R_Item_MainDealProb_Var2" block-skill3-id-1="27104" skill3-id-1="27670"/>
+	<record alias="SwordMaster_Sword_vertical_cut_R_Item_MainDealProb_Var3" block-skill3-id-1="27104" skill3-id-1="27672"/>
+	<record alias="SwordMaster_Sword_escape_Item_EscapeBackRoll_Var1" block-skill3-id-1="27129" block-skill3-id-2="27151" skill3-id-1="27930" skill3-id-2="27934"/>
+	<record alias="SwordMaster_Sword_escape_Item_EscapeBackRoll_Var2" block-skill3-id-1="27129" block-skill3-id-2="27151" skill3-id-1="27935" skill3-id-2="27939"/>
+	<record alias="SwordMaster_Sword_escape_Item_EscapeBackRoll_Var3" block-skill3-id-1="27129" block-skill3-id-2="27151" skill3-id-1="27940" skill3-id-2="27944"/>
+	<record alias="SwordMaster_Sword_BackwardRoll_Item_BackRoll_Var1" block-skill3-id-1="27151" skill3-id-1="27945"/>
+	<record alias="SwordMaster_Sword_BackwardRoll_Item_BackRoll_Var2" block-skill3-id-1="27151" skill3-id-1="27946"/>
+	<record alias="SwordMaster_Sword_BackwardRoll_Item_BackRoll_Var3" block-skill3-id-1="27151" skill3-id-1="27947"/>
+	<record alias="SwordMaster_Sword_backstep_Item_backstep_Var1" block-skill3-id-1="27118" skill3-id-1="27948"/>
+	<record alias="SwordMaster_Sword_backstep_Item_backstep_Var2" block-skill3-id-1="27118" skill3-id-1="27951"/>
+	<record alias="SwordMaster_Sword_backstep_Item_backstep_Var3" block-skill3-id-1="27118" skill3-id-1="27954"/>
+	<record alias="SwordMaster_Sword_Lightning_slash_Item_KillBuff_Var1" block-skill3-id-1="27126" skill3-id-1="27630"/>
+	<record alias="Destroyer_Protection_Countercrush_Item1_Var1" block-skill3-id-1="24100" skill3-id-1="24501"/>
+	<record alias="Destroyer_Protection_Countercrush_Item1_Var2" block-skill3-id-1="24100" skill3-id-1="24505"/>
+	<record alias="Destroyer_Protection_Countercrush_Item1_Var3" block-skill3-id-1="24100" skill3-id-1="24509"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Item2_Var1" block-skill3-id-1="24030" block-skill3-id-2="24038" skill3-id-1="24513" skill3-id-2="24531"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Item2_Var2" block-skill3-id-1="24030" block-skill3-id-2="24038" skill3-id-1="24519" skill3-id-2="24531"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Item2_Var3" block-skill3-id-1="24030" block-skill3-id-2="24038" skill3-id-1="24525" skill3-id-2="24531"/>
+	<record alias="Destroyer_Protection_Countercrush_Item3_Var1" block-skill3-id-1="24100" skill3-id-1="24532"/>
+	<record alias="Destroyer_Protection_Countercrush_Item3_Var2" block-skill3-id-1="24100" skill3-id-1="24533"/>
+	<record alias="Destroyer_Protection_Countercrush_Item3_Var3" block-skill3-id-1="24100" skill3-id-1="24534"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Item4_Var1" block-skill3-id-1="24030" block-skill3-id-2="24038" skill3-id-1="24535" skill3-id-2="24531"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Item4_Var2" block-skill3-id-1="24030" block-skill3-id-2="24038" skill3-id-1="24538" skill3-id-2="24531"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Item4_Var3" block-skill3-id-1="24030" block-skill3-id-2="24038" skill3-id-1="24541" skill3-id-2="24531"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Item5_Var1" block-skill3-id-1="24030" block-skill3-id-2="24038" skill3-id-1="24544" skill3-id-2="24531"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Item5_Var2" block-skill3-id-1="24030" block-skill3-id-2="24038" skill3-id-1="24547" skill3-id-2="24531"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Item5_Var3" block-skill3-id-1="24030" block-skill3-id-2="24038" skill3-id-1="24550" skill3-id-2="24531"/>
+	<record alias="Destroyer_Protection_Escape_RagingWind_Item6_Var1" block-skill3-id-1="24160" block-skill3-id-2="24240" skill3-id-1="24553" skill3-id-2="24568"/>
+	<record alias="Destroyer_Protection_Escape_RagingWind_Item6_Var2" block-skill3-id-1="24160" block-skill3-id-2="24240" skill3-id-1="24558" skill3-id-2="24569"/>
+	<record alias="Destroyer_Protection_Escape_RagingWind_Item6_Var3" block-skill3-id-1="24160" block-skill3-id-2="24240" skill3-id-1="24563" skill3-id-2="24570"/>
+	<record alias="Destroyer_Protection_Down_BackTumbling_Item7_Var1" block-skill3-id-1="24240" skill3-id-1="24571"/>
+	<record alias="Destroyer_Protection_Down_BackTumbling_Item7_Var2" block-skill3-id-1="24240" skill3-id-1="24572"/>
+	<record alias="Destroyer_Protection_Down_BackTumbling_Item7_Var3" block-skill3-id-1="24240" skill3-id-1="24573"/>
+	<record alias="Destroyer_Protection_BackDash_Item8_Var1" block-skill3-id-1="24170" skill3-id-1="24574"/>
+	<record alias="Destroyer_Protection_BackDash_Item8_Var2" block-skill3-id-1="24170" skill3-id-1="24579"/>
+	<record alias="Destroyer_Protection_BackDash_Item8_Var3" block-skill3-id-1="24170" skill3-id-1="24584"/>
+	<record alias="Destroyer_Protection_Countercrush_Item9" block-skill3-id-1="24100" skill3-id-1="24589"/>
+	<record alias="Summoner_Summon_ThornVine_Item1_Var1" block-skill3-id-1="26106" skill3-id-1="26501"/>
+	<record alias="Summoner_Summon_ThornVine_Item1_Var2" block-skill3-id-1="26106" skill3-id-1="26505"/>
+	<record alias="Summoner_Summon_ThornVine_Item1_Var3" block-skill3-id-1="26106" skill3-id-1="26509"/>
+	<record alias="Summoner_Summon_Hornet_Item2_Var1" block-skill3-id-1="26107" skill3-id-1="26513"/>
+	<record alias="Summoner_Summon_Hornet_Item2_Var2" block-skill3-id-1="26107" skill3-id-1="26515"/>
+	<record alias="Summoner_Summon_Hornet_Item2_Var3" block-skill3-id-1="26107" skill3-id-1="26517"/>
+	<record alias="Summoner_Summon_ThornVine_Item3_Var1" block-skill3-id-1="26106" skill3-id-1="26519"/>
+	<record alias="Summoner_Summon_ThornVine_Item3_Var2" block-skill3-id-1="26106" skill3-id-1="26520"/>
+	<record alias="Summoner_Summon_ThornVine_Item3_Var3" block-skill3-id-1="26106" skill3-id-1="26521"/>
+	<record alias="Summoner_Summon_Hornet_Item4_Var1" block-skill3-id-1="26107" skill3-id-1="26522"/>
+	<record alias="Summoner_Summon_Hornet_Item4_Var2" block-skill3-id-1="26107" skill3-id-1="26523"/>
+	<record alias="Summoner_Summon_Hornet_Item4_Var3" block-skill3-id-1="26107" skill3-id-1="26524"/>
+	<record alias="Summoner_Summon_Hornet_Item5_Var1" block-skill3-id-1="26107" skill3-id-1="26525"/>
+	<record alias="Summoner_Summon_Hornet_Item5_Var2" block-skill3-id-1="26107" skill3-id-1="26526"/>
+	<record alias="Summoner_Summon_Hornet_Item5_Var3" block-skill3-id-1="26107" skill3-id-1="26527"/>
+	<record alias="Summoner_Summon_BackStep_Item6_Var1" block-skill3-id-1="26137" block-skill3-id-2="26113" skill3-id-1="26528" skill3-id-2="26543"/>
+	<record alias="Summoner_Summon_BackStep_Item6_Var2" block-skill3-id-1="26137" block-skill3-id-2="26113" skill3-id-1="26533" skill3-id-2="26545"/>
+	<record alias="Summoner_Summon_BackStep_Item6_Var3" block-skill3-id-1="26137" block-skill3-id-2="26113" skill3-id-1="26538" skill3-id-2="26547"/>
+	<record alias="Summoner_Summon_BackwardRoll_Item7_Var1" block-skill3-id-1="26113" skill3-id-1="26549"/>
+	<record alias="Summoner_Summon_BackwardRoll_Item7_Var2" block-skill3-id-1="26113" skill3-id-1="26551"/>
+	<record alias="Summoner_Summon_BackwardRoll_Item7_Var3" block-skill3-id-1="26113" skill3-id-1="26553"/>
+	<record alias="Summoner_Summon_BackwardRoll_hid_Item8_Var1" block-skill3-id-1="26125" skill3-id-1="26555"/>
+	<record alias="Summoner_Summon_BackwardRoll_hid_Item8_Var2" block-skill3-id-1="26125" skill3-id-1="26556"/>
+	<record alias="Summoner_Summon_BackwardRoll_hid_Item8_Var3" block-skill3-id-1="26125" skill3-id-1="26557"/>
+	<record alias="Summoner_Summon_ThornVine_Item9" block-skill3-id-1="26106" skill3-id-1="26558"/>
+	<record alias="Warlock_Spell_TargetBeam_Item2_v1" block-skill3-id-1="28450" skill3-id-1="28900"/>
+	<record alias="Warlock_Spell_TargetBeam_Item2_v2" block-skill3-id-1="28450" skill3-id-1="28904"/>
+	<record alias="Warlock_Spell_TargetBeam_Item2_v3" block-skill3-id-1="28450" skill3-id-1="28908"/>
+	<record alias="Warlock_Spell_TargetBeam_Item4_v1" block-skill3-id-1="28450" skill3-id-1="28920"/>
+	<record alias="Warlock_Spell_TargetBeam_Item4_v2" block-skill3-id-1="28450" skill3-id-1="28922"/>
+	<record alias="Warlock_Spell_TargetBeam_Item4_v3" block-skill3-id-1="28450" skill3-id-1="28924"/>
+	<record alias="Warlock_Spell_TargetBeam_Item5_v1" block-skill3-id-1="28450" skill3-id-1="28930"/>
+	<record alias="Warlock_Spell_TargetBeam_Item5_v2" block-skill3-id-1="28450" skill3-id-1="28932"/>
+	<record alias="Warlock_Spell_TargetBeam_Item5_v3" block-skill3-id-1="28450" skill3-id-1="28934"/>
+	<record alias="Warlock_Spell_GroundAttack_Item1_v1_combo1" block-skill3-id-1="28060" skill3-id-1="28940"/>
+	<record alias="Warlock_Spell_GroundAttack_Item1_v2_combo1" block-skill3-id-1="28060" skill3-id-1="28944"/>
+	<record alias="Warlock_Spell_GroundAttack_Item1_v3_combo1" block-skill3-id-1="28060" skill3-id-1="28948"/>
+	<record alias="Warlock_Spell_GroundAttack_Item3_v1" block-skill3-id-1="28060" skill3-id-1="28952"/>
+	<record alias="Warlock_Spell_GroundAttack_Item3_v2" block-skill3-id-1="28060" skill3-id-1="28953"/>
+	<record alias="Warlock_Spell_GroundAttack_Item3_v3" block-skill3-id-1="28060" skill3-id-1="28954"/>
+	<record alias="Warlock_Spell_Escape_Item6_v1" block-skill3-id-1="28310" block-skill3-id-2="28320" skill3-id-1="28955" skill3-id-2="28959"/>
+	<record alias="Warlock_Spell_Escape_Item6_v2" block-skill3-id-1="28310" block-skill3-id-2="28320" skill3-id-1="28960" skill3-id-2="28964"/>
+	<record alias="Warlock_Spell_Escape_Item6_v3" block-skill3-id-1="28310" block-skill3-id-2="28320" skill3-id-1="28965" skill3-id-2="28969"/>
+	<record alias="Warlock_Spell_BackwardRoll_Item7_v1" block-skill3-id-1="28320" skill3-id-1="28970"/>
+	<record alias="Warlock_Spell_BackwardRoll_Item7_v2" block-skill3-id-1="28320" skill3-id-1="28971"/>
+	<record alias="Warlock_Spell_BackwardRoll_Item7_v3" block-skill3-id-1="28320" skill3-id-1="28972"/>
+	<record alias="Warlock_Spell_Backstep_Item8_v1" block-skill3-id-1="28300" skill3-id-1="28973"/>
+	<record alias="Warlock_Spell_Backstep_Item8_v2" block-skill3-id-1="28300" skill3-id-1="28974"/>
+	<record alias="Warlock_Spell_Backstep_Item8_v3" block-skill3-id-1="28300" skill3-id-1="28975"/>
+	<record alias="Warlock_Spell_Nuke_Item9" block-skill3-id-1="28090" skill3-id-1="28976"/>
+	<record alias="SoulFighter_Attack_Violently_Item1_Var2" block-skill3-id-1="30070" skill3-id-1="35005"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item2_Var2_Basic" block-skill3-id-1="30020" block-skill3-id-2="30220" skill3-id-1="35024" skill3-id-2="35032"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item4_Var3" block-skill3-id-1="30020" block-skill3-id-2="30220" skill3-id-1="35054" skill3-id-2="35032"/>
+	<record alias="SoulFighter_Attack_escape_Item6_Var3" block-skill3-id-1="30270" block-skill3-id-2="30260" skill3-id-1="35086" skill3-id-2="35102"/>
+</table>

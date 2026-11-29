@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="effect" version="0.237">
+	<record alias="ME_HT_NaHanThunder_None_Thunder_damage" id="59005010" level="1" type="force-attack"/>
+	<record alias="ME_HT_NaHanThunder_None_Thunder_Knockback" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-parry" function-5="block-skill" function-6="block-bounce" id="59005011" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_HT_NaHanThunder_None_ThunderBolt_damage" id="59005030" level="1" type="force-attack"/>
+	<record alias="ME_HT_NaHanThunder_None_ThunderBolt_Stun_Shock" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59005031" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_HT_NaHanThunder_None_ThunderSpread_damage" id="59005040" level="1" type="force-attack"/>
+	<record alias="ME_HT_NaHanThunder_None_ThunderBind_pull_Start" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59005050" level="1" type="stun"/>
+	<record alias="ME_HT_NaHanThunder_None_ThunderBind_pull" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59005051" level="1" type="knockback"/>
+	<record alias="ME_HT_NaHanThunder_None_ThunderBind_pull_End" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59005052" level="1" type="stun"/>
+	<record alias="ME_HT_NaHanThunder_None_ThunderShock_TargetBlock" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-parry" function-4="block-dodge" function-5="block-jump" function-6="block-skill" id="59005060" level="1" type="stun"/>
+	<record alias="ME_HT_NaHanThunder_None_ThunderShock_CasterBlock" function-1="block-move" function-2="block-rotate" function-3="block-parry" function-4="block-dodge" id="59005061" level="1" type="binding-skill-step"/>
+	<record alias="ME_HT_NaHanThunder_None_ThunderShock_kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59005062" level="1" type="kneel"/>
+	<record alias="ME_HT_NaHanThunder_None_ThunderShock_damage" id="59005063" level="1" type="force-attack"/>
+	<record alias="ME_HT_NaHanThunder_None_ThunderShock_Knockback2" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59005064" level="1" type="knockback"/>
+	<record alias="ME_HT_NaHanThunder_None_ThunderShock_pull_Start" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59005065" level="1" type="stun"/>
+	<record alias="ME_HT_NaHanThunder_None_ThunderShock_pull" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59005066" level="1" type="knockback"/>
+	<record alias="ME_HT_NaHanThunder_None_inhalation" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59005067" level="1" type="link"/>
+	<record alias="ME_HT_NaHanThunder_None_ThunderShock_extend-link" attribute-1="흡공" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59005068" level="1" type="extend-link"/>
+	<record alias="ME_SUC_B1_NaHanThunder_None_Capture_Recall2Caster" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59005069" level="1" type="recall-to-caster"/>
+	<record alias="ME_HT_NaHanThunder_None_ThunderStorm_damage" id="59005070" level="1" type="force-attack"/>
+	<record alias="ME_HT_NaHanWind_None_WindPunch_damage" id="59006010" level="1" type="melee-physical-attack"/>
+	<record alias="ME_HT_NaHanWind_None_WindPunch_damage2" id="59006011" level="1" type="melee-physical-attack"/>
+	<record alias="ME_HT_NaHanWind_None_WindLowkick_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59006020" level="1" type="down"/>
+	<record alias="ME_HT_NaHanWind_None_WindLowkick_damage" id="59006021" level="1" type="melee-physical-attack"/>
+	<record alias="ME_HT_NaHanWind_None_WindLowkick_moveblock" function-1="block-move" id="59006022" level="1" type="buff-parry"/>
+	<record alias="ME_HT_NaHanWind_None_WindKnuckle_damage" id="59006030" level="1" type="melee-physical-attack"/>
+	<record alias="ME_HT_NaHanWind_None_WindKneeKick_damage" id="59006040" level="1" type="melee-physical-attack"/>
+	<record alias="ME_HT_NaHanWind_None_WindKneeKick_moveblock" function-1="block-move" id="59006041" level="1" type="buff-max-hp"/>
+	<record alias="ME_HT_NaHanWind_None_WindKneeKick_KneelAnim" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59006042" level="1" type="kneel"/>
+	<record alias="ME_HT_NaHanWind_None_WindKneeKick_Kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59006043" level="1" type="kneel"/>
+	<record alias="ME_HT_NaHanWind_None_WindCounter_detection" id="59006050" level="1" type="defence"/>
+	<record alias="ME_HT_NaHanWind_None_WindCounter_Punch_damage" id="59006060" level="1" type="melee-physical-attack"/>
+	<record alias="ME_HT_NaHanWind_None_WindCounter_Punch_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59006061" level="1" type="stun"/>
+	<record alias="ME_HT_NaHanWind_None_WindCounter_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59006062" level="1" type="knockback"/>
+	<record alias="ME_HT_NaHanWind_None_WindCounter_knockbackdash" attribute-1="넉백대시" function-1="block-move" function-2="block-rotate" id="59006063" level="1" type="knockback"/>
+	<record alias="ME_HT_NaHanWind_None_WindKneeStrike_inhalation" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59006070" level="1" type="link"/>
+	<record alias="ME_HT_NaHanWind_None_WindKneeStrike_CasterFlag" function-1="block-parry" function-2="block-dodge" function-3="block-move" function-4="block-rotate" id="59006071" level="1" type="binding-skill-step"/>
+	<record alias="ME_HT_NaHanWind_None_WindKneeStrike_extend-link" attribute-1="흡공" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59006072" level="1" type="extend-link"/>
+	<record alias="ME_HT_NaHanWind_None_WindKneeStrike_unlink" id="59006073" level="1" type="unlink"/>
+	<record alias="ME_HT_NaHanWind_None_WindKneeStrike_damage1" id="59006074" level="1" type="melee-physical-attack"/>
+	<record alias="ME_HT_NaHanWind_None_WindKneeStrike_damage3" id="59006075" level="1" type="melee-physical-attack"/>
+	<record alias="ME_HT_NaHanWind_None_WindKneeStrike_hitShow1" id="59006076" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_HT_NaHanWind_None_WindKneeStrike_hitShow2" id="59006077" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_HT_NaHanWind_None_WindKneeStrike_hitShow3" id="59006078" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_HT_NaHanWind_None_WindFury_damage" id="59006080" level="1" type="force-attack"/>
+	<record alias="ME_HT_NaHanWind_None_WindChainKick_Damage" id="59006090" level="1" type="melee-physical-attack"/>
+	<record alias="ME_HT_NaHanWind_None_WindChainKick_ParryCancel" id="59006091" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_HT_NaHanWind_None_WindChainKick_Knockback1M" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59006092" level="1" type="knockback"/>
+	<record alias="ME_HT_NaHanWind_None_WindChainKick_CasterStun" attribute-1="속박" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59006093" level="1" type="stun"/>
+	<record alias="ME_HT_NaHanWind_None_WindChainKick_Dispel" id="59006094" level="1" type="dispel-type"/>
+	<record alias="ME_HT_NaHanWind_None_WindChainKick_BounceCancel" id="59006095" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_HT_NaHanWind_None_WindSideStep_CasterFlag" id="59006100" level="1" type="marking"/>
+	<record alias="ME_HT_NaHanWind_None_WindSideStep_Immune" id="59006101" level="1" type="concentration"/>
+	<record alias="ME_HT_NaHanWind_None_WindKneeKick_First_Flag" id="59006110" level="1" type="buff-parry"/>
+	<record alias="ME_HT_NaHanWind_None_WindKneeKick_Knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59006120" level="1" type="knockback"/>
+	<record alias="ME_SUC_B4_Minou_None_MinoBarrier_defendup" attribute-1="얼어붙음" id="59006121" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_SUC_B4_Minou_None_MinoBarrier_invincible" attribute-1="무적" function-1="immune-damage" function-2="immune-debuff" id="59006122" level="1" type="invincible"/>
+	<record alias="ME_SUC_B1_NaHanThunder_None_ThunderWall_damage" id="59005150" level="1" type="force-attack"/>
+	<record alias="ME_SUC_B1_NaHanThunder_None_ThunderWall_Shock" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59005151" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_SUC_B1_NaHanThunder_None_Thunderwave_damage" id="59005160" level="1" type="force-attack"/>
+	<record alias="ME_SUC_B1_NaHanThunder_None_Thunderwave_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59005161" level="1" type="down"/>
+	<record alias="ME_SUC_B1_NaHanThunder_None_Destroyer_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59005190" level="1" type="knockback"/>
+	<record alias="ME_SUC_B1_NaHanThunder_None_Destroyer_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="59005191" level="1" type="down"/>
+	<record alias="ME_SUC_B1_NaHanThunder_None_ThunderRage_damage" id="59005200" level="1" type="hp-damage"/>
+	<record alias="ME_SUC_B1_NaHanThunder_None_ThunderRage_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59005201" level="1" type="stun"/>
+	<record alias="ME_SUC_B2_NaHanWind_None_WindCyclone_damage" id="59006250" level="1" type="force-attack"/>
+	<record alias="ME_SUC_Common_knockback_5m" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59006251" level="1" type="knockback"/>
+	<record alias="ME_SUC_Common_knockback_11m" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59006252" level="1" type="knockback"/>
+	<record alias="ME_SUC_B2_NaHanWind_None_WindWheelKick_damage" id="59006260" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUC_B2_NaHanWind_None_WindWheelKick_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59006261" level="1" type="knockback"/>
+	<record alias="ME_SUC_B2_NaHanWind_None_WindBackDash_Dodgeup" id="59006270" level="1" type="Modify-Ability-7"/>
+	<record alias="ME_SUC_B2_NaHanWind_None_WindBackDash_tumbling" function-1="immune-damage" function-2="immune-debuff" id="59006271" level="1" type="tumbling"/>
+	<record alias="ME_SUC_B2_NaHanWind_None_WindRampage_damage" id="59006280" level="1" type="force-attack"/>
+	<record alias="ME_SUC_B2_NaHanWind_None_WindRampage_air" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59006281" level="1" type="midair-1"/>
+	<record alias="ME_SUC_B2_NaHanWind_None_WindDestroyer_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59006300" level="1" type="knockback"/>
+	<record alias="ME_SUC_B2_NaHanWind_None_WindDestroyer_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="59006301" level="1" type="down"/>
+	<record alias="ME_SUC_B3_KillerMachine_None_RightPunch_damage" id="59005500" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUC_B3_KillerMachine_None_LeftPunch_damage" id="59005510" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUC_B3_KillerMachine_None_MultiPunch_damage" id="59005520" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUC_B3_KillerMachine_None_Crush_moveblock" function-1="block-move" id="59005530" level="1" type="buff-parry"/>
+	<record alias="ME_SUC_B3_KillerMachine_None_Crush_damage" id="59005531" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUC_Common_knockback_5m_Endkneel" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59005532" level="1" type="knockback"/>
+	<record alias="ME_SUC_Common_Endkneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59005533" level="1" type="kneel"/>
+	<record alias="ME_SUC_B3_KillerMachine_None_DestroyBeam_damage" id="59005540" level="1" type="force-attack"/>
+	<record alias="ME_SUC_B3_KillerMachine_None_Lariat_parryblock" function-1="block-parry" function-2="block-dodge" function-3="block-perfect-parry" id="59005550" level="1" type="binding-skill-step"/>
+	<record alias="ME_SUC_B3_KillerMachine_None_Lariat_damage" id="59005551" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUC_B3_KillerMachine_None_FrontBeamAttack_damage" id="59005560" level="1" type="force-attack"/>
+	<record alias="ME_SUC_B3_KillerMachine_None_Rush_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59005580" level="1" type="stun"/>
+	<record alias="ME_SUC_B3_KillerMachine_None_Rush_damage" id="59005581" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUC_B3_KillerMachine_None_Reactivate_damage" id="59005590" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUC_B3_KillerMachine_None_Reactivate_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59005591" level="1" type="down"/>
+	<record alias="ME_SUC_B3_MachineCockpit_None_WheelAttack_damage" id="59005620" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUC_B3_MachineCockpit_None_DestroyBeam_damage" id="59005640" level="1" type="force-attack"/>
+	<record alias="ME_SUC_B3_MachineCockpit_None_SpeedRush_damage" id="59005670" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUC_R0_BombMinion_None_headbutt_damage" id="59005690" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUC_R0_BombMinion_None_SpinAttack_damage" id="59005700" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUC_R0_BombMinion_None_BodyAttack_damage" id="59005710" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUC_R0_BombMinion_None_BodyAttack_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59005711" level="1" type="stun"/>
+	<record alias="ME_SUC_R0_TrapMinion_None_Mount_mount" attribute-1="제압" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59005730" level="1" type="link"/>
+	<record alias="ME_SUC_R0_TrapMinion_None_Mount_Flag" function-1="block-parry" function-2="block-dodge" id="59005731" level="1" type="binding-skill-step"/>
+	<record alias="ME_SUC_B4_Minou_None_RightSlash_damage" id="59005750" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUC_B4_Minou_None_LeftSlash_damage" id="59005760" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUC_B4_Minou_None_LightningSlash_frontdown" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59005770" level="1" type="down"/>
+	<record alias="ME_SUC_B4_Minou_None_LightningSlash_damage" id="59005771" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUC_B4_Minou_None_TyphoonSlash_damage" id="59005780" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUC_B4_Minou_None_TyphoonSlash_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59005781" level="1" type="down"/>
+	<record alias="ME_SUC_B4_Minou_None_SpeedSlash_damage" id="59005790" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUC_B4_Minou_None_SpeedSlash_frontdown" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59005791" level="1" type="down"/>
+	<record alias="ME_SUC_B4_Minou_None_HornAttack_damage" id="59005800" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUC_B4_Minou_None_HornAttack_air" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59005801" level="1" type="midair-1"/>
+	<record alias="ME_SUC_B4_Minou_None_HornAttack_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59005802" level="1" type="knockback"/>
+	<record alias="ME_SUC_B4_Minou_None_HornAttack_FrontDown_swoon" attribute-1="다운" attribute-2="행동불가" attribute-3="혼절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59005803" level="1" type="swoon"/>
+	<record alias="ME_SUC_B4_Minou_None_AirStab_damage" id="59005810" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUC_B4_Minou_None_IllusionAttack_damage" id="59005840" level="1" type="force-attack"/>
+	<record alias="ME_SUC_B4_Minou_None_CycloneAttack_damage" id="59005850" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUC_B4_Minou_None_MinoDash_damage" id="59005860" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUC_B4_Minou_None_BerserkMode_damage" id="59005870" level="1" type="force-attack"/>
+	<record alias="ME_SUC_B4_Minou_None_BerserkMode_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59005871" level="1" type="stun"/>
+	<record alias="ME_SUC_B4_Minou_None_BerserkMode_powerup" attribute-1="얼어붙음" id="59005872" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_SUC_B4_Minou_None_BerserkMode_Finish_flag" attribute-1="퀘스트-3" id="59005873" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_SUC_B4_Minou_None_MinoBarrier_Finish_flag" attribute-1="퀘스트-3" id="59005874" level="1" type="Modify-Ability-72"/>
+	<record alias="ME_SUC_B4_Minou_None_DoubleSlash_damage" id="59005880" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUC_B2_NaHanWind_None_ThunderStorm_damage" id="59005900" level="1" type="force-attack"/>
+	<record alias="ME_SUC_B2_NaHanWind_Tornado_TinyTatsumaki_damage" attribute-1="퀘스트-3" id="59005940" level="1" type="force-attack"/>
+	<record alias="ME_SUC_B2_NaHanWind_Tornado_TinyTatsumaki_Parry" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" id="59005941" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_SUC_B2_NaHanWind_Tornado_TinyTatsumaki_Finish" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" id="59005942" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_SUC_B1_NaHanThunder_ElectricBall_LightningBall_damage" attribute-1="퀘스트-3" id="59005950" level="1" type="force-attack"/>
+	<record alias="ME_SUC_B1_NaHanThunder_ElectricBall_LightningBall_Parry" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" id="59005951" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_SUC_B1_NaHanThunder_ElectricBall_LightningBall_Finish" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" id="59005952" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_SUC_B1_ElectricBall_Tornado_Flag" id="59005953" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_SUC_N1_ScorpionBig_None_PoisonDash_damage" id="59005960" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUC_N2_PestBig_None_PoisonSplash_damage" id="59005970" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUC_N2_PestBig_None_PoisonSplash_InsDmg" attribute-1="독" id="59005971" level="1" type="hp-damage"/>
+	<record alias="ME_SUC_B5_ForceMaster_Deal_Sanningeki_damage" id="59005980" level="1" type="force-attack"/>
+	<record alias="ME_SUC_N3_MudSoldierBoss_None_BakuretsuPunch_damage" id="59006340" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUC_N3_MudSoldierBoss_None_BakuretsuPunch_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59006341" level="1" type="stun"/>
+	<record alias="ME_SUC_N3_MudSoldierBoss_None_DuelSwing_damage" id="59006350" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUC_N4_IronTurtleBig_None_IceBomb_freezing" attribute-1="이동불가" attribute-2="얼음" function-1="block-move" function-2="block-rotate" id="59006360" level="1" type="frostbite"/>
+	<record alias="ME_SUC_N4_IronTurtleBig_None_IceBomb_damage" id="59006361" level="1" type="force-attack"/>
+	<record alias="ME_SUC_N5_GolemLeader_None_MeteorStrike_damage" id="59006370" level="1" type="force-attack"/>
+	<record alias="ME_SUC_N5_GolemLeader_None_MeteorStrike_frontdown" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59006371" level="1" type="down"/>
+	<record alias="ME_SUC_N7_PigTribeC_None_PoisonEjection_instant" attribute-1="독" id="59006390" level="9" type="hp-damage"/>
+	<record alias="ME_SUC_N7_PigTribeC_None_PoisonEjection_bleeding" attribute-1="독" id="59006391" level="9" type="bleeding"/>
+	<record alias="ME_SUC_N7_PigTribeC_None_PoisonEjection_damage" id="59006392" level="1" type="force-attack"/>
+	<record alias="ME_SUC_B3_KillerMachine_None_Napalm_InsDmg" attribute-1="불" id="59005600" level="1" type="hp-damage"/>
+	<record alias="ME_SUC_B3_KillerMachine_None_Napalm_damage" id="59005601" level="1" type="force-attack"/>
+	<record alias="ME_SUC_B3_KillerMachine_None_Napalm_Bleeding" attribute-1="불" id="59005602" level="9" type="bleeding"/>
+	<record alias="ME_SUC_B4_Minou_None_HornRushAttack_damage" attribute-1="멍해짐" attribute-2="퀘스트-3" id="59006400" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUC_B4_Minou_None_HornRushAttack_Cancel" attribute-1="멍해짐" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" function-6="block-bounce" id="59006401" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_SUC_B4_Minou_None_HornRushAttack_Cancel_Flag" attribute-1="속박" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" function-6="block-bounce" id="59006402" level="1" type="kneel"/>
+	<record alias="ME_SUC_B4_Minou_None_HornRushAttack_Finish" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" id="59006403" level="1" type="Modify-Ability-69"/>
+	<record alias="MH_SUC_B5_ForceMaster_None_FireCircle_modifydamage" id="59006420" level="1" type="modify-ability-36"/>
+	<record alias="MH_SUC_B5_ForceMaster_None_FireCircle_firemiss" id="59006421" level="1" type="magnetic-seal"/>
+	<record alias="MH_SUC_B5_ForceMaster_None_FireCircle_damage" id="59006422" level="1" type="hp-damage"/>
+	<record alias="MH_SUC_B5_ForceMaster_None_FireCircle_dot" attribute-1="퀘스트-3" id="59006423" level="1" type="modify-ability-69"/>
+	<record alias="MH_SUC_B5_ForceMaster_None_FireCircle_bombflag" id="59006424" level="1" type="modify-ability-69"/>
+	<record alias="MH_SUC_B5_ForceMaster_None_FireCircle_dot_show" attribute-1="퀘스트-3" id="59006425" level="1" type="modify-ability-71"/>
+	<record alias="MH_SUC_B5_ForceMaster_None_IceCircle_dot_show" attribute-1="얼어붙음" id="59006426" level="1" type="modify-ability-72"/>
+	<record alias="MH_SUC_B5_ForceMaster_None_IceCircle_modifydamage" id="59006430" level="1" type="modify-ability-36"/>
+	<record alias="MH_SUC_B5_ForceMaster_None_IceCircle_firemiss" id="59006431" level="1" type="magnetic-seal"/>
+	<record alias="MH_SUC_B5_ForceMaster_None_IceCircle_damage" id="59006432" level="1" type="hp-damage"/>
+	<record alias="MH_SUC_B5_ForceMaster_None_IceCircle_dot" attribute-1="얼어붙음" id="59006433" level="1" type="modify-ability-70"/>
+	<record alias="MH_SUC_B5_ForceMaster_None_IceCircle_bombflag" id="59006434" level="1" type="modify-ability-70"/>
+	<record alias="MH_SUC_B5_ForceMaster_None_FireTimeBomb_bomb" id="59006440" level="1" type="time-bomb"/>
+	<record alias="MH_SUC_B5_ForceMaster_None_FireTimeBomb_down" attribute-1="속박" attribute-2="퀘스트-3" attribute-3="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59006441" level="1" type="down"/>
+	<record alias="MH_SUC_B5_ForceMaster_None_FireTimeBomb_CountShow" id="59006442" level="2" type="Modify-ability-69"/>
+	<record alias="MH_SUC_B5_ForceMaster_None_FireTimeBomb_damage" id="59006443" level="1" type="force-attack"/>
+	<record alias="MH_SUC_B6_ForceMaster_None_IceTimeBomb_damage" id="59006444" level="1" type="force-attack"/>
+	<record alias="MH_SUC_B5_ForceMaster_None_IceTimeBomb_bomb" id="59006450" level="1" type="time-bomb"/>
+	<record alias="MH_SUC_B5_ForceMaster_None_IceTimeBomb_down" attribute-1="속박" attribute-2="얼어붙음" attribute-3="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59006451" level="1" type="down"/>
+	<record alias="MH_SUC_B5_ForceMaster_None_IceTimeBomb_CountShow" id="59006452" level="2" type="Modify-ability-70"/>
+	<record alias="MH_SUC_B5_ForceMaster_None_IceTimeBomb_swoon" attribute-1="속박" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59006453" level="1" type="swoon"/>
+	<record alias="ME_SUC_B2_NaHanWind_None_ChainWindCutter_damage" id="59006460" level="1" type="force-attack"/>
+	<record alias="ME_SUC_B2_NaHanWind_None_GreatWindCutter_damage" id="59006470" level="1" type="force-attack"/>
+	<record alias="ME_SUC_B1_NaHanThunder_None_ChainLightningBall_damage" id="59006480" level="1" type="force-attack"/>
+	<record alias="ME_SUC_B1_NaHanThunder_ElectricBall_LightningBomb_damage" id="59006490" level="1" type="force-attack"/>
+	<record alias="ME_SUC_B4_Minou_None_HornBrandish_damage" attribute-1="멍해짐" attribute-2="퀘스트-3" id="59006520" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUC_B4_Minou_None_HornBrandish_Cancel" attribute-1="멍해짐" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" function-6="block-bounce" id="59006521" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_SUC_B4_Minou_None_HornBrandish_Cancel_Flag" attribute-1="속박" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" function-6="block-bounce" id="59006522" level="1" type="kneel"/>
+	<record alias="ME_SUC_B4_Minou_None_HornBrandish_Finish" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" id="59006523" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_SUC_B4_Minou_None_HornBrandish_selfdamage" id="59006524" level="1" type="hp-damage"/>
+	<record alias="ME_SUC_R0_Dummy_None_LaserWave_CastShow" id="59006530" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_SUC_R0_Dummy_None_LaserWave_damage" id="59006531" level="1" type="force-attack"/>
+	<record alias="ME_SUC_R0_Dummy_None_LaserWave_HitShow" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59006532" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_SUC_N4_IronTurtleBig_None_Defence_heal" attribute-1="회복" id="59006540" level="1" type="interval-hp-heal"/>
+	<record alias="MH_SUC_R0_ForceMaster_Deal_SP_Explosion_spdown" id="59006590" level="1" type="sp-damage"/>
+	<record alias="MH_SUC_R0_ForceMaster_Deal_SP_Explosion_Dodge" function-1="immune-damage" function-2="immune-debuff" id="59006591" level="1" type="Modify-Ability-7"/>
+	<record alias="ME_SUC_R0_BoneMaskBigA_None_Dash_damage" id="59006560" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUC_R0_DokebiGon_None_SmashDown_damage" id="59006580" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUC_N8_FishmanC_None_Rush_damage" id="59006600" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUC_R0_BelliedFireFrog_None_Range1_damage" id="59006610" level="1" type="force-attack"/>
+	<record alias="MH_SUC_R0_Common_Deal_embers" attribute-1="불" id="59006611" level="1" type="embers"/>
+	<record alias="ME_SUC_R0_BelliedFireFrog_None_Area90_damage" id="59006620" level="1" type="force-attack"/>
+	<record alias="ME_SUC_R0_Nucleus_None_Explosion_knockback" attribute-1="넉백" attribute-2="행동불가" attribute-3="멍해짐" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59006630" level="1" type="knockback"/>
+	<record alias="ME_SUC_R0_Nucleus_None_Explosion_damage" id="59006631" level="1" type="force-attack"/>
+	<record alias="ME_SUC_R0_BelliedWaterFrog_None_Area90_damage" id="59006640" level="1" type="force-attack"/>
+	<record alias="ME_SUC_R0_BelliedWaterFrog_None_Area90_protect" id="59006641" level="1" type="modify-ability-70"/>
+	<record alias="ME_SUC_R0_BelliedWaterFrog_None_Area90_dispel_attribute" id="59006642" level="1" type="dispel-attribute"/>
+	<record alias="MH_SUC_R0_KungfuMaster_Attack_Heavypunch_damage" id="59006670" level="1" type="melee-physical-attack"/>
+	<record alias="MH_SUC_R0_Dummy_None_Explosion_Shock_damage" id="59006690" level="1" type="force-attack"/>
+	<record alias="ME_SUC_N5_GolemLeader_None_Summon_swoon" attribute-1="다운" attribute-2="행동불가" attribute-3="혼절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59006700" level="1" type="swoon"/>
+	<record alias="ME_SUC_R0_Dummy_None_LaserWave2_CastShow" id="59006710" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_SUC_R0_Dummy_None_LaserWave2_damage" id="59006711" level="1" type="force-attack"/>
+	<record alias="ME_SUC_R0_RuneMechaBattle_None_AdvanceTripleHit_damage" id="59006730" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUC_R0_RuneMechaBattle_None_AdvanceTripleHit_Stun" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" id="59006731" level="1" type="tumbling"/>
+	<record alias="ME_SUC_R0_RuneMechaBattle_None_AdvanceTripleHit_Stun2" attribute-1="행동불가" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" id="59006732" level="1" type="stun"/>
+	<record alias="ME_SUC_R0_RuneMechaBattle_None_AdvanceTripleHit_Finish" attribute-1="퀘스트-3" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" id="59006733" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_SUC_R0_Nucleus_None_Inhalation_Recall2Caster" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59006740" level="1" type="recall-to-caster"/>
+	<record alias="ME_SUC_R0_Nucleus_None_Inhalation_Recall2Caster_End" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59006741" level="1" type="stun"/>
+	<record alias="MH_SUC_B5_ForceMaster_Deal_Inhalation_Shock_dispelattribute" id="59006770" level="1" type="dispel-attribute"/>
+	<record alias="MH_SUC_B5_ForceMaster_Deal_Inhalation_Shock_Recall2Caster" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59006771" level="1" type="recall-to-caster"/>
+	<record alias="MH_SUC_B5_ForceMaster_Deal_Inhalation_Shock_link" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59006772" level="1" type="link"/>
+	<record alias="MH_SUC_B5_ForceMaster_Deal_Inhalation_Shock_extend-link" attribute-1="흡공" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59006773" level="1" type="extend-link"/>
+	<record alias="MH_SUC_B5_ForceMaster_Deal_Inhalation_Shock_damage" id="59006774" level="1" type="force-attack"/>
+	<record alias="MH_SUC_B5_ForceMaster_Deal_Inhalation_Shock_damage2" id="59006775" level="1" type="force-attack"/>
+	<record alias="MH_SUC_B5_ForceMaster_Deal_Inhalation_Shock_kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59006776" level="1" type="kneel"/>
+	<record alias="MH_SUC_B5_ForceMaster_Deal_Inhalation_Shock_unlink" id="59006777" level="1" type="unlink"/>
+	<record alias="MH_SUC_B5_ForceMaster_Deal_Inhalation_Shock_Heal" attribute-1="회복" id="59006778" level="1" type="hp-heal"/>
+	<record alias="MH_SUC_B5_ForceMaster_Deal_Inhalation_Shock_Heal2" attribute-1="회복" id="59006779" level="1" type="hp-heal"/>
+	<record alias="MH_SUC_B5_ForceMaster_Deal_Inhalation_Shock_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59006780" level="1" type="knockback"/>
+	<record alias="ME_SUC_N9_RuneMechaFireGorillaA_None_Dash_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59006781" level="1" type="knockback"/>
+	<record alias="ME_SUC_N9_RuneMechaFireGorillaA_None_Dash_knockbackA" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59006782" level="1" type="knockback"/>
+	<record alias="ME_SUC_N9_RuneMechaFireGorillaA_None_Dash_damage" id="59006783" level="1" type="melee-physical-attack"/>
+	<record alias="ME_SUC_N9_RuneMechaFireGorillaA_None_Dash_Cancel" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-move" function-5="block-skill" id="59006784" level="1" type="knockback"/>
+	<record alias="ME_SUC_N9_RuneMechaFireGorillaA_None_Dash_Cancel_Stun" attribute-1="속박" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" id="59006785" level="1" type="stun"/>
+	<record alias="ME_SUC_N9_RuneMechaFireGorillaA_None_Dash_Finish" function-1="block-rotate" function-2="block-parry" function-3="block-dodge" function-4="block-skill" function-5="block-move" id="59006786" level="1" type="Modify-Ability-69"/>
+	<record alias="MH_SUC_B5_ForceMaster_Deal_fire_blast_damage" id="59006800" level="1" type="force-attack"/>
+	<record alias="MH_SUC_B5_ForceMaster_Deal_fire_blast_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59006801" level="1" type="knockback"/>
+	<record alias="MH_SUC_B5_ForceMaster_Deal_fire_blast_kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59006802" level="1" type="kneel"/>
+	<record alias="MH_SUC_B5_ForceMaster_Deal_fire_ball_instant_damage" id="59006810" level="1" type="force-attack"/>
+	<record alias="MH_SUC_B5_ForceMaster_Deal_fire_ball_damage" id="59006820" level="1" type="force-attack"/>
+	<record alias="MH_SUC_B5_ForceMaster_Deal_fire_ball_knockback_show" attribute-1="이동불가" attribute-2="넉백" function-1="block-move" function-2="block-rotate" id="59006821" level="1" type="knockback"/>
+	<record alias="MH_SUC_B5_ForceMaster_Deal_energy_cyclone_instant_damage" id="59006830" level="1" type="force-attack"/>
+	<record alias="MH_SUC_B5_ForceMaster_Deal_energy_cyclone_damage" id="59006840" level="1" type="force-attack"/>
+	<record alias="MH_SUC_B5_ForceMaster_Deal_cold_blast_damage" id="59006850" level="1" type="force-attack"/>
+	<record alias="MH_SUC_B5_ForceMaster_Deal_cold_missile_damage" id="59006860" level="1" type="force-attack"/>
+	<record alias="MH_SUC_B5_ForceMaster_Deal_cold_missile_critfreezing" id="59006861" level="1" type="modify-ability-45"/>
+	<record alias="MH_SUC_B5_ForceMaster_Deal_dragon_force_damage" id="59006870" level="1" type="force-attack"/>
+	<record alias="ME_SUC_B4_Dummy_None_LaserWave_R_damage" id="59006880" level="1" type="force-attack"/>
+	<record alias="MH_SUC_B5_ForceMaster_Deal_Circle_Explosion_damage" id="59006890" level="1" type="force-attack"/>
+	<record alias="MH_SUC_B5_ForceMaster_Deal_fast_energy_missile_damage" id="59006900" level="1" type="force-attack"/>
+	<record alias="MH_SUC_B5_ForceMaster_Deal_fast_energy_missile_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59006901" level="1" type="knockback"/>
+	<record alias="ME_SUC_N2_PestBig_None_Pest360_instant" attribute-1="독" id="59006940" level="9" type="hp-damage"/>
+	<record alias="ME_SUC_N2_PestBig_None_Pest360_bleeding" attribute-1="독" id="59006941" level="9" type="bleeding"/>
+	<record alias="ME_SUC_B2_NaHanWind_Tornado_TargetFlag_icon" id="59006960" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_SUC_B1_NaHanThunder_ElectricBall_TargetFlag_icon" id="59006970" level="1" type="Modify-Ability-72"/>
+	<record alias="ME_SUC_Berserk_Instantaneous_Death" id="59006971" level="1" type="instantaneous-death"/>
+	<record alias="ME_ID2_Common_React_link_flag" id="59006972" level="1" type="modify-ability-5"/>
+	<record alias="ME_ID2_Common_React_link_flag_500ms" id="59006973" level="1" type="modify-ability-5"/>
+</table>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="SkillCastCondition3" version="1.30">
+	<record alias="S3_ME_JEA_R0_Dummy_None_Cannon" gather-range="ID_ME_JEA_R0_Dummy_None_Cannon" immune-caster-block-skill="y" success-target-dead-state="not-dead-restoration-exhaustion" target-type="all"/>
+	<record alias="S3_ME_JEA_B1_GuGuBung_Destruction_Thunderbolt" gather-range="ID_ME_JEA_B1_GuGuBung_Destruction_Thunderbolt" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_JEA_B1_GuGuBung_Protection_Raging_Wind1" gather-range="ID_ME_JEA_B1_GuGuBung_Protection_Raging_Wind1" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_JEA_B1_GuGuBung_Protection_Earthquake" fail-target-effect-attribute-1="공중" gather-range="ID_ME_JEA_B1_GuGuBung_Protection_Earthquake" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_JEA_B1_GuGuBung_Destruction_Thunderbolt2" gather-range="ID_ME_JEA_B1_GuGuBung_Destruction_Thunderbolt2" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_JEA_B1_GuGuBung_Deal_magnetic_energyVam" fail-target-catch-linked="y" fail-target-mount-linked="y" gather-range="ID_ME_JEA_B1_GuGuBung_Deal_magnetic_energyVam" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_JEA_B2_GuGuBung2_Destruction_Wind" gather-range="ID_ME_JEA_B2_GuGuBung2_Destruction_Wind" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_JEA_B2_GuGuBung2_Protection_Charge" gather-range="ID_ME_JEA_B2_GuGuBung2_Protection_Charge" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_JEA_B1_GuGuBung_Destruction_Fury" gather-range="ID_ME_JEA_B1_GuGuBung_Destruction_Fury" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_JEA_B2_GuGuBung2_Deal_magnetic_energyBack" fail-target-catch-linked="y" fail-target-mount-linked="y" gather-range="ID_ME_JEA_B2_GuGuBung2_Deal_magnetic_energyBack" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_JEA_B2_GuGuBung2_Protection_Earthquake" fail-target-effect-attribute-1="공중" gather-range="ID_ME_JEA_B2_GuGuBung2_Protection_Earthquake" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_JEA_B2_GuGuBung2_Destruction_Fury" gather-range="ID_ME_JEA_B2_GuGuBung2_Destruction_Fury" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_JEA_B2_GuGuBung2_Destruction_Cut" gather-range="ID_ME_JEA_B2_GuGuBung2_Destruction_Cut" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_JEA_B2_GuGuBung2_Destruction_Cut2" gather-range="ID_ME_JEA_B2_GuGuBung2_Destruction_Cut2" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_JEA_B2_GuGuBung2_Destruction_Summon" gather-range="ID_ME_JEA_B2_GuGuBung2_Destruction_Summon" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_JEA_R0_Wolf_None_Bark" gather-range="ID_ME_JEA_R0_Wolf_None_Bark" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_B3_BladeMaster_Batto_full_moon_slash" gather-range="ID_MH_JEA_B3_BladeMaster_Batto_full_moon_slash" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_B3_BladeMaster_Batto_counterattack" fail-target-effect-attribute-1="공중" gather-range="ID_MH_JEA_B3_BladeMaster_Batto_counterattack" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_B3_BladeMaster_Batto_batto" gather-range="ID_MH_JEA_B3_BladeMaster_Batto_batto" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_B3_BladeMaster_Batto_Crescent_Slash" gather-range="ID_MH_JEA_B3_BladeMaster_Batto_Crescent_Slash" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_B3_BladeMaster_Batto_six_combo_slash" gather-range="ID_MH_JEA_B3_BladeMaster_Batto_six_combo_slash" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_R0_BladeMaster_Sword_Rushing_Wind" gather-range="ID_MH_JEA_R0_BladeMaster_Sword_Rushing_Wind" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_R0_BladeMaster_Sword_blood_wind" gather-range="ID_MH_JEA_R0_BladeMaster_Sword_blood_wind" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_N1_ForceMaster_Deal_fast_energy_missile" gather-range="ID_MH_JEA_N1_ForceMaster_Deal_fast_energy_missile" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_N1_ForceMasterBossSub_Deal_fire_blast" gather-range="ID_MH_JEA_N1_ForceMasterBossSub_Deal_fire_blast" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_R0_KungfuFighter_Attack_PowerfulAttack" gather-range="ID_MH_JEA_R0_KungfuFighter_Attack_PowerfulAttack" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_N1_ForceMaster_Deal_fire_ball" gather-range="ID_MH_JEA_N1_ForceMaster_Deal_fire_ball" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_N1_ForceMasterBossSub_Deal_cold_blast" gather-range="ID_MH_JEA_N1_ForceMasterBossSub_Deal_cold_blast" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_R0_BladeMaster_Sword_rush" fail-target-effect-attribute-1="공중" gather-range="ID_MH_JEA_R0_BladeMaster_Sword_rush" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_R0_Shooter_Rifle_reload" gather-range="ID_MH_JEA_R0_Shooter_Rifle_reload" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_R0_Shooter_Rifle_Suppressing_Fire" gather-range="ID_MH_JEA_R0_Shooter_Rifle_Suppressing_Fire" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_R0_Shooter_Rifle_Piercing_shot" gather-range="ID_MH_JEA_R0_Shooter_Rifle_Piercing_shot" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_R0_Shooter_Rifle_sharpshooting" gather-range="ID_MH_JEA_R0_Shooter_Rifle_sharpshooting" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_B4_KungfuFighter_Attack_Heavypunch" gather-range="ID_MH_JEA_B4_KungfuFighter_Attack_Heavypunch" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_B4_KungfuFighter_Attack_Finalattack" gather-range="ID_MH_JEA_B4_KungfuFighter_Attack_Finalattack" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_B4_KungfuFighter_Attack_Counterenemy" gather-range="ID_MH_JEA_B4_KungfuFighter_Attack_Counterenemy" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_B4_KungfuFighter_Attack_Counterenemy_counter" gather-range="ID_MH_JEA_B4_KungfuFighter_Attack_Counterenemy_counter" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_B4_KungfuFighter_Attack_Commandskill_right" gather-range="ID_MH_JEA_B4_KungfuFighter_Attack_Commandskill_right" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_B4_KungfuFighter_Attack_Finalattack_instant" gather-range="ID_MH_JEA_B4_KungfuFighter_Attack_Finalattack_instant" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_R0_Destroyer_Protection_Axe_Chop" gather-range="ID_MH_JEA_R0_Destroyer_Protection_Axe_Chop" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_R0_Destroyer_Protection_Raging_Wind" gather-range="ID_MH_JEA_R0_Destroyer_Protection_Raging_Wind" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_R0_Destroyer_Protection_KickKnockback" gather-range="ID_MH_JEA_R0_Destroyer_Protection_KickKnockback" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_B3_BladeMaster_Batto_six_combo_air" gather-range="ID_MH_JEA_B3_BladeMaster_Batto_six_combo_air" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_B4_KungfuFighter_Attack_Jumppunch" fail-target-effect-attribute-1="공중" gather-range="ID_MH_JEA_B4_KungfuFighter_Attack_Jumppunch" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_B4_KungfuFighter_Attack_Takedown" fail-target-catch-linked="y" fail-target-inhalation-linked="y" fail-target-mount-linked="y" fail-target-mount-linker="y" gather-range="ID_MH_JEA_B4_KungfuFighter_Attack_Takedown" success-target-dead-state="not-dead-restoration" success-target-flag-1="stun" success-target-flag-2="down" success-target-op="or" target-type="all"/>
+	<record alias="S3_MH_JEA_B4_KungfuFighter_Attack_Armbar" fail-target-catch-linked="y" fail-target-inhalation-linked="y" gather-range="ID_MH_JEA_B4_KungfuFighter_Attack_Armbar" link-stage="stage-1" link-state="link" link-type="mount" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_B4_KungfuFighter_Attack_PowerfulAttack" gather-range="ID_MH_JEA_B4_KungfuFighter_Attack_PowerfulAttack" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_B3_BladeMaster_Batto_back_dash" gather-range="ID_MH_JEA_B3_BladeMaster_Batto_back_dash" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_JEA_R0_Zombie_None_Explosion" gather-range="ID_ME_JEA_R0_Zombie_None_Explosion" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_R0_BladeMaster_Sword_Stab" fail-target-flag-1="down" fail-target-flag-2="midair-1" fail-target-flag-3="midair-2" fail-target-flag-4="midair-3" fail-target-op="or" gather-range="ID_MH_JEA_R0_BladeMaster_Sword_Stab" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_JEA_B1_GuGuBung_Protection_Earthquake2" fail-target-effect-attribute-1="공중" gather-range="ID_ME_JEA_B1_GuGuBung_Protection_Earthquake2" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_N1_ForceMaster_Deal_energy_cyclone" gather-range="ID_MH_JEA_N1_ForceMaster_Deal_energy_cyclone" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_JEA_B1_GuGuBung_Protection_Earthquake3" fail-target-effect-attribute-1="공중" gather-range="ID_ME_JEA_B1_GuGuBung_Protection_Earthquake3" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_R0_Shooter_Rifle_sharpshooting_autohit" gather-range="ID_MH_JEA_R0_Shooter_Rifle_sharpshooting_autohit" immune-caster-block-skill="y" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_N3_ForceMaster_Deal_energy_cyclone_instant_G" gather-range="ID_MH_JEA_N3_ForceMaster_Deal_energy_cyclone_instant_G" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_N3_ForceMaster_Deal_cold_blast_G" gather-range="ID_MH_JEA_N3_ForceMaster_Deal_cold_blast_G" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_N3_ForceMaster_Deal_energy_cyclone_G" gather-range="ID_MH_JEA_N3_ForceMaster_Deal_energy_cyclone_G" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_N4_KungfuFighter_Attack_PowerfulAttack_G" gather-range="ID_MH_JEA_N4_KungfuFighter_Attack_PowerfulAttack_G" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_N4_KungfuFighter_Attack_Finalattack_G" gather-range="ID_MH_JEA_N4_KungfuFighter_Attack_Finalattack_G" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_N7_KungfuFighter_Attack_Triplekick_G" gather-range="ID_MH_JEA_N7_KungfuFighter_Attack_Triplekick_G" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_N4_KungfuFighter_Attack_Counterenemy_G" gather-range="ID_MH_JEA_N4_KungfuFighter_Attack_Counterenemy_G" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_N4_KungfuFighter_Attack_Counterenemy_counter_G" gather-range="ID_MH_JEA_N4_KungfuFighter_Attack_Counterenemy_counter_G" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_N5_ForceMaster_Deal_fire_ball_G" gather-range="ID_MH_JEA_N5_ForceMaster_Deal_fire_ball_G" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_N5_ForceMaster_Deal_fire_bomb_G" gather-range="ID_MH_JEA_N5_ForceMaster_Deal_fire_bomb_G" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_N5_ForceMaster_Deal_fire_ball_instant_G" gather-range="ID_MH_JEA_N5_ForceMaster_Deal_fire_ball_instant_G" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_JEA_N6_PotAxPartyLeader_None_Area360_G" gather-range="ID_ME_JEA_N6_PotAxPartyLeader_None_Area360_G" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_JEA_N6_PotAxPartyLeader_None_NAtk1_G" gather-range="ID_ME_JEA_N6_PotAxPartyLeader_None_NAtk1_G" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_JEA_N6_PotAxPartyLeader_None_NAtk2_G" gather-range="ID_ME_JEA_N6_PotAxPartyLeader_None_NAtk2_G" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_N5_ForceMaster_Deal_fast_energy_missile_G" gather-range="ID_MH_JEA_N5_ForceMaster_Deal_fast_energy_missile_G" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_N7_KungfuFighter_Attack_Finalattack_G" gather-range="ID_MH_JEA_N7_KungfuFighter_Attack_Finalattack_G" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_N2_DoCheonPung_Heavypunch" gather-range="ID_MH_JEA_N2_DoCheonPung_Heavypunch" immune-caster-block-skill="y" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_N2_DoCheonPung_Jumppunch" gather-range="ID_MH_JEA_N2_DoCheonPung_Jumppunch" immune-caster-block-skill="y" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_R0_KungfuMaster_Attack_Justicepunch" gather-range="ID_MH_JEA_R0_KungfuMaster_Attack_Justicepunch" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_MH_JEA_R0_KungfuMaster_Attack_Strongpunch" gather-range="ID_MH_JEA_R0_KungfuMaster_Attack_Strongpunch" success-target-dead-state="not-dead-restoration" target-type="all"/>
+	<record alias="S3_ME_JEA_R0_Dummy_None_Spread_NPC" gather-range="ID_ME_JEA_R0_Dummy_None_Spread_NPC" immune-caster-block-skill="y" success-target-dead-state="not-dead-restoration-exhaustion" target-type="all"/>
+</table>

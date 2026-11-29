@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="SkillTargetFilter3" version="0.3">
+	<record alias="Air" exec-filter-target-1="40000" exec-filter-target-2="40018" fire-filter-target-1="40000" fire-filter-target-2="40018"/>
+	<record alias="Air_Chain" exec-filter-target-1="40000" fire-filter-target-1="40000" fire-filter-target-2="40018"/>
+	<record alias="Class_Assassin" exec-filter-target-1="6000" fire-filter-target-1="6000"/>
+	<record alias="Class_BladeMaster" exec-filter-target-1="1000" fire-filter-target-1="1000"/>
+	<record alias="Class_Destroyer" exec-filter-target-1="5000" fire-filter-target-1="5000"/>
+	<record alias="Class_ForceMaster" exec-filter-target-1="3000" fire-filter-target-1="3000"/>
+	<record alias="Class_KungfuFighter" exec-filter-target-1="2000" fire-filter-target-1="2000"/>
+	<record alias="Class_Summoner" exec-filter-target-1="7000" fire-filter-target-1="7000"/>
+	<record alias="Class_SwordMaster" exec-filter-target-1="7200" fire-filter-target-1="7200"/>
+	<record alias="Class_Warlock" exec-filter-target-1="8000" fire-filter-target-1="8000"/>
+	<record alias="Dead" exec-filter-target-1="40005" fire-filter-target-1="40005"/>
+	<record alias="DeadState" exec-filter-target-1="40005" fire-filter-target-1="40005"/>
+	<record alias="DeadState2" exec-filter-target-1="50030" fire-filter-target-1="50030"/>
+	<record alias="Default_Filter" exec-filter-target-1="40000" fire-filter-target-1="40000"/>
+	<record alias="Default_Filter_With_Not_60054" exec-filter-target-1="40000" exec-filter-target-2="60054" fire-filter-target-1="40000" fire-filter-target-2="60054"/>
+	<record alias="Default_Filter_With_Not_NPC_State_1" exec-filter-target-1="40000" exec-filter-target-2="60066" fire-filter-target-1="40000" fire-filter-target-2="60066"/>
+	<record alias="Default_Filter_With_Not_NPC_State_2" exec-filter-target-1="40000" exec-filter-target-2="60068" fire-filter-target-1="40000" fire-filter-target-2="60068"/>
+	<record alias="Default_Filter_With_Not_NPC_State_3" exec-filter-target-1="40000" exec-filter-target-2="40076" fire-filter-target-1="40000" fire-filter-target-2="40076"/>
+	<record alias="Default_Filter_With_NPC_State_1" exec-filter-target-1="40000" exec-filter-target-2="60065" fire-filter-target-1="40000" fire-filter-target-2="60065"/>
+	<record alias="Default_Filter_With_NPC_State_1_60053" exec-filter-target-1="40000" exec-filter-target-2="60065" exec-filter-target-3="60053" fire-filter-target-1="40000" fire-filter-target-2="60065" fire-filter-target-3="60053"/>
+	<record alias="Default_Filter_With_NPC_State_2" exec-filter-target-1="40000" exec-filter-target-2="60067" fire-filter-target-1="40000" fire-filter-target-2="60067"/>
+	<record alias="Default_Filter_With_NPC_State_3" exec-filter-target-1="40000" exec-filter-target-2="40075" fire-filter-target-1="40000" fire-filter-target-2="40075"/>
+	<record alias="Exhaustion_Not_Air" exec-filter-target-1="50020" exec-filter-target-2="40019" fire-filter-target-1="50020" fire-filter-target-2="40019"/>
+	<record alias="Link_Inhalation" exec-filter-target-1="40000" exec-filter-target-2="60006" fire-filter-target-1="40000" fire-filter-target-2="60006"/>
+	<record alias="Link_Mount" exec-filter-target-1="40000" exec-filter-target-2="40019" exec-filter-target-3="60005" fire-filter-target-1="40000" fire-filter-target-2="40019" fire-filter-target-3="60005"/>
+	<record alias="Link_State_Linked" exec-filter-target-1="40000" exec-filter-target-2="40019" exec-filter-target-3="60007" fire-filter-target-1="40000" fire-filter-target-2="40019" fire-filter-target-3="60007"/>
+	<record alias="Not_Air" exec-filter-target-1="40000" exec-filter-target-2="40019" fire-filter-target-1="40000" fire-filter-target-2="40019"/>
+	<record alias="Not_Air_Attribute_0014" exec-filter-target-1="40000" exec-filter-target-2="40019" exec-filter-target-3="40023" fire-filter-target-1="40000" fire-filter-target-2="40019" fire-filter-target-3="40023"/>
+	<record alias="Not_Air_Down" exec-filter-target-1="40000" exec-filter-target-2="40019" exec-filter-target-3="40058" fire-filter-target-1="40000" fire-filter-target-2="40019" fire-filter-target-3="40058"/>
+	<record alias="Not_Air_Exhaustion" exec-filter-target-1="40000" exec-filter-target-2="40019" exec-filter-target-3="40049" fire-filter-target-1="40000" fire-filter-target-2="40019" fire-filter-target-3="40049"/>
+	<record alias="Not_Air_Hide_Burrow" exec-filter-target-1="40000" exec-filter-target-2="40019" exec-filter-target-3="40061" exec-filter-target-4="40062" fire-filter-target-1="40000" fire-filter-target-2="40019" fire-filter-target-3="40061" fire-filter-target-4="40062"/>
+	<record alias="Not_Air_Include_Dead" exec-filter-target-1="40019" fire-filter-target-1="40019"/>
+	<record alias="Not_Air_Link_Mount" exec-filter-target-1="40000" exec-filter-target-2="40019" exec-filter-target-3="60005" fire-filter-target-1="40000" fire-filter-target-2="40019" fire-filter-target-3="60005"/>
+	<record alias="Not_Air_Link_Mount_Link_Inhalation" exec-filter-target-1="40000" exec-filter-target-2="40019" exec-filter-target-3="60006" fire-filter-target-1="40000" fire-filter-target-2="40019" fire-filter-target-3="60006"/>
+	<record alias="Not_Air_Link_State_Linker" exec-filter-target-1="40000" exec-filter-target-2="40019" exec-filter-target-3="60009" fire-filter-target-1="40000" fire-filter-target-2="40019" fire-filter-target-3="60009"/>
+	<record alias="Not_Air_PC" exec-filter-target-1="40000" exec-filter-target-2="40019" exec-filter-target-3="40006" fire-filter-target-1="40000" fire-filter-target-2="40019" fire-filter-target-3="40006"/>
+	<record alias="Not_Air_Poison" exec-filter-target-1="40019" exec-filter-target-2="40051" fire-filter-target-1="40019" fire-filter-target-2="40051"/>
+	<record alias="Not_Air_Transparent" exec-filter-target-1="40000" exec-filter-target-2="40019" exec-filter-target-3="40070" fire-filter-target-1="40000" fire-filter-target-2="40019" fire-filter-target-3="40070"/>
+	<record alias="Not_Air_With_Not_NPC_State_1" exec-filter-target-1="40000" exec-filter-target-2="40019" exec-filter-target-3="60066" fire-filter-target-1="40000" fire-filter-target-2="40019" fire-filter-target-3="60066"/>
+	<record alias="Not_Attribute_0015" exec-filter-target-1="40000" exec-filter-target-2="60050" fire-filter-target-1="40000" fire-filter-target-2="60050"/>
+	<record alias="Not_Attribute_60054" exec-filter-target-1="40000" exec-filter-target-2="60054" fire-filter-target-1="40000" fire-filter-target-2="60054"/>
+	<record alias="Not_Attribute_Takedown" exec-filter-target-1="40000" exec-filter-target-2="40019" exec-filter-target-3="40023" fire-filter-target-1="40000" fire-filter-target-2="40019" fire-filter-target-3="40023"/>
+	<record alias="Not_BloodBurst_Air" exec-filter-target-1="40000" exec-filter-target-2="40019" exec-filter-target-3="60201" fire-filter-target-1="40000" fire-filter-target-2="40019" fire-filter-target-3="60201"/>
+	<record alias="Not_DeadState" exec-filter-target-1="50027" fire-filter-target-1="50027"/>
+	<record alias="Not_DeadState_Air" exec-filter-target-1="50027" exec-filter-target-2="40019" fire-filter-target-1="50027" fire-filter-target-2="40019"/>
+	<record alias="Not_Exhaustion" exec-filter-target-1="40000" exec-filter-target-2="40049" fire-filter-target-1="40000" fire-filter-target-2="40049"/>
+	<record alias="Not_Hide" exec-filter-target-1="40000" exec-filter-target-2="40061" fire-filter-target-1="40000" fire-filter-target-2="40061"/>
+	<record alias="Not_Linked_SkillBlocked" exec-filter-target-1="50027" exec-filter-target-2="60022" exec-filter-target-3="40013" fire-filter-target-1="50027" fire-filter-target-2="60022" fire-filter-target-3="40013"/>
+	<record alias="Not_Race_NPC" exec-filter-target-1="40000" exec-filter-target-2="30001" fire-filter-target-1="40000" fire-filter-target-2="30001"/>
+	<record alias="Not_Race_Summoned" exec-filter-target-1="40000" exec-filter-target-2="60286" fire-filter-target-1="40000" fire-filter-target-2="60286"/>
+	<record alias="Not_Race_Summoned_With_Not_NPC_State_2" exec-filter-target-1="40000" exec-filter-target-2="60286" exec-filter-target-3="60068" exec-filter-target-4="40062" fire-filter-target-1="40000" fire-filter-target-2="60286" fire-filter-target-3="60068" fire-filter-target-4="40062"/>
+	<record alias="Not_RdcCoolDown" exec-filter-target-1="40000" exec-filter-target-2="60221" fire-filter-target-1="40000" fire-filter-target-2="60221"/>
+	<record alias="Not_SoulMask" exec-filter-target-1="40000" exec-filter-target-2="60301" fire-filter-target-1="40000" fire-filter-target-2="60301"/>
+	<record alias="Not_Transparent" exec-filter-target-1="40070" fire-filter-target-1="40070"/>
+	<record alias="NotRestoration" exec-filter-target-1="50028" fire-filter-target-1="50028"/>
+	<record alias="NotRestoration_DeadState" exec-filter-target-1="50030" exec-filter-target-2="50028" fire-filter-target-1="50030" fire-filter-target-2="50028"/>
+	<record alias="Race_NPC" exec-filter-target-1="30000" fire-filter-target-1="30000"/>
+	<record alias="Race_PC" exec-filter-target-1="40000" exec-filter-target-2="40006" fire-filter-target-1="40000" fire-filter-target-2="40006"/>
+	<record alias="Race_PC_Not_DeadState" exec-filter-target-1="40006" exec-filter-target-2="50027" fire-filter-target-1="40006" fire-filter-target-2="50027"/>
+	<record alias="Race_PC_Summoned" exec-filter-target-1="40000" exec-filter-target-2="40006" exec-filter-target-3="50042" fire-filter-target-1="40000" fire-filter-target-2="40006" fire-filter-target-3="50042"/>
+	<record alias="Race_PC_With_Attribute_60054" exec-filter-target-1="40000" exec-filter-target-2="40006" exec-filter-target-3="60054" fire-filter-target-1="40000" fire-filter-target-2="40006" fire-filter-target-3="60054"/>
+	<record alias="Race_PC_With_Boss_1" exec-filter-target-1="40006" exec-filter-target-2="50027" exec-filter-target-3="60057" fire-filter-target-1="40006" fire-filter-target-2="50027" fire-filter-target-3="60057"/>
+	<record alias="Race_PC_With_Boss_2" exec-filter-target-1="40006" exec-filter-target-2="50027" exec-filter-target-3="60150" fire-filter-target-1="40006" fire-filter-target-2="50027" fire-filter-target-3="60150"/>
+	<record alias="Race_PC_With_Ghost" exec-filter-target-1="40000" exec-filter-target-2="40006" exec-filter-target-3="60263" fire-filter-target-1="40000" fire-filter-target-2="40006" fire-filter-target-3="60263"/>
+	<record alias="Race_PC_With_Not_Ghost" exec-filter-target-1="40000" exec-filter-target-2="40006" exec-filter-target-3="60264" fire-filter-target-1="40000" fire-filter-target-2="40006" fire-filter-target-3="60264"/>
+	<record alias="Race_PC_With_Not_NPC_State_1" exec-filter-target-1="40006" exec-filter-target-2="50027" exec-filter-target-3="60066" fire-filter-target-1="40006" fire-filter-target-2="50027" fire-filter-target-3="60066"/>
+	<record alias="Race_PC_With_Not_NPC_State_3" exec-filter-target-1="40006" exec-filter-target-2="50027" exec-filter-target-3="40076" fire-filter-target-1="40006" fire-filter-target-2="50027" fire-filter-target-3="40076"/>
+	<record alias="Race_Summoned" exec-filter-target-1="40000" exec-filter-target-2="50042" fire-filter-target-1="40000" fire-filter-target-2="50042"/>
+	<record alias="Restoration" exec-filter-target-1="50026" fire-filter-target-1="50026"/>
+	<record alias="String_Target" exec-filter-target-1="40000" exec-filter-target-2="40077" exec-filter-target-3="40079" fire-filter-target-1="40000" fire-filter-target-2="40077" fire-filter-target-3="40079"/>
+	<record alias="Race_PC_Not_Attribute_60056" fire-filter-target-1="40006" fire-filter-target-2="50027" fire-filter-target-3="60056"/>
+</table>

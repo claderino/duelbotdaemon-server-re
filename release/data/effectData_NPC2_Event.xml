@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="effect" version="0.237">
+	<record alias="ME_TX_Fatman_None_Dance" attribute-1="행동불가" attribute-2="멍해짐" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" function-7="immune-debuff" id="59063091" level="1" type="Modify-Ability-71"/>
+	<record alias="ME_TX_Fatman_None_DanceImmune" id="59063092" level="1" type="Modify-ability-28"/>
+	<record alias="ME_TX_Fatman_None_FireShield" id="59063093" level="1" type="Modify-Ability-72"/>
+	<record alias="ME_TX_Fatman_None_IceShield" id="59063094" level="1" type="Modify-Ability-72"/>
+	<record alias="ME_TX_Fatman_None_DamageShield" id="59063095" level="1" type="Modify-ability-28"/>
+	<record alias="ME_TX_Fatman_None_DamageShield_Passive" id="59063096" level="1" type="Modify-Ability-136"/>
+	<record alias="ME_TX_Fatman_None_Invincible" attribute-1="무적" function-1="immune-damage" function-2="immune-debuff" id="59063097" level="1" type="invincible"/>
+	<record alias="ME_TX_Fatman_None_Power_G_DropGadget" id="59063099" level="1" type="hp-damage"/>
+	<record alias="ME_TX_Dummy_None_Playbuff" id="59063200" level="1" type="Modify-Ability-140"/>
+	<record alias="ME_TX_Dummy_None_Playbuff1" id="59063201" level="1" type="Modify-Ability-70"/>
+	<record alias="ME_TX_Dummy_None_Playbuff2" id="59063202" level="2" type="Modify-Ability-70"/>
+	<record alias="ME_TX_Dummy_None_Playbuff3" id="59063203" level="3" type="Modify-Ability-70"/>
+	<record alias="ME_TX_Dummy_None_Playbuff4" id="59063204" level="4" type="Modify-Ability-70"/>
+	<record alias="ME_TX_Dummy_None_Excitingbuff1" attribute-1="얼어붙음" id="59063206" level="1" type="Modify-Ability-69"/>
+	<record alias="ME_TX_Dummy_None_Excitingbuff2" id="59063207" level="2" type="Modify-Ability-69"/>
+	<record alias="ME_TX_Dummy_None_Excitingbuff3" id="59063208" level="3" type="Modify-Ability-69"/>
+	<record alias="ME_TX_Dummy_None_Excitingbuff4" id="59063209" level="4" type="Modify-Ability-69"/>
+	<record alias="ME_TX_Fatman_None_Choke_EndKneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59063001" level="1" type="kneel"/>
+	<record alias="ME_TX_Fatman_None_Spin_S_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59063111" level="1" type="knockback"/>
+	<record alias="ME_TX_Fatman_None_Throw_G_SpeedDown_10" attribute-1="감속" function-1="block-hyper" id="59063051" level="1" type="Modify-Ability-32"/>
+	<record alias="ME_TX_Fatman_None_Throw_G_SpeedDown_Dispel" id="59063052" level="1" type="dispel-type"/>
+	<record alias="ME_TX_Fatman_None_Inhalation_link" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="59063041" level="1" type="link"/>
+	<record alias="ME_TX_Fatman_None_Inhalation_link_kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="59063042" level="1" type="kneel"/>
+	<record alias="ME_TX_Fatman_None_Strike_stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="59063070" level="1" type="stun"/>
+	<record alias="ME_TX_Fatman_None_NoTarget_Buff" id="59063071" level="1" not-targetable="y" type="Modify-Ability-136"/>
+	<record alias="ME_TX_Fatman_None_NoTarget_Dispel" id="59063072" level="1" type="dispel-type"/>
+</table>

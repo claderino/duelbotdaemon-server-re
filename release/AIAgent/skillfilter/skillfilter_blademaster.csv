@@ -1,0 +1,84 @@
+$SKILLFILTER_INTERFACE_VERSION=1
+
+# AIAgent에서 사용하는 스킬 필터 파일
+# 스킬 옵션을 변경한다.
+# Blade Master (변경 시 재 학습이 필요함)
+
+# Common Action
+# @include_file
+@skillfilter_common.csv,
+
+# Skill Action
+#id(alias)	consume_sp	force_movable	ignore_effective	permit
+20100, 		-2,			true,			false,				true
+20101, 		-2,	        true,			false,				true
+20102, 		-3,         true,			false,				true
+20104, 		-1,	        false,			false,				true
+20108, 		3,	        false,			false,				true
+20115, 		-2,         false,			false,				true
+20103, 		3,	        false,			false,				true
+20166, 		0,	        true,			false,				true
+20122, 		0,		    false,			false,				true
+20111, 		-3,	        true,			false,				true
+20511, 		-3,	        true,			false,				true
+20107, 		0,          false,			false,				true
+20131, 		0,	        true,			false,				true
+20113, 		-1,	        true,			false,				false
+20227, 		0,	        true,			false,				false
+20226, 		0,	        true,			false,				true
+20219, 		0,          true,			false,				true
+20105, 		0,          true,			true,				true
+20306, 		-8,	        true,			true, 				true
+20126, 		-3,	        true,			false, 				true
+20202, 		1,	        false,			false, 				true
+20208, 		0,          false,			false, 				true
+20201, 		1,          true,			false, 				true
+20224, 		1,		    true,			false, 				true
+20233, 		1,          true,			false, 				true
+20234, 		1,          true,			false, 				true
+20235, 		1,		    true,			false, 				true
+20142, 		2,		    false,			false, 				true
+20211, 		0,		    true,			false, 				true
+20213, 		0,			true,			false, 				true
+20214, 		0,			true,			false, 				true
+20138, 		2,	        true,			false, 				true
+20207, 		0,	        true,			false, 				true
+20110, 		1,          true,			false, 				true
+20117, 		1,	        true,			false, 				true
+20118, 		3,	        true,			false, 				true
+20205, 		0,	        false,			false, 				true
+20229, 		1,	        false,			false, 				true
+20230, 		-2,		    true,			false, 				true
+20003, 		0,	        false,			false, 				true
+20016, 		0,	        false,			false, 				true
+20600, 		2,	        false,			true, 				true
+20601, 		2,	        false,			false, 				true
+20602, 		-7,	        false,			true, 				true
+20603, 		3,          false,			true, 				true
+20604, 		-4,	        false,			true, 				true
+20612, 		0,	        false,			true, 				true
+20613, 		0,	        false,			false, 				true
+20614, 		0,	        false,			true, 				true
+20127, 		1,	        true,			false, 				true
+20133, 		0,          false,			false, 				true
+20134, 		0,          false,			false, 				true
+20150, 		0,	        false,			false, 				true
+20130, 		0,	        false,			true, 				true
+20312, 		0,	        false,			false, 				true
+20135, 		0,	        false,			false, 				true
+20136, 		0,          false,			false, 				true
+20129, 		3,          false,			false, 				true
+20151, 		0,          false,			false, 				true
+20152, 		0,          false,			false, 				true
+20159, 		0,          false,			false, 				true
+20153, 		0,          false,			false, 				true
+20154, 		0,          false,			false, 				true
+20160, 		0,          false,			false, 				true
+20139,		0,			true,			true,				false
+20140,		0,			true,			true,				false
+20141,		0,			true,			true,				false
+20143,		0,			true,			true,				false
+20209,		0,			true,			true,				false
+20210,		0,			true,			true,				false
+20212,		0,			true,			true,				false
+20215,		0,			true,			true,				false

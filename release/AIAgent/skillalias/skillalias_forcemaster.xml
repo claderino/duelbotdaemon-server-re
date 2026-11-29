@@ -1,0 +1,160 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<SkillAlias job="ForceMaster" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<ExpectMezzTypes>
+		<!-- ~~ 상태 -->
+		<!--
+		<SkillName></SkillName>
+		<SkillID></SkillID>
+		<IsDown>True</IsDown>
+		<IsStun></IsStun>
+		<IsKneel></IsKneel>
+		<IsMidAir></IsMidAir>
+		<IsBlocking></IsBlocking>
+		<IsFreezing></IsFreezing>
+		<IsSkywalk></IsSkywalk>
+		-->
+		<!--
+		Group1 제압, 혼절 등
+		Group2 기절
+		Group3 그로기
+		Group4 공중
+		Group5 방어 뚫기
+		-->
+		<ExpectMezzType name="흡공" result="Group1">
+			<SkillName>흡공</SkillName>
+			<SkillID></SkillID>
+		</ExpectMezzType>		
+		
+		<ExpectMezzType name="충격파" result="Group3">
+			<SkillName>충격파</SkillName>
+			<IsFreezing>True</IsFreezing>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="빙백신장" result="Group3">
+			<SkillName>빙백신장</SkillName>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="탈출" result="Group5">
+			<SkillName>탈출</SkillName>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="허공" result="Group2">
+			<SkillName>허공</SkillName>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="밀기" result="Group2">
+			<SkillName>밀기</SkillName>
+		</ExpectMezzType>		
+		
+		<ExpectMezzType name="화염폭발_스턴" result="Group4">
+			<SkillName>화염폭발</SkillName>
+			<IsStun>True</IsStun>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="화염폭발_그로기" result="Group4">
+			<SkillName>화염폭발</SkillName>
+			<IsKneel>True</IsKneel>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="불씨확산_스턴" result="Group4">
+			<SkillName>불씨확산</SkillName>
+			<IsStun>True</IsStun>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="불씨확산" result="Group4">
+			<SkillName>불씨확산</SkillName>
+			<IsKneel>True</IsKneel>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="공중흡공" result="Group4">
+			<SkillName>공중흡공</SkillName>
+		</ExpectMezzType>
+		
+	</ExpectMezzTypes>
+	
+	<!-- 기존의 SkillAlias 템플릿 -->
+	<BackstepSkills>
+		<SkillName>전신보</SkillName>
+	</BackstepSkills>
+	
+	<CriticalSkills>
+	</CriticalSkills>
+	
+	<CriticalBuffSkills>
+	</CriticalBuffSkills>
+	
+	<CriticalGroundSkills>
+		<SkillName>불씨확산</SkillName>
+	</CriticalGroundSkills>
+	
+	<DefenseSkills>
+		<SkillName>충격파</SkillName>
+		<SkillName>화염폭발</SkillName>
+		<SkillName>얼음감옥</SkillName>
+	</DefenseSkills>
+	
+	<ResistanceSkills>
+		<SkillName>전신보</SkillName>
+		<SkillName>얼음감옥</SkillName>
+		<SkillName>결빙공</SkillName>
+	</ResistanceSkills>
+	
+	<KneelEscapeSkills>
+		<SkillName>뒤구르기</SkillName>
+	</KneelEscapeSkills>
+	
+	<LinkEscapeSkills>
+		<SkillName>탈출</SkillName>
+	</LinkEscapeSkills>
+	
+	<StunEscapeSkills>
+		<SkillName>탈출</SkillName>
+		<SkillName>이탈</SkillName>
+	</StunEscapeSkills>	
+	
+	<PiercingDefendSkills>
+		<SkillName>흡공</SkillName>
+		<SkillName>파음지</SkillName>
+		<SkillName>폭열신장</SkillName>
+		<SkillName>화염지옥</SkillName>
+		<SkillName>불씨확산</SkillName>
+	</PiercingDefendSkills>
+	
+	<PiercingBounceSkills>
+		<SkillName>열파</SkillName>
+		<SkillName>한파</SkillName>
+		<SkillName>연화지</SkillName>
+		<SkillName>빙하장</SkillName>
+	</PiercingBounceSkills>
+	
+	<ShieldBreakSkills>
+		<SkillName>탈출</SkillName>
+		<SkillName>흡공</SkillName>
+	</ShieldBreakSkills>
+	
+	<CatchingSkills>
+    <ChanceCondition>
+      <SkillName>빙백신장</SkillName>
+      <Duration>
+        <Min>50</Min>
+        <Max>220</Max>
+      </Duration>
+      <Distance>
+        <Min>0</Min>
+        <Max>200</Max>
+      </Distance>
+    </ChanceCondition>
+    <ChanceCondition>
+      <SkillName>폭열신장</SkillName>
+      <Duration>
+        <Min>50</Min>
+        <Max>220</Max>
+      </Duration>
+      <Distance>
+        <Min>0</Min>
+        <Max>200</Max>
+      </Distance>
+    </ChanceCondition>
+  </CatchingSkills>
+	
+</SkillAlias>

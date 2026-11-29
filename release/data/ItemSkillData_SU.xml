@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="ItemSkill" version="0.10">
+	<record alias="ItemSkill_SU_MorningGrory_G1_Lv1_01" include-inheritance-skill="y" skill-id="26108"/>
+	<record alias="ItemSkill_SU_Sunflower_G1_Lv1_01" include-inheritance-skill="n" skill-id="26450" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G1_Lv1_02" include-inheritance-skill="n" skill-id="26451" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G1_Lv1_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G1_Lv1_04" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Hornet_G1_Lv1_01" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53"/>
+	<record alias="ItemSkill_SU_Hornet_G1_Lv1_02" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SU_Hornet_G1_Lv1_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53" skill-variation-id-5="12" skill-variation-id-6="52"/>
+	<record alias="ItemSkill_SU_MorningGrory_G1_Lv2_01" include-inheritance-skill="y" skill-id="26108"/>
+	<record alias="ItemSkill_SU_Sunflower_G1_Lv2_01" include-inheritance-skill="n" skill-id="26450" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G1_Lv2_02" include-inheritance-skill="n" skill-id="26451" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G1_Lv2_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G1_Lv2_04" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Hornet_G1_Lv2_01" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53"/>
+	<record alias="ItemSkill_SU_Hornet_G1_Lv2_02" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SU_Hornet_G1_Lv2_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53" skill-variation-id-5="12" skill-variation-id-6="52"/>
+	<record alias="ItemSkill_SU_MorningGrory_G1_Lv3_01" include-inheritance-skill="y" skill-id="26108"/>
+	<record alias="ItemSkill_SU_Sunflower_G1_Lv3_01" include-inheritance-skill="n" skill-id="26450" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G1_Lv3_02" include-inheritance-skill="n" skill-id="26451" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G1_Lv3_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G1_Lv3_04" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Hornet_G1_Lv3_01" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53"/>
+	<record alias="ItemSkill_SU_Hornet_G1_Lv3_02" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SU_Hornet_G1_Lv3_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53" skill-variation-id-5="12" skill-variation-id-6="52"/>
+	<record alias="ItemSkill_SU_MorningGrory_G1_Lv4_01" include-inheritance-skill="y" skill-id="26108"/>
+	<record alias="ItemSkill_SU_Sunflower_G1_Lv4_01" include-inheritance-skill="n" skill-id="26450" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G1_Lv4_02" include-inheritance-skill="n" skill-id="26451" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G1_Lv4_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G1_Lv4_04" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Hornet_G1_Lv4_01" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53"/>
+	<record alias="ItemSkill_SU_Hornet_G1_Lv4_02" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SU_Hornet_G1_Lv4_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53" skill-variation-id-5="12" skill-variation-id-6="52"/>
+	<record alias="ItemSkill_SU_ThornVine_G2_Lv1_01" include-inheritance-skill="y" skill-id="26106"/>
+	<record alias="ItemSkill_SU_Sunflower_G2_Lv1_01" include-inheritance-skill="n" skill-id="26450" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G2_Lv1_02" include-inheritance-skill="n" skill-id="26451" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G2_Lv1_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G2_Lv1_04" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Hornet_G2_Lv1_01" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53"/>
+	<record alias="ItemSkill_SU_Hornet_G2_Lv1_02" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SU_Hornet_G2_Lv1_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53" skill-variation-id-5="12" skill-variation-id-6="52"/>
+	<record alias="ItemSkill_SU_ThornVine_G2_Lv2_01" include-inheritance-skill="y" skill-id="26106"/>
+	<record alias="ItemSkill_SU_Sunflower_G2_Lv2_01" include-inheritance-skill="n" skill-id="26450" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G2_Lv2_02" include-inheritance-skill="n" skill-id="26451" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G2_Lv2_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G2_Lv2_04" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Hornet_G2_Lv2_01" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53"/>
+	<record alias="ItemSkill_SU_Hornet_G2_Lv2_02" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SU_Hornet_G2_Lv2_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53" skill-variation-id-5="12" skill-variation-id-6="52"/>
+	<record alias="ItemSkill_SU_ThornVine_G2_Lv3_01" include-inheritance-skill="y" skill-id="26106"/>
+	<record alias="ItemSkill_SU_Sunflower_G2_Lv3_01" include-inheritance-skill="n" skill-id="26450" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G2_Lv3_02" include-inheritance-skill="n" skill-id="26451" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G2_Lv3_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G2_Lv3_04" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Hornet_G2_Lv3_01" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53"/>
+	<record alias="ItemSkill_SU_Hornet_G2_Lv3_02" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SU_Hornet_G2_Lv3_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53" skill-variation-id-5="12" skill-variation-id-6="52"/>
+	<record alias="ItemSkill_SU_ThornVine_G2_Lv4_01" include-inheritance-skill="y" skill-id="26106"/>
+	<record alias="ItemSkill_SU_Sunflower_G2_Lv4_01" include-inheritance-skill="n" skill-id="26450" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G2_Lv4_02" include-inheritance-skill="n" skill-id="26451" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G2_Lv4_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G2_Lv4_04" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Hornet_G2_Lv4_01" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53"/>
+	<record alias="ItemSkill_SU_Hornet_G2_Lv4_02" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SU_Hornet_G2_Lv4_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53" skill-variation-id-5="12" skill-variation-id-6="52"/>
+	<record alias="ItemSkill_SU_Ivy_G3_Lv1_01" include-inheritance-skill="y" skill-id="26105" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52" skill-variation-id-5="21" skill-variation-id-6="22" skill-variation-id-7="61" skill-variation-id-8="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G3_Lv1_01" include-inheritance-skill="n" skill-id="26450" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G3_Lv1_02" include-inheritance-skill="n" skill-id="26451" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G3_Lv1_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G3_Lv1_04" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Hornet_G3_Lv1_01" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53"/>
+	<record alias="ItemSkill_SU_Hornet_G3_Lv1_02" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SU_Hornet_G3_Lv1_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53" skill-variation-id-5="12" skill-variation-id-6="52"/>
+	<record alias="ItemSkill_SU_Ivy_G3_Lv2_01" include-inheritance-skill="y" skill-id="26105" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52" skill-variation-id-5="21" skill-variation-id-6="22" skill-variation-id-7="61" skill-variation-id-8="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G3_Lv2_01" include-inheritance-skill="n" skill-id="26450" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G3_Lv2_02" include-inheritance-skill="n" skill-id="26451" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G3_Lv2_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G3_Lv2_04" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Hornet_G3_Lv2_01" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53"/>
+	<record alias="ItemSkill_SU_Hornet_G3_Lv2_02" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SU_Hornet_G3_Lv2_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53" skill-variation-id-5="12" skill-variation-id-6="52"/>
+	<record alias="ItemSkill_SU_Ivy_G3_Lv3_01" include-inheritance-skill="y" skill-id="26105" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52" skill-variation-id-5="21" skill-variation-id-6="22" skill-variation-id-7="61" skill-variation-id-8="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G3_Lv3_01" include-inheritance-skill="n" skill-id="26450" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G3_Lv3_02" include-inheritance-skill="n" skill-id="26451" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G3_Lv3_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G3_Lv3_04" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Hornet_G3_Lv3_01" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53"/>
+	<record alias="ItemSkill_SU_Hornet_G3_Lv3_02" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SU_Hornet_G3_Lv3_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53" skill-variation-id-5="12" skill-variation-id-6="52"/>
+	<record alias="ItemSkill_SU_Ivy_G3_Lv4_01" include-inheritance-skill="y" skill-id="26105" skill-variation-id-1="11" skill-variation-id-2="12" skill-variation-id-3="51" skill-variation-id-4="52" skill-variation-id-5="21" skill-variation-id-6="22" skill-variation-id-7="61" skill-variation-id-8="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G3_Lv4_01" include-inheritance-skill="n" skill-id="26450" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G3_Lv4_02" include-inheritance-skill="n" skill-id="26451" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G3_Lv4_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_G3_Lv4_04" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Hornet_G3_Lv4_01" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53"/>
+	<record alias="ItemSkill_SU_Hornet_G3_Lv4_02" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SU_Hornet_G3_Lv4_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53" skill-variation-id-5="12" skill-variation-id-6="52"/>
+	<record alias="ItemSkill_SU_DandelionSeed_S2_Lv1_01" include-inheritance-skill="n" skill-id="26112" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_SU_DandelionSeed_S2_Lv1_02" include-inheritance-skill="n" skill-id="26112" skill-variation-id-1="12" skill-variation-id-2="52" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Friendship_S1_Lv1_01" include-inheritance-skill="n" skill-id="26304" skill-variation-id-1="11" skill-variation-id-2="21"/>
+	<record alias="ItemSkill_SU_Friendship_S3_Lv1_01" include-inheritance-skill="n" skill-id="26304"/>
+	<record alias="ItemSkill_SU_Thornbus_S4_Lv1_01" include-inheritance-skill="y" skill-id="26110"/>
+	<record alias="ItemSkill_SU_Thornbus_S4_Lv1_02" include-inheritance-skill="y" skill-id="26310"/>
+	<record alias="ItemSkill_SU_DanceAttack_S5_Lv1_01" include-inheritance-skill="y" skill-id="26211" skill-variation-id-1="12" skill-variation-id-2="22"/>
+	<record alias="ItemSkill_SU_Ivy_S6_Lv1_01" include-inheritance-skill="y" skill-id="26105" skill-variation-id-1="13" skill-variation-id-2="53" skill-variation-id-3="23" skill-variation-id-4="63"/>
+	<record alias="ItemSkill_SU_Ivy_B1_Lv1_01" include-inheritance-skill="y" skill-id="26105" skill-variation-id-1="13" skill-variation-id-2="53" skill-variation-id-3="23" skill-variation-id-4="63"/>
+	<record alias="ItemSkill_SU_MorningGrory_B2_Lv1_01" include-inheritance-skill="y" skill-id="26108"/>
+	<record alias="ItemSkill_SU_ThornVine_B3_Lv1_01" include-inheritance-skill="y" skill-id="26106"/>
+	<record alias="ItemSkill_SU_DandelionSeed_Defend_B4_Lv1_01" include-inheritance-skill="y" skill-id="26311"/>
+	<record alias="ItemSkill_SU_DandelionSeed_B4_Lv1_01" include-inheritance-skill="n" skill-id="26112" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_SU_DandelionSeed_B4_Lv1_02" include-inheritance-skill="n" skill-id="26112" skill-variation-id-1="12" skill-variation-id-2="52" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Pollen_LB1_Lv1_01" include-inheritance-skill="y" item-sim-skill="Summoner_Summon_WindFlower_Lv1" skill-id="26111" skill-variation-id-1="11" skill-variation-id-2="12"/>
+	<record alias="ItemSkill_SU_Pollen_LB1_Lv1_02" include-inheritance-skill="y" skill-id="26106" skill-variation-id-1="11" skill-variation-id-2="51"/>
+	<record alias="ItemSkill_SU_Thornbus_LB1_Lv1_01" include-inheritance-skill="y" item-sim-skill="Summoner_Summon_EarthFlower_Lv1" skill-id="26310" skill-variation-id-1="21"/>
+	<record alias="ItemSkill_SU_Thornbus_LB1_Lv1_02" include-inheritance-skill="y" skill-id="26106" skill-variation-id-1="21" skill-variation-id-2="61" skill-variation-id-3="22" skill-variation-id-4="62" skill-variation-id-5="23" skill-variation-id-6="63"/>
+	<record alias="ItemSkill_SU_Hornet_RW3_Lv1_01" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53"/>
+	<record alias="ItemSkill_SU_Hornet_RW3_Lv1_02" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SU_Hornet_RW3_Lv1_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53" skill-variation-id-5="12" skill-variation-id-6="52"/>
+	<record alias="ItemSkill_SU_Hornet_RW3_Lv1_04" include-inheritance-skill="y"/>
+	<record alias="ItemSkill_SU_Sunflower_RW3_Lv1_01" include-inheritance-skill="n" skill-id="26450" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_RW3_Lv1_02" include-inheritance-skill="n" skill-id="26451" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_RW3_Lv1_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_RW3_Lv1_04" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Hornet_RW3_Lv2_01" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53"/>
+	<record alias="ItemSkill_SU_Hornet_RW3_Lv2_02" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SU_Hornet_RW3_Lv2_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53" skill-variation-id-5="12" skill-variation-id-6="52"/>
+	<record alias="ItemSkill_SU_Hornet_RW3_Lv2_04" include-inheritance-skill="y"/>
+	<record alias="ItemSkill_SU_Sunflower_RW3_Lv2_01" include-inheritance-skill="n" skill-id="26450" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_RW3_Lv2_02" include-inheritance-skill="n" skill-id="26451" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_RW3_Lv2_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_RW3_Lv2_04" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Hornet_RW3_Lv3_01" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53"/>
+	<record alias="ItemSkill_SU_Hornet_RW3_Lv3_02" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SU_Hornet_RW3_Lv3_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53" skill-variation-id-5="12" skill-variation-id-6="52"/>
+	<record alias="ItemSkill_SU_Hornet_RW3_Lv3_04" include-inheritance-skill="y"/>
+	<record alias="ItemSkill_SU_Sunflower_RW3_Lv3_01" include-inheritance-skill="n" skill-id="26450" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_RW3_Lv3_02" include-inheritance-skill="n" skill-id="26451" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_RW3_Lv3_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_RW3_Lv3_04" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Hornet_RW3_Lv4_01" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53"/>
+	<record alias="ItemSkill_SU_Hornet_RW3_Lv4_02" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SU_Hornet_RW3_Lv4_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53" skill-variation-id-5="12" skill-variation-id-6="52"/>
+	<record alias="ItemSkill_SU_Hornet_RW3_Lv4_04" include-inheritance-skill="y"/>
+	<record alias="ItemSkill_SU_Sunflower_RW3_Lv4_01" include-inheritance-skill="n" skill-id="26450" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_RW3_Lv4_02" include-inheritance-skill="n" skill-id="26451" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_RW3_Lv4_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_RW3_Lv4_04" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Hornet_RW3_Lv5_01" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53"/>
+	<record alias="ItemSkill_SU_Hornet_RW3_Lv5_02" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SU_Hornet_RW3_Lv5_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53" skill-variation-id-5="12" skill-variation-id-6="52"/>
+	<record alias="ItemSkill_SU_Hornet_RW3_Lv5_04" include-inheritance-skill="y"/>
+	<record alias="ItemSkill_SU_Sunflower_RW3_Lv5_01" include-inheritance-skill="n" skill-id="26450" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_RW3_Lv5_02" include-inheritance-skill="n" skill-id="26451" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_RW3_Lv5_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_RW3_Lv5_04" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Hornet_RW2_Lv1_01" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53"/>
+	<record alias="ItemSkill_SU_Hornet_RW2_Lv1_02" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SU_Hornet_RW2_Lv1_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53" skill-variation-id-5="12" skill-variation-id-6="52"/>
+	<record alias="ItemSkill_SU_Hornet_RW2_Lv1_04" include-inheritance-skill="y"/>
+	<record alias="ItemSkill_SU_Sunflower_RW2_Lv1_01" include-inheritance-skill="n" skill-id="26450" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_RW2_Lv1_02" include-inheritance-skill="n" skill-id="26451" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_RW2_Lv1_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_RW2_Lv1_04" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Hornet_RW2_Lv2_01" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53"/>
+	<record alias="ItemSkill_SU_Hornet_RW2_Lv2_02" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SU_Hornet_RW2_Lv2_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53" skill-variation-id-5="12" skill-variation-id-6="52"/>
+	<record alias="ItemSkill_SU_Hornet_RW2_Lv2_04" include-inheritance-skill="y"/>
+	<record alias="ItemSkill_SU_Sunflower_RW2_Lv2_01" include-inheritance-skill="n" skill-id="26450" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_RW2_Lv2_02" include-inheritance-skill="n" skill-id="26451" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_RW2_Lv2_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_RW2_Lv2_04" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Hornet_RW2_Lv3_01" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53"/>
+	<record alias="ItemSkill_SU_Hornet_RW2_Lv3_02" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SU_Hornet_RW2_Lv3_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53" skill-variation-id-5="12" skill-variation-id-6="52"/>
+	<record alias="ItemSkill_SU_Hornet_RW2_Lv3_04" include-inheritance-skill="y"/>
+	<record alias="ItemSkill_SU_Sunflower_RW2_Lv3_01" include-inheritance-skill="n" skill-id="26450" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_RW2_Lv3_02" include-inheritance-skill="n" skill-id="26451" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_RW2_Lv3_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_RW2_Lv3_04" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Hornet_RW2_Lv4_01" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53"/>
+	<record alias="ItemSkill_SU_Hornet_RW2_Lv4_02" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SU_Hornet_RW2_Lv4_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53" skill-variation-id-5="12" skill-variation-id-6="52"/>
+	<record alias="ItemSkill_SU_Hornet_RW2_Lv4_04" include-inheritance-skill="y"/>
+	<record alias="ItemSkill_SU_Sunflower_RW2_Lv4_01" include-inheritance-skill="n" skill-id="26450" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_RW2_Lv4_02" include-inheritance-skill="n" skill-id="26451" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_RW2_Lv4_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_RW2_Lv4_04" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Hornet_RW2_Lv5_01" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53"/>
+	<record alias="ItemSkill_SU_Hornet_RW2_Lv5_02" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="12" skill-variation-id-2="52"/>
+	<record alias="ItemSkill_SU_Hornet_RW2_Lv5_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="13" skill-variation-id-4="53" skill-variation-id-5="12" skill-variation-id-6="52"/>
+	<record alias="ItemSkill_SU_Hornet_RW2_Lv5_04" include-inheritance-skill="y"/>
+	<record alias="ItemSkill_SU_Sunflower_RW2_Lv5_01" include-inheritance-skill="n" skill-id="26450" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_RW2_Lv5_02" include-inheritance-skill="n" skill-id="26451" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_RW2_Lv5_03" include-inheritance-skill="y" skill-id="26453" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_RW2_Lv5_04" include-inheritance-skill="y" skill-id="26107" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_MorningGrory_S7_Lv1_01" include-inheritance-skill="y" skill-id="26108"/>
+	<record alias="ItemSkill_SU_ThornVine_S8_Lv1_01" include-inheritance-skill="y" skill-id="26106"/>
+	<record alias="ItemSkill_SU_Thornbus_S8_Lv1_01" include-inheritance-skill="y" skill-id="26310"/>
+	<record alias="ItemSkill_SU_Friendship_LS1_Lv1_01" include-inheritance-skill="n" skill-id="26304" skill-variation-id-1="11" skill-variation-id-2="21"/>
+	<record alias="ItemSkill_SU_DandelionSeed_LS2_Lv1_01" include-inheritance-skill="n" skill-id="26112" skill-variation-id-1="11" skill-variation-id-2="51" skill-variation-id-3="21" skill-variation-id-4="61"/>
+	<record alias="ItemSkill_SU_DandelionSeed_LS2_Lv1_02" include-inheritance-skill="n" skill-id="26112" skill-variation-id-1="12" skill-variation-id-2="52" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Friendship_LS3_Lv1_01" include-inheritance-skill="n" skill-id="26304" skill-variation-id-1="12" skill-variation-id-2="52" skill-variation-id-3="22" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Thornbus_LS4_Lv1_01" include-inheritance-skill="y" skill-id="26110"/>
+	<record alias="ItemSkill_SU_Thornbus_LS4_Lv1_02" include-inheritance-skill="y" skill-id="26310"/>
+	<record alias="ItemSkill_SU_DanceAttack_LS5_Lv1_01" include-inheritance-skill="y" skill-id="26211" skill-variation-id-1="12" skill-variation-id-2="22"/>
+	<record alias="ItemSkill_SU_Ivy_LS6_Lv1_01" include-inheritance-skill="y" skill-id="26105" skill-variation-id-1="13" skill-variation-id-2="53" skill-variation-id-3="23" skill-variation-id-4="63"/>
+	<record alias="ItemSkill_SU_MorningGrory_LS7_Lv1_01" include-inheritance-skill="y" skill-id="26108"/>
+	<record alias="ItemSkill_SU_ThornVine_LS8_Lv1_01" include-inheritance-skill="y" skill-id="26106"/>
+	<record alias="ItemSkill_SU_Hornet_LS8_Lv1_01"/>
+	<record alias="ItemSkill_SU_Hornet_LS8_Lv1_02"/>
+	<record alias="ItemSkill_SU_BigSunflower_LS8_Lv1_01"/>
+	<record alias="ItemSkill_SU_BigSunflower_LS8_Lv1_02"/>
+	<record alias="ItemSkill_SU_Thornbus_LS8_Lv1_01" include-inheritance-skill="y" skill-id="26310"/>
+	<record alias="ItemSkill_SU_Pollen_S9_Lv1_01" include-inheritance-skill="y" skill-id="26111" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SU_Pollen_S9_Lv1_02" include-inheritance-skill="y" skill-id="26111" skill-variation-id-1="12"/>
+	<record alias="ItemSkill_SU_Sunflower_S10_Lv1_01" include-inheritance-skill="n" skill-id="26453" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_S10_Lv1_02" include-inheritance-skill="n" skill-id="26107" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_S10_Lv1_03"/>
+	<record alias="ItemSkill_SU_Sunflower_S10_Lv1_04"/>
+	<record alias="ItemSkill_SU_Pollen_LS9_Lv1_01" include-inheritance-skill="y" skill-id="26111" skill-variation-id-1="11"/>
+	<record alias="ItemSkill_SU_Pollen_LS9_Lv1_02" include-inheritance-skill="y" skill-id="26111" skill-variation-id-1="12"/>
+	<record alias="ItemSkill_SU_Sunflower_LS10_Lv1_01" include-inheritance-skill="n" skill-id="26453" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_LS10_Lv1_02" include-inheritance-skill="n" skill-id="26107" skill-variation-id-1="21" skill-variation-id-2="22" skill-variation-id-3="61" skill-variation-id-4="62"/>
+	<record alias="ItemSkill_SU_Sunflower_LS10_Lv1_03"/>
+	<record alias="ItemSkill_SU_Sunflower_LS10_Lv1_04"/>
+</table>

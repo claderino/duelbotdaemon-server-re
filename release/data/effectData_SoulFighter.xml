@@ -1,0 +1,691 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="effect" version="0.237">
+	<record alias="SoulFighter_Common_MoveBlock_100ms" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="30000000" level="1" type="Modify-Ability-1"/>
+	<record alias="SoulFighter_Common_MoveBlock_200ms" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="30000001" level="1" type="Modify-Ability-1"/>
+	<record alias="SoulFighter_Common_MoveBlock_300ms" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="30000002" level="1" type="Modify-Ability-1"/>
+	<record alias="SoulFighter_Common_MoveBlock_400ms" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="30000003" level="1" type="Modify-Ability-1"/>
+	<record alias="SoulFighter_Common_MoveBlock_500ms" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="30000004" level="1" type="Modify-Ability-1"/>
+	<record alias="SoulFighter_Common_MoveBlock_600ms" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="30000005" level="1" type="Modify-Ability-1"/>
+	<record alias="SoulFighter_Common_MoveBlock_700ms" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="30000006" level="1" type="Modify-Ability-1"/>
+	<record alias="SoulFighter_Common_MoveBlock_800ms" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="30000007" level="1" type="Modify-Ability-1"/>
+	<record alias="SoulFighter_Common_MoveBlock_900ms" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="30000008" level="1" type="Modify-Ability-1"/>
+	<record alias="SoulFighter_Common_MoveBlock_1000ms" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="30000009" level="1" type="Modify-Ability-1"/>
+	<record alias="SoulFighter_Common_MoveBlock_1100ms" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="30000010" level="1" type="Modify-Ability-1"/>
+	<record alias="SoulFighter_Common_MoveBlock_1200ms" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="30000011" level="1" type="Modify-Ability-1"/>
+	<record alias="SoulFighter_Common_MoveBlock_1300ms" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="30000012" level="1" type="Modify-Ability-1"/>
+	<record alias="SoulFighter_Common_MoveBlock_1400ms" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="30000013" level="1" type="Modify-Ability-1"/>
+	<record alias="SoulFighter_Common_MoveBlock_1500ms" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="30000014" level="1" type="Modify-Ability-1"/>
+	<record alias="SoulFighter_Common_MoveBlock_Binding_500ms" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="30000015" level="1" type="Modify-Ability-1"/>
+	<record alias="SoulFighter_Common_MoveBlock_Binding_1000ms" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="30000016" level="1" type="Modify-Ability-1"/>
+	<record alias="SoulFighter_Common_MoveBlock_Binding_1500ms" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="30000017" level="1" type="Modify-Ability-1"/>
+	<record alias="SoulFighter_Common_BlockJump" attribute-1="이동불가" function-1="block-jump" id="30000018" level="1" type="Modify-Ability-1"/>
+	<record alias="SoulFighter_Common_MoveDispel" id="30000019" level="1" type="dispel-attribute"/>
+	<record alias="SoulFighter_Common_MoveDodgeParryBlock_500ms" attribute-1="이동불가" function-1="block-move" function-2="block-parry" function-3="block-dodge" id="30000020" level="1" type="Modify-Ability-28"/>
+	<record alias="SoulFighter_Common_MoveDodgeParryBlock_1000ms" attribute-1="이동불가" function-1="block-move" function-2="block-parry" function-3="block-dodge" id="30000021" level="1" type="Modify-Ability-28"/>
+	<record alias="SoulFighter_Common_MoveDodgeParryBlock_1500ms" attribute-1="이동불가" function-1="block-move" function-2="block-parry" function-3="block-dodge" id="30000022" level="1" type="Modify-Ability-28"/>
+	<record alias="SoulFighter_Common_MoveDodgeParryBlock_Air_500ms" attribute-1="이동불가" attribute-2="공중" function-1="block-move" function-2="block-parry" function-3="block-dodge" id="30000023" level="1" type="Modify-Ability-28"/>
+	<record alias="SoulFighter_Common_MoveDodgeParryBlock_Air_1000ms" attribute-1="이동불가" attribute-2="공중" function-1="block-move" function-2="block-parry" function-3="block-dodge" id="30000024" level="1" type="Modify-Ability-28"/>
+	<record alias="SoulFighter_Common_MoveDodgeParryBlock_Air_1500ms" attribute-1="이동불가" attribute-2="공중" function-1="block-move" function-2="block-parry" function-3="block-dodge" id="30000025" level="1" type="Modify-Ability-28"/>
+	<record alias="SoulFighter_Common_2ndGage_Charge1" attribute-1="치유" id="30000026" level="1" type="sp-heal"/>
+	<record alias="SoulFighter_Common_2ndGage_Charge2" attribute-1="치유" id="30000027" level="1" type="sp-heal"/>
+	<record alias="SoulFighter_Common_2ndGage_Charge3" attribute-1="치유" id="30000028" level="1" type="sp-heal"/>
+	<record alias="SoulFighter_Common_2ndGage_Charge4" attribute-1="치유" id="30000029" level="1" type="sp-heal"/>
+	<record alias="SoulFighter_Common_2ndGage_Charge5" attribute-1="치유" id="30000030" level="1" type="sp-heal"/>
+	<record alias="SoulFighter_Common_2ndGage_Charge6" attribute-1="치유" id="30000031" level="1" type="sp-heal"/>
+	<record alias="SoulFighter_Common_2ndGage_Charge7" attribute-1="치유" id="30000032" level="1" type="sp-heal"/>
+	<record alias="SoulFighter_Common_2ndGage_Charge8" attribute-1="치유" id="30000033" level="1" type="sp-heal"/>
+	<record alias="SoulFighter_Common_2ndGage_Charge9" attribute-1="치유" id="30000034" level="1" type="sp-heal"/>
+	<record alias="SoulFighter_Common_2ndGage_Charge10" attribute-1="치유" id="30000035" level="1" type="sp-heal"/>
+	<record alias="SoulFighter_Common_2ndGage_Charge1_Signal" attribute-1="치유" id="30000036" level="1" type="sp-heal"/>
+	<record alias="SoulFighter_Common_2ndGage_Charge2_Signal" attribute-1="치유" id="30000037" level="1" type="sp-heal"/>
+	<record alias="SoulFighter_Common_2ndGage_Charge3_Signal" attribute-1="치유" id="30000038" level="1" type="sp-heal"/>
+	<record alias="SoulFighter_Common_2ndGage_Charge4_Signal" attribute-1="치유" id="30000039" level="1" type="sp-heal"/>
+	<record alias="SoulFighter_Common_2ndGage_Charge5_Signal" attribute-1="치유" id="30000040" level="1" type="sp-heal"/>
+	<record alias="SoulFighter_Common_2ndGage_Charge6_Signal" attribute-1="치유" id="30000041" level="1" type="sp-heal"/>
+	<record alias="SoulFighter_Common_2ndGage_Charge7_Signal" attribute-1="치유" id="30000042" level="1" type="sp-heal"/>
+	<record alias="SoulFighter_Common_2ndGage_Charge8_Signal" attribute-1="치유" id="30000043" level="1" type="sp-heal"/>
+	<record alias="SoulFighter_Common_2ndGage_Charge9_Signal" attribute-1="치유" id="30000044" level="1" type="sp-heal"/>
+	<record alias="SoulFighter_Common_2ndGage_Charge10_Signal" attribute-1="치유" id="30000045" level="1" type="sp-heal"/>
+	<record alias="SoulFighter_Common_2ndGage_Charge10p_Signal" attribute-1="치유" id="30000046" level="1" type="sp-heal"/>
+	<record alias="SoulFighter_Common_2ndGage_Charge20p_Signal" attribute-1="치유" id="30000047" level="1" type="sp-heal"/>
+	<record alias="SoulFighter_Common_2ndGage_Charge30p_Signal" attribute-1="치유" id="30000048" level="1" type="sp-heal"/>
+	<record alias="SoulFighter_Common_2ndGage_Charge40p_Signal" attribute-1="치유" id="30000049" level="1" type="sp-heal"/>
+	<record alias="SoulFighter_Common_2ndGage_Charge50p_Signal" attribute-1="치유" id="30000050" level="1" type="sp-heal"/>
+	<record alias="SoulFighter_Common_2ndGage_Charge60p_Signal" attribute-1="치유" id="30000051" level="1" type="sp-heal"/>
+	<record alias="SoulFighter_Common_2ndGage_Charge70p_Signal" attribute-1="치유" id="30000052" level="1" type="sp-heal"/>
+	<record alias="SoulFighter_Common_2ndGage_Charge80p_Signal" attribute-1="치유" id="30000053" level="1" type="sp-heal"/>
+	<record alias="SoulFighter_Common_2ndGage_Charge90p_Signal" attribute-1="치유" id="30000054" level="1" type="sp-heal"/>
+	<record alias="SoulFighter_Common_2ndGage_Charge100p_Signal" attribute-1="치유" id="30000055" level="1" type="sp-heal"/>
+	<record alias="SoulFighter_Common_dispelStun" id="30000058" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Common_dispelKneel" id="30000059" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Common_dispelDown" id="30000060" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Common_Dispel_All" id="30000061" level="1" type="dispel-attribute"/>
+	<record alias="SoulFighter_Common_Dispel_All2" id="30000062" level="1" type="dispel-attribute"/>
+	<record alias="SoulFighter_Common_Dispel_All3" id="30000063" level="1" type="dispel-attribute"/>
+	<record alias="SoulFighter_Common_Down_Dispel" id="30000064" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Common_Swoon_Dispel" id="30000065" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Common_Hp_Heal_1p" id="30000066" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Common_Hp_Heal_2p" id="30000067" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Common_Hp_Heal_3p" attribute-1="치유" id="30000068" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Common_Hp_Heal_4p" attribute-1="치유" id="30000069" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Common_Hp_Heal_5p" attribute-1="치유" id="30000070" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Common_Hp_Heal_6p" id="30000071" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Common_Hp_Heal_7p" id="30000072" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Common_Hp_Heal_8p" id="30000073" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Common_Hp_Heal_9p" id="30000074" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Common_Hp_Heal_10p" id="30000075" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Common_Interval_Hp_Heal_3p" id="30000076" level="1" type="interval-hp-heal"/>
+	<record alias="SoulFighter_Common_Re_Cool_LowKick" id="30000077" level="1" type="modify-recycle-time"/>
+	<record alias="SoulFighter_CommonAirDown" attribute-1="다운" attribute-2="행동불가" attribute-3="도망" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="30000078" level="1" type="down"/>
+	<record alias="SoulFighter_Common_dispelAir" id="30000079" level="1" type="dispel-attribute"/>
+	<record alias="SoulFighter_Common_IceFlower_Buff_Caster" attribute-1="클래스-17" function-1="immune-debuff" function-2="immune-damage" id="30000080" level="1" type="modify-ability-49"/>
+	<record alias="SoulFighter_Common_IceFlower_Ice_Caster" attribute-1="행동불가" attribute-2="얼음" attribute-3="얼음감옥" attribute-4="NPC-1" function-1="immune-damage" function-2="block-move" function-3="block-rotate" function-4="block-skill" function-5="immune-debuff" id="30000081" level="1" type="fast-freezing"/>
+	<record alias="SoulFighter_Common_IceFlower_Ice_Caster_Flag" id="30000082" level="1" type="Modify-Ability-149"/>
+	<record alias="SoulFighter_Common_IceFlower_Ice_Caster_DispelFlag" id="30000083" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Common_IceFlower_Ice_Caster_Dispel" id="30000084" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Common_IceFlower_Buff" attribute-1="클래스-17" function-1="immune-debuff" function-2="immune-damage" id="30000085" level="1" type="modify-ability-49"/>
+	<record alias="SoulFighter_Common_IceFlower_Ice" attribute-1="행동불가" attribute-2="얼음" attribute-3="얼음감옥" attribute-4="NPC-1" function-1="immune-damage" function-2="block-move" function-3="block-rotate" function-4="block-skill" function-5="immune-debuff" id="30000086" level="1" type="fast-freezing"/>
+	<record alias="SoulFighter_Common_IceFlower_Buff2" attribute-1="클래스-17" function-1="immune-debuff" function-2="immune-damage" id="30000087" level="1" type="modify-ability-49"/>
+	<record alias="SoulFighter_Common_ResultShow_Block" id="30000090" level="1" type="Modify-Ability-179"/>
+	<record alias="SoulFighter_Common_Agility_Buff" id="30000091" level="1" type="Modify-Ability-159"/>
+	<record alias="SoulFighter_Common_Agility_Buff2" id="30000092" level="2" type="Modify-Ability-159"/>
+	<record alias="SoulFighter_Common_MountSkill_DisableFlag" id="30000093" level="1" type="Modify-Ability-154"/>
+	<record alias="SoulFighter_Common_ImmuneAbnormal" id="30000095" level="1" type="Modify-Ability-9"/>
+	<record alias="SoulFighter_Common_Slow_6s_25p" attribute-1="감속" function-1="block-hyper" id="30000096" level="1" type="Modify-Ability-32"/>
+	<record alias="SoulFighter_Common_Slow_6s_30p" attribute-1="감속" function-1="block-hyper" id="30000097" level="1" type="Modify-Ability-32"/>
+	<record alias="SoulFighter_Common_Slow_8s_30p" attribute-1="감속" function-1="block-hyper" id="30000098" level="1" type="Modify-Ability-32"/>
+	<record alias="SoulFighter_Common_Slow_8s_40p" attribute-1="감속" function-1="block-hyper" id="30000099" level="1" type="Modify-Ability-32"/>
+	<record alias="SoulFighter_Common_Slow_12s_40p" attribute-1="감속" function-1="block-hyper" id="30000100" level="1" type="Modify-Ability-32"/>
+	<record alias="SoulFighter_Common_Dispel_Tumbling" id="30000101" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Common_Dispel_BlockParry" id="30000102" level="1" type="dispel-attribute"/>
+	<record alias="SoulFighter_Common_Dispel_Stun" id="30000103" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Common_Dispel_Kneel" id="30000104" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Common_Dispel_Down" id="30000105" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Common_Dispel_MidAir1" id="30000106" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Common_Dispel_MidAir2" id="30000107" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Common_Dispel_MidAir3" id="30000108" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Common_Dispel_MoveBlock" id="30000109" level="1" type="dispel-attribute"/>
+	<record alias="SoulFighter_Common_DispelDashBlock" id="30000110" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Common_DispelDashBlock2" id="30000111" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Common_DispelDashBlock3" id="30000112" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Common_Dispel_KnockbackDash" id="30000113" level="1" type="dispel-attribute"/>
+	<record alias="SoulFighter_Common_Catch_Unlink" id="30000114" level="1" type="unlink"/>
+	<record alias="SoulFighter_Common_Dispel_Defence" id="30000115" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Attack_escape_Lv1_Dispel_Attribute" id="30000116" level="1" type="dispel-attribute"/>
+	<record alias="SoulFighter_Attack_escape_Lv1_mount_unlink" id="30000117" level="1" type="unlink"/>
+	<record alias="SoulFighter_Attack_escape_Lv1_catch_unlink" id="30000118" level="1" type="unlink"/>
+	<record alias="SoulFighter_Attack_escape_Lv1_inhalation-catch_unlink" id="30000119" level="1" type="unlink"/>
+	<record alias="SoulFighter_Attack_escape_Lv1_Damage" id="30000120" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_escape_Lv31_hpheal" id="30000121" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Attack_escape_Lv52_AdditionalHP_Buff" id="30000122" level="1" type="additional-hp"/>
+	<record alias="SoulFighter_Attack_escape_Lv22_Knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="30000123" level="1" type="knockback"/>
+	<record alias="SoulFighter_Attack_escape_Lv22_Knockback_toDown" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="30000124" level="1" type="down"/>
+	<record alias="SoulFighter_Attack_escape_Lv32_SpeedDown" attribute-1="감속" function-1="block-hyper" id="30000125" level="1" type="Modify-Ability-32"/>
+	<record alias="SoulFighter_Attack_escape_Lv32_Dashblock" attribute-1="대시불가" function-1="block-hyper" id="30000126" level="1" type="dash-block"/>
+	<record alias="SoulFighter_Attack_escape_Lv23_Kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="30000127" level="1" type="kneel"/>
+	<record alias="SoulFighter_Attack_escape_Lv53_damage_sp" id="30000128" level="1" type="sp-damage"/>
+	<record alias="SoulFighter_Common_MoveBlock_1000ms_counter" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="30000129" level="1" type="Modify-Ability-1"/>
+	<record alias="SoulFighter_Logic_Flag" attribute-1="조건만족" id="30000130" level="1" type="Modify-Ability-108"/>
+	<record alias="SoulFighter_Logic_Flag_Dispel" id="30000131" level="1" type="dispel-attribute"/>
+	<record alias="SoulFighter_Common_Critical_Flag" id="30000132" level="1" type="Modify-Ability-184"/>
+	<record alias="SoulFighter_Common_Critical_FlagDispel" id="30000133" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_common_frostbite" attribute-1="감속" attribute-2="얼음" attribute-3="클래스-7" function-1="block-hyper" id="30000134" level="1" type="Modify-Ability-8"/>
+	<record alias="SoulFighter_common_frostbite_sub" attribute-1="클래스-9" attribute-2="얼음" id="30000135" level="2" type="Modify-Ability-8"/>
+	<record alias="SoulFighter_Common_Frostbite1" attribute-1="이동불가" attribute-2="얼음" attribute-3="클래스-7" function-1="block-move" function-2="block-rotate" id="30000136" level="1" type="frostbite"/>
+	<record alias="SoulFighter_Common_Frostbite_sub1" attribute-1="클래스-9" attribute-2="얼음" id="30000137" level="2" type="frostbite"/>
+	<record alias="SoulFighter_Common_IceBuff_Lv1_Flag" id="30000138" level="1" type="Modify-Ability-15"/>
+	<record alias="SoulFighter_Common_IceBuff_Lv1_Dispel" id="30000139" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Common_IceBuff_Lv2_Flag" id="30000140" level="2" type="Modify-Ability-25"/>
+	<record alias="SoulFighter_Common_IceBuff_Dispel" id="30000141" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Common_EarthBuff_Lv1_Flag" id="30000142" level="2" type="Modify-Ability-16"/>
+	<record alias="SoulFighter_Common_EarthBuff_Lv2_Flag" id="30000143" level="2" type="Modify-Ability-267"/>
+	<record alias="SoulFighter_Common_EarthBuff_Dispel" id="30000144" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Common_EarthBuff_Lv2_Dispel" id="30000145" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Common_Forcepower_Lv1_Flag" id="30000146" level="1" type="Modify-Ability-17"/>
+	<record alias="SoulFighter_Common_Forcepower_Lv2_Flag" id="30000147" level="2" type="Modify-Ability-17"/>
+	<record alias="SoulFighter_Common_Forcepower_Lv3_Flag" id="30000148" level="3" type="Modify-Ability-17"/>
+	<record alias="SoulFighter_Common_Forcepower_Lv4_Flag" id="30000149" level="4" type="Modify-Ability-17"/>
+	<record alias="SoulFighter_Common_Forcepower_Lv5_Flag" id="30000150" level="5" type="Modify-Ability-17"/>
+	<record alias="SoulFighter_Common_properties_Dispel" id="30000151" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Common_Forcepower_Dispel" id="30000152" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Common_ice_condition_flag" id="30000153" level="1" type="Modify-Ability-18"/>
+	<record alias="SoulFighter_Common_earth_condition_flag" id="30000154" level="1" type="Modify-Ability-18"/>
+	<record alias="SoulFighter_Common_airDown" attribute-1="다운" attribute-2="행동불가" attribute-3="도망" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="30000155" level="1" type="down"/>
+	<record alias="SoulFighter_Common_Sp_Free_1second" id="30000156" level="1" type="Modify-Ability-72"/>
+	<record alias="SoulFighter_Common_Sp_Free_2second" id="30000157" level="1" type="Modify-Ability-72"/>
+	<record alias="SoulFighter_Common_Sp_Free_3second" id="30000158" level="1" type="Modify-Ability-72"/>
+	<record alias="SoulFighter_Common_Sp_Free_4second" id="30000159" level="1" type="Modify-Ability-72"/>
+	<record alias="SoulFighter_Common_Sp_Free_5second" id="30000160" level="1" type="Modify-Ability-72"/>
+	<record alias="SoulFighter_Common_Sp_Free_6second" id="30000161" level="1" type="Modify-Ability-72"/>
+	<record alias="SoulFighter_Common_Sp_Free_7second" id="30000162" level="1" type="Modify-Ability-72"/>
+	<record alias="SoulFighter_Common_Sp_Free_8second" id="30000163" level="1" type="Modify-Ability-72"/>
+	<record alias="SoulFighter_Common_Sp_Free_9second" id="30000164" level="1" type="Modify-Ability-72"/>
+	<record alias="SoulFighter_Common_Sp_Free_10second" id="30000165" level="1" type="Modify-Ability-72"/>
+	<record alias="SoulFighter_Common_YellowDrangon_Flag" id="30000166" level="1" type="Modify-Ability-264"/>
+	<record alias="SoulFighter_Common_YellowDrangon_Flag1" id="30000167" level="1" type="Modify-Ability-143"/>
+	<record alias="SoulFighter_Common_YellowDrangon_Flag2" attribute-1="클래스-5" id="30000168" level="2" type="Modify-Ability-143"/>
+	<record alias="SoulFighter_Common_IceBuff_Lv3_Flag" id="30000169" level="1" type="Modify-Ability-25"/>
+	<record alias="SoulFighter_Attack_JusticePunch_Lv1_Damage" id="30010000" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_StrongPunch_Lv1_Damage" id="30010001" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_PowerAttack_Lv1_Damage" id="30010002" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_JusticePunch_1000_Damage" id="30010003" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_StrongPunch_1000_Damage" id="30010004" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_PowerAttack_1000_Damage" id="30010005" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_JusticePunch_5000_Critical_Buff" id="30010006" level="1" type="Modify-Ability-13"/>
+	<record alias="SoulFighter_Attack_Justicepunch_0020_damage_sp_drain" id="30010007" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="SoulFighter_Attack_Strongpunch_0020_damage_sp_drain" id="30010008" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="SoulFighter_Attack_PowerAttack_0020_damage_sp_drain" id="30010009" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="SoulFighter_Attack_Justicepunch_0020_RecycleTime_1s_3" id="30010010" level="1" type="modify-recycle-time"/>
+	<record alias="SoulFighter_Attack_Justicepunch_0020_RecycleTime_1s_45" id="30010011" level="1" type="modify-recycle-time"/>
+	<record alias="SoulFighter_Attack_Justicepunch_0020_RecycleTime_1s_30" id="30010012" level="1" type="modify-recycle-time"/>
+	<record alias="SoulFighter_Attack_Justicepunch_0020_RecycleTime_1s_32" id="30010013" level="1" type="modify-recycle-time"/>
+	<record alias="SoulFighter_Attack_JusticePunch_3000_Dodge_Buff" id="30010014" level="1" type="Modify-Ability-224"/>
+	<record alias="SoulFighter_Attack_JusticePunch_0300_SpDamage" id="30010015" level="1" type="sp-damage"/>
+	<record alias="SoulFighter_Attack_JusticePunch_1000_Damage_Back" id="30010016" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_StrongPunch_1000_Damage_Back" id="30010017" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_PowerAttack_1000_Damage_Back" id="30010018" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_PowerstepPunch_Lv1_damage" id="30020000" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_PowerstepPunch_2000_damage" id="30020001" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_PowerstepPunch_5000_damage" id="30020002" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_PowerstepPunch_5000_damageAdd" id="30020003" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_PowerstepPunch_5000_hid_damage" id="30020004" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_PowerstepPunch_5000_hid_damageAdd" id="30020005" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_FinalAttack_Lv1_Flag" id="30020006" level="1" type="Modify-Ability-14"/>
+	<record alias="SoulFighter_Attack_FinalAttack_Lv1_Flag_Dispel" id="30020007" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Attack_PowerstepPunch_0200_damage" id="30020008" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_PowerstepPunch_0200_damage_add" id="30020009" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_PowerstepPunch_FinalAttack_Reset_lv1" id="30020010" level="1" type="initialize-recycle-group"/>
+	<record alias="SoulFighter_Attack_PowerstepPunch_Lv52_Critical_Buff" id="30020029" level="1" type="Modify-Ability-184"/>
+	<record alias="SoulFighter_Attack_LeftstepPunch_0020_damage" id="30020011" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_LeftstepPunch_0020_damageAdd" id="30020012" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_LeftstepPunch_0020_hid_damage" id="30020013" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_LeftstepPunch_0020_hid_damageAdd" id="30020014" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_LeftstepPunch_0002_damage" id="30020015" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_LeftstepPunch_0050_damage" id="30020016" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_LeftstepPunch_0050_damageAdd" id="30020017" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_LeftstepPunch_0050_hid_damage" id="30020018" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_LeftstepPunch_0050_hid_damageAdd" id="30020019" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_0020_damage" id="30020020" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_0020_damageAdd" id="30020021" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_0020_hid_damage" id="30020022" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_0020_hid_damageAdd" id="30020023" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_0002_damage" id="30020024" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_0050_damage" id="30020025" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_0050_damageAdd" id="30020026" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_0050_hid_damage" id="30020027" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_0050_hid_damageAdd" id="30020028" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_FinalAttack_Lv1_Damage" id="30030000" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_FinalAttack_1000_Damage" id="30030001" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_FinalAttack_3000_Damage" id="30030002" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_FinalAttack_3000_Damage_add" id="30030003" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_FinalAttack_0300_Damage" id="30030004" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_FinalAttack_0300_Damage_add" id="30030005" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_FinalAttack_Lv1_Earth_Damage" id="30030006" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_FinalAttack_1000_Earth_Damage" id="30030007" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_FinalAttack_3000_Earth_Damage" id="30030008" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_FinalAttack_3000_Earth_Damage_add" id="30030009" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_FinalAttack_0300_Earth_Damage" id="30030010" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_FinalAttack_0300_Earth_Damage_add" id="30030011" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_FinalAttack_Lv1_Ice_Damage" id="30030012" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_FinalAttack_1000_Ice_Damage" id="30030013" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_FinalAttack_3000_Ice_Damage" id="30030014" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_FinalAttack_3000_Ice_Damage_add" id="30030015" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_FinalAttack_0300_Ice_Damage" id="30030016" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_FinalAttack_0300_Ice_Damage_add" id="30030017" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_DualstepPunch_Lv1_Flag" id="30030018" level="1" type="Modify-Ability-19"/>
+	<record alias="SoulFighter_Attack_DualstepPunch_Lv1_Flag_Dispel" id="30030019" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Attack_DualstepPunch_Lv1_Flag2" id="30030020" level="1" type="Modify-Ability-223"/>
+	<record alias="SoulFighter_Attack_DualstepPunch_Lv1_Interval_SP_Heal" id="30030021" level="1" type="interval-sp-heal"/>
+	<record alias="SoulFighter_Attack_FinalAttack_Lv1_Kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="30030022" level="1" type="kneel"/>
+	<record alias="SoulFighter_Attack_DualstepPunch_Lv1_Damage" id="30040000" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_DualstepPunch_Lv1_Damage_add" id="30040001" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_DualstepPunch_1000_Damage" id="30040002" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_DualstepPunch_1000_Damage_add" id="30040003" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_DualstepPunch_Lv1_Flag1_Dispel" id="30040005" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Attack_DualstepPunch_3000_Damage" id="30040006" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_DualstepPunch_3000_Damage_add" id="30040007" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_DualstepPunch_CriticalUp_buff" id="30040008" level="1" type="Modify-Ability-38"/>
+	<record alias="SoulFighter_Attack_Leftkick_Lv1_Flag" id="30220000" level="1" type="Modify-Ability-230"/>
+	<record alias="SoulFighter_Attack_Leftkick_Lv1_Flag_Dispel" id="30220001" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Attack_Leftkick_Lv1_Damage" id="30220002" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_EnergyPunch_Lv1_Damage" id="30050000" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_EnergyPunch_1000_Damage" id="30050001" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_ForceGather_RecycleTime_3s_19" id="30050002" level="1" type="modify-recycle-time"/>
+	<record alias="SoulFighter_Attack_Violently_Lv1_Flag" id="30050003" level="1" type="Modify-Ability-126"/>
+	<record alias="SoulFighter_Attack_Violently_Lv1_Flag_Dispel" id="30050004" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Attack_Violently_Lv1_Flag2" id="30050005" level="1" type="Modify-Ability-126"/>
+	<record alias="SoulFighter_Attack_EnergyPunch_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="30050006" level="1" type="down"/>
+	<record alias="SoulFighter_Attack_EnergyPunch_Defence_Block" id="30050007" level="1" type="defence-block"/>
+	<record alias="SoulFighter_Attack_EnergyPunch_Defence_Damage" id="30050008" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_EnergyPunch_0020_damage" id="30050009" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_EnergyPunch_Dispel_Defence" id="30050010" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Attack_EnergyPunch_0020_BlockSkill" function-1="block-skill" id="30050011" level="2" type="Modify-Ability-1"/>
+	<record alias="SoulFighter_Attack_EnergyPunch_0020_Defenceblock" id="30050012" level="1" type="defence-block"/>
+	<record alias="SoulFighter_Attack_EnergyPunch_0020_sp_drain" id="30050013" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="SoulFighter_Attack_EnergyPunch_0020_knockbackdash_to_kneel_2second" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" id="30050014" level="1" type="knockback"/>
+	<record alias="SoulFighter_Attack_HardWall_StanceEffect_stancechange" id="30050015" level="1" type="stance"/>
+	<record alias="SoulFighter_Attack_EnergyPunch_CriDagUp_buff" id="30050016" level="1" type="Modify-Ability-38"/>
+	<record alias="SoulFighter_Attack_EnergyPunch_3000_Damage" id="30050017" level="1" type="melee-physical-attack-drain"/>
+	<record alias="SoulFighter_Attack_EnergyPunch_Lv21_Damage" id="30050018" level="1" type="melee-physical-attack-drain"/>
+	<record alias="SoulFighter_Attack_EnergyPunch_Lv22_damage" id="30050019" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_EnergyForce_Lv1_Damage" id="35160000" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_LeftCounter_Lv1_show" id="30060000" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_LeftCounter_Lv1_Damage" id="30060001" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_DoublePalm_Lv1_Flag" id="30060002" level="1" type="Modify-Ability-21"/>
+	<record alias="SoulFighter_Attack_DoublePalm_Lv1_Flag_Dispel" id="30060003" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Attack_Rear_Attack_Lv1_Flag" id="30060004" level="1" type="Modify-Ability-188"/>
+	<record alias="SoulFighter_Attack_Rear_Attack_Lv1_Flag_Dispel" id="30060005" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Attack_BackStep_Lv13_RecycleTime_3s_32" id="30060006" level="1" type="modify-recycle-time"/>
+	<record alias="SoulFighter_Attack_LeftCounter_Lv1_Immune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="30060007" level="2" type="Modify-Ability-33"/>
+	<record alias="SoulFighter_Attack_LeftCounter_Lv1_Immune2" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="30060008" level="2" type="Modify-Ability-33"/>
+	<record alias="SoulFighter_Attack_DoublePalm_RecycleTime_2s_3" id="30060009" level="1" type="modify-recycle-time"/>
+	<record alias="SoulFighter_Attack_LeftCounter_CriticalUp_buff" id="30060010" level="1" type="Modify-Ability-38"/>
+	<record alias="SoulFighter_Attack_LeftCounter_Lv1_Interval_SP_Heal" id="30060011" level="1" type="interval-sp-heal"/>
+	<record alias="SoulFighter_Attack_DoublePalm_Lv1_Damage" id="30060012" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_DoublePalm_0300_Damage" id="30060013" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_DoublePalm_0030_Damage" id="30060014" level="1" type="melee-physical-attack-drain"/>
+	<record alias="SoulFighter_Attack_Rear_Attack_Lv1_Damage" id="30060015" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_FinalAttack_Lv2_Flag" id="30060016" level="1" type="Modify-Ability-20"/>
+	<record alias="SoulFighter_Attack_FinalAttack_Dispel" id="30060017" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Attack_LeftCounter_CriDagUp_buff" id="30060018" level="1" type="Modify-Ability-38"/>
+	<record alias="SoulFighter_Attack_Rear_Attack_Lv1_Stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="30060019" level="1" type="stun"/>
+	<record alias="SoulFighter_Attack_DoublePalm_Lv1sp_damage" id="30060020" level="1" type="sp-damage"/>
+	<record alias="SoulFighter_Attack_DoublePalm_0030_Damage_Add" id="30060021" level="1" type="melee-physical-attack-drain"/>
+	<record alias="SoulFighter_Attack_LeftCounter_Lv1_Detection" id="30060022" level="1" type="defence"/>
+	<record alias="SoulFighter_Attack_counter_immune_3" id="30060023" level="1" type="Modify-Ability-33"/>
+	<record alias="SoulFighter_Attack_Violently_Lv1_Damage" id="30070000" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Violently_Lv2_Damage" id="30070001" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Violently_Lv1_ice_Damage" id="30070002" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Violently_Lv2_ice_Damage" id="30070003" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_LeftSmashdash_Lv1_Damage" id="30080000" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_LeftSmashdash_Lv1_Spdrain_Damage" id="30080001" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="SoulFighter_Attack_LeftSmashdash_RecycleTime_3s_15" id="30080002" level="1" type="modify-recycle-time"/>
+	<record alias="SoulFighter_Attack_LeftSmashdash_Lv1_SpeedUp" id="30080003" level="2" type="Modify-Ability-39"/>
+	<record alias="SoulFighter_Attack_LeftSmashdash_RecycleReset_lv1" id="30080004" level="1" type="initialize-recycle-group"/>
+	<record alias="SoulFighter_Attack_LeftSmashdash_stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="30080005" level="1" type="stun"/>
+	<record alias="SoulFighter_Attack_LeftSmashdash_Defence_Block" id="30080006" level="1" type="defence-block"/>
+	<record alias="SoulFighter_Attack_earthwave_Lv1_Stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="30090000" level="1" type="stun"/>
+	<record alias="SoulFighter_Attack_earthwave_Lv1_Stun2" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="30090001" level="1" type="stun"/>
+	<record alias="SoulFighter_Attack_earthwave_Lv1_Damage" id="30090002" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_earthwave_Lv1_Spdrain_Damage" id="30090003" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="SoulFighter_Attack_earthwave_Lv1_gather" id="30090004" level="1" type="Modify-Ability-69"/>
+	<record alias="SoulFighter_Attack_earthwave_Lv2_PowerUp" id="30090005" level="2" type="Modify-Ability-64"/>
+	<record alias="SoulFighter_Attack_earthwave_kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="30090006" level="1" type="kneel"/>
+	<record alias="SoulFighter_Attack_earthwave_midair" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="30090007" level="1" type="midair-1"/>
+	<record alias="SoulFighter_Attack_earthwave_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="30090008" level="1" type="down"/>
+	<record alias="SoulFighter_Attack_sp_damage" id="30090009" level="1" type="sp-damage"/>
+	<record alias="SoulFighter_Attack_earthwave_Knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="30090010" level="1" type="knockback"/>
+	<record alias="SoulFighter_Attack_earthwave_Defence_Block" id="30090011" level="1" type="defence-block"/>
+	<record alias="SoulFighter_Attack_earthwave_3000_Pull" attribute-1="행동불가" attribute-2="위치바꾸기" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-bounce" function-5="block-parry" function-6="block-skill" id="30090012" level="1" type="recall-to-caster"/>
+	<record alias="SoulFighter_Attack_earthwave_3000_Pull_noShow" attribute-1="행동불가" attribute-2="위치바꾸기" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-bounce" function-5="block-parry" function-6="block-skill" id="30090013" level="1" type="recall-to-caster"/>
+	<record alias="SoulFighter_Attack_Lowkick_Lv1_Damage" id="30100000" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Lowkick_Lv1_Extend" id="30100001" level="1" type="extend-effect"/>
+	<record alias="SoulFighter_Attack_Lowkick_Lv2_Extend" id="30100002" level="1" type="extend-effect"/>
+	<record alias="SoulFighter_Attack_Lowkick_Lv1_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="30100003" level="1" type="down"/>
+	<record alias="SoulFighter_Attack_Lowkick_Lv2_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="30100004" level="1" type="down"/>
+	<record alias="SoulFighter_Attack_Lowkick_Lv1_Slow_3s_Icon" id="30100005" level="1" type="Modify-Ability-26"/>
+	<record alias="SoulFighter_Attack_ForceGather_Lv1_Interval_SP_Heal" id="30120000" level="1" type="interval-sp-heal"/>
+	<record alias="SoulFighter_Attack_ForceGather_Lv1_Interval_SP_Heal2" id="30120001" level="1" type="interval-sp-heal"/>
+	<record alias="SoulFighter_Attack_ForceGather_Lv1_CriticalUp_buff" id="30120002" level="1" type="Modify-Ability-103"/>
+	<record alias="SoulFighter_Attack_ForceGather_Lv1_CriticalUp_buff1" id="30120003" level="1" type="Modify-Ability-103"/>
+	<record alias="SoulFighter_Attack_ForceGather_Lv1_CriticalUp_buff2" id="30120004" level="1" type="Modify-Ability-103"/>
+	<record alias="SoulFighter_Attack_ForceGather_Lv1_CriticalUp_buff3" id="30120005" level="1" type="Modify-Ability-103"/>
+	<record alias="SoulFighter_Attack_ForceGather_Lv1_CriticalUp_buff4" id="30120006" level="1" type="Modify-Ability-103"/>
+	<record alias="SoulFighter_Attack_ForceGather_Lv1_CriticalUp_buff5" id="30120007" level="1" type="Modify-Ability-103"/>
+	<record alias="SoulFighter_Attack_ForceGather_Lv1_CriticalUp_buff6" id="30120008" level="1" type="Modify-Ability-103"/>
+	<record alias="SoulFighter_Attack_ForceGather_Lv1_CriticalUp_buff7" id="30120009" level="1" type="Modify-Ability-103"/>
+	<record alias="SoulFighter_Attack_ForceGather_2000_CriticalUp_buff" id="30120012" level="1" type="Modify-Ability-174"/>
+	<record alias="SoulFighter_Attack_ForceGather_2000_CriticalUp_buff1" id="30120013" level="1" type="Modify-Ability-174"/>
+	<record alias="SoulFighter_Attack_ForceGather_2000_CriticalUp_buff2" id="30120014" level="1" type="Modify-Ability-174"/>
+	<record alias="SoulFighter_Attack_ForceGather_2000_CriticalUp_buff3" id="30120015" level="1" type="Modify-Ability-174"/>
+	<record alias="SoulFighter_Attack_ForceGather_2000_CriticalUp_buff4" id="30120016" level="1" type="Modify-Ability-174"/>
+	<record alias="SoulFighter_Attack_ForceGather_2000_CriticalUp_buff5" id="30120017" level="1" type="Modify-Ability-174"/>
+	<record alias="SoulFighter_Attack_Nukeattack_Lv13_RecycleReset" id="30120018" level="1" type="initialize-recycle-group"/>
+	<record alias="SoulFighter_Attack_ForceGather_3000_attribute" id="30120019" level="1" type="modify-ability-17"/>
+	<record alias="SoulFighter_Attack_ForceGather_Lv1_AddDamage" id="30120020" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_ForceGather_Lv1_CriticalUp_Stack" id="30120021" level="1" type="Modify-Ability-115"/>
+	<record alias="SoulFighter_Attack_Violently_Flag" id="30120022" level="1" type="Modify-Ability-127"/>
+	<record alias="SoulFighter_Attack_Violently_Flag2" id="30120023" level="1" type="Modify-Ability-127"/>
+	<record alias="SoulFighter_Attack_ForceGather_Lv1_Flag1" id="30120024" level="1" type="Modify-Ability-225"/>
+	<record alias="SoulFighter_Attack_Ironbody_Lv1_Immune1" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="30130000" level="1" type="Modify-Ability-7"/>
+	<record alias="SoulFighter_Attack_Ironbody_Lv1_Immune2" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="30130001" level="1" type="Modify-Ability-7"/>
+	<record alias="SoulFighter_Attack_Ironbody_Lv1_Immune3" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="30130002" level="1" type="Modify-Ability-7"/>
+	<record alias="SoulFighter_Attack_Ironbody_Lv1_Immune5" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="30130003" level="1" type="Modify-Ability-7"/>
+	<record alias="SoulFighter_Attack_Ironbody_Hp_Heal_5p" attribute-1="치유" id="30130004" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Attack_Ironbody_Def_Speed_Up" id="30130005" level="1" type="Modify-Ability-252"/>
+	<record alias="SoulFighter_Attack_Ironbody_Speed_Up" id="30130006" level="1" type="Modify-Ability-134"/>
+	<record alias="SoulFighter_Attack_Ironbody_Def_Up" id="30130007" level="2" type="Modify-Ability-252"/>
+	<record alias="SoulFighter_Attack_Ironbody_Dmg_Reduce_40p" id="30130008" level="1" type="Modify-Ability-252"/>
+	<record alias="SoulFighter_Attack_Ironbody_Lv1_Dispel_Debuff" id="30130009" level="1" type="dispel-debuff"/>
+	<record alias="SoulFighter_Attack_Ironbody_0200_Immune" id="30130010" level="1" type="Modify-Ability-155"/>
+	<record alias="SoulFighter_Attack_Ironbody_0300_miss" id="30130011" level="1" type="Modify-ability-10"/>
+	<record alias="SoulFighter_Attack_Ironbody_Lv1_Immune6" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="30130012" level="1" type="Modify-Ability-142"/>
+	<record alias="SoulFighter_Attack_Ironbody_Hp_Heal_2p" attribute-1="치유" id="30130013" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Attack_Ironbody_Lv1_Immune4" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="30130014" level="1" type="Modify-Ability-144"/>
+	<record alias="SoulFighter_Attack_Ironbody_Reduce_40p" id="30130015" level="1" type="Modify-Ability-252"/>
+	<record alias="SoulFighter_Attack_Ironbody_Target_Cancel" id="30130016" level="1" not-targetable="y" type="Modify-ability-214"/>
+	<record alias="SoulFighter_Attack_Forcebuff_Hp_Heal_5p" attribute-1="치유" id="30140000" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Attack_Forcebuff_Hp_Heal_7p" attribute-1="치유" id="30140001" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Attack_Forcebuff_Hp_Heal_10p" attribute-1="치유" id="30140002" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Attack_Forcebuff_Hp_Heal_15p" attribute-1="치유" id="30140003" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Attack_Forcebuff_Hp_Heal_20p" attribute-1="치유" id="30140004" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Attack_Forcebuff_Hp_Heal_25p" attribute-1="치유" id="30140005" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Attack_Forcebuff_Hp_Heal_30p" attribute-1="치유" id="30140006" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Attack_Forcebuff_Hp_Heal_35p" attribute-1="치유" id="30140007" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Attack_Forcebuff_Hp_Heal_40p" attribute-1="치유" id="30140008" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Attack_Forcebuff_Hp_Heal_50p" attribute-1="치유" id="30140009" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Attack_Forcebuff_Hp_Heal_60p" attribute-1="치유" id="30140010" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Attack_Forcebuff_Hp_Heal_70p" attribute-1="치유" id="30140011" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Attack_Forcebuff_Hp_Heal_80p" attribute-1="치유" id="30140012" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Attack_Forcebuff_Hp_Heal_90p" attribute-1="치유" id="30140013" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Attack_Forcebuff_Hp_Heal_100p" attribute-1="치유" id="30140014" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Attack_Forcebuff_MaxHp_5percent_10sec" id="30140015" level="1" type="Modify-Ability-77"/>
+	<record alias="SoulFighter_Attack_Forcebuff_MaxHp_7percent_10sec" id="30140016" level="1" type="Modify-Ability-77"/>
+	<record alias="SoulFighter_Attack_Forcebuff_MaxHp_10percent_10sec" id="30140017" level="1" type="Modify-Ability-77"/>
+	<record alias="SoulFighter_Attack_Forcebuff_MaxHp_30percent_30sec" id="30140018" level="1" type="Modify-Ability-77"/>
+	<record alias="SoulFighter_Attack_Forcebuff_MaxHp_20percent_10sec" id="30140019" level="1" type="Modify-Ability-77"/>
+	<record alias="SoulFighter_Attack_Forcebuff_MaxHp_50percent_30sec" id="30140020" level="1" type="Modify-Ability-77"/>
+	<record alias="SoulFighter_Attack_Forcebuff_MaxHp_7percent_36sec" id="30140021" level="1" type="Modify-Ability-77"/>
+	<record alias="SoulFighter_Attack_Forcebuff_MaxHp_10percent_36sec" id="30140022" level="1" type="Modify-Ability-77"/>
+	<record alias="SoulFighter_Attack_Forcebuff_MaxHp_20percent_36sec" id="30140023" level="1" type="Modify-Ability-77"/>
+	<record alias="SoulFighter_Attack_Forcebuff_MaxHp_30percent_36sec" id="30140024" level="1" type="Modify-Ability-77"/>
+	<record alias="SoulFighter_Attack_Forcebuff_MaxHp_40percent_36sec" id="30140025" level="1" type="Modify-Ability-77"/>
+	<record alias="SoulFighter_Attack_Forcebuff_MaxHp_50percent_36sec" id="30140026" level="1" type="Modify-Ability-77"/>
+	<record alias="SoulFighter_Attack_revival_Lv1_Flag" id="30140027" level="1" type="Modify-Ability-145"/>
+	<record alias="SoulFighter_Attack_revival_Lv2_Flag" id="30140028" level="1" type="Modify-Ability-145"/>
+	<record alias="SoulFighter_Attack_revival_Dispel" id="30140029" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Attack_Forcebuff_HealPowerUp_100p" id="30140030" level="1" type="Modify-Ability-99"/>
+	<record alias="SoulFighter_Attack_Forcebuff_HealPowerUp_100p_Drain" id="30140031" level="1" type="Modify-Ability-99"/>
+	<record alias="SoulFighter_Attack_Forcebuff_HpDrain" id="30140032" level="1" type="melee-physical-attack-drain"/>
+	<record alias="SoulFighter_Attack_Forcebuff_IntervalHeal" id="30140033" level="2" type="interval-hp-heal-3"/>
+	<record alias="SoulFighter_Attack_Forcebuff_Common_Heal_10p" attribute-1="치유" id="30140034" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Attack_Forcebuff_Common_Heal_15p" attribute-1="치유" id="30140035" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Attack_Forcebuff_Common_Healpower_50p" id="30140036" level="1" type="Modify-Ability-99"/>
+	<record alias="SoulFighter_Attack_Forcebuff_HateBuff" id="30140037" level="1" type="Modify-Ability-261"/>
+	<record alias="SoulFighter_Attack_Forcebuff_Lv1_SpeedUp" id="30140038" level="1" type="Modify-Ability-252"/>
+	<record alias="SoulFighter_Common_StanceChange_Kungfu_Soul" id="30150000" level="1" type="stance"/>
+	<record alias="SoulFighter_Common_StanceChange_Soul_Kungfu" id="30150001" level="1" type="stance"/>
+	<record alias="SoulFighter_Force_StanceChange_SpeedUP" id="30150002" level="1" type="Modify-ability-39"/>
+	<record alias="SoulFighter_Attack_StanceChange_CriBuff" id="30150003" level="1" type="Modify-Ability-38"/>
+	<record alias="SoulFighter_Attack_StanceChange_ImmuneAb" id="30150004" level="1" type="Modify-Ability-4"/>
+	<record alias="SoulFighter_Attack_StanceChange_Interval_SP_Heal" id="30150005" level="1" type="interval-sp-heal"/>
+	<record alias="SoulFighter_Attack_StanceChange_Lv1_damage" id="30150006" level="1" type="force-attack"/>
+	<record alias="SoulFighter_Attack_StanceChange_Lv1_Slow_3s_30p" attribute-1="감속" function-1="block-hyper" id="30150007" level="1" type="Modify-Ability-32"/>
+	<record alias="SoulFighter_Attack_StanceChange_Lv1_Slow_3s_Icon" id="30150008" level="1" type="Modify-Ability-26"/>
+	<record alias="SoulFighter_Force_Coldenergy_Lv1_damage" id="30160000" level="1" type="force-attack"/>
+	<record alias="SoulFighter_Force_Coldenergy_1000_damage" id="30160001" level="1" type="force-attack"/>
+	<record alias="SoulFighter_Force_Frostenergy_Lv1_damage" id="30170010" level="1" type="force-attack"/>
+	<record alias="SoulFighter_Force_Frostenergy_1000_damage" id="30170011" level="1" type="force-attack"/>
+	<record alias="SoulFighter_Force_Frostenergy_1000_damage_Add" id="30170012" level="1" type="force-attack"/>
+	<record alias="SoulFighter_Force_Frostenergy_1000_damage_HPDrain_Add" id="30170013" level="1" type="force-attack-hp-drain"/>
+	<record alias="SoulFighter_Force_Frostenergy_0300_damage_Add" id="30170014" level="1" type="force-attack"/>
+	<record alias="SoulFighter_Force_Frostenergy_Lv1_damage_HPDrain" id="30170015" level="1" type="force-attack-hp-drain"/>
+	<record alias="SoulFighter_Force_Frostenergy_1000_damage_HPDrain" id="30170016" level="1" type="force-attack-hp-drain"/>
+	<record alias="SoulFighter_Force_Frostenergy_1000_damage_HPDrain_Add2" id="30170017" level="1" type="force-attack-hp-drain"/>
+	<record alias="SoulFighter_Force_EarthLaser_Lv1_damage" id="30170020" level="1" type="force-attack"/>
+	<record alias="SoulFighter_Force_EarthLaser_Lv1_damage_Hpdrain" id="30170021" level="1" type="force-attack-hp-drain"/>
+	<record alias="SoulFighter_Force_EarthLaser_Lv1_Flag" id="30170022" level="1" type="Modify-Ability-109"/>
+	<record alias="SoulFighter_Force_EarthLaser_Lv1_Flag_Dispel" id="30170023" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Force_Energyhole_Check" id="30170024" level="1" type="Modify-Ability-153"/>
+	<record alias="SoulFighter_Force_EarthLaser_0030_damage" id="30170025" level="1" type="force-attack"/>
+	<record alias="SoulFighter_Force_EarthLaser_0030_damage_Add" id="30170026" level="1" type="force-attack"/>
+	<record alias="SoulFighter_Force_EarthLaser_0003_damage_Add" id="30170027" level="1" type="force-attack"/>
+	<record alias="SoulFighter_Force_EarthLaser_0003_damage" id="30170028" level="1" type="force-attack"/>
+	<record alias="SoulFighter_Force_EarthLaser_0030_damage_Hpdrain" id="30170029" level="1" type="force-attack-hp-drain"/>
+	<record alias="SoulFighter_Force_EarthLaser_0030_damage_Add_Hpdrain" id="30170030" level="1" type="force-attack-hp-drain"/>
+	<record alias="SoulFighter_Force_EarthLaser_Lv12_damage" id="30170031" level="1" type="force-attack"/>
+	<record alias="SoulFighter_Force_EarthLaser_Lv12_damage_Add_Hpdrain" id="30170032" level="1" type="force-attack-hp-drain"/>
+	<record alias="SoulFighter_Force_Pushattack_Lv1_Dmg" id="30180000" level="1" type="force-attack"/>
+	<record alias="SoulFighter_Force_Pushattack_Lv1_knockback_1000" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="30180010" level="1" type="knockback"/>
+	<record alias="SoulFighter_Force_Pushattack_Lv1_knockback_750" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="30180020" level="1" type="knockback"/>
+	<record alias="SoulFighter_Force_Pushattack_Lv1_knockback_500" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="30180030" level="1" type="knockback"/>
+	<record alias="SoulFighter_Force_Pushattack_Lv1_knockback_250" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="30180040" level="1" type="knockback"/>
+	<record alias="SoulFighter_Force_Pushattack_Lv1_Dmg_HPDrain" id="30180001" level="1" type="force-attack-hp-drain"/>
+	<record alias="SoulFighter_Force_Pushattack_3000_Air" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="30180002" level="1" type="midair-1"/>
+	<record alias="SoulFighter_Force_Pushattack_0200_IntervalSP" attribute-1="치유" id="30180003" level="1" type="interval-sp-heal"/>
+	<record alias="SoulFighter_Force_Pushattack_0200_Dmg" id="30180004" level="1" type="force-attack"/>
+	<record alias="SoulFighter_Force_Pushattack_0200_Dmg_Add" id="30180005" level="1" type="force-attack"/>
+	<record alias="SoulFighter_Force_Frostspread_Lv1_damage" id="30190000" level="1" type="force-attack"/>
+	<record alias="SoulFighter_Force_Frostspread_Lv1_Kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="30190001" level="1" type="kneel"/>
+	<record alias="SoulFighter_Force_Frostspread_Lv1_AdditionalHP" id="30190002" level="1" type="additional-hp"/>
+	<record alias="SoulFighter_Force_Frostspread_Lv1_RecycleReset_Stance" id="30190003" level="1" type="initialize-recycle-group"/>
+	<record alias="SoulFighter_Force_Frostspread_Lv1_fastfreezing" attribute-1="행동불가" attribute-2="얼음" attribute-3="얼음감옥" attribute-4="NPC-1" function-1="immune-damage" function-2="block-move" function-3="block-rotate" function-4="block-skill" function-5="immune-debuff" id="30190004" level="1" type="fast-freezing"/>
+	<record alias="SoulFighter_Force_Frostspread_Lv1_fastfreezing_frostbite" attribute-1="행동불가" attribute-2="얼음" attribute-3="얼음감옥" attribute-4="NPC-1" function-1="immune-damage" function-2="block-move" function-3="block-rotate" function-4="block-skill" function-5="immune-debuff" id="30190005" level="1" type="fast-freezing"/>
+	<record alias="SoulFighter_Force_Frostspread_Lv1_damage2" id="30190006" level="1" type="force-attack"/>
+	<record alias="SoulFighter_Force_Frostspread_Lv1_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="30190007" level="1" type="down"/>
+	<record alias="SoulFighter_Force_Frostspread_Lv2_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="30190008" level="1" type="down"/>
+	<record alias="SoulFighter_Force_Coldblast_Lv1_damage" id="30200000" level="1" type="force-attack"/>
+	<record alias="SoulFighter_Force_Coldblast_Lv1_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="30200010" level="1" type="stun"/>
+	<record alias="SoulFighter_Force_Coldblast_Lv1_stun_NoDmg" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="30200020" level="1" type="stun"/>
+	<record alias="SoulFighter_Force_Coldblast_Lv1_CriticalUp_buff" id="30200001" level="1" type="Modify-Ability-38"/>
+	<record alias="SoulFighter_Force_FrostGround_Lv1_ground_damage" id="30210000" level="1" type="force-attack"/>
+	<record alias="SoulFighter_Force_FrostGround_Lv1_ground_flag" id="30210001" level="1" type="Modify-Ability-246"/>
+	<record alias="SoulFighter_Force_FrostGround_Lv1_ground_damage_HPDarin" id="30210002" level="1" type="force-attack-hp-drain"/>
+	<record alias="SoulFighter_Force_FrostGround_Lv1_Defence_block" id="30210003" level="1" type="defence-block"/>
+	<record alias="SoulFighter_Force_FrostGround_Lv1_ground_damage_Add" id="30210004" level="1" type="force-attack"/>
+	<record alias="SoulFighter_Force_FrostGround_Lv1_ground_damage_HPDarin_hid1" id="30210005" level="1" type="force-attack-hp-drain"/>
+	<record alias="SoulFighter_Force_FrostGround_Lv1_ground_damage_HPDarin_hid2" id="30210006" level="1" type="force-attack-hp-drain"/>
+	<record alias="SoulFighter_Force_FrostGround_Lv1_AddCast1_FlagCheck" id="30210024" level="1" type="Modify-Ability-112"/>
+	<record alias="SoulFighter_Force_FrostGround_Lv1_AddCast1_Flag" id="30210007" level="1" type="Modify-Ability-112"/>
+	<record alias="SoulFighter_Force_FrostGround_Lv1_AddCast1_Flag_Dispel" id="30210008" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Force_FrostGround_Lv1_AddCast2_FlagCheck" id="30210025" level="1" type="Modify-Ability-114"/>
+	<record alias="SoulFighter_Force_FrostGround_Lv1_AddCast2_Flag" id="30210009" level="1" type="Modify-Ability-114"/>
+	<record alias="SoulFighter_Force_FrostGround_Lv1_AddCast2_Flag_Dispel" id="30210021" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Force_FrostGround_Lv1_CasterFlag" id="30210022" level="1" type="Modify-Ability-166"/>
+	<record alias="SoulFighter_Force_FrostGround_Lv2_CasterFlag" id="30210023" level="1" type="Modify-Ability-166"/>
+	<record alias="SoulFighter_Force_FrostGround_Lv3_CasterFlag" id="30210026" level="1" type="Modify-Ability-166"/>
+	<record alias="SoulFighter_Force_FrostGround_Lv1_CasterFlag2" id="30210027" level="1" type="Modify-Ability-166"/>
+	<record alias="SoulFighter_Force_Energyhole_Lv1_ground_damage" id="30210010" level="1" type="force-attack"/>
+	<record alias="SoulFighter_Force_Energyhole_0040_ground_damage" id="30210011" level="1" type="force-attack"/>
+	<record alias="SoulFighter_Force_Energyhole_Lv1_ground_knockback_pull" attribute-1="이동불가" attribute-2="위치바꾸기" function-1="block-move" function-2="block-rotate" id="30210012" level="1" type="knockback"/>
+	<record alias="SoulFighter_Force_Energyhole_Lv1_ground_speeddown" attribute-1="감속" function-1="block-hyper" id="30210013" level="1" type="Modify-Ability-32"/>
+	<record alias="SoulFighter_Force_Energyhole_Lv1_ground_HPDarin_x2" id="30210014" level="1" type="Modify-Ability-85"/>
+	<record alias="SoulFighter_Force_Energyhole_Lv1_ground_damage_Add" id="30210015" level="1" type="force-attack"/>
+	<record alias="SoulFighter_Force_Energyhole_Lv1_ground_flag" id="30210016" level="1" type="Modify-Ability-248"/>
+	<record alias="SoulFighter_Force_Energyhole_Lv1_ground_Slow_3s_Icon" id="30210017" level="1" type="Modify-Ability-26"/>
+	<record alias="SoulFighter_Attack_Commandskill_Lv1_Immune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="30230000" level="1" type="Modify-Ability-7"/>
+	<record alias="SoulFighter_Attack_breakaway_tumbling_front" attribute-1="클래스-17" function-1="block-rotate" function-2="immune-damage" function-3="immune-debuff" id="30230001" level="1" type="tumbling"/>
+	<record alias="SoulFighter_Attack_breakaway_tumbling_back" attribute-1="클래스-17" function-1="block-rotate" function-2="immune-damage" function-3="immune-debuff" id="30230002" level="1" type="tumbling"/>
+	<record alias="SoulFighter_Attack_BlockRotate" function-1="block-rotate" id="30230003" level="1" type="modify-ability-1"/>
+	<record alias="SoulFighter_Attack_BackStep_Lv1_Tumbling" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="30250000" level="1" type="tumbling"/>
+	<record alias="SoulFighter_Attack_BackStep_Lv1_Immune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="30250002" level="1" type="Modify-Ability-7"/>
+	<record alias="SoulFighter_Attack_breakaway_dispelattribute" id="30250003" level="1" type="dispel-attribute"/>
+	<record alias="SoulFighter_Attack_breakaway_Lv1_tumbling" attribute-1="클래스-17" function-1="block-move" function-2="block-rotate" function-3="immune-damage" function-4="immune-debuff" id="30250004" level="1" type="tumbling"/>
+	<record alias="SoulFighter_Attack_binding_immune_300" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="30250005" level="1" type="modify-ability-22"/>
+	<record alias="SoulFighter_Attack_binding_immune_700" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="30250006" level="1" type="modify-ability-22"/>
+	<record alias="SoulFighter_Attack_breakaway_1000_tumbling" attribute-1="클래스-17" function-1="block-move" function-2="block-rotate" function-3="immune-damage" function-4="immune-debuff" id="30250007" level="1" type="tumbling"/>
+	<record alias="SoulFighter_Attack_DownBackStep_Lv1_Tumbling" attribute-1="클래스-17" attribute-2="이동불가" function-1="block-dodge" function-2="block-parry" function-3="immune-damage" function-4="immune-debuff" id="30260000" level="1" type="tumbling"/>
+	<record alias="SoulFighter_Attack_DownBackStep_Lv1_SpeedUp" id="30260001" level="2" type="Modify-Ability-39"/>
+	<record alias="SoulFighter_Attack_Windmill_Lv1_Buff" id="30280000" level="1" type="Modify-Ability-2"/>
+	<record alias="SoulFighter_Attack_Windmill_Lv1_Down_Caster" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="30280001" level="1" type="down"/>
+	<record alias="SoulFighter_Attack_Windmill_Lv1" id="30280002" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Windmill_Lv1_Knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="30280003" level="1" type="knockback"/>
+	<record alias="SoulFighter_Attack_DownCounter_Counter_Lv1_Kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="30290010" level="1" type="kneel"/>
+	<record alias="SoulFighter_Attack_DownCounter_Counter_Lv1_Damage" id="30290011" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_DownCounter_Lv1_Detection" function-1="block-move" function-2="block-rotate" id="30290012" level="1" type="defence"/>
+	<record alias="SoulFighter_Attack_DownCounter_Counter_Lv1_CasterDown" id="30290013" level="1" type="extend-effect"/>
+	<record alias="SoulFighter_Common_Down_SelfDown_flag" attribute-1="클래스-18" function-1="block-move" function-2="block-rotate" function-3="block-force-skill" function-4="block-parry" function-5="block-dodge" id="30290014" level="1" type="down"/>
+	<record alias="SoulFighter_Attack_Nukeattack_Lv1_Damage" id="30011000" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Nukeattack_Lv51_Damage" id="30011001" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Nukeattack_0200_Damage3" id="30011002" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Nukeattack_0200_Damage2" id="30011003" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Nukeattack_0200_Damage1" id="30011004" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Nukeattack_Lv1_Add_Flag" id="30011005" level="1" type="Modify-Ability-141"/>
+	<record alias="SoulFighter_Attack_Nukeattack_Lv1_Add_Flag_Dispel" id="30011006" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Attack_Nukeattack_3000_Damage_Add" id="30011007" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Nukeattack_4000_Damage" id="30011008" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Nukeattack_4000_Damage_Add" id="30011009" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Nukeattack_PowerUp_30p" id="30011010" level="1" type="Modify-Ability-110"/>
+	<record alias="SoulFighter_Attack_Nukeattack_PowerUp_dispel" id="30011011" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Attack_Nukeattack_PowerUp_50p" id="30011012" level="1" type="Modify-Ability-110"/>
+	<record alias="SoulFighter_Attack_Nukeattack_0400_Immune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="30011013" level="1" type="immune-debuff"/>
+	<record alias="SoulFighter_Attack_Nukeattack_add3_Damage" id="30011014" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Nukeattack_add2_Damage" id="30011015" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Nukeattack_add1_Damage" id="30011016" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_FrostEnergyball_Lv1_Damage" id="30011017" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_FrostEnergyball_Lv1_knockback_pull" attribute-1="이동불가" attribute-2="위치바꾸기" function-1="block-move" function-2="block-rotate" id="30011018" level="1" type="knockback"/>
+	<record alias="SoulFighter_Attack_FrostEnergyball_Lv1_HitFlag" id="30011019" level="1" type="Modify-Ability-249"/>
+	<record alias="SoulFighter_Attack_FrostEnergyball_0050_Damage_Add" id="30011020" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_FrostEnergyball_Lv22_Damage" id="30011021" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_FrostEnergyball_Lv62_Damage" id="30011022" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_MidAir_Lv1_Air" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="30320001" level="1" type="midair-1"/>
+	<record alias="SoulFighter_Attack_Skykick_Lv1_Damage" id="30330000" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Skykick_Lv1_Tumbling" id="30330001" level="1" type="tumbling"/>
+	<record alias="SoulFighter_Attack_Skykick_Lv1_Anim" attribute-1="제압" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="30330002" level="1" type="stagger"/>
+	<record alias="SoulFighter_Attack_Skykick_Lv1_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="30330003" level="1" type="down"/>
+	<record alias="SoulFighter_Attack_dragon_force_Lv1_MidAir" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="30340000" level="1" type="midair-3"/>
+	<record alias="SoulFighter_Attack_dragon_force_Lv1_Damage" id="30340001" level="1" type="force-attack"/>
+	<record alias="SoulFighter_Attack_dragon_force_Lv1_Damage_earth" id="30340004" level="1" type="force-attack-hp-drain"/>
+	<record alias="SoulFighter_Attack_dragon_force_Lv21_MidAir" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="30340007" level="1" type="midair-3"/>
+	<record alias="SoulFighter_Attack_dragon_force_Lv21_Damage" id="30340002" level="1" type="force-attack"/>
+	<record alias="SoulFighter_Attack_dragon_force_Lv21_Damage_ice" id="30340005" level="1" type="force-attack-hp-drain"/>
+	<record alias="SoulFighter_Attack_dragon_force_Lv1_Flag" id="30340003" level="1" type="Modify-Ability-182"/>
+	<record alias="SoulFighter_Attack_revival_Lv1_Resurrection_Show" attribute-1="클래스-12" id="30350000" level="1" type="Modify-Ability-255"/>
+	<record alias="SoulFighter_Attack_revival_Lv1_Resurrection_recall" attribute-1="위치바꾸기" attribute-2="행동불가" attribute-3="클래스-12" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="30350001" level="1" type="recall-to-caster"/>
+	<record alias="SoulFighter_Attack_revival_Lv1_Resurrection" attribute-1="클래스-12" id="30350002" level="1" type="resurrection"/>
+	<record alias="SoulFighter_Attack_revival_Lv1_Resurrection_blockact" function-1="block-move" function-2="block-rotate" function-3="block-skill" id="30350003" level="1" type="detection"/>
+	<record alias="SoulFighter_Attack_revival_Immune" id="30350004" level="1" type="marking"/>
+	<record alias="SoulFighter_Attack_Linked_Attack_Damage" id="30360000" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Linked_Escape_Inhalation_Unlink" id="30370000" level="1" type="unlink"/>
+	<record alias="SoulFighter_Attack_Linked_Escape_Catch_Unlink" id="30370001" level="1" type="unlink"/>
+	<record alias="SoulFighter_Attack_Linked_Escape_Inhalation2_Unlink" id="30370002" level="1" type="unlink"/>
+	<record alias="SoulFighter_Attack_Linked_Escape_Mount_Unlink" id="30370003" level="1" type="unlink"/>
+	<record alias="SoulFighter_Attack_Linked_Escape_Immune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" function-3="block-parry" function-4="block-dodge" id="30370004" level="1" type="Modify-Ability-7"/>
+	<record alias="SoulFighter_Attack_Linked_Escape_Inhalation_Stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="30370005" level="1" type="Modify-Ability-29"/>
+	<record alias="SoulFighter_Attack_Linked_Escape_Inhalation_Damage" id="30370006" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Linked_escape_inhalation_damage2" id="30370007" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_SoulMask_FinalAttack_Lv1_Damage" id="30390000" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_SoulMask_FinalAttack_Earth_Damage" id="30390001" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_SoulMask_FinalAttack_Ice_Damage" id="30390002" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_infinity_energy_missile_Lv1_Damage" id="30400000" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_infinity_energy_missile_Lv1_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="30400001" level="1" type="stun"/>
+	<record alias="SoulFighter_Attack_infinity_energy_missile_Lv1_SpDamage" id="30400002" level="1" type="sp-damage"/>
+	<record alias="SoulFighter_Attack_LaserForce_Lv1_Damage" id="35130000" level="1" type="force-attack"/>
+	<record alias="SoulFighter_Attack_LaserForce_Lv1_Ice_Damage" id="35130001" level="1" type="force-attack"/>
+	<record alias="SoulFighter_Attack_LaserForce_Lv1_BossAttack" id="35130002" level="1" type="Modify-Ability-163"/>
+	<record alias="SoulFighter_Attack_Violently_Item1_Var1_Dmg1" id="35000000" level="1" type="melee-physical-attack-hate"/>
+	<record alias="SoulFighter_Attack_Violently_Item1_Var1_hid1_Dmg1" id="35000001" level="1" type="melee-physical-attack-hate"/>
+	<record alias="SoulFighter_Attack_Violently_Item1_Var1_hid2_Dmg1" id="35000002" level="1" type="melee-physical-attack-hate"/>
+	<record alias="SoulFighter_Attack_Violently_Item1_Var1_hid3_Dmg1" id="35000003" level="1" type="melee-physical-attack-hate"/>
+	<record alias="SoulFighter_Attack_Violently_Item1_Var1_hid4_Dmg1" id="35000004" level="1" type="melee-physical-attack-hate"/>
+	<record alias="SoulFighter_Attack_Violently_Item1_Var1_Dmg2" id="35000005" level="1" type="melee-physical-attack-hate"/>
+	<record alias="SoulFighter_Attack_Violently_Item1_Var1_hid1_Dmg2" id="35000006" level="1" type="melee-physical-attack-hate"/>
+	<record alias="SoulFighter_Attack_Violently_Item1_Var1_hid2_Dmg2" id="35000007" level="1" type="melee-physical-attack-hate"/>
+	<record alias="SoulFighter_Attack_Violently_Item1_Var1_hid3_Dmg2" id="35000008" level="1" type="melee-physical-attack-hate"/>
+	<record alias="SoulFighter_Attack_Violently_Item1_Var1_hid4_Dmg2" id="35000009" level="1" type="melee-physical-attack-hate"/>
+	<record alias="SoulFighter_Attack_Violently_Item1_Var2_Flag1" id="35000030" level="2" type="Modify-Ability-127"/>
+	<record alias="SoulFighter_Attack_Violently_Item1_Var2_Dmg1" id="35000010" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Violently_Item1_Var2_hid1_Dmg1" id="35000011" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Violently_Item1_Var2_hid2_Dmg1" id="35000012" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Violently_Item1_Var2_hid3_Dmg1" id="35000013" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Violently_Item1_Var2_hid4_Dmg1" id="35000014" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Violently_Item1_Var2_Dmg2" id="35000015" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Violently_Item1_Var2_hid1_Dmg2" id="35000016" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Violently_Item1_Var2_hid2_Dmg2" id="35000017" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Violently_Item1_Var2_hid3_Dmg2" id="35000018" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Violently_Item1_Var2_hid4_Dmg2" id="35000019" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Violently_Item1_Var3_Dmg1" id="35000020" level="1" type="melee-physical-attack-drain"/>
+	<record alias="SoulFighter_Attack_Violently_Item1_Var3_hid1_Dmg1" id="35000021" level="1" type="melee-physical-attack-drain"/>
+	<record alias="SoulFighter_Attack_Violently_Item1_Var3_hid2_Dmg1" id="35000022" level="1" type="melee-physical-attack-drain"/>
+	<record alias="SoulFighter_Attack_Violently_Item1_Var3_hid3_Dmg1" id="35000023" level="1" type="melee-physical-attack-drain"/>
+	<record alias="SoulFighter_Attack_Violently_Item1_Var3_hid4_Dmg1" id="35000024" level="1" type="melee-physical-attack-drain"/>
+	<record alias="SoulFighter_Attack_Violently_Item1_Var3_Dmg2" id="35000025" level="1" type="melee-physical-attack-drain"/>
+	<record alias="SoulFighter_Attack_Violently_Item1_Var3_hid1_Dmg2" id="35000026" level="1" type="melee-physical-attack-drain"/>
+	<record alias="SoulFighter_Attack_Violently_Item1_Var3_hid2_Dmg2" id="35000027" level="1" type="melee-physical-attack-drain"/>
+	<record alias="SoulFighter_Attack_Violently_Item1_Var3_hid3_Dmg2" id="35000028" level="1" type="melee-physical-attack-drain"/>
+	<record alias="SoulFighter_Attack_Violently_Item1_Var3_hid4_Dmg2" id="35000029" level="1" type="melee-physical-attack-drain"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item2_Flag_Stack" id="35020000" level="1" type="Modify-Ability-231"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item2_Flag_Trans" id="35020001" level="1" type="Modify-Ability-231"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item2_Flag_Dispel" id="35020002" level="1" type="dispel-type"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item2_Var1_Basic_Dmg1" id="35020003" level="1" type="melee-physical-attack-hate"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item2_Var1_Basic_Dmg2" id="35020004" level="1" type="melee-physical-attack-hate"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item2_Var1_Charge_Dmg1" id="35020005" level="1" type="melee-physical-attack-hate"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item2_Var2_Basic_Dmg1" id="35020006" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item2_Var2_Basic_Dmg2" id="35020007" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item2_Var2_Charge_Dmg1" id="35020008" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item2_Var3_Dmg1" id="35020009" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item2_Var3_Dmg2" id="35020010" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item2_Var3_Charge_Dmg1" id="35020011" level="1" type="melee-physical-attack-drain"/>
+	<record alias="SoulFighter_Attack_Violently_Item3_Var1_Forcepower_Flag" id="35030000" level="5" type="Modify-Ability-17"/>
+	<record alias="SoulFighter_Attack_Violently_Item3_Var2_Critical_100p" id="35030001" level="1" type="Modify-Ability-231"/>
+	<record alias="SoulFighter_Attack_Violently_Item3_Var3_Hp_Heal" id="35030002" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Attack_Violently_Item3_Var1_Dmg1" id="35030003" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Violently_Item3_Var1_hid1_Dmg1" id="35030004" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Violently_Item3_Var1_hid2_Dmg1" id="35030005" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Violently_Item3_Var1_hid3_Dmg1" id="35030006" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Violently_Item3_Var1_hid4_Dmg1" id="35030007" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Violently_Item3_Var2_Dmg1" id="35030008" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Violently_Item3_Var2_hid1_Dmg1" id="35030009" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Violently_Item3_Var2_hid2_Dmg1" id="35030010" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Violently_Item3_Var2_hid3_Dmg1" id="35030011" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Violently_Item3_Var2_hid4_Dmg1" id="35030012" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Violently_Item3_Var3_Dmg1" id="35030013" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Violently_Item3_Var3_hid1_Dmg1" id="35030014" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Violently_Item3_Var3_hid2_Dmg1" id="35030015" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Violently_Item3_Var3_hid3_Dmg1" id="35030016" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Violently_Item3_Var3_hid4_Dmg1" id="35030017" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item4_Var1_Dmg1" id="35050000" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item4_Var1_Dmg2" id="35050001" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item4_Var1_Dmg3" id="35050002" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item4_Var1_SpDmg1" id="35050003" level="1" type="sp-damage"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item4_Var2_Dmg1" id="35050004" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item4_Var2_Dmg2" id="35050005" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item4_Var2_Dmg3" id="35050006" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item4_Var2_Imm" id="35050007" level="1" type="Modify-Ability-231"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item4_Var3_Dmg1" id="35050008" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item4_Var3_Dmg2" id="35050009" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item4_Var3_Dmg3" id="35050010" level="1" type="melee-physical-attack-drain"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item5_Var1_Dmg1" id="35050011" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item5_Var1_Dmg2" id="35050012" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item5_Var1_Dmg3" id="35050013" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item5_Var1_HpDmg1" id="35050014" level="1" type="hp-damage"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item5_Var2_Dmg1" id="35050015" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item5_Var2_Dmg2" id="35050016" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item5_Var2_Dmg3" id="35050017" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item5_Var2_SpDmg1" id="35050018" level="1" type="sp-damage"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item5_Var3_Dmg1" id="35050019" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item5_Var3_Dmg2" id="35050020" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item5_Var3_Dmg3" id="35050021" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_RightstepPunch_Item5_Var3_Flag" id="35050022" level="1" type="Modify-Ability-231"/>
+	<record alias="SoulFighter_Attack_escape_Item6_Imm_1s" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="35070000" level="1" type="Modify-Ability-231"/>
+	<record alias="SoulFighter_Attack_escape_Item6_Var1_Imm_binding" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="35070001" level="1" type="Modify-Ability-231"/>
+	<record alias="SoulFighter_Attack_escape_Item6_Var1_Imm_2s" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="35070002" level="1" type="Modify-Ability-231"/>
+	<record alias="SoulFighter_Attack_escape_Item6_Var1_Dmg1" id="35070003" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_escape_Item6_Var2_Dmg1" id="35070004" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_escape_Item6_Var2_Stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="35070005" level="1" type="stun"/>
+	<record alias="SoulFighter_Attack_escape_Item6_Var3_Dmg1" id="35070006" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_escape_Item6_Var3_Hpheal" id="35070007" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Attack_DownBackStep_Item7_BackRoll_Var1_Binding" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="35100000" level="1" type="Modify-Ability-231"/>
+	<record alias="SoulFighter_Attack_DownBackStep_Item7_BackRoll_Var2_Binding" id="35100001" level="1" not-targetable="y" type="Modify-Ability-231"/>
+	<record alias="SoulFighter_Attack_DownBackStep_Item7_BackRoll_Var1_Imm_1s" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="35100002" level="1" type="Modify-Ability-231"/>
+	<record alias="SoulFighter_Attack_DownBackStep_Item7_BackRoll_Var2_TargetBlock" id="35100003" level="1" not-targetable="y" type="Modify-Ability-231"/>
+	<record alias="SoulFighter_Attack_DownBackStep_Item7_BackRoll_Var3_Hpheal" id="35100004" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Attack_DownBackStep_Item7_Tumbling1" attribute-1="클래스-17" function-1="block-dodge" function-2="block-parry" function-3="immune-damage" function-4="immune-debuff" id="35100005" level="1" type="tumbling"/>
+	<record alias="SoulFighter_Attack_DownBackStep_Item7_Tumbling2" attribute-1="클래스-17" function-1="block-dodge" function-2="block-parry" function-3="immune-damage" function-4="immune-debuff" id="35100006" level="1" type="tumbling"/>
+	<record alias="SoulFighter_Attack_BackStep_Item8_Var1_Buff" id="35110000" level="1" type="Modify-Ability-231"/>
+	<record alias="SoulFighter_Attack_BackStep_Item8_Var1_Buff_Stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="35110001" level="1" type="stun"/>
+	<record alias="SoulFighter_Attack_BackStep_Item8_Var2_Buff" id="35110002" level="1" type="Modify-Ability-231"/>
+	<record alias="SoulFighter_Attack_BackStep_Item8_Var2_Buff_Hpheal" id="35110003" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Attack_BackStep_Item8_Var3_Buff" id="35110004" level="1" type="Modify-Ability-231"/>
+	<record alias="SoulFighter_Attack_BackStep_Item8_Var3_Buff_Spheal" id="35110005" level="1" type="sp-heal"/>
+	<record alias="SoulFighter_Attack_BackStep_Item8_Var3_Buff_SpDmg1" id="35110006" level="1" type="sp-damage"/>
+	<record alias="SoulFighter_Attack_Violently_Item9_Var1_Dmg1" id="35120000" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_Violently_Item9_Var1_Buff" id="35120001" level="1" type="Modify-Ability-231"/>
+	<record alias="SoulFighter_Attack_FrostWind_Lv1_Dmg" id="36000000" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_leaveNuke_Lv1_Dmg" id="36001000" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_FrostWind_Lv1_Lv1_Flag" id="36002000" level="1" type="Modify-Ability-275"/>
+	<record alias="SoulFighter_Attack_LeaveNuke_Lv1_Lv1_Flag" id="36003000" level="1" type="Modify-Ability-275"/>
+	<record alias="SoulFighter_Attack_SoulMask_PowerstepPunch_Lv1_Dmg" id="35140000" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Attack_SoulMask_LeftstepPunch_Lv1_Dmg" id="35140001" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Masterskill2_100percent_30sec" id="35210000" level="2" type="Modify-Ability-77"/>
+	<record alias="SoulFighter_Masterskill2_Lv1_Heal" attribute-1="치유" id="35210001" level="1" type="hp-heal"/>
+	<record alias="SoulFighter_Masterskill2_Lv1_Defence_Down" id="35210002" level="2" type="Modify-Ability-75"/>
+	<record alias="SoulFighter_Masterskill_Damage" id="35210003" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Masterskill_Damage2" id="35210004" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Masterskill_Damage3" id="35210005" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Masterskill_Explosion" id="35210006" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Masterskill_Ice_Damage" id="35210007" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Masterskill_Ice_Damage2" id="35210008" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Masterskill_Ice_Damage3" id="35210009" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Masterskill_Ice_Explosion" id="35210010" level="1" type="melee-physical-attack"/>
+	<record alias="SoulFighter_Masterskill_Immune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="35210011" level="1" type="Modify-Ability-7"/>
+</table>

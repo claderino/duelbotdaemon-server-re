@@ -1,0 +1,233 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<SkillAlias job="Assassin" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<ExpectMezzTypes>
+		<!-- ~~ 상태 -->
+		<!--
+		<SkillName></SkillName>
+		<SkillID></SkillID>
+		<IsDown>True</IsDown>
+		<IsStun></IsStun>
+		<IsKneel></IsKneel>
+		<IsMidAir></IsMidAir>
+		<IsBlocking></IsBlocking>
+		<IsFreezing></IsFreezing>
+		<IsSkywalk></IsSkywalk>
+		-->
+		<!--
+		Group1 제압, 혼절 등
+		Group2 기절
+		Group3 그로기
+		Group4 공중
+		Group5 방어 뚫기
+		-->
+		<ExpectMezzType name="척추찌르기" result="Group5">
+			<SkillName>척추찌르기</SkillName>
+		</ExpectMezzType>		
+		
+		<ExpectMezzType name="공수탈백인" result="Group5">
+			<SkillName>공수탈백인</SkillName>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="볏짚인형" result="Group3">
+			<SkillName>볏짚인형</SkillName>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="무영보" result="Group3">
+			<SkillName>무영보</SkillName>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="뇌절도" result="Group3">
+			<SkillName>뇌절도</SkillName>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="잠입" result="Group3">
+			<SkillName>잠입</SkillName>
+		</ExpectMezzType>		
+		
+		<ExpectMezzType name="연화난무" result="Group3">
+			<SkillName>연화난무</SkillName>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="은사" result="Group3">
+			<SkillName>은사</SkillName>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="나뭇잎운신" result="Group3">
+			<SkillName>나뭇잎운신</SkillName>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="나뭇잎선풍" result="Group3">
+			<SkillName>나뭇잎선풍</SkillName>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="시한폭탄" result="Group3">
+			<SkillName>시한폭탄</SkillName>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="그림자밟기" result="Group3">
+			<SkillName>그림자밟기</SkillName>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="은사당기기" result="Group3">
+			<SkillName>은사당기기</SkillName>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="그림자베기" result="Group5">
+			<SkillName>그림자베기</SkillName>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="폭파_스턴" result="Group4">
+			<SkillName>폭파</SkillName>
+			<IsStun>True</IsStun>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="폭파_그로기" result="Group4">
+			<SkillName>폭파</SkillName>
+			<IsKneel>True</IsKneel>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="폭파" result="Group2">
+			<SkillName>폭파</SkillName>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="폭파" result="Group2">
+			<SkillName>폭파</SkillName>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="은사탄주" result="Group2">
+			<SkillName>은사탄주</SkillName>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="천둥" result="Group4">
+			<SkillName>천둥</SkillName>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="암연비각" result="Group4">
+			<SkillName>암연비각</SkillName>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="나뭇잎열풍_다운" result="Group4">
+			<SkillName>나뭇잎열풍</SkillName>
+			<IsDown>True</IsDown>
+		</ExpectMezzType>
+		
+		<ExpectMezzType name="나뭇잎열풍_그로기" result="Group4">
+			<SkillName>나뭇잎열풍</SkillName>
+			<IsKneel>True</IsKneel>
+		</ExpectMezzType>		
+		
+	</ExpectMezzTypes>
+	
+	<!-- 기존의 SkillAlias 템플릿 -->
+	<BackstepSkills>
+		<SkillName>후방이동</SkillName>
+		<SkillName>순보</SkillName>
+	</BackstepSkills>
+	
+	<CriticalSkills>
+		<SkillName>뇌전살</SkillName>
+	</CriticalSkills>
+	
+	<DefenseSkills>
+		<SkillName>나무토막</SkillName>
+			<time>200</time>
+		<SkillName>순보</SkillName>
+		<SkillName>후방이동</SkillName>
+		<SkillName>연화난무</SkillName>
+		<SkillName>횡이동</SkillName>
+	</DefenseSkills>
+	
+	<ResistanceSkills>
+		<SkillName>후방이동</SkillName>
+		<SkillName>순보</SkillName>
+		<SkillName>연화난무</SkillName>
+		<SkillName>횡이동</SkillName>
+	</ResistanceSkills>
+	
+	<KneelEscapeSkills>
+		<SkillName>뒤구르기</SkillName>
+		<SkillName>둔주의술</SkillName>
+	</KneelEscapeSkills>
+	
+	<LinkEscapeSkills>
+		<SkillName>둔주의술</SkillName>
+		<SkillName>은신</SkillName>
+	</LinkEscapeSkills>
+	
+	<StunEscapeSkills>
+		<SkillName>둔주의술</SkillName>
+		<SkillName>은신</SkillName>
+	</StunEscapeSkills>	
+	
+	<PiercingDefendSkills>
+		<SkillName>공수탈백인</SkillName>
+		<SkillName>척추찌르기</SkillName>
+		<SkillName>시한폭탄</SkillName>
+		<SkillName>지뢰</SkillName>
+		<SkillName>폭파</SkillName>
+	</PiercingDefendSkills>
+	
+	<PiercingBounceSkills>
+		<SkillName>독비수</SkillName>
+		<SkillName>나뭇잎날리기</SkillName>
+	</PiercingBounceSkills>
+	
+	<ShieldBreakSkills>
+		<SkillName></SkillName>
+	</ShieldBreakSkills>
+	
+	<CatchingSkills>
+    
+    <ChanceCondition>
+      <SkillName>그림자밟기</SkillName>
+      <Duration>
+        <Min>50</Min>
+        <Max>220</Max>
+      </Duration>
+      <Distance>
+        <Min>0</Min>
+        <Max>300</Max>
+      </Distance>
+    </ChanceCondition>
+    
+    <ChanceCondition>
+      <SkillName>그림자베기</SkillName>
+      <Duration>
+        <Min>30</Min>
+        <Max>150</Max>
+      </Duration>
+      <Distance>
+        <Min>0</Min>
+        <Max>125</Max>
+      </Distance>
+    </ChanceCondition>
+
+    <ChanceCondition>
+      <SkillName>뇌절도</SkillName>
+      <Duration>
+        <Min>50</Min>
+        <Max>220</Max>
+      </Duration>
+      <Distance>
+        <Min>0</Min>
+        <Max>100</Max>
+      </Distance>
+    </ChanceCondition>
+
+    <ChanceCondition>
+      <SkillName>척추찌르기</SkillName>
+      <Duration>
+        <Min>50</Min>
+        <Max>220</Max>
+      </Duration>
+      <Distance>
+        <Min>0</Min>
+        <Max>100</Max>
+      </Distance>
+    </ChanceCondition>
+
+  </CatchingSkills>
+	
+	
+		
+</SkillAlias>

@@ -1,0 +1,1181 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="effect" version="0.237">
+	<record alias="Destroyer_HardWall_StanceEffect" function-1="block-dodge" function-2="block-jump" function-3="block-hyper" function-4="block-parry" function-5="front-perfect-parry" id="14000002" level="1" type="Modify-Ability-19"/>
+	<record alias="Destroyer_HardWall_StanceEffect_stancechange" id="14000003" level="1" type="stance"/>
+	<record alias="Destroyer_Common_Block_Hyper" function-1="block-hyper" id="14000004" level="1" type="Modify-Ability-52"/>
+	<record alias="Destroyer_Common_DodgeParryBlock_Binding" function-1="block-dodge" function-2="block-parry" id="14000005" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Common_MoveBlock_400ms" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-parry" id="14000006" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Common_MoveDodgeParryBlock_500ms" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-parry" id="14000007" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Common_MoveDodgeParryBlock_600ms" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-parry" id="14000008" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Common_MoveDodgeParryBlock_1900ms" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-parry" id="14000009" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Common_ParryDodgeBlock_600ms" function-1="block-dodge" function-2="block-parry" id="14000010" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Common_DodgeParryBlock_Immune_Dmg_Binding" attribute-1="클래스-17" function-1="block-dodge" function-2="block-parry" function-3="immune-damage" function-4="immune-debuff" id="14000011" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Common_MoveDodgeParryBlock_1500ms" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-parry" id="14000012" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Common_MoveDodgeParryBlock_1200ms" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-parry" id="14000013" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Common_BindingBlock_300ms" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-parry" id="14000014" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Common_DodgeParryBlock_Immune_Dmg_900ms" attribute-1="클래스-17" function-1="block-dodge" function-2="block-parry" function-3="immune-damage" function-4="immune-debuff" id="14000015" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Common_AllBlock_1000ms" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-parry" function-5="block-jump" id="14000016" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Common_MoveDodgeParryBlock_200ms" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-parry" id="14000017" level="2" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Common_Target_disable_2000ms" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="14000018" level="1" type="Modify-Ability-29"/>
+	<record alias="Destroyer_Common_dispel_Modify_Ability_29" id="14000062" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Common_DodgeParryBlock_Immune_Dmg_300ms" attribute-1="클래스-17" function-1="block-dodge" function-2="block-parry" function-3="immune-damage" function-4="immune-debuff" id="14000063" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Common_MultiImmune_AllBlock_300ms" function-1="block-parry" function-2="block-dodge" id="14000064" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Common_MultiImmune_AllBlock_1800ms" function-1="block-parry" function-2="block-dodge" id="14000065" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Common_MoveBlock_Binding" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-parry" function-5="block-jump" id="14000019" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Common_MoveDodgeParryBlock_300ms" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-parry" id="14000020" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Common_dispel_midair1" id="14000021" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Common_dispel_swoon" id="14000031" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Common_dispel_down" id="14000022" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Common_dispel_stun" id="14000023" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Common_dispel_kneel" id="14000024" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Common_dispel_midair2" id="14000025" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Common_dispel_midair3" id="14000026" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Common_AllBlock_MultiImmune_800ms" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-parry" function-5="block-jump" id="14000027" level="1" type="binding-skill-step"/>
+	<record alias="Destroyer_Common_Kneel_End_Show" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="14000028" level="1" type="kneel"/>
+	<record alias="Destroyer_CommonairDown" attribute-1="다운" attribute-2="행동불가" attribute-3="도망" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="14000029" level="1" type="down"/>
+	<record alias="Destroyer_Common_dispel_defence" id="14000030" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Common_Catched_Flag" attribute-1="장악연계" id="14000032" level="1" type="Modify-Ability-42"/>
+	<record alias="Destroyer_Common_dispel_Catched_Flag" id="14000033" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Common_MoveBlock_Air_Binding" attribute-1="공중" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-parry" function-5="block-jump" id="14000034" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Common_Air_200ms" attribute-1="공중" function-1="block-dodge" function-2="block-parry" function-3="block-jump" id="14000035" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Common_Self_skill_Cancel" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-parry" function-5="block-skill" id="14000038" level="1" type="Modify-Ability-51"/>
+	<record alias="Destroyer_escape_LV1_Dispel_Attribute" id="14000100" level="1" type="dispel-attribute"/>
+	<record alias="Destroyer_AxeChop_Combo_flag1" id="14000039" level="1" type="Modify-Ability-16"/>
+	<record alias="Destroyer_AxeChop_Combo_flag2" id="14000040" level="1" type="Modify-Ability-16"/>
+	<record alias="Destroyer_Catch_RagingWind_Flag" id="14000041" level="1" type="Modify-Ability-17"/>
+	<record alias="Destroyer_Defend_Power_Up1" id="14000042" level="1" type="Modify-Ability-38"/>
+	<record alias="Destroyer_Defend_Power_Up2" id="14000043" level="1" type="Modify-Ability-38"/>
+	<record alias="Destroyer_Party_Defend_Up" id="14000056" level="1" type="Modify-Ability-38"/>
+	<record alias="Destroyer_Common_dispel_Defend_Up" id="14000057" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Combo_flag_dispel" id="14000044" level="1" type="dispel-type"/>
+	<record alias="Destroyer_RagingWind_Combo_flag1" id="14000045" level="1" type="Modify-Ability-16"/>
+	<record alias="Destroyer_RagingWind_Combo_flag2" id="14000046" level="1" type="Modify-Ability-16"/>
+	<record alias="Destroyer_RagingWind_Combo_flag3" id="14000047" level="1" type="Modify-Ability-16"/>
+	<record alias="Destroyer_common_speedup" id="14000048" level="1" type="Modify-Ability-39"/>
+	<record alias="Destroyer_Common_dispel_Modify_Ability_14" id="14000049" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Common_D_P_M_J_Block_Binding" function-1="block-dodge" function-2="block-parry" function-3="block-jump" function-4="block-move" id="14000050" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Common_D_P_M_J_Block_Binding_Immune" attribute-1="클래스-17" function-1="block-dodge" function-2="block-parry" function-3="immune-damage" function-4="immune-debuff" function-5="block-jump" function-6="block-move" id="14000051" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Common_MoveBlock_Binding_200ms" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-parry" function-5="block-jump" id="14000052" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Common_MoveBlock_Binding_300ms" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-parry" function-5="block-jump" id="14000053" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Common_MoveBlock_Binding_600ms" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-parry" function-5="block-jump" id="14000054" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Common_MoveBlock_Binding_1500ms" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-parry" function-5="block-jump" id="14000055" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Logic_Flag_Not_Catched" attribute-1="투명" id="14000060" level="1" type="Modify-Ability-4"/>
+	<record alias="Destroyer_Logic_Flag_Not_Catched_Dispel" id="14000061" level="1" type="dispel-attribute"/>
+	<record alias="Destroyer_Common_MultiImmune_AllBlock_Binding" function-1="block-parry" function-2="block-dodge" id="14000108" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Common_MultiImmune_AllBlock_800ms" function-1="block-parry" function-2="block-dodge" id="14000109" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Common_MultiImmune_AllBlock_600ms" function-1="block-parry" function-2="block-dodge" id="14000110" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Common_MultiImmune_MoveBlock_600ms" function-1="block-parry" function-2="block-dodge" function-3="block-move" id="14000111" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Common_AirImmune_800ms" id="14000112" level="1" type="Modify-Ability-22"/>
+	<record alias="Destroyer_Common_AirImmune_600ms" id="14000113" level="1" type="Modify-Ability-22"/>
+	<record alias="Destroyer_Common_AirImmune_MoveBlock_800ms" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-parry" function-5="block-jump" id="14000114" level="1" type="Modify-Ability-22"/>
+	<record alias="Destroyer_Logic_Flag_Check" attribute-1="조건만족" id="14000201" level="1" type="Modify-Ability-108"/>
+	<record alias="Destroyer_Logic_Flag_Dispel" id="14000202" level="1" type="dispel-attribute"/>
+	<record alias="Destroyer_Protection_Earthquake_Lv1_damage" id="14226010" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Earthquake_swoon" attribute-1="행동불가" attribute-2="혼절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="14226011" level="1" type="swoon"/>
+	<record alias="Destroyer_Protection_Earthquake_Lv1_damage_pull" id="14226012" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Earthquake_stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="14226019" level="1" type="stun"/>
+	<record alias="Destroyer_Protection_Earthquake_pull" attribute-1="행동불가" attribute-2="위치바꾸기" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-bounce" function-5="block-parry" id="14226020" level="1" type="recall-to-caster"/>
+	<record alias="Destroyer_Protection_Earthquake_pull2Kneel_standing" attribute-1="행동불가" attribute-2="위치바꾸기" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-bounce" function-5="block-parry" id="14226021" level="1" type="recall-to-caster"/>
+	<record alias="Destroyer_Protection_Earthquake_pull2Kneel_down" attribute-1="행동불가" attribute-2="위치바꾸기" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-bounce" function-5="block-parry" id="14226022" level="1" type="recall-to-caster"/>
+	<record alias="Destroyer_Protection_Earthquake_kneel_show_immbreak" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="14226023" level="1" type="kneel"/>
+	<record alias="Destroyer_Protection_Earthquake_kneel_noshow_immbreak" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="14226024" level="1" type="kneel"/>
+	<record alias="Destroyer_Protection_Earthquake_pull2Kneel_damage" id="14226025" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Earthquake_pull2Kneel_Nuke" id="14226026" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Chargedash_SPHeal" attribute-1="치유" id="14219001" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Destruction_Chargedash_Lv1_damage" id="14219010" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Chargedash_Lv1_down_extend" attribute-1="출혈" id="14219011" level="1" type="extend-effect"/>
+	<record alias="Destroyer_Destruction_Chargedash_Lv1_stun_extend" attribute-1="출혈" id="14219012" level="1" type="extend-effect"/>
+	<record alias="Destroyer_Destruction_Chargedash_Lv1_kneel_extend" attribute-1="출혈" id="14219013" level="1" type="extend-effect"/>
+	<record alias="Destroyer_Destruction_Chargedash_Lv2000_down_extend" attribute-1="출혈" id="14219016" level="1" type="extend-effect"/>
+	<record alias="Destroyer_Destruction_Chargedash_Lv2000_stun_extend" attribute-1="출혈" id="14219017" level="1" type="extend-effect"/>
+	<record alias="Destroyer_Destruction_Chargedash_Lv2000_kneel_extend" attribute-1="출혈" id="14219018" level="1" type="extend-effect"/>
+	<record alias="Destroyer_Destruction_Chargedash_Lv1_damage_DD_plus" id="14219014" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Chargedash_Lv1_damage_DD" id="14219015" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Chargedash_Lv1_stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="14219020" level="1" type="stun"/>
+	<record alias="Destroyer_Destruction_Chargedash_SPHeal_T1_01" attribute-1="치유" id="14219021" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Destruction_Chargedash_SPHeal_Lv1111" attribute-1="치유" id="14219022" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Destruction_Chargedash_DashBlock" function-1="block-hyper" id="14219023" level="1" type="dash-block"/>
+	<record alias="Destroyer_Destruction_Chargedash_SpeedDown" attribute-1="감속" function-1="block-hyper" id="14219025" level="1" type="Modify-Ability-32"/>
+	<record alias="Destroyer_CounterUppercut_RecycleReset" id="14219024" level="1" type="initialize-recycle-group"/>
+	<record alias="Destroyer_Destruction_Throw_Lv1_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="14118011" level="1" type="down"/>
+	<record alias="Destroyer_Protection_KickKnockback_Lv1_damage" id="14223010" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_KickKnockback_Lv1_down" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="14223013" level="1" type="down"/>
+	<record alias="Destroyer_Protection_KickKnockback_Lv1_knockback" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="14223014" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_KickKnockback_Lv1_knockback_swoon" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="14223016" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_Trampledown_SPHeal" attribute-1="치유" id="14224001" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Protection_Trampledown_SPHealPlus" attribute-1="치유" id="14224002" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Protection_Trampledown_SPHeal_All" attribute-1="치유" id="14224003" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Protection_Trampledown_Show" id="14224004" level="1" type="Modify-Ability-30"/>
+	<record alias="Destroyer_Protection_Trampledown_Lv1_damage" id="14224010" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Trampledown_Lv1_damage_sp_drain" id="14224011" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Protection_Trampledown_Lv1_damage_sp_drain_All" id="14224012" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Protection_Raging_Wind_Lv1_damage" id="14205010" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Raging_Wind_MoveSpeed_Up" function-1="block-dodge" function-2="block-parry" id="14205011" level="1" type="modify-move-speed"/>
+	<record alias="Destroyer_Protection_Raging_Wind_MoveSpeed_Up_DefendUp" function-1="block-dodge" function-2="block-parry" id="14205012" level="3" type="Modify-Ability-38"/>
+	<record alias="Destroyer_Protection_Raging_Wind_MoveSpeed_Up_Invincible" attribute-1="클래스-17" function-1="block-dodge" function-2="block-parry" function-3="immune-damage" function-4="immune-debuff" id="14205013" level="1" type="modify-move-speed"/>
+	<record alias="Destroyer_Raging_Wind_Dmg_Reduce_800ms" id="14205014" level="1" type="Modify-Ability-21"/>
+	<record alias="Destroyer_Raging_Wind_Dmg_Reduce_300ms" id="14205015" level="1" type="Modify-Ability-21"/>
+	<record alias="Destroyer_Raging_Wind_Dmg_Reduce_detach_Flag" id="14205016" level="1" type="Modify-Ability-42"/>
+	<record alias="Destroyer_Raging_Wind_Dmg_Reduce_detach_Flag_dispel" id="14205017" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Protection_Raging_Wind_MoveSpeed_Up_Invincible_2200ms" attribute-1="클래스-17" function-1="block-dodge" function-2="block-parry" function-3="immune-damage" function-4="immune-debuff" id="14205018" level="1" type="modify-move-speed"/>
+	<record alias="Destroyer_Destruction_Raging_Wind_Lv1_damage" id="14127010" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Raging_Wind_parryblock" function-1="block-parry" function-2="block-dodge" function-3="block-perfect-parry" id="14127013" level="1" type="binding-skill-step"/>
+	<record alias="Destroyer_Destruction_DestructionCircle_Bounce" function-1="front-bounce" id="14127015" level="1" type="Modify-Ability-10"/>
+	<record alias="Destroyer_Destruction_Raging_Wind_casting_damage" id="14127016" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Raging_Wind_noCasting_damage" id="14127017" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Bounce_Binding" function-1="front-bounce" id="14127018" level="1" type="Modify-Ability-10"/>
+	<record alias="Destroyer_Destruction_Raging_Wind_casting_damage_DD_plus" id="14127019" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Raging_Wind_casting_damage_short" id="14127020" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Raging_Wind_casting_damage_DD_plus_short" id="14127021" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_AnkleCutOff_Lv1_Damage" id="14500001" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_AnkleCutOff_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="14500002" level="1" type="down"/>
+	<record alias="Destroyer_Destruction_AnkleCutOff_Dash_Block_T1_01" attribute-1="대시불가" function-1="block-hyper" id="14500003" level="1" type="dash-block"/>
+	<record alias="Destroyer_Destruction_AnkleCutOff_DOT" id="14500004" level="1" type="interval-melee-physical-damage"/>
+	<record alias="Destroyer_Destruction_AnkleCutOff_Lv1_Drain" id="14500005" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Destruction_AnkleCutOff_DOT_extend" id="14500006" level="1" type="interval-melee-physical-damage"/>
+	<record alias="Destroyer_Destruction_AnkleCutOff_T1_Damage" id="14500007" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_AnkleCutOff_T3_Defence_Block" id="14500008" level="1" type="defence-block"/>
+	<record alias="Destroyer_Speed_Down" attribute-1="감속" function-1="block-hyper" id="14500009" level="1" type="Modify-Ability-32"/>
+	<record alias="Destroyer_Protection_TrunkCrusher_Lv1_Damage" id="14500013" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_TrunkCrusher_Lv1_Kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="14500014" level="1" type="kneel"/>
+	<record alias="Destroyer_Protection_TrunkCrusher_Lv1_Kneel_T1" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="14500015" level="1" type="kneel"/>
+	<record alias="Destroyer_Protection_TrunkCrusher_Lv1_Damage_T2" id="14500016" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_TrunkCrusher_Immune_Binding" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="14500017" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_DestructionCircle_RecycleReset" id="14500018" level="1" type="initialize-recycle-group"/>
+	<record alias="Destroyer_Protection_TrunkCrusher_Lv1_Damage_T3" id="14500019" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_TrunkCrusher_Lv1_Damage_T3_Nuke" id="14500020" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_TrunkCrusher_Lv1_Kneel_Not_Stand" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="14500021" level="1" type="kneel"/>
+	<record alias="Destroyer_Protection_Axe_Chop_knockback" attribute-1="넉백" function-1="block-move" function-2="block-rotate" function-3="block-parry" function-4="block-dodge" id="14222009" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_Axe_Chop_knockback_void" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" id="14222012" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Lv1_damage" id="14222010" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Lv1_downdamage" id="14222011" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Lv1_damage_drain01" id="14222013" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Lv1_damage_drain02" id="14222015" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Lv1_damage_target" id="14222017" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_knockback_T1" attribute-1="넉백" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="14222250" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_Axe_Chop_T1_kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="14222251" level="1" type="kneel"/>
+	<record alias="Destroyer_Protection_HardWall_Lv1_stancechange" id="14230013" level="1" type="stance"/>
+	<record alias="Destroyer_Protection_Fear_Lv1_secondtarget_damage" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="14233015" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_Fear_Lv1_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="14233017" level="1" type="down"/>
+	<record alias="Destroyer_Protection_Fear_Lv1_caster_tumbling" function-1="block-move" function-2="block-rotate" id="14233018" level="1" type="tumbling"/>
+	<record alias="Destroyer_Protection_Fear_Lv1_down_second" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="14233019" level="1" type="down"/>
+	<record alias="Destroyer_Protection_ChargeDash_Blockdefence1" id="14133018" level="1" type="defence-block"/>
+	<record alias="Destroyer_Protection_DownRising_Lv1_Defense" id="14236010" level="1" type="defence"/>
+	<record alias="Destroyer_Protection_DownRising_Lv1_dispel" id="14236011" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Protection_DownRising_Counter_Lv1_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="14236012" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_DownRising_Counter_Lv1_damage" id="14236013" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Down_BackTumbling_Lv1_dash" attribute-1="클래스-17" function-1="block-move" function-2="block-rotate" function-3="immune-damage" function-4="immune-debuff" id="14236015" level="1" type="tumbling"/>
+	<record alias="Destroyer_Protection_Down_BackTumbling_Common_Dash" attribute-1="클래스-17" function-1="block-move" function-2="block-rotate" function-3="immune-damage" function-4="immune-debuff" id="14236016" level="1" type="tumbling"/>
+	<record alias="Destroyer_Protection_Down_BackTumbling_Lv1_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="14236017" level="1" type="down"/>
+	<record alias="Destroyer_Protection_Down_DownRising_SelfDown" attribute-1="클래스-18" function-1="block-move" function-2="block-rotate" function-3="block-force-skill" function-4="block-parry" function-5="block-dodge" id="14236018" level="1" type="down"/>
+	<record alias="Destroyer_Protection_Rising_Raging_Wind_Lv1_damage" id="14236019" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_DownRising_Counter_Lv1_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="14236020" level="1" type="down"/>
+	<record alias="Destroyer_Protection_Rising_Raging_Wind_Lv1_debuff" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-bounce" function-5="block-parry" id="14236021" level="1" type="Modify-Ability-6"/>
+	<record alias="Destroyer_Protection_Common_Provoke" id="14237011" level="1" type="provocation"/>
+	<record alias="Destroyer_HardWall_Shoulder_Tackle_Lv1_damage" id="14401010" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_HardWall_Shoulder_Tackle_Lv1_stun_T1_01" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="14401013" level="1" type="stun"/>
+	<record alias="Destroyer_HardWall_Interval_Heal" attribute-1="클래스-5" id="14401015" level="1" type="item-interval-hp-heal"/>
+	<record alias="Destroyer_HardWall_Hp_Heal" id="14401014" level="1" type="hp-heal"/>
+	<record alias="Destroyer_HardWall_Interval_Heal_Up" attribute-1="클래스-5" id="14401016" level="1" type="item-interval-hp-heal"/>
+	<record alias="Destroyer_HardWall_Hp_Heal_Up" id="14401017" level="1" type="hp-heal"/>
+	<record alias="Destroyer_HardWall_Icon_Display" attribute-1="클래스-5" id="14401018" level="1" type="Modify-Ability-20"/>
+	<record alias="Destroyer_HardWall_Icon_Display_dispel" attribute-1="클래스-5" id="14401019" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Protection_HardWall_Heal_End" attribute-1="클래스-5" id="14401020" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Protection_IronFortress_Invincible" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" function-3="block-move" function-4="block-rotate" id="14102014" level="1" type="Modify-Ability-4"/>
+	<record alias="Destroyer_Protection_IronFortress_Invincible_Caster" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" function-3="block-move" function-4="block-rotate" id="14102015" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Hardwall_IronFortress_Invincible" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" function-3="block-move" function-4="block-rotate" id="14102010" level="1" type="Modify-Ability-4"/>
+	<record alias="Destroyer_Hardwall_IronFortress_help_restoration" id="14102011" level="1" type="help-restoration"/>
+	<record alias="Destroyer_Hardwall_IronFortress_Invincible_Caster" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" function-3="block-move" function-4="block-rotate" id="14102012" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Common_dispel_invincible" id="14102013" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Hardwall_IronCannon_Invincible" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="14501110" level="2" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Hardwall_IronCannon_Tumbling" function-1="block-move" function-2="block-rotate" id="14501111" level="1" type="tumbling"/>
+	<record alias="Destroyer_Hardwall_IronCannon_Kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="14501112" level="1" type="kneel"/>
+	<record alias="Destroyer_Hardwall_IronCannon_Damage" id="14501113" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Hardwall_IronCannon_DOT" id="14501114" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_HardWall_Knee_Breaker_Lv1_damage" id="14503010" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_HardWall_Knee_Breaker_SP_Heal" attribute-1="치유" id="14503011" level="1" type="sp-heal"/>
+	<record alias="Destroyer_HardWall_Knee_Breaker_Lv1_damage_hate" id="14503012" level="1" type="melee-physical-attack-hate"/>
+	<record alias="Destroyer_Protection_Countercrush_Lv1_Damage" id="14234090" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Countercrush_Lv1_Damage_DPS_Plus" id="14234091" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Countercrush_BlockSkill" function-1="block-skill" id="14234092" level="2" type="Modify-Ability-1"/>
+	<record alias="Destroyer_Protection_Countercrush_SPDmg_Debuff" id="14234093" level="1" type="Modify-Ability-123"/>
+	<record alias="Destroyer_Protection_Countercrush_SPDmg" id="14603096" level="1" type="sp-damage"/>
+	<record alias="Destroyer_Protection_Countercrush_Dmg_SP_heal" id="14234098" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Protection_CounterUppercut_Lv1_Damage" id="14234094" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_CounterUppercut_Lv1_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="14234095" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_CounterUppercut_Lv1_midair" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="14234097" level="1" type="midair-1"/>
+	<record alias="Destroyer_Protection_Countercrush_Counter_Lv1_Swoon" attribute-1="다운" attribute-2="행동불가" attribute-3="혼절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="14234099" level="1" type="swoon"/>
+	<record alias="Destroyer_Protection_KneelKick_Lv1_damage" id="14201010" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_KneelKick_knockbackdash" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" id="14201011" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_KneelKick_Lv1_kneel" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="14201012" level="1" type="kneel"/>
+	<record alias="Destroyer_Protection_KneelKick_Lv1_kneel_DownTgt" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="14201014" level="1" type="kneel"/>
+	<record alias="Destroyer_Protection_KneelKick_1000_damage" id="14201015" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_KneelKick_1000_kneel_DownTgt" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="14201016" level="1" type="kneel"/>
+	<record alias="Destroyer_Protection_KneelKick_SpeedDown" attribute-1="감속" function-1="block-hyper" id="14201017" level="1" type="Modify-Ability-32"/>
+	<record alias="Destroyer_Protection_DestructionCircle_E1_damage" id="14004010" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_DestructionCircle_E1_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-parry" function-4="block-dodge" id="14004011" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_DestructionCircle_E2_tumbling" function-1="block-move" function-2="block-rotate" id="14004012" level="1" type="tumbling"/>
+	<record alias="Destroyer_Protection_DestructionCircle_E2_knockback" attribute-1="넉백대시" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-parry" function-4="block-dodge" id="14004013" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_DestructionCircle_E2_knockback_void" attribute-1="넉백대시" function-1="block-move" function-2="block-rotate" id="14004014" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_DestructionCircle_T1_E2_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="14004015" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_DestructionCircle_T1_E2_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="14004016" level="1" type="down"/>
+	<record alias="Destroyer_Protection_DestructionCircle_E1_damage_DPS" id="14004017" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_DestructionCircle_E1_knockback_DPS" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-parry" function-4="block-dodge" id="14004018" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_DestructionCircle_E2_knockbackdash_DPS" attribute-1="넉백대시" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="14004019" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_DestructionCircle_E2_knockbackdash_void_DPS" attribute-1="넉백대시" function-1="block-move" function-2="block-rotate" id="14004020" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_DestructionCircle_E2_knockback_air" attribute-1="넉백대시" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="14004021" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_DestructionCircle_E2_midair" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="14004022" level="1" type="midair-1"/>
+	<record alias="Destroyer_Protection_DestructionCircle_Immune_SP_Heal" attribute-1="치유" id="14004023" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Protection_DestructionCircle_Bounce_SP_Heal" attribute-1="치유" id="14004024" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Catch_Lv1_link" attribute-1="클래스-16" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="14600010" level="1" type="link"/>
+	<record alias="Destroyer_Catch_Lv1_link_P_Parry" attribute-1="클래스-16" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="14600011" level="1" type="link"/>
+	<record alias="Destroyer_Catch_Lv1_Flag" function-1="block-parry" function-2="block-dodge" id="14600012" level="1" type="binding-skill-step"/>
+	<record alias="Destroyer_Catch_Lv1_detach" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="14600013" level="2" type="Modify-Ability-141"/>
+	<record alias="Destroyer_Catch_T1_01_link" attribute-1="클래스-16" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="14600110" level="1" type="link"/>
+	<record alias="Destroyer_Catch_T1_02_link" attribute-1="클래스-16" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="14600210" level="1" type="link"/>
+	<record alias="Destroyer_Catch_T2_01_link" attribute-1="클래스-16" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="14600211" level="1" type="link"/>
+	<record alias="Destroyer_Catch_T2_02_link" attribute-1="클래스-16" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="14600212" level="1" type="link"/>
+	<record alias="Destroyer_Catch_T1_01_link_P_Parry" attribute-1="클래스-16" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="14600120" level="1" type="link"/>
+	<record alias="Destroyer_Catch_T1_02_link_P_Parry" attribute-1="클래스-16" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="14600220" level="1" type="link"/>
+	<record alias="Destroyer_Catch_T2_01_link_P_Parry" attribute-1="클래스-16" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="14600221" level="1" type="link"/>
+	<record alias="Destroyer_Catch_T2_02_link_P_Parry" attribute-1="클래스-16" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="14600222" level="1" type="link"/>
+	<record alias="Destroyer_Catch_P_Parry_6000ms" function-1="block-dodge" function-2="block-parry" function-3="front-perfect-parry" id="14600223" level="1" type="Modify-Ability-125"/>
+	<record alias="Destroyer_Catch_T2_01_link_Sp_Heal" attribute-1="치유" id="14600213" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Catch_T2_02_link_Sp_Heal" attribute-1="치유" id="14600214" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Catch_Throw_Lv1_damage" id="14601011" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Catch_Throw_Lv1_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="14601013" level="1" type="down"/>
+	<record alias="Destroyer_Catch_Pound_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="14601014" level="1" type="down"/>
+	<record alias="Destroyer_Catch_Throw_Lv1_down_catched" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="14601015" level="1" type="down"/>
+	<record alias="Destroyer_Catch_Pound_down_catched" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="14621001" level="1" type="down"/>
+	<record alias="Destroyer_Catch_Pound_down_fake" attribute-1="행동불가" attribute-2="다운" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="14621002" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Catch_Pound_damage_HpDrain" id="14621003" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Catch_Pound_damage_HpDrain_second" id="14621004" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Catch_Pound_down_catched_T2" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="14621005" level="1" type="down"/>
+	<record alias="Destroyer_Catch_Pound_damage_HpDrain_x2" id="14621015" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Catch_Pound_damage_HpDrain_second_x2" id="14621016" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Catch_Pound_kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="14621012" level="1" type="kneel"/>
+	<record alias="Destroyer_Catch_Pound_kneel2" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="14621013" level="1" type="kneel"/>
+	<record alias="Destroyer_CatchGiant_Pound_down_catched" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="14621006" level="1" type="down"/>
+	<record alias="Destroyer_CatchGiant_Pound_down_fake" attribute-1="행동불가" attribute-2="다운" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="14621007" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_CatchGiant_Pound_damage_HpDrain" id="14621008" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_CatchGiant_Pound_damage_HpDrain_second" id="14621009" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_CatchGiant_Pound_damage_HpDrain_x2" id="14621020" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_CatchGiant_Pound_damage_HpDrain_second_x2" id="14621021" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_CatchGiant_Pound_down_catched_T2" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="14621010" level="1" type="down"/>
+	<record alias="Destroyer_CatchGiant_Pound_kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="14621011" level="1" type="kneel"/>
+	<record alias="Destroyer_Catch_Pound_damage" id="14601020" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Catch_Throw_extend-link" id="14601018" level="1" type="extend-link"/>
+	<record alias="Destroyer_Catch_Pound_extend-link" id="14601019" level="1" type="extend-link"/>
+	<record alias="Destroyer_Catch_PoundShort_Flag" id="14601029" level="1" type="Modify-Ability-13"/>
+	<record alias="Destroyer_Catch_KickAss_Lv1_unlink" id="14602011" level="1" type="unlink"/>
+	<record alias="Destroyer_Catch_Headbutt_Lv1_kneel_show" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="14603011" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Catch_HeadButt_extend-link" id="14603013" level="1" type="extend-link"/>
+	<record alias="Destroyer_Catch_Headbutt_Lv1_damage" id="14603014" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Catch_Headbutt_T1_sp_damage_01" id="14603016" level="1" type="sp-damage"/>
+	<record alias="Destroyer_Catch_Headbutt_T1_sp_damage_02" id="14603017" level="1" type="sp-damage"/>
+	<record alias="Destroyer_Catch_Headbutt_T1_sp_heal_01" attribute-1="치유" id="14603018" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Catch_Headbutt_T1_sp_heal_02" attribute-1="치유" id="14603019" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Catch_Clash_Lv1_damage" id="14604011" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Catch_Clash_interval_SP_heal" attribute-1="치유" id="14604012" level="1" type="interval-sp-heal"/>
+	<record alias="Destroyer_Catch_Shield_Defense" function-1="block-dodge" function-2="block-parry" function-3="block-jump" function-4="front-perfect-parry" id="14607010" level="1" type="Modify-Ability-125"/>
+	<record alias="Destroyer_Catch_Shield_Defense_600ms" function-1="block-dodge" function-2="block-parry" function-3="block-jump" function-4="front-perfect-parry" id="14607011" level="1" type="Modify-Ability-125"/>
+	<record alias="Destroyer_Catch_Shield_Sp_Heal_Immune_1500ms" id="14607012" level="1" type="Modify-Ability-14"/>
+	<record alias="Destroyer_Catch_Shield_Sp_Heal_Immune_600ms" id="14607013" level="1" type="Modify-Ability-14"/>
+	<record alias="Destroyer_Catch_Shield_Passive_Flag" id="14607014" level="1" type="Modify-Ability-128"/>
+	<record alias="Destroyer_Catch_Raging_Wind_damage" id="14602020" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Catch_Raging_Wind_FastMove_damage" id="14602021" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Catch_Raging_Wind_Deal_damage" id="14602022" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Catch_Raging_Wind_Deal_Abnormal_damage" id="14602023" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Catch_UpperThrow_damage" id="14608010" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Catch_UpperThrow_midair" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="14608011" level="1" type="midair-1"/>
+	<record alias="Destroyer_CatchGiant_Lv1_link" attribute-1="클래스-16" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="14610010" level="1" type="link"/>
+	<record alias="Destroyer_CatchGiant_Lv1_detach" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="14610011" level="2" type="Modify-Ability-141"/>
+	<record alias="Destroyer_CatchGiant_T1_01_link" attribute-1="클래스-16" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="14610014" level="1" type="link"/>
+	<record alias="Destroyer_CatchGiant_T1_02_link" attribute-1="클래스-16" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="14610015" level="1" type="link"/>
+	<record alias="Destroyer_CatchGiant_T2_01_link" attribute-1="클래스-16" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="14610016" level="1" type="link"/>
+	<record alias="Destroyer_CatchGiant_T2_02_link" attribute-1="클래스-16" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="14610017" level="1" type="link"/>
+	<record alias="Destroyer_CatchFriend_Lv1_link" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" function-5="immune-damage" function-6="immune-debuff" id="14610020" level="1" type="link"/>
+	<record alias="Destroyer_CatchFriend_Lv1_detach" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="14610021" level="1" type="stagger"/>
+	<record alias="Destroyer_CatchFriend_Lv1_unlink" id="14610024" level="1" type="unlink"/>
+	<record alias="Destroyer_CatchFriend_Escape_Lv1_Extend_Link" id="14632010" level="1" type="extend-link"/>
+	<record alias="Destroyer_HardWall_JustGuard_Buff" id="14701040" level="1" type="Modify-Ability-14"/>
+	<record alias="Destroyer_HardWall_JustGuard_Buff2" id="14701041" level="1" type="Modify-Ability-14"/>
+	<record alias="Destroyer_Protection_Wrath_Lv1_Sp_Heal" attribute-1="치유" id="14701051" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Protection_Linked_Attack_Lv1_Damage" id="14110010" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Linked_Escape_Lv1_Unlink" id="14110020" level="1" type="unlink"/>
+	<record alias="Destroyer_Protection_Linked_Escape_Lv1_Stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="14110030" level="1" type="Modify-Ability-29"/>
+	<record alias="Destroyer_Protection_Linked_Escape_Lv1_Stun_500ms" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="14110031" level="1" type="Modify-Ability-29"/>
+	<record alias="Destroyer_Protection_Linked_Escape_Lv1_Damage1" id="14110040" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Linked_Escape_Lv1_Damage2" id="14110050" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Linked_Escape_Caster_Flag" attribute-1="클래스-17" function-1="block-parry" function-2="block-dodge" function-3="immune-damage" function-4="immune-debuff" id="14110060" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Protection_Judgement_Lv1_damage_SpDrain" id="14207010" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Protection_Judgement_Lv1_knockbackdash" attribute-1="넉백대시" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" id="14207012" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_Judgement_Lv1_knockback" attribute-1="넉백대시" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" id="14207013" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_Judgement_dash" function-1="block-move" function-2="block-rotate" id="14207014" level="1" type="tumbling"/>
+	<record alias="Destroyer_Protection_Judgement_Lv1_damage" id="14207015" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Destruction_Lv1_damage_SpDrain" id="14108010" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Destruction_Destruction_Lv1_knockbackdash" attribute-1="넉백대시" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" id="14108012" level="1" type="knockback"/>
+	<record alias="Destroyer_Destruction_Destruction_Lv1_knockback" attribute-1="넉백대시" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" id="14108013" level="1" type="knockback"/>
+	<record alias="Destroyer_Destruction_Destruction_dash" function-1="block-move" function-2="block-rotate" id="14108016" level="1" type="tumbling"/>
+	<record alias="Destroyer_Destruction_Destruction_Lv1_damage" id="14108017" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Nemesis_Lv1_damage_SpDrain" id="14209010" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Protection_Nemesis_Lv1_damage_SPPlus_01" id="14209011" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Protection_Nemesis_Lv1_damage_SPPlus_02" id="14209012" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Protection_Nemesis_Lv1_damage_HPHeal" id="14209013" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Nemesis_Lv1_damage_0Dmg" id="14209014" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Protection_Nemesis_Lv1_damage_DDPlus" id="14209015" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Protection_Nemesis_Lv1_knockbackdash" attribute-1="넉백대시" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" id="14209016" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_Nemesis_Lv1_knockback" attribute-1="넉백대시" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" id="14209017" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_Nemesis_dash" function-1="block-move" function-2="block-rotate" id="14209018" level="1" type="tumbling"/>
+	<record alias="Destroyer_Protection_Nemesis_DOT" id="14209019" level="1" type="interval-melee-physical-damage"/>
+	<record alias="Destroyer_Protection_Nemesis_Lv1_damage" id="14209020" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Nemesis_Lv1_damage_01" id="14209021" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Nemesis_Lv1_damage_02" id="14209022" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Nemesis_Lv1_damage_03" id="14209023" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Escape_RagingWind_Knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="14240011" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_Escape_RagingWind_K2Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="14240012" level="1" type="down"/>
+	<record alias="Destroyer_Protection_Escape_RagingWind_Knockback_1000" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="14240013" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_Escape_Raging_Wind_1000_damage" id="14240014" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Escape_Raging_Wind_1000_damage2" id="14240015" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Wrath_Immune_400ms" attribute-1="클래스-17" function-1="block-dodge" function-2="block-parry" function-3="immune-damage" function-4="immune-debuff" id="14710001" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Protection_Wrath_Immune_1400ms" attribute-1="클래스-17" function-1="block-dodge" function-2="block-parry" function-3="immune-damage" function-4="immune-debuff" id="14710002" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Protection_ChargeDash_Combo_Immune" attribute-1="클래스-17" function-1="block-dodge" function-2="block-parry" function-3="immune-damage" function-4="immune-debuff" id="14751001" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Protection_Stomping_Dispel_Debuff" id="14812001" level="1" type="dispel-debuff"/>
+	<record alias="Destroyer_Protection_Stomping_Friend_Invincible" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" function-3="block-move" function-4="block-rotate" id="14813001" level="1" type="Modify-Ability-4"/>
+	<record alias="Destroyer_Common_2ndGage_Charge10p" attribute-1="치유" id="24000000" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Common_2ndGage_Charge20p" attribute-1="치유" id="24000001" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Common_2ndGage_Charge30p" attribute-1="치유" id="24000002" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Common_2ndGage_Charge40p" attribute-1="치유" id="24000003" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Common_2ndGage_Charge50p" attribute-1="치유" id="24000004" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Common_2ndGage_Charge60p" attribute-1="치유" id="24000005" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Common_2ndGage_Charge70p" attribute-1="치유" id="24000006" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Common_2ndGage_Charge80p" attribute-1="치유" id="24000007" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Common_2ndGage_Charge90p" attribute-1="치유" id="24000008" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Common_2ndGage_Charge100p" attribute-1="치유" id="24000009" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Common_2ndGage_Charge10p_Signal" attribute-1="치유" id="24000010" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Common_2ndGage_Charge20p_Signal" attribute-1="치유" id="24000011" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Common_2ndGage_Charge30p_Signal" attribute-1="치유" id="24000012" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Common_2ndGage_Charge40p_Signal" attribute-1="치유" id="24000013" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Common_2ndGage_Charge50p_Signal" attribute-1="치유" id="24000014" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Common_2ndGage_Charge60p_Signal" attribute-1="치유" id="24000015" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Common_2ndGage_Charge70p_Signal" attribute-1="치유" id="24000016" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Common_2ndGage_Charge80p_Signal" attribute-1="치유" id="24000017" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Common_2ndGage_Charge90p_Signal" attribute-1="치유" id="24000018" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Common_2ndGage_Charge100p_Signal" attribute-1="치유" id="24000019" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Common_Hp_Heal_1p" id="24000030" level="1" type="hp-heal"/>
+	<record alias="Destroyer_Common_Hp_Heal_2p" id="24000031" level="1" type="hp-heal"/>
+	<record alias="Destroyer_Common_Hp_Heal_3p" id="24000032" level="1" type="hp-heal"/>
+	<record alias="Destroyer_Common_Hp_Heal_4p" id="24000033" level="1" type="hp-heal"/>
+	<record alias="Destroyer_Common_Hp_Heal_5p" id="24000034" level="1" type="hp-heal"/>
+	<record alias="Destroyer_Common_Hp_Heal_6p" id="24000035" level="1" type="hp-heal"/>
+	<record alias="Destroyer_Common_Hp_Heal_7p" id="24000036" level="1" type="hp-heal"/>
+	<record alias="Destroyer_Common_Hp_Heal_8p" id="24000037" level="1" type="hp-heal"/>
+	<record alias="Destroyer_Common_Hp_Heal_9p" id="24000038" level="1" type="hp-heal"/>
+	<record alias="Destroyer_Common_Hp_Heal_10p" id="24000039" level="1" type="hp-heal"/>
+	<record alias="Destroyer_Common_dispelStun" id="24000040" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Common_dispelKneel" id="24000041" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Common_dispelStunKneel" id="24000042" level="1" type="dispel-attribute"/>
+	<record alias="Destroyer_Destruction_Range_R1_Dmg_SpDrain" id="24001001" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Destruction_Range_R1_Dmg" id="24001002" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Range_R1_Dmg_plus_SpDrain" id="24001003" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Destruction_Range_R1_Dmg_plus" id="24001004" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Range_R1_Dmg_plus_SpDrain_plus" id="24001005" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Protection_Judgement_0400_Dmg_plus" id="24001032" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Protection_Judgement_0400_Dmg" id="24001040" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Judgement_0400_Dmg_plus_SpDrain_plus" id="24001033" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Protection_Nemesis_0400_Dmg_plus" id="24001034" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Protection_Nemesis_0400_Dmg" id="24001045" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Nemesis_0400_Dmg_plus_SpDrain_plus" id="24001035" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Protection_Judgement_0500_Dmg_plus" id="24001036" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Protection_Judgement_0500_Dmg" id="24001046" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Judgement_0500_Dmg_plus_SpDrain_plus" id="24001037" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Protection_Nemesis_0500_Dmg_plus" id="24001038" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Protection_Nemesis_0500_Dmg" id="24001047" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Nemesis_0500_Dmg_plus_SpDrain_plus" id="24001039" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Destruction_Single_R_Dmg_SpDrain" id="24001006" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Destruction_Single_R_Dmg" id="24001007" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Single_R_Dmg_plus1_SpDrain" id="24001008" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Destruction_Single_R_Dmg_plus1" id="24001009" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Single_R_Dmg_plus2_SpDrain" id="24001010" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Destruction_Single_R_Dmg_plus2" id="24001011" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Single_R_Dmg_plus3_SpDrain" id="24001012" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Destruction_Single_R_Dmg_plus3" id="24001013" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Single_R_Dmg_HpDrain" id="24001014" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Destruction_Single_R_Dmg_HpDrain_plus1" id="24001015" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Destruction_Single_R_Dmg_HpDrain_plus2" id="24001016" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Destruction_Single_R_Dmg_HpDrain_plus3" id="24001017" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Common_DashBlock_Dispel" id="24001018" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Common_SpeedDown_Dispel" id="24001019" level="1" type="dispel-attribute"/>
+	<record alias="Destroyer_Destruction_Single_R_Dmg_HpDrain_x2" id="24001041" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Destruction_Single_R_Dmg_HpDrain_plus1_x2" id="24001042" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Destruction_Single_R_Dmg_HpDrain_plus2_x2" id="24001043" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Destruction_Single_R_Dmg_HpDrain_plus3_x2" id="24001044" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Destruction_Range_R_Critical_Buff_Caller_300ms" id="24001020" level="2" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Destruction_Range_R_Critical_Buff_Caller_400ms" id="24001021" level="2" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Destruction_Range_R_Critical_Buff_Caller_500ms" id="24001022" level="2" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Destruction_Range_R_Critical_Flag" attribute-1="탱킹장판" id="24001027" level="1" type="Modify-Ability-149"/>
+	<record alias="Destroyer_Destruction_Range_R_Critical_Flag_dispel" id="24001028" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Destruction_Range_R_Critical_Buff" id="24001029" level="1" type="Modify-Ability-102"/>
+	<record alias="Destroyer_Destruction_Single_R_DOT" id="24001030" level="1" type="interval-melee-physical-damage"/>
+	<record alias="Destroyer_Destruction_Single_Sp_Heal" attribute-1="치유" id="24001031" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Destruction_Range_R2_Dmg_SpDrain" id="24002001" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Destruction_Range_R2_Dmg" id="24002002" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Range_R2_Dmg_plus_SpDrain" id="24002003" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Destruction_Range_R2_Dmg_plus" id="24002004" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Range_R2_Dmg_plus_SpDrain_plus" id="24002005" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Destruction_Range_R3_Dmg_SpDrain" id="24003001" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Destruction_Range_R3_Dmg" id="24003002" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Range_R3_Dmg_plus_SpDrain" id="24003003" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Destruction_Range_R3_Dmg_plus" id="24003004" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Range_R3_Dmg_plus_SpDrain_plus" id="24003005" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Single_Rcombo_HatePower_Buff" id="24003011" level="1" type="Modify-Ability-117"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Basic_damage" id="24030001" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_damage_plus" id="24030002" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_4000_damage" id="24034000" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_4000_damage_plus" id="24034001" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Basic_damage_dmgzone" id="24030003" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_damage_plus_dmgzone" id="24030004" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Basic_damage_Tgt" id="24030005" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_damage_plus_Tgt" id="24030006" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Common_ChargeDash_RecycleTime_reduce" id="24030007" type="modify-recycle-time"/>
+	<record alias="Destroyer_Protection_Axe_Chop_damage_sp_heal_only" id="24030008" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Defence_Power_Up" id="24030009" level="1" type="Modify-Ability-38"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Basic_damage_Tgt_hpDrain" id="24030010" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Axe_Chop_damage_plus_Tgt_hpDrain" id="24030011" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Basic_damage_Tgt_hpDrainX2" id="24030012" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Axe_Chop_damage_plus_Tgt_hpDrainX2" id="24030013" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Destruction_Axe_Chop_DownDealPlus_damage_Tgt" id="24030014" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Lv51_damage_Tgt_hpDrain" id="24030019" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Lv51_damage_Tgt_hpDrainX2" id="24030020" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Lv51_damage_Tgt" id="24030024" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Axe_Chop_DealPlussDrain_damage_Tgt" id="24030015" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Destruction_Axe_Chop_DealPlussDrain_damage_Tgt2" id="24030016" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Destruction_Axe_Chop_DownDealPlussDrain_damage_Tgt" id="24030017" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Destruction_Axe_Chop_DownDealPlussDrain_damage_Tgt2" id="24030018" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Abnormal_Immune_500ms" function-1="block-parry" function-2="block-dodge" id="24030021" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Abnormal_Immune_300ms" function-1="block-parry" function-2="block-dodge" id="24030022" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Common_HealPower_Reduce" id="24030023" level="1" type="Modify-Ability-113"/>
+	<record alias="Destroyer_AxeChop_Combo_flag_800ms" id="24030030" level="1" type="Modify-Ability-16"/>
+	<record alias="Destroyer_AxeChop_Combo_flag_1500ms" id="24030031" level="1" type="Modify-Ability-16"/>
+	<record alias="Destroyer_AxeChop_Combo_noCost_flag_800ms" id="24030032" level="1" type="Modify-Ability-16"/>
+	<record alias="Destroyer_AxeChop_Combo_noCost_flag_1500ms" id="24030033" level="1" type="Modify-Ability-16"/>
+	<record alias="Destroyer_AxeChop_Combo_flag_1000ms" id="24030034" level="1" type="Modify-Ability-16"/>
+	<record alias="Destroyer_AxeChop_TutorialQuest_DownFlag" id="24030040" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_GreatAxeChop_Flag" id="24038000" level="1" type="Modify-Ability-115"/>
+	<record alias="Destroyer_GreatAxeChop_Flag_Dispel" id="24038002" level="1" type="dispel-type"/>
+	<record alias="Destroyer_GreatAxeChop_Lv1_Damage" id="24038003" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_GreatAxeChop_Lv1_Damage_DOT" id="24038005" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_GreatAxeChop_1000_Damage" id="24038006" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_GreatAxeChop_1000_Damage_DOT" id="24038007" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_KickKnockback_Lv1_down_long" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="24040001" level="1" type="down"/>
+	<record alias="Destroyer_Protection_KickKnockback_Lv1_knockback_longdown" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="24040002" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_KickKnockback_BlockDefence" id="24040003" level="1" type="defence-block"/>
+	<record alias="Destroyer_Protection_KickKnockback_AttackPower_Debuff" id="24040010" level="1" type="Modify-Ability-129"/>
+	<record alias="Destroyer_Common_HatePower_Up" id="24040011" level="1" type="Modify-Ability-117"/>
+	<record alias="Destroyer_Protection_KickKnockback_DefencePower_Up" id="24040012" level="1" type="Modify-Ability-38"/>
+	<record alias="Destroyer_Protection_Capture_pull" attribute-1="행동불가" attribute-2="위치바꾸기" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-bounce" function-5="block-parry" id="24040020" level="1" type="recall-to-caster"/>
+	<record alias="Destroyer_Protection_Capture_Dmg" id="24040021" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Capture_pull_link" attribute-1="위치바꾸기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="24040022" level="1" type="link"/>
+	<record alias="Destroyer_Protection_Capture_pull_kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="24040023" level="1" type="kneel"/>
+	<record alias="Destroyer_Protection_Capture_pull_link_kneel_long" attribute-1="위치바꾸기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="24040024" level="1" type="link"/>
+	<record alias="Destroyer_Protection_Capture_pull_kneel_long" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="24040025" level="1" type="kneel"/>
+	<record alias="Destroyer_Protection_Capture_pull_kneel_Dispel" id="24040026" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Protection_Capture_pull_link_Range" attribute-1="위치바꾸기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="24040030" level="1" type="link"/>
+	<record alias="Destroyer_Protection_Capture_pull_secondTarget" attribute-1="행동불가" attribute-2="위치바꾸기" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-bounce" function-5="block-parry" function-6="block-skill" id="24040031" level="1" type="recall-to-caster"/>
+	<record alias="Destroyer_Protection_Capture_pull_secondTarget_noShow" attribute-1="행동불가" attribute-2="위치바꾸기" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-bounce" function-5="block-parry" function-6="block-skill" id="24040032" level="1" type="recall-to-caster"/>
+	<record alias="Destroyer_Common_HealPower_Up" id="24000020" level="1" type="Modify-Ability-113"/>
+	<record alias="Destroyer_Destruction_Chargedash_2000_Sp_Heal" attribute-1="치유" id="24050011" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Destruction_Chargedash_4000_SpeedDown" attribute-1="감속" function-1="block-hyper" id="24050021" level="1" type="Modify-Ability-32"/>
+	<record alias="Destroyer_Destruction_Chargedash_5000_bounce" function-1="front-bounce" id="24050031" level="1" type="Modify-Ability-10"/>
+	<record alias="Destroyer_Destruction_Chargedash_bounce_event" id="24050032" level="1" type="Modify-Ability-146"/>
+	<record alias="Destroyer_Destruction_Chargedash_bounce_Sp_Heal" attribute-1="치유" id="24050033" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Destruction_Chargedash_0400_Immune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="24050034" level="1" type="Modify-Ability-4"/>
+	<record alias="Destroyer_Destruction_Chargedash_0400_Immune_Lv2" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="24050039" level="1" type="Modify-Ability-4"/>
+	<record alias="Destroyer_Destruction_Chargedash_Immune_event" id="24050035" level="1" type="Modify-Ability-146"/>
+	<record alias="Destroyer_Destruction_Chargedash_Immune_Hp_Heal" id="24050036" level="1" type="hp-heal"/>
+	<record alias="Destroyer_Destruction_Chargedash_0500_Immune_1s" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="24050037" level="1" type="Modify-Ability-4"/>
+	<record alias="Destroyer_Destruction_Chargedash_Immune_event_1s" id="24050038" level="1" type="Modify-Ability-146"/>
+	<record alias="Destroyer_Destruction_Chargedash_0200_damage" id="24050041" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Chargedash_critical_Buff" attribute-1="난무" id="24050042" level="1" type="Modify-Ability-102"/>
+	<record alias="Destroyer_Destruction_Chargedash_damage_rdc" id="24050043" level="1" type="Modify-Ability-21"/>
+	<record alias="Destroyer_Destruction_Chargedash_interval_sp_heal" attribute-1="치유" id="24050044" level="1" type="interval-sp-heal"/>
+	<record alias="Destroyer_Destruction_Chargedash_AttackPower_Debuff" id="24050051" level="1" type="Modify-Ability-129"/>
+	<record alias="Destroyer_Destruction_Chargedash_SingleR_Fast_Flag" id="24050052" level="1" type="Modify-Ability-22"/>
+	<record alias="Destroyer_Destruction_Chargedash_SingleR_Fast_Flag_Dispel" id="24050053" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Destruction_Chargedash_Critical_Combo_Flag" id="24050054" level="1" type="Modify-Ability-151"/>
+	<record alias="Destroyer_Destruction_Chargedash_Critical_Combo_Flag_Dispel" id="24050055" level="1" type="dispel-type"/>
+	<record alias="Destroyer_HardWall_Icon_Display_sp_heal" attribute-1="클래스-5" id="24060011" level="1" type="Modify-Ability-20"/>
+	<record alias="Destroyer_HardWall_Icon_Display_sp_heal_immune" attribute-1="클래스-5" id="24060012" level="1" type="Modify-Ability-20"/>
+	<record alias="Destroyer_HardWall_Icon_Display_sp_hp_heal_immune" attribute-1="클래스-5" id="24060013" level="1" type="Modify-Ability-20"/>
+	<record alias="Destroyer_HardWall_Icon_Display_parry_hpheal" id="24060023" level="1" type="Modify-Ability-159"/>
+	<record alias="Destroyer_HardWall_Icon_Display_sp_hp_heal_immune_backstep_reset" attribute-1="클래스-5" id="24060014" level="1" type="Modify-Ability-20"/>
+	<record alias="Destroyer_HardWall_5000_Icon_Display" attribute-1="클래스-5" id="24060015" level="1" type="Modify-Ability-20"/>
+	<record alias="Destroyer_HardWall_Icon_Display_sp_heal_immune_4000ms" attribute-1="클래스-5" id="24060016" level="1" type="Modify-Ability-20"/>
+	<record alias="Destroyer_HardWall_Icon_Display_R_combo_recycle_rdc" attribute-1="클래스-5" id="24060017" level="1" type="Modify-Ability-20"/>
+	<record alias="Destroyer_HardWall_Icon_Display_damage_reflection" attribute-1="클래스-5" id="24060018" level="1" type="Modify-Ability-20"/>
+	<record alias="Destroyer_HardWall_Icon_Display_sp_hp_heal_immune_Gbreak" attribute-1="클래스-5" id="24060019" level="1" type="Modify-Ability-20"/>
+	<record alias="Destroyer_HardWall_Icon_Display_sp_hp_heal_immune_Gbreak_Finish" id="24060102" level="1" type="return-sim-skill"/>
+	<record alias="Destroyer_HardWall_Icon_Display_sp_hp_heal_immune_Gbreak1" attribute-1="클래스-5" id="24060101" level="1" type="Modify-Ability-20"/>
+	<record alias="Destroyer_HardWall_Icon_Display_sp_hp_heal_immune_Gbreak_Finish1" id="24060103" level="1" type="return-sim-skill"/>
+	<record alias="Destroyer_HardWall_Icon_Display_Gbreak" attribute-1="클래스-5" id="24060024" level="1" type="Modify-Ability-187"/>
+	<record alias="Destroyer_HardWall_0050_Finish" attribute-1="클래스-5" id="24060020" level="1" type="return-sim-skill"/>
+	<record alias="Destroyer_HardWall_Icon_Display_R_combo_recycle_rdc_0500" attribute-1="클래스-5" id="24060022" level="1" type="Modify-Ability-20"/>
+	<record alias="Destroyer_HardWall_P_Parry_sp_heal" attribute-1="치유" id="24060021" level="1" type="sp-heal"/>
+	<record alias="Destroyer_HardWall_P_Parry_hp_heal" id="24060031" level="1" type="hp-heal"/>
+	<record alias="Destroyer_HardWall_P_Parry_Backstep_reset_stack" id="24060041" level="1" type="Modify-Ability-134"/>
+	<record alias="Destroyer_HardWall_P_Parry_Backstep_cooltimeFlag_reset_stack" id="24060042" level="1" type="Modify-Ability-152"/>
+	<record alias="Destroyer_HardWall_P_Parry_Backstep_recycle_reset" id="24060051" level="1" type="initialize-recycle-group"/>
+	<record alias="Destroyer_HardWall_Reflection_Damage" id="24060061" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_HardWall_Party_HatePower_Down" attribute-1="클래스-5" id="24060062" level="1" type="Modify-Ability-117"/>
+	<record alias="Destroyer_HardWall_Party_damage_rdc" attribute-1="클래스-5" id="24060071" level="1" type="Modify-Ability-36"/>
+	<record alias="Destroyer_HardWall_Party_speedUp" attribute-1="클래스-5" id="24060072" level="1" type="Modify-Ability-39"/>
+	<record alias="Destroyer_HardWall_AdditionalHP_Buff" id="24060073" level="1" type="additional-hp"/>
+	<record alias="Destroyer_HardWall_Party_damage_rdc_50p_2s" id="24060074" level="1" type="Modify-Ability-36"/>
+	<record alias="Destroyer_HardWall_Party_damage_rdc_70p_2s" id="24060075" level="1" type="Modify-Ability-36"/>
+	<record alias="Destroyer_HardWall_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="24060081" level="1" type="down"/>
+	<record alias="Destroyer_HardWall_Down_long" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="24060082" level="1" type="down"/>
+	<record alias="Destroyer_HardWall_Laser_Damage" id="24060083" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_HardWall_Stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="24060084" level="1" type="stun"/>
+	<record alias="Destroyer_HardWall_Stun_long" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="24060085" level="1" type="stun"/>
+	<record alias="Destroyer_HardWall_Interval_Heal_hp_4p" attribute-1="클래스-5" id="24060091" level="1" type="item-interval-hp-heal"/>
+	<record alias="Destroyer_HardWall_Hp_Heal_hp_4p" id="24060092" level="1" type="hp-heal"/>
+	<record alias="Destroyer_HardWall_Hp_Heal_hp_6p" id="24060104" level="1" type="hp-heal"/>
+	<record alias="Destroyer_HardWall_Hp_Heal_hp_5p" id="24060100" level="1" type="hp-heal"/>
+	<record alias="Destroyer_HardWall_Interval_Heal_hp_3p" attribute-1="클래스-5" id="24060093" level="1" type="item-interval-hp-heal"/>
+	<record alias="Destroyer_HardWall_Hp_Heal_hp_3p" id="24060094" level="1" type="hp-heal"/>
+	<record alias="Destroyer_HardWall_Interval_Heal_hp_3p_GuardBreakX" attribute-1="클래스-5" id="24060090" level="1" type="item-interval-hp-heal"/>
+	<record alias="Destroyer_HardWall_Interval_Heal_hp_4p_GuardBreakX" attribute-1="클래스-5" id="24060095" level="1" type="item-interval-hp-heal"/>
+	<record alias="Destroyer_HardWall_Interval_Heal_hp_5p_GuardBreakX" attribute-1="클래스-5" id="24060099" level="1" type="item-interval-hp-heal"/>
+	<record alias="Destroyer_HardWall_0005_Knockback_Down" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="24060096" level="1" type="knockback"/>
+	<record alias="Destroyer_HardWall_0005_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="24060097" level="1" type="down"/>
+	<record alias="Destroyer_HardWall_0005_Down_Direct" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="24060098" level="1" type="down"/>
+	<record alias="Destroyer_Protection_Stomping_Lv1_Damage" id="24070011" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Stomping_1000_Damage" id="24070012" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Stomping_1000_Damage_enemy_hp" id="24070013" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Stomping_1000_Damage_sp_heal" id="24070014" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Protection_Stomping_1000_Damage_enemy_hp_sp_heal" id="24070015" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Protection_Stomping_1000_Damage_Nuke_1st" id="24070016" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Stomping_1000_Damage_Nuke_last" id="24070017" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Stomping_1000_Damage_Nuke_1st_myHp" id="24070018" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Stomping_1000_Damage_Nuke_last_myHp" id="24070019" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Stomping_1000_Damage_myHp" id="24070020" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Stomping_Shout_Damage_Nuke_1st" id="24070021" level="1" type="shout-physical-attack"/>
+	<record alias="Destroyer_Protection_Stomping_Shout_Damage_1st" id="24070022" level="1" type="shout-physical-attack"/>
+	<record alias="Destroyer_Protection_Stomping_Shout_Damage_Nuke_1st_myHP" id="24070023" level="1" type="shout-physical-attack"/>
+	<record alias="Destroyer_Protection_Stomping_Shout_Damage_1st_myHP" id="24070024" level="1" type="shout-physical-attack"/>
+	<record alias="Destroyer_Protection_Stomping_Lv1_Damage_FirstHit" id="24070111" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Stomping_1000_Damage_FirstHit" id="24070112" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Stomping_1000_Damage_void" id="24070124" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Stomping_1000_Damage_enemy_hp_FirstHit" id="24070113" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Stomping_1000_Damage_sp_heal_FirstHit" id="24070114" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Protection_Stomping_1000_Damage_enemy_hp_sp_heal_FirstHit" id="24070115" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Protection_Stomping_5000_E2_Damage" id="24070122" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Stomping_5000_E2_Damage_Sp_Heal" id="24070123" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Protection_Stomping_5000_E3_Damage" id="24070116" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Stomping_5000_E3_Damage_Sp_Heal" id="24070117" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Protection_Stomping_5000_E4_Damage" id="24070118" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Stomping_5000_E4_Damage_Sp_Heal" id="24070119" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Protection_Stomping_5000_E5_Damage" id="24070120" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Stomping_5000_E5_Damage_Sp_Heal" id="24070121" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Protection_Stomping_1000_Damage_myHp_FirstHit" id="24070130" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Stomping_hp_drainX2_check_flag" id="24070031" level="1" type="Modify-Ability-128"/>
+	<record alias="Destroyer_Protection_Stomping_caster_flag" attribute-1="검막" id="24070032" level="1" type="Modify-Ability-42"/>
+	<record alias="Destroyer_Protection_Stomping_Immune_Abnormal" id="24070033" level="1" type="Modify-Ability-4"/>
+	<record alias="Destroyer_Protection_Stomping_DefencePower_Up" id="24070034" level="1" type="Modify-Ability-38"/>
+	<record alias="Destroyer_Protection_Stomping_DefencePower_Up2" id="24070038" level="1" type="Modify-Ability-38"/>
+	<record alias="Destroyer_Protection_Stomping_Immune_Abnormal_2200ms" id="24070036" level="1" type="Modify-Ability-153"/>
+	<record alias="Destroyer_Protection_Stomping_Immune_Abnormal_Dispel" id="24070037" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Protection_Stomping_Immune_Abnormal_Hardwall_Recycle_Rdc" id="24070035" level="1" type="Modify-Ability-4"/>
+	<record alias="Destroyer_Protection_Stomping_dispel_swoon" id="24070041" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Protection_Stomping_dispel_down" id="24070042" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Protection_Stomping_dispel_stun" id="24070043" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Protection_Stomping_dispel_kneel" id="24070044" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Protection_Stomping_Add_Damage_Buff" id="24070045" level="1" type="Modify-Ability-145"/>
+	<record alias="Destroyer_Protection_Stomping_Add_Damage" id="24070046" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Stomping_Add_Damage2_Buff" id="24070049" level="1" type="Modify-Ability-145"/>
+	<record alias="Destroyer_Protection_Stomping_Add_Damage2" id="24070050" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Stomping_Rcombo_FastFlag_2200ms" id="24070047" level="1" type="Modify-Ability-147"/>
+	<record alias="Destroyer_AxeChop_Combo_flag_2200ms" id="24070048" level="1" type="Modify-Ability-16"/>
+	<record alias="Destroyer_Protection_Stomping_Restoration_Invincible" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" function-3="block-move" function-4="block-rotate" id="24070051" level="1" type="Modify-Ability-4"/>
+	<record alias="Destroyer_Protection_Stomping_Help_Restoration" id="24070052" level="1" type="help-restoration"/>
+	<record alias="Destroyer_Protection_Stomping_HealPowerUp_Buff" id="24070053" level="1" type="Modify-Ability-113"/>
+	<record alias="Destroyer_Protection_Stomping_shout_sp_damage_100p" id="24070061" level="1" type="sp-damage"/>
+	<record alias="Destroyer_Protection_Stomping_Party_Hp_heal" attribute-1="치유" id="24070071" level="1" type="hp-heal"/>
+	<record alias="Destroyer_Protection_Stomping_Party_Hp_heal_5" attribute-1="치유" id="24070073" level="1" type="hp-heal"/>
+	<record alias="Destroyer_Protection_Stomping_SpeedDown_40p" attribute-1="감속" function-1="block-hyper" id="24070072" level="1" type="Modify-Ability-32"/>
+	<record alias="Destroyer_Protection_Stomping_Lv21_Damage_sp_heal_FirstHit" id="24070074" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Protection_Stomping_Lv21_Damage_FirstHit" id="24070075" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Stomping_Lv21_Damage_sp_heal" id="24070076" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Protection_Stomping_Lv21_Damage" id="24070077" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Stomping_Lv21_Damage_Nuke_1st" id="24070078" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Stomping_Lv21_Damage_Nuke_last" id="24070079" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Stomping_Lv61_E2_Damage" id="24070080" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Stomping_Lv61_E2_Damage_Sp_Heal" id="24070081" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Protection_Stomping_Lv61_E3_Damage" id="24070082" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Stomping_Lv61_E3_Damage_Sp_Heal" id="24070083" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Protection_Stomping_Lv61_E4_Damage" id="24070084" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Stomping_Lv61_E4_Damage_Sp_Heal" id="24070085" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Protection_Stomping_Lv61_E5_Damage" id="24070086" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Stomping_Lv61_E5_Damage_Sp_Heal" id="24070087" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Destruction_AnkleCutOff_Basic_Damage" id="24080011" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_AnkleCutOff_Basic_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="24080012" level="1" type="down"/>
+	<record alias="Destroyer_Destruction_AnkleCutOff_1000_SpeedDown" attribute-1="감속" function-1="block-hyper" id="24080020" level="1" type="Modify-Ability-32"/>
+	<record alias="Destroyer_Destruction_AnkleCutOff_2000_DashBlock" attribute-1="대시불가" function-1="block-hyper" id="24080021" level="1" type="dash-block"/>
+	<record alias="Destroyer_Protection_UpperSwing_Basic_Damage" id="24080101" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_UpperSwing_Basic_midair" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="24080102" level="1" type="midair-1"/>
+	<record alias="Destroyer_Protection_UpperSwing_Tgt_Damage" id="24080103" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_UpperSwing_Tgt_midair" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="24080104" level="1" type="midair-1"/>
+	<record alias="Destroyer_Catch_UpperThrow_Basic_damage" id="24080111" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Catch_UpperThrow_Basic_midair" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="24080112" level="1" type="midair-1"/>
+	<record alias="Destroyer_Protection_Fear_Basic_1st_Tgt_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="24080121" level="1" type="down"/>
+	<record alias="Destroyer_Protection_Fear_Basic_caster_tumbling" function-1="block-move" function-2="block-rotate" id="24080122" level="1" type="tumbling"/>
+	<record alias="Destroyer_Protection_Fear_Basic_2nd_Tgt_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="24080123" level="1" type="down"/>
+	<record alias="Destroyer_Protection_Fear_Basic_2nd_Tgt_Damage" id="24080179" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_UpperSwing_DefencePower_Down" id="24080124" level="1" type="Modify-Ability-75"/>
+	<record alias="Destroyer_Protection_Fear_Recycle_Reset_All" id="24080131" level="1" type="initialize-recycle-group"/>
+	<record alias="Destroyer_Protection_CounterUppercut_Recycle_Reset" id="24080132" level="1" type="initialize-recycle-group"/>
+	<record alias="Destroyer_Protection_Wrath_Buff_4000ms" attribute-1="치유" id="24090000" level="2" type="interval-sp-heal"/>
+	<record alias="Destroyer_Protection_Wrath_Immune_1400ms_Binding" attribute-1="클래스-17" function-1="block-dodge" function-2="block-parry" function-3="immune-damage" function-4="immune-debuff" id="24090001" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Protection_Wrath_Buff_ImmuneDebuff_4000ms" attribute-1="치유" id="24090002" level="2" type="interval-sp-heal"/>
+	<record alias="Destroyer_Protection_Wrath_Buff_ImmuneDebuff_Critical_4000ms" attribute-1="치유" id="24090003" level="2" type="interval-sp-heal"/>
+	<record alias="Destroyer_Protection_Wrath_Buff_ImmuneDebuff_CriticalDamage_4000ms" attribute-1="치유" id="24090004" level="2" type="interval-sp-heal"/>
+	<record alias="Destroyer_Protection_Wrath_Buff_ImmuneDebuff_CriticalDamage_6000ms" attribute-1="치유" id="24090005" level="2" type="interval-sp-heal"/>
+	<record alias="Destroyer_Protection_CounterCrush_Recycle_Reset" id="24090022" level="1" type="initialize-recycle-group"/>
+	<record alias="Destroyer_Protection_HardWall_Recycle_Reset" id="24090023" level="1" type="initialize-recycle-group"/>
+	<record alias="Destroyer_Protection_Muscularity_Buff_ImmuneDebuff_5000ms" attribute-1="치유" id="24090006" level="2" type="interval-sp-heal"/>
+	<record alias="Destroyer_Protection_Muscularity_Buff_ImmuneMove_5000ms" id="24090007" level="1" type="Modify-Ability-148"/>
+	<record alias="Destroyer_Protection_Muscularity_Buff_ImmuneDebuff_HitSP_5000ms" attribute-1="치유" id="24090008" level="2" type="interval-sp-heal"/>
+	<record alias="Destroyer_Protection_DestructionCircle_Immune" attribute-1="클래스-17" function-1="block-dodge" function-2="block-parry" function-3="immune-damage" function-4="immune-debuff" id="24091000" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Protection_DestructionCircle_Immune_HP" id="24091023" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Protection_DestructionCircle_Immune_Flag" attribute-1="클래스-17" function-1="block-dodge" function-2="block-parry" function-3="immune-damage" function-4="immune-debuff" id="24091024" level="1" type="Modify-Ability-157"/>
+	<record alias="Destroyer_Protection_DestructionCircle_Immune_SP" attribute-1="클래스-17" id="24091001" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Protection_DestructionCircle_Immune_SPHP" id="24091002" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Protection_DestructionCircle_Damage" id="24091003" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_DestructionCircle_DamageDrain" id="24091004" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_DestructionCircle_DamageDrain2" id="24091005" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_DestructionCircle_Knockback" attribute-1="넉백대시" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-parry" function-4="block-dodge" id="24091006" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_DestructionCircle_Knockback2" attribute-1="넉백대시" function-1="block-move" function-2="block-rotate" id="24091007" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_DestructionCircle_Knockback_NoDamage" attribute-1="넉백대시" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-parry" function-4="block-dodge" id="24091008" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_DestructionCircle_Tumbling" function-1="block-move" function-2="block-rotate" id="24091009" level="1" type="tumbling"/>
+	<record alias="Destroyer_Protection_DestructionCircle_Tumbling2" function-1="block-move" function-2="block-rotate" id="24091010" level="1" type="tumbling"/>
+	<record alias="Destroyer_Protection_DestructionCircle_0200_Damage" id="24091011" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_DestructionCircle_0200_Knockback" attribute-1="넉백대시" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-parry" function-4="block-dodge" id="24091012" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_DestructionCircle_0200_Knockback2" attribute-1="넉백대시" function-1="block-move" function-2="block-rotate" id="24091013" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_DestructionCircle_0300_Knockback_Add" attribute-1="넉백대시" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-parry" function-4="block-dodge" id="24091014" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_DestructionCircle_0500_Knockback" attribute-1="넉백대시" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-parry" function-4="block-dodge" id="24091020" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_DestructionCircle_0500_Knockback2" attribute-1="넉백대시" function-1="block-move" function-2="block-rotate" id="24091021" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_DestructionCircle_0500_Knockback_Add" attribute-1="넉백대시" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-parry" function-4="block-dodge" id="24091022" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_DestructionCircle_0030_Air" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="24091015" level="1" type="midair-1"/>
+	<record alias="Destroyer_Protection_DestructionCircle_0050_Bounce" function-1="front-bounce" id="24091016" level="1" type="Modify-Ability-10"/>
+	<record alias="Destroyer_Protection_DestructionCircle_0300_Flag" id="24091019" level="1" type="Modify-Ability-141"/>
+	<record alias="Destroyer_Protection_DestructionCircle_0300_FlagDispel" id="24130019" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Protection_DestructionCircle_0500_Flag" id="24091017" level="1" type="Modify-Ability-141"/>
+	<record alias="Destroyer_Protection_DestructionCircle_0500_FlagDispel" id="24130018" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Protection_Wrath_AttackPower_Up_Buff" id="24090031" level="1" type="Modify-Ability-129"/>
+	<record alias="Destroyer_Protection_Wrath_0500_AttackPower_Up_Buff" id="24090032" level="1" type="Modify-Ability-129"/>
+	<record alias="Destroyer_Protection_Wrath_DefendPower_Down_Dbf" id="24090033" level="2" type="Modify-Ability-75"/>
+	<record alias="Destroyer_Protection_DestructionCircle_Immune_Dmg_300ms" attribute-1="클래스-17" function-1="block-dodge" function-2="block-parry" function-3="immune-damage" function-4="immune-debuff" id="24090041" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Protection_DestructionCircle_Immune_Dmg_900ms" attribute-1="클래스-17" function-1="block-dodge" function-2="block-parry" function-3="immune-damage" function-4="immune-debuff" id="24090042" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Protection_DestructionCircle_Immune_Dmg_Binding" attribute-1="클래스-17" function-1="block-dodge" function-2="block-parry" function-3="immune-damage" function-4="immune-debuff" id="24090043" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Protection_DestructionCircle_BackStep_Recycle_rdc_300ms" id="24090051" level="1" type="Modify-Ability-4"/>
+	<record alias="Destroyer_Protection_DestructionCircle_BackStep_Recycle_rdc_900ms" id="24090052" level="1" type="Modify-Ability-4"/>
+	<record alias="Destroyer_Protection_DestructionCircle_BackStep_Recycle_rdc_1000ms" id="24090053" level="1" type="Modify-Ability-4"/>
+	<record alias="Destroyer_Protection_DestructionCircle_SpHeal_Caller_300ms" id="24090054" level="1" type="Modify-Ability-4"/>
+	<record alias="Destroyer_Protection_DestructionCircle_SpHeal_Caller_900ms" id="24090055" level="1" type="Modify-Ability-4"/>
+	<record alias="Destroyer_Protection_DestructionCircle_SpHeal_Caller_1000ms" id="24090056" level="1" type="Modify-Ability-4"/>
+	<record alias="Destroyer_Protection_DestructionCircle_SpHeal_Event" attribute-1="치유" id="24090057" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Protection_DestructionCircle_Dispel_Dbf" id="24090061" level="1" type="dispel-debuff"/>
+	<record alias="Destroyer_Protection_DestructionCircle_Immune_Phys_Abnormal_3000ms" function-1="block-parry" function-2="block-dodge" id="24090071" level="1" type="Modify-Ability-4"/>
+	<record alias="Destroyer_Protection_DestructionCircle_Immune_Debuff" function-1="block-parry" function-2="block-dodge" function-3="immune-debuff" id="24090072" level="1" type="Modify-Ability-4"/>
+	<record alias="Destroyer_Protection_DestructionCircle_0003_damage" id="24090080" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_DestructionCircle_0003_knockback" attribute-1="넉백대시" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="24090081" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_DestructionCircle_0003_knockback_void" attribute-1="넉백대시" function-1="block-move" function-2="block-rotate" id="24090082" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_DestructionCircle_0003_damage_Nuke" id="24090083" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_DestructionCircle_0003_knockback_Nuke" attribute-1="넉백대시" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="24090084" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_DestructionCircle_0003_knockback_void_Nuke" attribute-1="넉백대시" function-1="block-move" function-2="block-rotate" id="24090085" level="1" type="knockback"/>
+	<record alias="Destroyer_Destruction_DestructionCircle_Bounce_500ms" function-1="front-bounce" id="24090090" level="1" type="Modify-Ability-10"/>
+	<record alias="Destroyer_Protection_Countercrush_Basic_Damage" id="24100011" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Countercrush_4000_Damage" id="24100015" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Countercrush_Damage_Nuke" id="24100012" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Countercrush_Basic_Damage_enemyhpCond" id="24100013" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Countercrush_Damage_Nuke_enemyhpCond" id="24100014" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Countercrush_Nuke_4000_Damage" id="24100016" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Countercrush_Nuke_4000_Damage_enemyhpCond" id="24100017" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Countercrush_Basic_Damage_hp_drain" id="24100021" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Countercrush_Damage_plus_hp_drain" id="24100022" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Countercrush_Basic_Damage_hp_drain_x2" id="24100023" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Countercrush_Damage_plus_hp_drain_x2" id="24100024" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Countercrush_Interval_sp_Heal" attribute-1="치유" id="24100031" level="1" type="interval-sp-heal"/>
+	<record alias="Destroyer_Protection_Countercrush_Interval_sp_Heal_event_hp_heal" attribute-1="치유" id="24100032" level="1" type="interval-sp-heal"/>
+	<record alias="Destroyer_Protection_Countercrush_Interval_event_hp_heal" id="24100033" level="1" type="hp-heal"/>
+	<record alias="Destroyer_Catch_link_4000ms" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="24110011" level="1" type="link"/>
+	<record alias="Destroyer_Catch_link_6000ms" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="24110012" level="1" type="link"/>
+	<record alias="Destroyer_Catch_link_6000ms_defenceP_Down" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="24110013" level="1" type="link"/>
+	<record alias="Destroyer_Catch_link_6000ms_defenceP_Down_sp_damage" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="24110014" level="1" type="link"/>
+	<record alias="Destroyer_Catch_link_6000ms_party_sp_heal" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="24110015" level="1" type="link"/>
+	<record alias="Destroyer_Catch_link_6000ms_party_sp_heal_crit_up" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="24110016" level="1" type="link"/>
+	<record alias="Destroyer_Catch_link_6000ms_party_sp_heal_crit_up_Elite" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="24110017" level="1" type="link"/>
+	<record alias="Destroyer_Catch_link_6000ms_party_sp_heal_damage_rdc" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="24110018" level="1" type="link"/>
+	<record alias="Destroyer_Catch_link_6000ms_party_sp_heal_damage_rdc_hp_heal" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="24110019" level="1" type="link"/>
+	<record alias="Destroyer_Catch_link_6000ms_party_sp_heal_interval_hp_heal" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="24110020" level="1" type="link"/>
+	<record alias="Destroyer_Catch_link_6000ms_stomping_recycle_rdc" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="24110021" level="1" type="link"/>
+	<record alias="Destroyer_Catch_Perfect_Parry_6000ms" function-1="block-dodge" function-2="block-parry" function-3="front-perfect-parry" id="24110031" level="1" type="Modify-Ability-125"/>
+	<record alias="Destroyer_Catch_Perfect_Parry_6000ms_damage_rdc" function-1="block-dodge" function-2="block-parry" function-3="front-perfect-parry" id="24110032" level="1" type="Modify-Ability-125"/>
+	<record alias="Destroyer_Catch_Perfect_Parry_6000ms_damage_rdc_hp_heal" function-1="block-dodge" function-2="block-parry" function-3="front-perfect-parry" id="24110033" level="1" type="interval-sp-heal"/>
+	<record alias="Destroyer_Catch_Perfect_Parry_6000ms_interval_hp_heal" attribute-1="클래스-5" function-1="block-dodge" function-2="block-parry" function-3="front-perfect-parry" id="24110034" level="1" type="item-interval-hp-heal"/>
+	<record alias="Destroyer_Catch_Perfect_Parry_interval_hp_heal_stomping_recycle_rdc" attribute-1="클래스-5" function-1="block-dodge" function-2="block-parry" function-3="front-perfect-parry" id="24110035" level="1" type="item-interval-hp-heal"/>
+	<record alias="Destroyer_Catch_Catched_DefenceP_Down_Dbf" id="24110041" level="2" type="Modify-Ability-75"/>
+	<record alias="Destroyer_Catch_Catched_sp_damage" id="24110042" level="1" type="sp-damage"/>
+	<record alias="Destroyer_CatchGiant_link_4000ms" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="24110051" level="1" type="link"/>
+	<record alias="Destroyer_CatchGiant_link_6000ms" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="24110052" level="1" type="link"/>
+	<record alias="Destroyer_CatchGiant_link_6000ms_defenceP_Down" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="24110053" level="1" type="link"/>
+	<record alias="Destroyer_CatchGiant_link_6000ms_defenceP_Down_sp_damage" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="24110054" level="1" type="link"/>
+	<record alias="Destroyer_CatchGiant_link_6000ms_party_sp_heal" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="24110055" level="1" type="link"/>
+	<record alias="Destroyer_CatchGiant_link_6000ms_party_sp_heal_crit_up" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="24110056" level="1" type="link"/>
+	<record alias="Destroyer_CatchGiant_link_6000ms_party_sp_heal_crit_up_Elite" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="24110057" level="1" type="link"/>
+	<record alias="Destroyer_CatchGiant_link_6000ms_party_sp_heal_damage_rdc" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="24110058" level="1" type="link"/>
+	<record alias="Destroyer_CatchGiant_link_6000ms_party_sp_heal_interval_hp_heal" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="24110060" level="1" type="link"/>
+	<record alias="Destroyer_CatchGiant_link_6000ms_stomping_recycle_rdc" function-1="block-rotate" function-2="block-skill" function-3="block-parry" function-4="block-dodge" id="24110061" level="1" type="link"/>
+	<record alias="Destroyer_CatchGiant_6000ms_resultBlock" function-1="block-dodge" function-2="block-parry" id="24110071" level="1" type="Modify-Ability-125"/>
+	<record alias="Destroyer_CatchGiant_6000ms_damage_rdc" function-1="block-dodge" function-2="block-parry" id="24110072" level="1" type="interval-sp-heal"/>
+	<record alias="Destroyer_CatchGiant_6000ms_interval_hp_heal" attribute-1="클래스-5" function-1="block-dodge" function-2="block-parry" id="24110074" level="1" type="item-interval-hp-heal"/>
+	<record alias="Destroyer_CatchGiant_interval_hp_heal_stomping_recycle_rdc" attribute-1="클래스-5" function-1="block-dodge" function-2="block-parry" id="24110075" level="1" type="item-interval-hp-heal"/>
+	<record alias="Destroyer_CatchGiant_CatchGianted_DefenceP_Down_Dbf" id="24110081" level="2" type="Modify-Ability-75"/>
+	<record alias="Destroyer_CatchGiant_CatchGianted_sp_damage" id="24110082" level="1" type="sp-damage"/>
+	<record alias="Destroyer_Catch_Attacker_sp_heal" attribute-1="치유" id="24110043" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Catch_Attacker_critical_up" id="24110044" level="1" type="Modify-Ability-102"/>
+	<record alias="Destroyer_Catch_Attacker_interval_sp_heal" attribute-1="치유" id="24110045" level="1" type="interval-sp-heal"/>
+	<record alias="Destroyer_Catch_Perfect_Parry_Event_hp_heal" id="24110046" level="1" type="hp-heal"/>
+	<record alias="Destroyer_Destruction_Catch_shout_Marking_Link" attribute-1="클래스-16" id="24110047" level="1" type="Modify-Ability-141"/>
+	<record alias="Destroyer_Destruction_Catch_shout_Marking_Link_Dispel" attribute-1="클래스-16" id="24110048" level="2" type="Modify-Ability-141"/>
+	<record alias="Destroyer_Protection_KneelKick_SpeedDown_8000ms" attribute-1="감속" function-1="block-hyper" id="24120010" level="1" type="Modify-Ability-32"/>
+	<record alias="Destroyer_Protection_KneelKick_Basic_damage" id="24120012" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_KneelKick_Basic_damage_sp_heal" id="24120013" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Protection_KneelKick_knockbackdash_to_kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" id="24120014" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_KneelKick_kneel_no_damage" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="24120015" level="1" type="kneel"/>
+	<record alias="Destroyer_Protection_KneelKick_kneel_DownTgt" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="24120016" level="1" type="kneel"/>
+	<record alias="Destroyer_Protection_KneelKick_kneel_no_damage_DownTgt" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="24120017" level="1" type="kneel"/>
+	<record alias="Destroyer_Protection_KneelKick_knockbackdash_to_kneel_longer" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" id="24120018" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_KneelKick_kneel_no_damage_longer" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="24120019" level="1" type="kneel"/>
+	<record alias="Destroyer_Protection_KneelKick_kneel_DownTgt_longer" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="24120020" level="1" type="kneel"/>
+	<record alias="Destroyer_Protection_KneelKick_kneel_no_damage_DownTgt_longer" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="24120021" level="1" type="kneel"/>
+	<record alias="Destroyer_Protection_KneelKick_Provoke_8000ms" id="24120024" level="1" type="provocation"/>
+	<record alias="Destroyer_Catch_Headbutt_Basic_damage" id="24130001" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Catch_HeadButt_DefenceP_Down_Dbf" id="24130011" level="2" type="Modify-Ability-75"/>
+	<record alias="Destroyer_Catch_HeadButt_HealP_Down_Dbf" id="24130012" level="1" type="Modify-Ability-113"/>
+	<record alias="Destroyer_Catch_HeadButt_Critical_Buff" attribute-1="난무" id="24130013" level="1" type="Modify-Ability-102"/>
+	<record alias="Destroyer_Catch_HeadButt_sp_damage_Dbf_Caller" id="24130021" level="1" type="Modify-Ability-123"/>
+	<record alias="Destroyer_Catch_HeadButt_sp_damage_Dbf" id="24130022" level="1" type="sp-damage"/>
+	<record alias="Destroyer_Catch_HeadButt_SpeedDown_8000ms" attribute-1="감속" function-1="block-hyper" id="24130023" level="1" type="Modify-Ability-32"/>
+	<record alias="Destroyer_Catch_HeadButt_Disable_GuardBreaker_8000ms" id="24130024" level="1" type="Modify-Ability-118"/>
+	<record alias="Destroyer_Protection_Catch_Recycle_Reset" id="24130031" level="1" type="initialize-recycle-group"/>
+	<record alias="Destroyer_Catch_Cooltime_Flag_dispel" id="24130032" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Catch_Pound_damage_HpDrain_plus" id="24140015" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Catch_Pound_damage_HpDrain_second_plus" id="24140016" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_CatchGiant_Pound_damage_HpDrain_plus" id="24140021" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_CatchGiant_Pound_damage_HpDrain_second_plus" id="24140022" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Catch_Pound_damage_HpDrain_plus_x2" id="24140023" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Catch_Pound_damage_HpDrain_second_plus_x2" id="24140024" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_CatchGiant_Pound_damage_HpDrain_plus_x2" id="24140025" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_CatchGiant_Pound_damage_HpDrain_second_plus_x2" id="24140026" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Catch_Pound_immuneDamage_800ms" attribute-1="클래스-17" function-1="block-dodge" function-2="block-parry" function-3="immune-damage" function-4="immune-debuff" function-5="block-jump" function-6="block-move" id="24140031" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Catch_Pound_immuneDamage_800ms_event_heal" attribute-1="클래스-17" function-1="block-dodge" function-2="block-parry" function-3="immune-damage" function-4="immune-debuff" function-5="block-jump" function-6="block-move" id="24140032" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Catch_Pound_event_sp_heal_20p" attribute-1="치유" id="24140041" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Catch_Pound_event_hp_heal_3p" id="24140042" level="1" type="hp-heal"/>
+	<record alias="Destroyer_Pound_TutorialQuest_2ndFlag" id="24140050" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Catch_Throw_swoon_30sec" attribute-1="다운" attribute-2="행동불가" attribute-3="혼절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="24150011" level="1" type="swoon"/>
+	<record alias="Destroyer_Escape_RagingWind_DashBlock_12s" attribute-1="대시불가" function-1="block-hyper" id="24160011" level="1" type="dash-block"/>
+	<record alias="Destroyer_Escape_RagingWind_AdditionalHP_Buff" id="24160012" level="1" type="additional-hp"/>
+	<record alias="Destroyer_Escape_RagingWind_Stun_2s" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="24160013" level="1" type="stun"/>
+	<record alias="Destroyer_Escape_RagingWind_DashBlock_6s" attribute-1="대시불가" function-1="block-hyper" id="24160014" level="1" type="dash-block"/>
+	<record alias="Destroyer_Escape_RagingWind_Damage_sp_heal" id="24160021" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Escape_RagingWind_Dispel_Attribute" id="24160031" level="1" type="dispel-attribute"/>
+	<record alias="Destroyer_Protection_Raging_Wind_MoveSpeed_Up_Invincible_300ms" attribute-1="클래스-17" function-1="block-dodge" function-2="block-parry" function-3="immune-damage" function-4="immune-debuff" id="24160041" level="1" type="modify-move-speed"/>
+	<record alias="Destroyer_Escape_RagingWind_Bounce_1200ms" function-1="front-bounce" function-2="back-bounce" id="24160051" level="1" type="Modify-Ability-10"/>
+	<record alias="Destroyer_Escape_RagingWind_AdditionalHP_Buff_Lv1" id="24160061" level="1" type="additional-hp"/>
+	<record alias="Destroyer_Protection_Escape_RagingWind_Kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="24160071" level="1" type="kneel"/>
+	<record alias="Destroyer_Protection_SPGage_Minus5" id="24160081" level="1" type="sp-damage"/>
+	<record alias="Destroyer_Protection_BackDash_tumbling" function-1="block-move" function-2="block-rotate" id="24170011" level="1" type="tumbling"/>
+	<record alias="Destroyer_BackDash_CooltimeFlag_dispel" id="24170021" level="1" type="dispel-type"/>
+	<record alias="Destroyer_BackDash_CameraBlock" id="24170014" level="1" type="Modify-Ability-1"/>
+	<record alias="Destroyer_BackDash_ImmuneDamage_1300ms" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="24170031" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_BackDash_event_caller_1300ms_event_sp_heal" id="24170032" level="1" type="Modify-Ability-4"/>
+	<record alias="Destroyer_BackDash_event_caller_1300ms_event_sp_heal_recycle_rdc" id="24170033" level="1" type="Modify-Ability-4"/>
+	<record alias="Destroyer_BackDash_event_caller_500ms_event_sp_heal" id="24170034" level="1" type="Modify-Ability-4"/>
+	<record alias="Destroyer_BackDash_SpeedUp_4000ms" id="24170041" level="1" type="Modify-Ability-39"/>
+	<record alias="Destroyer_BackDash_event_sp_heal_30p" attribute-1="치유" id="24170051" level="1" type="sp-heal"/>
+	<record alias="Destroyer_ChargeDash_RecycleReset" id="24170061" level="1" type="initialize-recycle-group"/>
+	<record alias="Destroyer_Protection_Earthquake_Basic_damage" id="24180011" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Earthquake_Basic_stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="24180012" level="1" type="stun"/>
+	<record alias="Destroyer_Protection_Earthquake_Basic_stun_longer" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="24180013" level="1" type="stun"/>
+	<record alias="Destroyer_Protection_Earthquake_Speeddown_8000ms" attribute-1="감속" function-1="block-hyper" id="24180014" level="1" type="Modify-Ability-32"/>
+	<record alias="Destroyer_Protection_Earthquake_0200_pull" attribute-1="행동불가" attribute-2="위치바꾸기" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-bounce" function-5="block-parry" function-6="block-skill" id="24180021" level="1" type="recall-to-caster"/>
+	<record alias="Destroyer_Protection_Earthquake_0200_damage" id="24180022" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Earthquake_ImmuneDamage_500ms" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" function-3="block-rotate" id="24180031" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Protection_Earthquake_ImmuneDamage_EventCaller" id="24180032" level="1" type="Modify-Ability-150"/>
+	<record alias="Destroyer_Protection_Earthquake_Fly_RotateBlock_500ms" function-1="block-rotate" id="24180033" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Hardwall_RecycleTime_reduce_15s" id="24180034" type="modify-recycle-time"/>
+	<record alias="Destroyer_Protection_Earthquake_0500_damage_sp_heal" id="24180043" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Protection_Earthquake_0500_damage_hp_heal" id="24180044" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Earthquake_0500_damage_hp_heal_x2" id="24180045" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Earthquake_0500_damage_sp_hp_heal" id="24180046" level="1" type="melee-physical-attack-hp-sp-drain"/>
+	<record alias="Destroyer_Protection_Earthquake_0500_damage_sp_hp_healX2" id="24180047" level="1" type="melee-physical-attack-hp-sp-drain"/>
+	<record alias="Destroyer_Protection_Earthquake_Combo_Flag" id="24180051" level="1" type="Modify-Ability-16"/>
+	<record alias="Destroyer_Destruction_RagingWind_Basic_damage_per_repeat" id="24010010" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_RagingWind_2000_Damage_per_repeat" id="24010011" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_RagingWind_Basic_damage_per_repeat_myhp" id="24010012" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_RagingWind_0300_damage_per_repeat" id="24010013" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_RagingWind_combo_Basic_damage" id="24010015" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Typhoon_0200_Combo1_damage" id="24047020" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Typhoon_0200_Combo2_damage" id="24047021" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Typhoon_0200_Combo3_damage" id="24047022" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_RagingWind_combo_Basic_damage_plus1" id="24010016" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_RagingWind_combo_Basic_damage_plus2" id="24010017" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_RagingWind_Basic_damage_sp_heal_repeat" id="24010018" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Destruction_RagingWind_Basic_damage_hp_heal_repeat" id="24010019" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Destruction_RagingWind_Basic_damage_hp_heal_repeat_x2" id="24010020" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Destruction_RagingWind_Basic_damage_sp_heal_repeat_myhp" id="24010021" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Destruction_RagingWind_Basic_damage_hp_heal_repeat_myhp" id="24010022" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Destruction_RagingWind_Basic_damage_hp_heal_repeat_myhp_x2" id="24010023" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Typhoon_Lv1_damage" id="24260100" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Typhoon_Lv1_Combo_damage" id="24260101" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Typhoon_Lv13_Combo1_damage" id="24260102" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Typhoon_Lv13_Combo2_damage" id="24260103" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Typhoon_Lv13_Combo3_damage" id="24260104" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Typhoon_Lv13_Knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="24260105" level="1" type="knockback"/>
+	<record alias="Destroyer_Catch_RagingWind_Basic_Damage" id="24010024" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Catch_RagingWind_Basic_Damage_myhp" id="24010025" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Catch_RagingWind_0300_Damage" id="24010026" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Catch_RagingWind_0300_Damage_myhp" id="24010027" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Catch_RagingWind_Basic_Damage_sp_heal" id="24010028" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Catch_RagingWind_Basic_Damage_hp_heal" id="24010029" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Catch_RagingWind_Basic_Damage_myhp_sp_heal" id="24010030" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Catch_RagingWind_Basic_Damage_myhp_hp_heal" id="24010031" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_RagingWind_hate_damage_per_repeat" id="24010032" level="1" type="melee-physical-attack-hate"/>
+	<record alias="Destroyer_Destruction_RagingWind_hate_damage_per_repeat_myhp" id="24010033" level="1" type="melee-physical-attack-hate"/>
+	<record alias="Destroyer_Catch_RagingWind_hate_Damage" id="24010034" level="1" type="melee-physical-attack-hate"/>
+	<record alias="Destroyer_Catch_RagingWind_hate_Damage_myhp" id="24010035" level="1" type="melee-physical-attack-hate"/>
+	<record alias="Destroyer_RagingWind_Def_Damage" id="24010036" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_RagingWind_SpeedUp" id="24010141" level="1" type="modify-move-speed"/>
+	<record alias="Destroyer_RagingWind_Speed_Def_Up" id="24010142" level="1" type="modify-move-speed"/>
+	<record alias="Destroyer_RagingWind_Speed_Up_Def_Down" id="24010158" level="1" type="modify-move-speed"/>
+	<record alias="Destroyer_RagingWind_SpeedUp_EventSP" id="24010143" level="1" type="modify-move-speed"/>
+	<record alias="Destroyer_RagingWind_SpeedUp_EventSP_Reflection" id="24010144" level="1" type="modify-move-speed"/>
+	<record alias="Destroyer_RagingWind_SpeedDown" id="24010145" level="1" type="modify-move-speed"/>
+	<record alias="Destroyer_RagingWind_SpeedDown_600ms" id="24010155" level="1" type="modify-move-speed"/>
+	<record alias="Destroyer_RagingWind_SpeedDown_500ms" id="24010156" level="1" type="modify-move-speed"/>
+	<record alias="Destroyer_RagingWind_Speed_Def_Up_Typhoon" id="24010146" level="1" type="modify-move-speed"/>
+	<record alias="Destroyer_RagingWind_Speed_Def_Up_Typhoon_Lv2" id="24010159" level="1" type="modify-move-speed"/>
+	<record alias="Destroyer_RagingWind_Typhoon_Flag_200ms" id="24010147" level="1" type="modify-move-speed"/>
+	<record alias="Destroyer_RagingWind_Immune" id="24010148" level="1" type="Modify-Ability-155"/>
+	<record alias="Destroyer_RagingWind_Immune_200ms" id="24010149" level="1" type="Modify-Ability-155"/>
+	<record alias="Destroyer_RagingWind_Immune_w_Down" id="24010150" level="1" type="Modify-Ability-155"/>
+	<record alias="Destroyer_RagingWind_Immune_w_Down_200ms" id="24010151" level="1" type="Modify-Ability-155"/>
+	<record alias="Destroyer_RagingWind_Immune_Other_Attribute" id="24010152" level="1" type="Modify-Ability-154"/>
+	<record alias="Destroyer_RagingWind_Immune_Other_Attribute_200ms" id="24010153" level="1" type="Modify-Ability-154"/>
+	<record alias="Destroyer_Dmg_Reduce_30p" id="24010154" level="1" type="Modify-Ability-143"/>
+	<record alias="Destroyer_Dmg_Reduce_40p" id="24010160" level="1" type="Modify-Ability-143"/>
+	<record alias="Destroyer_Defend_Buff_Stackable" id="24010157" level="1" type="Modify-Ability-143"/>
+	<record alias="Destroyer_Protection_RagingWind_Event_Sp_Heal" attribute-1="치유" id="24010051" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Protection_RagingWind_Event_Damage" id="24010052" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_RagingWind_Bounce_Event_500ms" function-1="front-bounce" function-2="back-bounce" id="24010071" level="1" type="Modify-Ability-10"/>
+	<record alias="Destroyer_Protection_RagingWind_Bounce_Once_500ms" function-1="front-bounce" function-2="back-bounce" id="24010072" level="1" type="Modify-Ability-10"/>
+	<record alias="Destroyer_ChargeDash_RecycleReduce_9s" attribute-1="중첩불가1" id="24010073" level="1" type="modify-recycle-time"/>
+	<record alias="Destroyer_ChargeDash_RecycleReduce_Block" id="24010074" level="1" type="Modify-Ability-143"/>
+	<record alias="Destroyer_Common_DashBlock_Overwrite" id="24010075" level="3" type="dash-block"/>
+	<record alias="Destroyer_Common_SpeedDown_Overwrite" id="24010076" level="3" type="Modify-Ability-32"/>
+	<record alias="Destroyer_Common_Frostbite_Overwrite" id="24010077" level="3" type="Modify-Ability-8"/>
+	<record alias="Destroyer_Protection_RagingWind_Bounce_Event2_Caller" id="24010078" level="1" type="Modify-Ability-10"/>
+	<record alias="Destroyer_Protection_RagingWind_Bounce_Event_SpeedUp" id="24010079" level="3" type="Modify-Ability-39"/>
+	<record alias="Destroyer_Protection_RagingWind_Bounce_Event_spheal" attribute-1="치유" id="24010082" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Common_Dispel_Dmg_Reduce_Buff" id="24010080" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Common_Dispel_Critical_Buff_Caller" id="24010081" level="1" type="dispel-type"/>
+	<record alias="Destroyer_RagingWind_Critical_Buff" attribute-1="난무" id="24010090" level="1" type="Modify-Ability-102"/>
+	<record alias="Destroyer_RagingWind_Seize_Elite_Pull" attribute-1="행동불가" attribute-2="위치바꾸기" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-bounce" function-5="block-parry" id="24010091" level="1" type="recall-to-caster"/>
+	<record alias="Destroyer_RagingWind_Seize_Elite_Pull_without_show" attribute-1="행동불가" attribute-2="위치바꾸기" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-bounce" function-5="block-parry" id="24010092" level="1" type="recall-to-caster"/>
+	<record alias="Destroyer_Catch_Rcombo_Dmg_SpHeal" id="24260011" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Catch_Rcombo_Dmg" id="24260012" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Catch_Rcombo_Dmg_SpHeal_plus" id="24260021" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Catch_Rcombo_Critical_Up" id="24260031" level="1" type="Modify-Ability-102"/>
+	<record alias="Destroyer_Catch_Rcombo_DefendPower_Dbf" id="24260041" level="2" type="Modify-Ability-75"/>
+	<record alias="Destroyer_Catch_Rcombo_0200_Dmg_SpHeal" id="24260051" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Catch_Rcombo_0200_Dmg_HpHeal" id="24260052" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Catch_Rcombo_0200_Dmg_HpHeal_x2" id="24260053" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Catch_Rcombo_0300_HatePower_Buff" id="24260061" level="1" type="Modify-Ability-117"/>
+	<record alias="Destroyer_CounterCrush_Item_Combo_Flag1" id="24501001" level="1" type="Modify-Ability-142"/>
+	<record alias="Destroyer_CounterCrush_Item_Combo_Flag2" id="24501002" level="1" type="Modify-Ability-142"/>
+	<record alias="Destroyer_CounterCrush_Item_Combo_Flag1_Stack" id="24501003" level="1" type="Modify-Ability-142"/>
+	<record alias="Destroyer_CounterCrush_Item_Combo_Flag2_Stack" id="24501004" level="1" type="Modify-Ability-144"/>
+	<record alias="Destroyer_CounterCrush_Item_Combo_Flag1_StackFull" id="24501005" level="2" type="Modify-Ability-142"/>
+	<record alias="Destroyer_CounterCrush_Item_Combo_Flag2_StackFull" id="24501006" level="2" type="Modify-Ability-144"/>
+	<record alias="Destroyer_AxeChop_Item_ChargeStack" id="24501010" level="1" type="Modify-Ability-142"/>
+	<record alias="Destroyer_AxeChop_Item_ChargeStackFull" id="24501011" level="2" type="Modify-Ability-142"/>
+	<record alias="Destroyer_Dispel_Modify_Ability_142" id="24501021" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Dispel_Modify_Ability_144" id="24501022" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Protection_Countercrush_Item1_Combo1_Var1_Damage" id="24501101" level="1" type="melee-physical-attack-hate"/>
+	<record alias="Destroyer_Protection_Countercrush_Item1_Combo2_Var1_Damage" id="24501102" level="1" type="melee-physical-attack-hate"/>
+	<record alias="Destroyer_Protection_Countercrush_Item1_Combo3_Var1_Damage" id="24501103" level="1" type="melee-physical-attack-hate"/>
+	<record alias="Destroyer_Protection_Countercrush_Item1_Combo4_Var1_Damage" id="24501104" level="1" type="melee-physical-attack-hate"/>
+	<record alias="Destroyer_Protection_Countercrush_Item1_Combo1_Var1_Damage_Add" id="24501105" level="1" type="melee-physical-attack-hate"/>
+	<record alias="Destroyer_Protection_Countercrush_Item1_Combo1_Var2_Damage" id="24501106" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Countercrush_Item1_Combo2_Var2_Damage" id="24501107" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Countercrush_Item1_Combo3_Var2_Damage" id="24501108" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Countercrush_Item1_Combo4_Var2_Damage" id="24501109" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Countercrush_Item1_Combo1_Var2_Damage_Add" id="24501110" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Countercrush_Item1_Combo1_Var3_Damage" id="24501111" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Countercrush_Item1_Combo2_Var3_Damage" id="24501112" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Countercrush_Item1_Combo3_Var3_Damage" id="24501113" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Countercrush_Item1_Combo4_Var3_Damage" id="24501114" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Countercrush_Item1_Combo1_Var3_Damage_Add" id="24501115" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Item2_Var1_Basic_Damage" id="24513001" level="1" type="melee-physical-attack-hate"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Item2_Var1_Charge_Damage" id="24513002" level="1" type="melee-physical-attack-hate"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Item2_Var2_Basic_Damage" id="24513003" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Item2_Var2_Charge_Damage" id="24513004" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Item2_Var3_Basic_Damage" id="24513005" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Item2_Var3_Charge_Damage" id="24513006" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Countercrush_Item3_Var1_Damage" id="24532001" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Countercrush_Item3_Var2_Damage" id="24532002" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Countercrush_Item3_Var3_Damage" id="24532003" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Countercrush_Item3_Var1_Init_RecycleTime" id="24532004" level="1" type="initialize-recycle-group"/>
+	<record alias="Destroyer_Protection_Countercrush_Item3_Var2_Critical_100p" id="24532005" level="1" type="Modify-Ability-142"/>
+	<record alias="Destroyer_Protection_Countercrush_Item3_Var3_Hp_Heal" id="24532006" level="1" type="hp-heal"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Item4_Var1_Damage" id="24535001" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Item4_Var1_Damage_Big" id="24535002" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Item4_Var2_Damage" id="24535003" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Item4_Var2_Damage_Big" id="24535004" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Item4_Var3_Damage" id="24535005" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Item4_Var3_Damage_Big" id="24535006" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Item4_Var2_Immune_Abnormal" id="24535007" level="1" type="Modify-Ability-142"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Item5_Var1_Damage" id="24544001" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Item5_Var1_Damage_Big" id="24544002" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Item5_Var2_Damage" id="24544003" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Item5_Var2_Damage_Big" id="24544004" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Item5_Var3_Damage" id="24544005" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Item5_Var3_Damage_Big" id="24544006" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Item5_Var1_Hp_Damage" id="24544007" level="1" type="hp-damage"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Item5_Var2_Sp_Damage" id="24544008" level="1" type="sp-damage"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Item5_Var3_HealPower_Reduce" id="24544009" level="1" type="Modify-Ability-142"/>
+	<record alias="Destroyer_Protection_Escape_RagingWind_Item6_Var1_Damage" id="24553001" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Escape_RagingWind_Item6_Var2_Damage" id="24553002" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Escape_RagingWind_Item6_Var3_Damage" id="24553003" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Escape_RagingWind_Item6_Var1_Immune_3400ms" attribute-1="클래스-17" function-1="block-dodge" function-2="block-parry" function-3="immune-damage" function-4="immune-debuff" id="24553004" level="1" type="Modify-Ability-142"/>
+	<record alias="Destroyer_Protection_Down_BackTumbling_Item6_Var1_Immune_3000ms" attribute-1="클래스-17" function-1="block-dodge" function-2="block-parry" function-3="immune-damage" function-4="immune-debuff" id="24553005" level="1" type="Modify-Ability-142"/>
+	<record alias="Destroyer_Protection_Escape_RagingWind_Item6_Var3_Hp_Heal" id="24553006" level="1" type="hp-heal"/>
+	<record alias="Destroyer_Protection_Down_BackTumbling_Item7_Var1_Immune_2000ms" attribute-1="클래스-17" function-1="block-dodge" function-2="block-parry" function-3="immune-damage" function-4="immune-debuff" id="24553007" level="1" type="Modify-Ability-142"/>
+	<record alias="Destroyer_Protection_Down_BackTumbling_Item7_Var2_NotTargetable_2s" id="24553008" level="1" not-targetable="y" type="Modify-Ability-142"/>
+	<record alias="Destroyer_Protection_Down_BackTumbling_Item7_Var3_Hp_Heal" id="24553009" level="1" type="hp-heal"/>
+	<record alias="Destroyer_Protection_BackDash_Item8_Var1_Ability_Enhanced" id="24553010" level="1" type="Modify-Ability-142"/>
+	<record alias="Destroyer_Protection_BackDash_Item8_Var2_Ability_Enhanced" id="24553011" level="1" type="Modify-Ability-142"/>
+	<record alias="Destroyer_Protection_BackDash_Item8_Var2_Event_Hp_heal" id="24553012" level="1" type="hp-heal"/>
+	<record alias="Destroyer_Protection_BackDash_Item8_Var3_Ability_Enhanced" id="24553013" level="1" type="Modify-Ability-142"/>
+	<record alias="Destroyer_Protection_BackDash_Item8_Var3_Sp_Heal" id="24553014" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Protection_BackDash_Item8_Var3_Sp_Damage" id="24553015" level="1" type="sp-damage"/>
+	<record alias="Destroyer_Protection_Countercrush_Item9_Damage" id="24589001" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Countercrush_Item9_Damage_Big" id="24589002" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Countercrush_Item9_AttackPower_Up" id="24589003" level="1" type="Modify-Ability-15"/>
+	<record alias="Destroyer_Destruction_SoulMask_R1_Lv1_Dmg" id="24590001" level="1" type="melee-physical-attack-hate"/>
+	<record alias="Destroyer_Destruction_SoulMask_R1_Lv1_Hpdrain" id="24590002" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Destruction_SoulMask_R1_Lv1_Sp_Heal" attribute-1="치유" id="24590003" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Destruction_SoulMask_R1_Lv1_Sp_Heal_plus" id="24590004" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Destruction_SoulMask_R1_Lv2_Dmg" id="24593001" level="1" type="melee-physical-attack-hate"/>
+	<record alias="Destroyer_Destruction_SoulMask_R1_Lv2_Hpdrain" id="24593002" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Destruction_SoulMask_R1_Lv2_Sp_Heal" attribute-1="치유" id="24593003" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Destruction_SoulMask_R1_Lv2_Sp_Heal_plus" id="24593004" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Destruction_SoulMask_R1_Lv1_void_Dmg" id="24593005" level="1" type="melee-physical-attack-hate"/>
+	<record alias="Destroyer_Destruction_SoulMask_R1_Lv2_void_Dmg" id="24593006" level="1" type="melee-physical-attack-hate"/>
+	<record alias="Destroyer_Deal_common_Catch_link_flag" id="24081001" level="1" type="modify-ability-5"/>
+	<record alias="Destroyer_Protection_Fear_moveblock_binding_Lv1" attribute-1="공중" function-1="block-parry" function-2="block-move" function-3="block-rotate" id="24080125" level="1" type="modify-ability-83"/>
+	<record alias="Destroyer_Protection_Fear_moveblock_binding_Lv2" attribute-1="공중" function-1="block-parry" function-2="block-move" function-3="block-rotate" id="24080126" level="1" type="modify-ability-83"/>
+	<record alias="Destroyer_Protection_Fear_moveblock_binding_Lv3" attribute-1="공중" function-1="block-parry" function-2="block-move" function-3="block-rotate" id="24080127" level="1" type="modify-ability-83"/>
+	<record alias="Destroyer_Protection_Fear_dodge_binding_Lv1" id="24080180" level="1" type="Modify-Ability-230"/>
+	<record alias="Destroyer_Protection_Fear_Dash_Block" attribute-1="대시불가" function-1="dash-block" id="24080128" level="1" type="dash-block"/>
+	<record alias="Destroyer_Protection_Fear_Defence_Block" id="24080129" level="1" type="defence-block"/>
+	<record alias="Destroyer_Destruction_Fever_link_flag_4" id="24080130" level="1" type="modify-ability-110"/>
+	<record alias="Destroyer_Destruction_Fever_link_flag_5" id="24080145" level="1" type="modify-ability-110"/>
+	<record alias="Destroyer_Destruction_Fever_link_flag_6" id="24080133" level="1" type="modify-ability-110"/>
+	<record alias="Destroyer_Destruction_Fever_link_flag_7" id="24047037" level="1" type="Modify-Ability-182"/>
+	<record alias="Destroyer_Destruction_Fever_R1_Lv1_Dmg" id="24080134" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Fever_R1_Lv1_DmgPlus" id="24080135" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Fever_R1_Lv2_DmgPlus" id="24047032" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Fever_R1_Lv3_DmgPlus" id="24047033" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Fever_R1_Lv1_Sp_Heal_plus" id="24080136" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Destruction_Fever_R1_Lv1_DmgPlusDrain" id="24080137" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_DestructionCircle2_Lv1_Flag" id="24080138" level="1" type="modify-ability-109"/>
+	<record alias="Destroyer_Protection_DestructionCircle2_Lv1_Air" attribute-1="공중" attribute-2="행동불가" attribute-3="위치바꾸기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="24080139" level="1" type="midair-1"/>
+	<record alias="Destroyer_Protection_DestructionCircle2_Lv1_NotAir" id="24080140" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_DestructionCircle2_Lv1_Dmg" id="24080170" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_DestructionCircle2_0200_Air" attribute-1="공중" attribute-2="행동불가" attribute-3="위치바꾸기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="24080141" level="1" type="midair-1"/>
+	<record alias="Destroyer_Protection_DestructionCircle2_0200_Dmg" id="24080142" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Catch_Pound_0300_interval_spheal" attribute-1="치유" id="24080143" level="1" type="interval-sp-heal"/>
+	<record alias="Destroyer_Protection_DestructionCircle2_Lv1_Dispel_tumbling" id="24080144" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Catch_Pound_0500_interval_spheal" attribute-1="치유" id="24080146" level="1" type="interval-sp-heal"/>
+	<record alias="Destroyer_Stomping_0050_Caster_powerup_Buff_2200ms" id="24080147" level="1" type="modify-ability-112"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Stomping_Lv1_damage" id="24080148" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Stomping_Lv1_downdamage" id="24080149" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Stomping_Lv1_damage_target" id="24080150" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Stomping_Lv1_damage_drain01" id="24080151" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Stomping_Lv1_damage_drain02" id="24080152" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Stomping_Basic_damage" id="24080153" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Stomping_damage_plus" id="24080154" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Stomping_4000_damage" id="24041000" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Stomping_4000_damage_plus" id="24041001" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Stomping_Basic_damage_dmgzone" id="24080155" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Stomping_damage_plus_dmgzone" id="24080156" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Stomping_Basic_damage_Tgt" id="24080157" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Stomping_damage_plus_Tgt" id="24080158" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Stomping_Basic_damage_Tgt_hpDrain" id="24080161" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Stomping_Lv51_damage_Tgt" id="24322011" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Stomping_Lv51_damage_Tgt_hpDrain" id="24322012" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Stomping_damage_plus_Tgt_hpDrain" id="24080162" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Stomping_Basic_damage_Tgt_hpDrainX2" id="24080163" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Axe_Chop_Stomping_damage_plus_Tgt_hpDrainX2" id="24080164" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Destruction_Axe_Chop_Stomping_DownDealPlus_damage_Tgt" id="24080165" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Axe_Chop_Stomping_DealPlussDrain_damage_Tgt" id="24080166" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Destruction_Axe_Chop_Stomping_DealPlussDrain_damage_Tgt2" id="24080167" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Destruction_Axe_Chop_Stomping_DownDealPlussDrain_damage_Tgt" id="24080168" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Destruction_Axe_Chop_Stomping_DownDealPlussDrain_damage_Tgt2" id="24080169" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_GreatAxeChop_Stomping_Lv1_Damage" id="24080172" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_GreatAxeChop_Stomping_Lv1_Damage_DOT" id="24080173" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_GreatAxeChop_Stomping_1000_Damage" id="24080174" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_GreatAxeChop_Stomping_1000_Damage_DOT" id="24080175" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Fever_Stomping_R1_Lv1_Dmg" id="24080176" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Fever_Stomping_R1_Lv1_DmgPlus" id="24080177" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Fever_Stomping_R1_Lv21_Dmg" id="24080178" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Fever_Stomping_R1_Lv21_DmgPlus" id="24080181" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Death_0002_Dmg" id="24320000" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Announce_0002_Dmg" id="24321000" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Death_0004_Dmg" id="24322000" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Death_0004_DmgDrain" id="24322010" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Destruction_Announce_0004_Dmg" id="24323000" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Announce_0004_DmgDrain" id="24323010" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_Destruction_Stomping_Death_0002_Dmg" id="24324000" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Stomping_Announce_0002_Dmg" id="24325000" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Stomping_Death_0004_Dmg" id="24326000" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Stomping_Death_0004_DmgDrain" id="24326010" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Stomping_Announce_0004_Dmg" id="24327000" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Stomping_Announce_0004_DmgDrain" id="24327010" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Death_Lv21_recyclereduce" id="24327011" level="1" type="modify-recycle-time"/>
+	<record alias="Destroyer_Destruction_execution_Lv1_Dmg" id="24330000" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_execution_Lv1_DmgPlus" id="24330001" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_execution_Lv1_Combo1_Dmg" id="24330002" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_execution_Lv1_Combo1_DmgPlus" id="24330003" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_execution_Lv1_Combo2_Dmg" id="24330004" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_execution_Lv1_Combo2_DmgPlus" id="24330005" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_execution_Lv1_Combo3_Dmg" id="24330006" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_execution_Lv1_Combo3_DmgPlus" id="24330007" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_execution_0030_Dmg" id="24330008" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_execution_0030_DmgPlus" id="24330009" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_execution_0030_Combo1_Dmg" id="24330010" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_execution_0030_Combo1_DmgPlus" id="24330011" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_execution_0030_Combo2_Dmg" id="24330012" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_execution_0030_Combo2_DmgPlus" id="24330013" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_execution_0030_Combo3_Dmg" id="24330014" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_execution_0030_Combo3_DmgPlus" id="24330015" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Announce_Lv1_MaxSP" id="24321010" level="1" type="buff-max-sp"/>
+	<record alias="Destroyer_Destruction_Announce_Lv1_MaxSP2" attribute-1="클래스-6" id="24321020" level="2" type="buff-max-sp"/>
+	<record alias="Destroyer_Destruction_Announce_Lv1_MaxSP2_extend" id="24321021" level="2" type="extend-effect"/>
+	<record alias="Destroyer_Destruction_Announce_Lv1_Feverdeal" id="24321011" level="1" type="Modify-Ability-174"/>
+	<record alias="Destroyer_Destruction_Announce_Lv1_Feverdeal2" id="24321022" level="2" type="Modify-Ability-174"/>
+	<record alias="Destroyer_Typhoon_RecycleReset_lv1" id="24321030" level="1" type="initialize-recycle-group"/>
+	<record alias="Destroyer_Destruction_execution_SPHeal_Lv1" attribute-1="치유" id="24333011" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Destruction_execution_SPHeal_Lv2" attribute-1="치유" id="24333012" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Destruction_execution_SPHeal_Lv3" attribute-1="치유" id="24333013" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Destruction_execution_SPHeal_Lv4" attribute-1="치유" id="24333014" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Destruction_execution_SPHeal_Lv5" attribute-1="치유" id="24333015" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Protection_Judgement_SPHeal_Lv1" attribute-1="치유" id="24333016" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Protection_Nemesis_SPHeal_Lv1" attribute-1="치유" id="24333017" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Protection_Bleeding_DOT" id="24333018" level="1" type="interval-melee-physical-damage"/>
+	<record alias="Destroyer_Destruction_execution_flag_Lv1" id="24333019" level="1" type="modify-ability-156"/>
+	<record alias="Destroyer_Destruction_execution_flag_Lv2" id="24333020" level="1" type="modify-ability-156"/>
+	<record alias="Destroyer_Destruction_execution_flag_Lv3" id="24333021" level="1" type="modify-ability-156"/>
+	<record alias="Destroyer_Destruction_execution_flag_Dispel" id="24333022" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Defend_PowerUp_300" id="24333023" level="1" type="Modify-Ability-38"/>
+	<record alias="Destroyer_Destruction_Stomping_damage_rdc" id="24333024" level="1" type="Modify-Ability-21"/>
+	<record alias="Destroyer_Protection_Swing_Strike_Lv1_Dmg" id="24039000" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Swing_Strike_Lv1_DmgX2" id="24039001" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Swing_Strike_1000_Dmg" id="24039002" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Swing_Strike_1000_DmgX2" id="24039003" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Swing_Strike_tumbling" function-1="block-move" function-2="block-rotate" id="24039004" level="1" type="tumbling"/>
+	<record alias="Destroyer_Protection_Swing_Strike_SPHeal_Lv1" attribute-1="치유" id="24039005" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Protection_Stomping_Swing_Strike_Lv1_Dmg" id="24039006" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Stomping_Swing_Strike_Lv1_DmgX2" id="24039007" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Stomping_Swing_Strike_1000_Dmg" id="24039008" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Stomping_Swing_Strike_1000_DmgX2" id="24039009" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_Swing_Strike_SPHeal_Lv2" attribute-1="치유" id="24039010" level="1" type="interval-sp-heal"/>
+	<record alias="Destroyer_Catch_target_flag" id="24047005" level="1" type="Modify-Ability-104"/>
+	<record alias="Destroyer_Protection_Wrath_Buff_CriticalDamage" attribute-1="치유" id="24047006" level="2" type="interval-sp-heal"/>
+	<record alias="Destroyer_Destruction_Great_Axe_Chop_interval_sp_heal" attribute-1="치유" id="24047007" level="1" type="interval-sp-heal"/>
+	<record alias="Destroyer_Destruction_Announce_SPHeal_Lv1" attribute-1="치유" id="24047008" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Typhoon_Immune_knokback" id="24047009" level="1" type="Modify-Ability-155"/>
+	<record alias="Destroyer_Typhoon_Immune_knokback_200ms" id="24047010" level="1" type="Modify-Ability-155"/>
+	<record alias="Destroyer_Protection_Typhoon_Immune" attribute-1="클래스-17" function-1="block-dodge" function-2="block-parry" function-3="immune-damage" function-4="immune-debuff" id="24047011" level="1" type="Modify-Ability-163"/>
+	<record alias="Destroyer_Protection_Wrath_Immune_5000ms_Binding" attribute-1="클래스-17" function-1="block-dodge" function-2="block-parry" function-3="immune-damage" function-4="immune-debuff" id="24047012" level="1" type="Modify-Ability-189"/>
+	<record alias="Destroyer_Protection_Muscularity_Buff_SP_5000ms" attribute-1="치유" id="24047013" level="2" type="interval-sp-heal"/>
+	<record alias="Destroyer_Protection_KneelKick_flag_Lv1" id="24047014" level="1" type="modify-ability-160"/>
+	<record alias="Destroyer_Protection_Typhoon_Immune_Dash" id="24047015" level="3" type="Modify-Ability-39"/>
+	<record alias="Destroyer_Common_DashBlock_Overwrite2" id="24047016" level="3" type="dash-block"/>
+	<record alias="Destroyer_Common_Frostbite_Overwrite2" id="24047018" level="3" type="Modify-Ability-8"/>
+	<record alias="Destroyer_Protection_RagingWind_Charge5p" attribute-1="치유" id="24047023" level="1" type="sp-heal"/>
+	<record alias="Destroyer_Protection_Typhoon_0200_stunStack" id="24047024" level="1" type="Modify-Ability-219"/>
+	<record alias="Destroyer_Protection_Typhoon_0200_stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="24047025" level="1" type="stun"/>
+	<record alias="Destroyer_RagingWind_SpeedDown_40percent" id="24047026" level="1" type="Modify-Ability-32"/>
+	<record alias="Destroyer_KneelKick_Dispel_Defence" id="24047028" level="1" type="dispel-type"/>
+	<record alias="Destroyer_KneelKick_Lv31_BlockSkill" function-1="block-skill" id="24047029" level="2" type="Modify-Ability-1"/>
+	<record alias="Destroyer_KneelKick_Lv31_Defenceblock" id="24047030" level="1" type="defence-block"/>
+	<record alias="Destroyer_KneelKick_Lv31_sp_drain" id="24047031" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Destroyer_wrath_Immune_Other_Attribute_4second" id="24047034" level="1" type="Modify-Ability-264"/>
+	<record alias="Destroyer_wrath_Immune_Other_Attribute_6second" id="24047047" level="1" type="Modify-Ability-264"/>
+	<record alias="Destroyer_Muscularity_Immune_Other_Attribute" id="24047035" level="1" type="Modify-Ability-264"/>
+	<record alias="Destroyer_KneelKick_Lv11_flag" id="24047036" level="1" type="Modify-Ability-176"/>
+	<record alias="Destroyer_KneelKick_Lv11_flag2" id="24047038" level="1" type="Modify-Ability-176"/>
+	<record alias="Destroyer_Protection_Typhoon_0020_Knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="24047039" level="1" type="knockback"/>
+	<record alias="Destroyer_Destruction_Fever_link_flag_8" id="24047040" level="1" type="Modify-Ability-189"/>
+	<record alias="Destroyer_Protection_explosion_Buff_ImmuneMove_10000ms" id="24047041" level="1" type="Modify-Ability-148"/>
+	<record alias="Destroyer_Protection_explosion_Damage_drain" id="24047043" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_explosion_Stomping_Damage_drain" id="24047044" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Destroyer_Protection_explosion_SpeedUp" id="24047046" level="2" type="Modify-Ability-186"/>
+	<record alias="Destroyer_Common_DashBlock_Dispel2" id="24047048" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Common_DashBlock_Dispel3" id="24047049" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Common_DashBlock_Immune1" attribute-1="대시불가" function-1="dash-block" id="24047050" level="10" type="dash-block"/>
+	<record alias="Destroyer_Common_DashBlock_Immune2" id="24047051" level="10" type="Modify-Ability-8"/>
+	<record alias="Destroyer_Common_DashBlock_Immune3" id="24047052" level="10" type="Modify-Ability-32"/>
+	<record alias="Destroyer_Common_Breeze_Field_Lv1_Dispel_Debuff" id="24047053" level="1" type="dispel-debuff"/>
+	<record alias="Destroyer_HardWall_Icon_Display_Immune1" id="24047054" level="1" type="Modify-Ability-155"/>
+	<record alias="Destroyer_explosion_Hp_Heal" id="24047055" level="1" type="hp-heal"/>
+	<record alias="Destroyer_Protection_KneelKick_knockbackdash_to_kneel_2second" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" id="24047056" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_KneelKick_knockbackdash_to_kneel_2second2" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" id="24047057" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_KneelKick_kneel_no_damage_2second" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="24047058" level="1" type="kneel"/>
+	<record alias="Destroyer_Protection_KneelKick_down_no_damage_2second" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="24047059" level="1" type="down"/>
+	<record alias="Destroyer_HardWall_Icon_Display_dispel2" attribute-1="클래스-5" id="24047060" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Destruction_Heavyearthquake_Lv1_Dmg" id="24047061" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Heavyearthquake_void_Lv1_Dmg" id="24047062" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Heavyearthquake_Lv1_BossAttack" id="24047063" level="1" type="Modify-Ability-126"/>
+	<record alias="Destroyer_Destruction_Catch_shout_shout_Stun" id="24340000" level="1" type="extend-effect"/>
+	<record alias="Destroyer_Destruction_Catch_shout_Extend_Kneel" id="24340001" level="1" type="extend-effect"/>
+	<record alias="Destroyer_Destruction_Catch_shout_Extend_Down" id="24340002" level="1" type="extend-effect"/>
+	<record alias="Destroyer_Destruction_Catch_shout_Marking" attribute-1="클래스-16" id="24340003" level="1" type="Modify-Ability-141"/>
+	<record alias="Destroyer_Destruction_Catch_shout_Lv1_Dmg" id="24340004" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Catch_shout_Marking_Dispel" id="24340005" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Protection_explosion_Lv1_Dmg" id="14000000" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_explosion_Immune_1400ms_Binding" attribute-1="클래스-17" function-1="block-dodge" function-2="block-parry" function-3="immune-damage" function-4="immune-debuff" id="14000001" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Protection_Wind_Lv1_Dmg" id="14010000" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Destruction_Fever_R1_recyclereduce" id="24342000" level="1" type="modify-recycle-time"/>
+	<record alias="Destroyer_Protection_HardWall_Flag1" attribute-1="클래스-5" id="24073000" level="1" type="Modify-Ability-267"/>
+	<record alias="Destroyer_Protection_HardWall_Flag2" attribute-1="클래스-5" id="24073001" level="1" type="Modify-Ability-267"/>
+	<record alias="Destroyer_Protection_HardWall_Flag_dispelAttr" id="24073002" level="1" type="dispel-attribute"/>
+	<record alias="Destroyer_Protection_HardWall_Flag_dispelAttr2" id="24073003" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Protection_HardWall_Flag_dispelAttr3" id="24073004" level="1" type="dispel-type"/>
+	<record alias="Destroyer_Protection_IronFortress_Invincible_Caster_1" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" function-3="block-move" function-4="block-rotate" function-5="block-skill" id="24073005" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Protection_IronFortress_Invincible_1" attribute-1="클래스-17" id="24073006" level="1" type="Modify-Ability-4"/>
+	<record alias="Destroyer_Common_MoveBlock_2400ms" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-parry" id="24073007" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Common_MoveBlock_3000ms" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-parry" id="24073008" level="1" type="Modify-Ability-28"/>
+	<record alias="Destroyer_Destruction_Fever_GreatAxe_recyclereduce" id="24073009" level="1" type="modify-recycle-time"/>
+	<record alias="Destroyer_Protection_Masterskill_Lv1_Dmg" id="24600000" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Masterskill_Lv21_Dmg" id="24600001" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Masterskill2_Lv1_Dmg" id="24600002" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Masterskill2_Lv21_Dmg" id="24600003" level="1" type="melee-physical-attack"/>
+	<record alias="Destroyer_Protection_Masterskill_Lv1stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-parry" function-6="block-dodge" id="24600004" level="1" type="stun"/>
+	<record alias="Destroyer_Protection_Masterskill_Lv1_knockback_pull" attribute-1="이동불가" attribute-2="위치바꾸기" function-1="block-move" function-2="block-rotate" id="24600005" level="1" type="knockback"/>
+	<record alias="Destroyer_Protection_Masterskill_Lv1_speeddown" attribute-1="감속" id="24600006" level="1" type="modify-move-speed"/>
+	<record alias="Destroyer_Protection_Masterskill_Lv1_Immune" attribute-1="클래스-17" function-1="block-dodge" function-2="block-parry" function-3="immune-damage" function-4="immune-debuff" id="24600007" level="1" type="Modify-Ability-163"/>
+	<record alias="Destroyer_Common_Dispel_Tumbling" id="24600008" level="1" type="dispel-type"/>
+</table>

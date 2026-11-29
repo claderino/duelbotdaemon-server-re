@@ -1,0 +1,418 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="effect" version="0.237">
+	<record alias="Warlock_Common_Sp_Charge1" attribute-1="치유" id="28000000" level="1" type="sp-heal"/>
+	<record alias="Warlock_Common_Sp_Charge2" attribute-1="치유" id="28000001" level="1" type="sp-heal"/>
+	<record alias="Warlock_Common_Sp_Charge3" attribute-1="치유" id="28000002" level="1" type="sp-heal"/>
+	<record alias="Warlock_Common_Sp_Charge4" attribute-1="치유" id="28000003" level="1" type="sp-heal"/>
+	<record alias="Warlock_Common_Sp_Charge5" attribute-1="치유" id="28000004" level="1" type="sp-heal"/>
+	<record alias="Warlock_Common_Sp_Charge6" attribute-1="치유" id="28000005" level="1" type="sp-heal"/>
+	<record alias="Warlock_Common_Sp_Charge7" attribute-1="치유" id="28000006" level="1" type="sp-heal"/>
+	<record alias="Warlock_Common_Sp_Charge8" attribute-1="치유" id="28000007" level="1" type="sp-heal"/>
+	<record alias="Warlock_Common_Sp_Charge9" attribute-1="치유" id="28000008" level="1" type="sp-heal"/>
+	<record alias="Warlock_Common_Sp_Charge10" attribute-1="치유" id="28000009" level="1" type="sp-heal"/>
+	<record alias="Warlock_stance_to_Spell_change" id="28000010" level="1" type="stance"/>
+	<record alias="Warlock_stance_to_Advent_change" id="28000011" level="1" type="stance"/>
+	<record alias="Warlock_stance_to_Advent_Buff_Dispel" id="28000013" level="1" type="dispel-type"/>
+	<record alias="Warlock_Common_Dispel_All" id="28000014" level="1" type="dispel-attribute"/>
+	<record alias="Warlock_Common_Dispel_All2" id="28000015" level="1" type="dispel-attribute"/>
+	<record alias="Warlock_Common_Passive_immune_debuff" id="28000016" level="1" type="Modify-Ability-155"/>
+	<record alias="Warlock_Common_Stigma_800ms" id="28000100" level="1" type="modify-ability-212"/>
+	<record alias="Warlock_Common_Stigma_1200ms" id="28000101" level="1" type="modify-ability-212"/>
+	<record alias="Warlock_Common_Stigma_2000ms" id="28000102" level="1" type="modify-ability-212"/>
+	<record alias="Warlock_Common_Stigma_3000ms" id="28000103" level="1" type="modify-ability-212"/>
+	<record alias="Warlock_Common_Stigma_4000ms" id="28000104" level="1" type="modify-ability-212"/>
+	<record alias="Warlock_Common_Talisman_show" id="28000105" level="1" type="modify-ability-209"/>
+	<record alias="Warlock_Common_Talisman_show_1100ms" id="28000106" level="1" type="modify-ability-209"/>
+	<record alias="Warlock_Common_Talisman" attribute-1="대시불가" function-1="block-hyper" id="28000107" level="1" type="dash-block"/>
+	<record alias="Warlock_Common_Talisman_1100ms" attribute-1="대시불가" function-1="block-hyper" id="28000108" level="1" type="dash-block"/>
+	<record alias="Warlock_Spell_ghost_bit_1" id="28000111" level="1" type="Modify-Ability-15"/>
+	<record alias="Warlock_Spell_ghost_bit_2" id="28000112" level="2" type="Modify-Ability-15"/>
+	<record alias="Warlock_Spell_ghost_bit_3" id="28000113" level="3" type="Modify-Ability-15"/>
+	<record alias="Warlock_Spell_ghost_bit_Dispel" id="28000114" level="1" type="dispel-type"/>
+	<record alias="Warlock_Spell_ghost_bit_condition_Flag" id="28000115" level="1" type="Modify-Ability-16"/>
+	<record alias="Warlock_Spell_ghost_bit_condition_Flag_Dispel" id="28000116" level="1" type="dispel-type"/>
+	<record alias="Warlock_Spell_ghost_bit_condition_Flag2" id="28000117" level="1" type="Modify-Ability-146"/>
+	<record alias="Warlock_Spell_ghost_bit_condition_Flag2_Dispel" id="28000118" level="1" type="dispel-type"/>
+	<record alias="Warlock_Common_Slow_6s_20p" attribute-1="감속" id="28000200" level="1" type="Modify-Ability-32"/>
+	<record alias="Warlock_Common_Slow_4s_40p" attribute-1="감속" id="28000201" level="1" type="Modify-Ability-32"/>
+	<record alias="Warlock_Common_Slow_1s_40p" attribute-1="감속" id="28000202" level="1" type="Modify-Ability-32"/>
+	<record alias="Warlock_Common_MoveBlock_1100ms" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="28000203" level="1" type="modify-ability-210"/>
+	<record alias="Warlock_Common_MoveBlock_4000ms" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="28000204" level="1" type="modify-ability-210"/>
+	<record alias="Warlock_Common_MoveBlock_6000ms" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="28000205" level="1" type="modify-ability-210"/>
+	<record alias="Warlock_Common_MoveBlock_8000ms" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="28000206" level="1" type="modify-ability-210"/>
+	<record alias="Warlock_Common_Dispel_MoveBlock" id="28000207" level="1" type="dispel-attribute"/>
+	<record alias="Warlock_Common_Dispel_Tumbling" id="28000208" level="1" type="dispel-type"/>
+	<record alias="Warlock_Common_Dispel_Down" id="28000300" level="1" type="dispel-type"/>
+	<record alias="Warlock_Common_Dispel_Stun" id="28000301" level="1" type="dispel-type"/>
+	<record alias="Warlock_Common_Dispel_Kneel" id="28000302" level="1" type="dispel-type"/>
+	<record alias="Warlock_Common_Dispel_CC_Attribute" id="28000303" level="1" type="dispel-attribute"/>
+	<record alias="Warlock_Common_Linked_escape_mount_unlink" id="28000304" level="1" type="unlink"/>
+	<record alias="Warlock_Common_Linked_escape_catch_unlink" id="28000305" level="1" type="unlink"/>
+	<record alias="Warlock_Common_Linked_escape_inhalation_catch_unlink" id="28000306" level="1" type="unlink"/>
+	<record alias="Warlock_Common_Linked_escape_inhalation_unlink" id="28000307" level="1" type="unlink"/>
+	<record alias="Warlock_Common_Dispel_MidAir1" id="28000308" level="1" type="dispel-type"/>
+	<record alias="Warlock_Common_Dispel_MidAir2" id="28000309" level="1" type="dispel-type"/>
+	<record alias="Warlock_Common_Dispel_MidAir3" id="28000310" level="1" type="dispel-type"/>
+	<record alias="Warlock_Common_MoveBlock_500ms" function-1="block-move" id="28000400" level="1" type="Modify-Ability-1"/>
+	<record alias="Warlock_Common_MoveBlock_600ms" function-1="block-move" id="28000401" level="1" type="Modify-Ability-1"/>
+	<record alias="Warlock_Common_MoveBlock_700ms" function-1="block-move" id="28000402" level="1" type="Modify-Ability-1"/>
+	<record alias="Warlock_Common_MoveBlock_800ms" function-1="block-move" id="28000403" level="1" type="Modify-Ability-1"/>
+	<record alias="Warlock_Common_MoveBlock_900ms" function-1="block-move" id="28000404" level="1" type="Modify-Ability-1"/>
+	<record alias="Warlock_Common_MoveBlock_1000ms" function-1="block-move" id="28000405" level="1" type="Modify-Ability-1"/>
+	<record alias="Warlock_Common_MoveBlock_1200ms" function-1="block-move" id="28000407" level="1" type="Modify-Ability-1"/>
+	<record alias="Warlock_Common_MoveBlock_1300ms" function-1="block-move" id="28000408" level="1" type="Modify-Ability-1"/>
+	<record alias="Warlock_Common_MoveBlock_1400ms" function-1="block-move" id="28000409" level="1" type="Modify-Ability-1"/>
+	<record alias="Warlock_Common_MoveBlock_1500ms" function-1="block-move" id="28000410" level="1" type="Modify-Ability-1"/>
+	<record alias="Warlock_Common_MoveBlock_1600ms" function-1="block-move" id="28000411" level="1" type="Modify-Ability-1"/>
+	<record alias="Warlock_Common_MoveBlock_1700ms" function-1="block-move" id="28000412" level="1" type="Modify-Ability-1"/>
+	<record alias="Warlock_Common_MoveBlock_1800ms" function-1="block-move" id="28000413" level="1" type="Modify-Ability-1"/>
+	<record alias="Warlock_Common_MoveBlock_1900ms" function-1="block-move" id="28000414" level="1" type="Modify-Ability-1"/>
+	<record alias="Warlock_Common_MoveBlock_2000ms" function-1="block-move" id="28000415" level="1" type="Modify-Ability-1"/>
+	<record alias="Warlock_Common_Critical_Flag" id="28000500" level="1" type="Modify-Ability-184"/>
+	<record alias="Warlock_Common_Critical_Flag_Dispel" id="28000501" level="1" type="dispel-type"/>
+	<record alias="Warlock_Common_Logic_Flag" attribute-1="조건만족" id="28000502" level="1" type="Modify-Ability-108"/>
+	<record alias="Warlock_Common_Logic_Flag_Dispel" id="28000503" level="1" type="dispel-attribute"/>
+	<record alias="Warlock_Common_Air_toDown" attribute-1="다운" attribute-2="행동불가" attribute-3="도망" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="28000600" level="1" type="down"/>
+	<record alias="Warlock_Common_Stance_Event" id="28000601" level="1" type="Modify-Ability-163"/>
+	<record alias="Warlock_Summoned_Active_SuicideBoom_Lv1_immune_recall" id="28800000" level="1" type="Modify-Ability-157"/>
+	<record alias="Warlock_Summoned_Active_SuicideBoom_Lv1_immune_recall_2" id="28800001" level="1" type="Modify-Ability-157"/>
+	<record alias="Warlock_Summoned_Active_SoulBurn_Buff_Immune" attribute-1="클래스-15" id="28800002" level="1" type="modify-ability-192"/>
+	<record alias="Warlock_Summoned_Active_SoulBurn_Buff_Lv32" id="28800003" level="2" type="Modify-Ability-206"/>
+	<record alias="Warlock_Summoned_Active_SoulBurn_Buff_Lv52_immune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="28800004" level="1" type="Modify-Ability-217"/>
+	<record alias="Warlock_Summoned_Active_SoulBurn_Buff_timeout" id="28800005" level="1" type="modify-ability-192"/>
+	<record alias="Warlock_Summoned_Active_SuicideBoom_Lv1_immune_recall_block" attribute-1="클래스-8" id="28800006" level="1" type="Modify-Ability-157"/>
+	<record alias="Warlock_Summoned_Active_RdcCoolDown_stackForTransform" id="28800010" level="2" type="Modify-Ability-207"/>
+	<record alias="Warlock_Summoned_Active_RdcCoolDown_EffectImmune" attribute-1="부적" id="28800011" level="3" type="Modify-Ability-207"/>
+	<record alias="Warlock_Summoned_Active_SuicideBoom_Lv1_DefUp" id="28800020" level="1" type="Modify-Ability-38"/>
+	<record alias="Warlock_Summoned_Active_SuicideBoom_Lv1_RecycleTime_6s" id="28800021" level="1" type="modify-recycle-time"/>
+	<record alias="Warlock_Summoned_Active_SuicideBoom_Lv1_die" id="28800022" level="1" type="instantaneous-death"/>
+	<record alias="Warlock_Summoned_Active_SuicideBoom_Lv1_knockback" attribute-1="이동불가" attribute-2="위치바꾸기" function-1="block-move" function-2="block-rotate" id="28800023" level="1" type="knockback"/>
+	<record alias="Warlock_Summoned_Active_SuicideBoom_Lv1_Stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="28800024" level="1" type="stun"/>
+	<record alias="Warlock_Summoned_Active_SuicideBoom_Lv1_speedDown" attribute-1="감속" id="28800025" level="1" type="Modify-Ability-32"/>
+	<record alias="Warlock_Summoned_Active_SuicideBoom_Lv1_dmg" id="28800026" level="1" type="force-attack"/>
+	<record alias="Warlock_Summoned_Active_SuicideBoom_Lv31_dmg_air" id="28800027" level="1" type="force-attack"/>
+	<record alias="Warlock_Summoned_Active_SuicideBoom_Lv23_dmg" id="28800030" level="1" type="force-attack"/>
+	<record alias="Warlock_Summoned_Active_SuicideBoom_Lv23_dmg_air" id="28800031" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_CounterAttack_Flag" id="28030000" level="1" type="Modify-Ability-141"/>
+	<record alias="Warlock_Spell_CounterAttack_Flag_Dispel" id="28030001" level="1" type="dispel-type"/>
+	<record alias="Warlock_Spell_CounterAttack_Lv31_Immune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="28030002" level="1" type="Modify-Ability-7"/>
+	<record alias="Warlock_Spell_CounterAttack_Lv41_Dmg" id="28030003" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_CounterAttack_Lv41_knockback_250" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="28030004" level="1" type="knockback"/>
+	<record alias="Warlock_Spell_CounterAttack_Lv32_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="28030010" level="1" type="down"/>
+	<record alias="Warlock_Spell_CounterAttack_Lv32_Down_Fx" id="28030011" level="1" type="hp-damage"/>
+	<record alias="Warlock_Spell_CounterAttack_Lv1_Dmg" id="28030012" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_CounterAttack_Lv34_MidAir1" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="28030020" level="1" type="midair-1"/>
+	<record alias="Warlock_Spell_CounterAttack_Lv34_MidAir1_Fx" id="28030021" level="1" type="hp-damage"/>
+	<record alias="Warlock_Spell_CounterAttack_Lv34_MidAir1_NoBoss" attribute-1="행동불가" attribute-2="공중" attribute-3="위치바꾸기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="28030022" level="1" type="midair-1"/>
+	<record alias="Warlock_stance_to_Advent_Buff_Lv31" id="28010000" level="1" type="modify-ability-25"/>
+	<record alias="Warlock_Spell_Drain_Lv1_Imm" id="28010001" level="1" type="modify-ability-156"/>
+	<record alias="Warlock_Spell_Drain_Skill_Block" id="28010002" level="2" type="Modify-Ability-1"/>
+	<record alias="Warlock_Spell_Drain_Skill_Block_Trans" function-1="block-skill" id="28010003" level="2" type="Modify-Ability-1"/>
+	<record alias="Warlock_Spell_Drain_Lv1_Dmg" id="28010004" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_Drain_Lv21_Block" attribute-1="행동불가" attribute-2="위치바꾸기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="28010005" level="1" type="Modify-Ability-53"/>
+	<record alias="Warlock_Spell_Drain_Soul_Skill_Blcok" function-1="block-skill" id="28010006" level="2" type="Modify-Ability-1"/>
+	<record alias="Warlock_Spell_Drain_Soul_Defence_Block_Show" id="28010007" level="1" type="hp-damage"/>
+	<record alias="Warlock_Spell_Drain_Soul_Defence_Dispel" id="28010008" level="1" type="dispel-type"/>
+	<record alias="Warlock_Spell_Drain_Soul_HardWall_stancechange" id="28010009" level="1" type="stance"/>
+	<record alias="Warlock_Spell_Drain_Soul_Defence_Block" id="28010010" level="1" type="defence-block"/>
+	<record alias="Warlock_Spell_EventTargetNuke_Lv1_Cast_Flag" id="28220000" level="1" type="Modify-Ability-145"/>
+	<record alias="Warlock_Spell_EventTargetNuke_Lv1_Cast_Flag_Dispel" id="28220001" level="1" type="dispel-type"/>
+	<record alias="Warlock_Spell_EventTargetNuke_Lv31_Cast_Flag" id="28220002" level="1" type="Modify-Ability-143"/>
+	<record alias="Warlock_Spell_EventTargetNuke_Lv31_Cast_Flag_Dispel" id="28220003" level="1" type="dispel-type"/>
+	<record alias="Warlock_Spell_EventTargetNuke_Lv21_SpHeal" id="28220004" level="1" type="interval-sp-heal"/>
+	<record alias="Warlock_Spell_EventTargetNuke_Lv1_Dmg" id="28220005" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_EventTargetNuke_Lv31_Dmg_Hp" id="28220006" level="1" type="force-attack-hp-drain"/>
+	<record alias="Warlock_Spell_EventTargetNuke_Lv22_Dmg" id="28220010" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_BackwardRoll_Lv1_Tumbling" function-1="block-move" function-2="block-rotate" id="28320000" level="1" type="tumbling"/>
+	<record alias="Warlock_Spell_Dispel_BlockParry" id="28020000" level="1" type="dispel-attribute"/>
+	<record alias="Warlock_Spell_Counter_Lv23_Defence" function-1="block-dodge" function-2="block-parry" function-3="front-perfect-parry" id="28020005" level="1" type="defence"/>
+	<record alias="Warlock_Spell_Counter_Lv21_Flag" id="28030031" level="1" type="Modify-Ability-20"/>
+	<record alias="Warlock_Spell_Counter_Lv21_Flag_shot" id="28030032" level="2" type="Modify-Ability-20"/>
+	<record alias="Warlock_Spell_Counter_Lv23_Defence_Bounce_Flag" function-1="front-bounce" id="28020006" level="1" type="Modify-Ability-150"/>
+	<record alias="Warlock_Spell_Counter_Lv23_Defence_Bounce_Flag_Dispel" id="28020007" level="2" type="Modify-Ability-150"/>
+	<record alias="Warlock_Spell_Counter_Lv21_Interval_Heal" attribute-1="회복" id="28020004" level="1" type="interval-hp-heal"/>
+	<record alias="Warlock_Spell_Counter_Lv23_Defence_Warlock_Show" id="28020008" level="1" type="hp-damage"/>
+	<record alias="Warlock_Spell_Rise_Lv1_Swing" id="28330000" level="1" type="Modify-Ability-2"/>
+	<record alias="Warlock_Spell_Rise_Lv1_Swing_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="28330001" level="1" type="down"/>
+	<record alias="Warlock_Spell_Rise_Lv1_Dmg" id="28330002" level="1" type="melee-physical-attack"/>
+	<record alias="Warlock_Spell_Rise_Lv1_Knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="28330003" level="1" type="knockback"/>
+	<record alias="Warlock_Spell_Linked_escape_Lv1_Tumbling" attribute-1="클래스-17" function-1="block-move" function-2="block-rotate" function-3="immune-damage" function-4="immune-debuff" id="28340000" level="1" type="tumbling"/>
+	<record alias="Warlock_Spell_Linked_escape_Lv1_Stun_Fake" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="28340001" level="1" type="Modify-Ability-29"/>
+	<record alias="Warlock_Spell_Linked_escape_Lv1_Dmg" id="28340002" level="1" type="melee-physical-attack"/>
+	<record alias="Warlock_Spell_RangeMoveBlock_Lv11_Dmg" id="28170000" level="1" type="force-attack-hp-drain"/>
+	<record alias="Warlock_Spell_RangeMoveBlock_Lv51_Dmg" id="28170001" level="1" type="force-attack-hp-drain"/>
+	<record alias="Warlock_Spell_RangeMoveBlock_Lv12_Dmg" id="28170002" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_RangeMoveBlock_Lv13_Dmg" id="28170003" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_RangeMoveBlock_Lv13_MidAir1" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="28170004" level="1" type="midair-1"/>
+	<record alias="Warlock_Spell_RangeMoveBlock_Lv13_MidAir3" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="28170005" level="1" type="midair-2"/>
+	<record alias="Warlock_Spell_RangeMoveBlock_Lv13_Fx" id="28170006" level="1" type="hp-damage"/>
+	<record alias="Warlock_Spell_RangeMoveBlock_Skill_Blcok" function-1="block-skill" id="28170007" level="2" type="Modify-Ability-1"/>
+	<record alias="Warlock_Spell_RangeMoveBlock_Defence_Block_Show" id="28170008" level="1" type="hp-damage"/>
+	<record alias="Warlock_Spell_RangeMoveBlock_Defence_Dispel" id="28170009" level="1" type="dispel-type"/>
+	<record alias="Warlock_Spell_RangeMoveBlock_HardWall_stancechange" id="28170010" level="1" type="stance"/>
+	<record alias="Warlock_Spell_RangeMoveBlock_Defence_Block" id="28170011" level="1" type="defence-block"/>
+	<record alias="Warlock_Spell_RangeMoveBlock_Lv53_Cast_Flag" id="28170031" level="1" type="Modify-Ability-189"/>
+	<record alias="Warlock_Spell_RangeMoveBlock_Lv53_Cast_Flag_Dispel" id="28170032" level="1" type="dispel-type"/>
+	<record alias="Warlock_Spell_RangeMoveBlock_Lv21_Dmg" id="28170040" level="1" type="force-attack-hp-drain"/>
+	<record alias="Warlock_Spell_RangeMoveBlock_Lv61_Dmg" id="28170041" level="1" type="force-attack-hp-drain"/>
+	<record alias="Warlock_Spell_RangeMoveBlock_Lv22_Dmg" id="28170042" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_RangeMoveBlock_Lv23_Dmg" id="28170043" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_RangeMoveBlock_Lv23_MidAir1" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="28170044" level="1" type="midair-1"/>
+	<record alias="Warlock_Spell_RangeMoveBlock_Lv23_MidAir3" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="28170045" level="1" type="midair-2"/>
+	<record alias="Warlock_Spell_Escape_LV1_Dispel_moveblock_swoon" id="28310000" level="1" type="dispel-attribute"/>
+	<record alias="Warlock_Spell_Escape_LV1_Stun_Fake" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="28310001" level="1" type="Modify-Ability-29"/>
+	<record alias="Warlock_Spell_Escape_LV1_Tumbling" function-1="block-move" function-2="block-rotate" id="28310002" level="1" type="tumbling"/>
+	<record alias="Warlock_Spell_Escape_LV41_Heal" attribute-1="치유" id="28310003" level="1" type="hp-heal"/>
+	<record alias="Warlock_Spell_Escape_LV51_AddHP" id="28310099" level="1" type="additional-hp"/>
+	<record alias="Warlock_Spell_Escape_LV1_Not_Targetable" id="28310004" level="1" not-targetable="y" type="modify-ability-216"/>
+	<record alias="Warlock_Spell_GroundAttack_Cast_Flag" id="28060000" level="1" type="Modify-Ability-142"/>
+	<record alias="Warlock_Spell_GroundAttack_Cast_Flag_6s" id="28060001" level="2" type="Modify-Ability-142"/>
+	<record alias="Warlock_Spell_GroundAttack_Cast_Flag_Dispel" id="28060002" level="1" type="dispel-type"/>
+	<record alias="Warlock_Spell_GroundAttack_Lv21_RecycleTime_6s" id="28060003" level="1" type="modify-recycle-time"/>
+	<record alias="Warlock_Spell_GroundAttack_Lv11_R1_Dmg" id="28060004" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_GroundAttack_Lv11_R2_Dmg" id="28060005" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_GroundAttack_Lv11_R3_Dmg" id="28060006" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_GroundAttack_Lv11_R1_Dmg_Add" id="28060007" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_GroundAttack_Lv11_R2_Dmg_Add" id="28060008" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_GroundAttack_Lv11_R3_Dmg_Add" id="28060009" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_GroundAttack_Lv12_R1_Dmg" id="28060036" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_GroundAttack_Lv12_kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="28060037" level="1" type="kneel"/>
+	<record alias="Warlock_Spell_GroundAttack_Lv21_R1_Dmg" id="28060040" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_GroundAttack_Lv21_R2_Dmg" id="28060041" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_GroundAttack_Lv21_R3_Dmg" id="28060042" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_GroundAttack_Lv21_R1_Dmg_Add" id="28060043" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_GroundAttack_Lv21_R2_Dmg_Add" id="28060044" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_GroundAttack_Lv21_R3_Dmg_Add" id="28060045" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_GroundAttack_Lv22_R1_Dmg" id="28060050" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_GroundAttack_Lv22_kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="28060051" level="1" type="kneel"/>
+	<record alias="Warlock_Spell_Link_Attack_Lv1_Dmg" id="28335000" level="1" type="melee-physical-attack"/>
+	<record alias="Warlock_Spell_Escape_Swarp_Lv1_Replace-Position" id="28350000" level="1" type="replace-position"/>
+	<record alias="Warlock_Spell_Escape_Swarp_Lv1_Skill_Cancle" function-1="block-skill" id="28350001" level="1" type="Modify-Ability-82"/>
+	<record alias="Warlock_Spell_Nuke_Lv31_Buff" id="28090000" level="1" type="Modify-Ability-151"/>
+	<record alias="Warlock_Spell_Nuke_Lv1_Fx" id="28090001" level="1" type="hp-damage"/>
+	<record alias="Warlock_Spell_Nuke_Lv1_Dmg" id="28090002" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_Nuke_Lv1_hid1_Dmg" id="28090003" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_Nuke_Lv51_Cast_Flag" id="28090010" level="1" type="Modify-Ability-149"/>
+	<record alias="Warlock_Spell_Nuke_Lv51_Cast_Flag_Dispel" id="28090011" level="1" type="dispel-type"/>
+	<record alias="Warlock_Spell_Nuke_Lv32_Fx" id="28090020" level="1" type="hp-damage"/>
+	<record alias="Warlock_Spell_Nuke_Lv32_Dmg" id="28090021" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_Nuke_Lv32_hid1_Dmg" id="28090022" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_Nuke_Lv32_Dmg_Add" id="28090023" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_Nuke_Lv32_hid1_Dmg_Add" id="28090024" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_Nuke_Lv31_RecycleTime_1s" id="28090025" level="1" type="modify-recycle-time"/>
+	<record alias="Warlock_Spell_Command_Lv23_Fx" id="28090030" level="1" type="hp-damage"/>
+	<record alias="Warlock_Spell_Command_Lv23_Dmg" id="28090031" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_Command_Lv22_Dmg" id="28090040" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_Command_Lv22_Dmg_Add" id="28090041" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_BigLB_Cast_Flag" id="28035000" level="1" type="Modify-Ability-148"/>
+	<record alias="Warlock_Spell_BigLB_Cast_Flag_Detach" id="28035001" level="1" type="Modify-Ability-114"/>
+	<record alias="Warlock_Spell_BigLB_Cast_Flag_Dispel" id="28035002" level="1" type="dispel-type"/>
+	<record alias="Warlock_Spell_BigLB_Buff_Lv31" id="28035003" level="1" type="interval-sp-heal-2"/>
+	<record alias="Warlock_Spell_BigLB_Lv1_Dmg" id="28035004" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_BigLB_Lv1_Dmg_Sp" id="28035005" level="1" type="force-attack-sp-drain"/>
+	<record alias="Warlock_Spell_BigLB_Buff_Lv32" id="28035007" level="1" type="interval-sp-heal-2"/>
+	<record alias="Warlock_Spell_BigLB_Buff_Lv32_hp" attribute-1="회복" id="28035008" level="1" type="interval-hp-heal-3"/>
+	<record alias="Warlock_Spell_BigLB_Buff_Lv52_hp" attribute-1="회복" id="28035009" level="1" type="interval-hp-heal-3"/>
+	<record alias="Warlock_Spell_BigLB_Lv52_Heal" attribute-1="치유" id="28035010" level="1" type="hp-heal"/>
+	<record alias="Warlock_Spell_Rcombo_Lv1_Dmg" id="28001000" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_Rcombo2_Lv1_Dmg" id="28001001" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_Rcombo_Lv1_Dmg_Sp" id="28001002" level="1" type="force-attack-sp-drain"/>
+	<record alias="Warlock_Spell_Rcombo2_Lv1_Dmg_Sp" id="28001003" level="1" type="force-attack-sp-drain"/>
+	<record alias="Warlock_Spell_Rcombo_Lv1_Dmg_Sp_Add" id="28001004" level="1" type="force-attack-sp-drain"/>
+	<record alias="Warlock_Spell_Rcombo2_Lv1_Dmg_Sp_Add" id="28001005" level="1" type="force-attack-sp-drain"/>
+	<record alias="Warlock_Spell_SoulDash_Lv1_Buff" id="28520000" level="1" type="Modify-Ability-156"/>
+	<record alias="Warlock_Spell_SoulDash_Lv1_Dmg_Sp" id="28520001" level="1" type="force-attack-sp-drain"/>
+	<record alias="Warlock_Spell_SoulDash_Lv1_Dmg" id="28520002" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_SoulDash_Lv24_Dmg_Sp" id="28520003" level="1" type="force-attack-sp-drain"/>
+	<record alias="Warlock_Spell_SoulDash_Lv24_Dmg" id="28520004" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_TargetBeam_Lv11_Dmg" id="28450000" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_TargetBeam_Lv11_Dmg_Add" id="28450001" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_TargetBeam_Lv1_Dmg" id="28450002" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_TargetBeam_Lv21_Dmg_Add" id="28450003" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_TargetBeam_Lv23_Fx" id="28450004" level="1" type="hp-damage"/>
+	<record alias="Warlock_Spell_TargetBeam_Lv23_Dmg" id="28450005" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_TargetBeam_Lv33_Dmg_Hp" id="28450006" level="1" type="force-attack-hp-drain"/>
+	<record alias="Warlock_Spell_TargetBeam_Lv53_SPDmg" id="28450007" level="1" type="sp-damage"/>
+	<record alias="Warlock_Spell_TraceLevel_two_flag" id="28450011" level="1" type="Modify-Ability-14"/>
+	<record alias="Warlock_Spell_TraceLevel_three_flag" id="28450012" level="2" type="Modify-Ability-14"/>
+	<record alias="Warlock_Spell_TraceLevel_flag_Dispel" id="28450013" level="1" type="dispel-type"/>
+	<record alias="Warlock_Spelll_TraceLevel_one_Lv24_Dmg" id="28450014" level="1" type="force-attack"/>
+	<record alias="Warlock_Spelll_TraceLevel_two_Lv24_Dmg" id="28450015" level="1" type="force-attack"/>
+	<record alias="Warlock_Spelll_TraceLevel_three_Lv24_Dmg" id="28450016" level="1" type="force-attack"/>
+	<record alias="Warlock_Spelll_TraceLevel_one_Lv24_Dmg_spdrain" id="28450017" level="1" type="force-attack-sp-drain"/>
+	<record alias="Warlock_Spelll_TraceLevel_two_Lv24_Dmg_spdrain" id="28450018" level="1" type="force-attack-sp-drain"/>
+	<record alias="Warlock_Spelll_TraceLevel_three_Lv24_Dmg_spdrain" id="28450019" level="1" type="force-attack-sp-drain"/>
+	<record alias="Warlock_Spelll_TraceLevel_one_Lv22_Dmg" id="28450026" level="1" type="force-attack"/>
+	<record alias="Warlock_Spelll_TraceLevel_two_Lv22_Dmg" id="28450027" level="1" type="force-attack"/>
+	<record alias="Warlock_Spelll_TraceLevel_three_Lv22_Dmg" id="28450028" level="1" type="force-attack"/>
+	<record alias="Warlock_Spelll_TraceLevel_three_Lv22_Dmg_Add" id="28450029" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_TargetBeam_SoulMask_Lv1_Dmg" id="28457000" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_TraceLevel_SoulMask_Lv24_Dmg" id="28457001" level="1" type="force-attack"/>
+	<record alias="Warlock_Summoned_Blackhole_Lv1" attribute-1="이동불가" attribute-2="위치바꾸기" function-1="block-move" function-2="block-rotate" id="28660000" level="1" type="knockback"/>
+	<record alias="Warlock_Summoned_Blackhole_Lv1_speedDown" attribute-1="감속" id="28660001" level="1" type="Modify-Ability-32"/>
+	<record alias="Warlock_Summoned_Blackhole_Lv1_DashBlock" attribute-1="대시불가" function-1="block-hyper" id="28660002" level="1" type="dash-block"/>
+	<record alias="Warlock_Summoned_Blackhole_Lv1_provoke" id="28660003" level="1" type="provocation"/>
+	<record alias="Warlock_Summoned_Buff_powerup_Lv1" id="28660012" level="2" type="Modify-Ability-218"/>
+	<record alias="Warlock_Summoned_Nuke_Lv1_fx" id="28630000" level="1" type="hp-damage"/>
+	<record alias="Warlock_Summoned_Nuke_Lv1_Dmg" id="28630001" level="1" type="force-attack"/>
+	<record alias="Warlock_Summoned_Condition_Target_Lv1_Dmg" id="28630002" level="1" type="force-attack"/>
+	<record alias="Warlock_Summoned_Condition_Target_Lv1_Air" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="28630003" level="1" type="midair-1"/>
+	<record alias="Warlock_Summoned_Nuke_Lv21_Dmg" id="28630004" level="1" type="force-attack"/>
+	<record alias="Warlock_Summoned_Condition_Target_Lv21_Dmg" id="28630005" level="1" type="force-attack"/>
+	<record alias="Warlock_Summoned_MeleeAttack_Dmg" id="28620000" level="1" type="melee-physical-attack"/>
+	<record alias="Warlock_Summoned_MeleeAttack_Dmg_2" id="28620001" level="1" type="melee-physical-attack"/>
+	<record alias="Warlock_Summoned_MeleeAttack_HPheal" id="28620002" level="1" type="hp-heal"/>
+	<record alias="Warlock_Summoned_NormalAttack_Dmg" id="28610000" level="1" type="force-attack"/>
+	<record alias="Warlock_Summoned_NormalAttack_Dmg_2" id="28610001" level="1" type="force-attack"/>
+	<record alias="Warlock_Summoned_WarpToTarget_Lv1_Dmg" id="28710000" level="1" type="melee-physical-attack"/>
+	<record alias="Warlock_Summoned_WarpToTarget_stum_2s" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="28710001" level="1" type="stun"/>
+	<record alias="Warlock_Cmd_RecallToCaster_Lv11_Immune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="28700000" level="1" type="Modify-Ability-147"/>
+	<record alias="Warlock_Cmd_RecallToCaster_Lv11_speedup" id="28700001" level="1" type="Modify-Ability-147"/>
+	<record alias="Warlock_Cmd_RecallToCaster_Lv1_Dmg" id="28700002" level="1" type="melee-physical-attack"/>
+	<record alias="Warlock_Cmd_RecallToCaster_Lv1_Recall" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="28700003" level="1" type="recall-to-caster"/>
+	<record alias="Warlock_Cmd_RecallToCaster_Lv1_Recall_Dispel" id="28700004" level="1" type="dispel-type"/>
+	<record alias="Warlock_Cmd_RecallToCaster_Lv1_Recall_Flag_SkillBlock" id="28700005" level="1" type="Modify-Ability-141"/>
+	<record alias="Warlock_Cmd_RecallToCaster_Lv1_Recall_dispel_SkillBlock" id="28700006" level="1" type="dispel-type"/>
+	<record alias="Warlock_Spell_Backstep_Lv11_Immune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="28300000" level="1" type="Modify-Ability-7"/>
+	<record alias="Warlock_Spell_Backstep_Lv1_Tumbling" function-1="block-move" function-2="block-rotate" id="28300001" level="1" type="tumbling"/>
+	<record alias="Warlock_Spell_AbsoluteDefense_Lv31_buff" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="28070000" level="1" type="Modify-Ability-152"/>
+	<record alias="Warlock_Spell_AbsoluteDefense_Lv31_Heal" attribute-1="치유" id="28070001" level="1" type="hp-heal"/>
+	<record alias="Warlock_Spell_AbsoluteDefense_Lv11_MoveBlock_Dispel" id="28070002" level="1" type="dispel-attribute"/>
+	<record alias="Warlock_Spell_RangeCC_Lv1_Fx" id="28050000" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_RangeCC_Lv1_Dmg" id="28050001" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_RangeCC_Lv31_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="28050002" level="1" type="down"/>
+	<record alias="Warlock_Spell_RangeCC_Lv32_Kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="28050003" level="1" type="kneel"/>
+	<record alias="Warlock_Spell_RangeCC_Lv33_Stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="28050004" level="1" type="stun"/>
+	<record alias="Warlock_Spell_GroundSupport_Lv11_Buff" id="28230001" level="2" type="modify-ability-213"/>
+	<record alias="Warlock_Spell_GroundSupport_Lv21_Heal" attribute-1="치유" id="28230002" level="1" type="hp-heal"/>
+	<record alias="Warlock_Spell_GroundSupport_Lv51_Heal" attribute-1="치유" id="28230011" level="1" type="hp-heal"/>
+	<record alias="Warlock_Spell_GroundSupport_Lv32_Buff" id="28230005" level="4" type="modify-ability-213"/>
+	<record alias="Warlock_Spell_GroundSupport_Lv52_Heal" attribute-1="치유" id="28230016" level="1" type="hp-heal"/>
+	<record alias="Warlock_Spell_GroundSupport_Lv34_Buff" id="28230008" level="1" not-targetable="y" type="modify-ability-216"/>
+	<record alias="Warlock_Spell_Laser_Lv11_Dmg" id="28040000" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_Laser_Lv11_Dmg_Add" id="28040001" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_Laser_Lv12_Dmg" id="28040010" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_Laser_Lv12_Dmg_Hp" id="28040011" level="1" type="force-attack-hp-drain"/>
+	<record alias="Warlock_Spell_Laser_Lv21_Dmg" id="28040020" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_Laser_Lv21_Dmg_Hp" id="28040021" level="1" type="force-attack-hp-drain"/>
+	<record alias="Warlock_Spell_Laser_Lv22_Dmg" id="28040030" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_Laser_Lv22_Dmg_Hp" id="28040031" level="1" type="force-attack-hp-drain"/>
+	<record alias="Warlock_Spell_Laser_Lv31_Stigma_Extend" id="28040090" level="1" type="extend-effect"/>
+	<record alias="Warlock_MasterSkill_1_fx" id="28430001" level="1" type="hp-damage"/>
+	<record alias="Warlock_MasterSkill_1_E1_01_Dmg" id="28430003" level="1" type="force-attack"/>
+	<record alias="Warlock_MasterSkill_1_E2_01_Dmg" id="28430004" level="1" type="force-attack"/>
+	<record alias="Warlock_MasterSkill_1_E3_01_Dmg" id="28430005" level="1" type="force-attack"/>
+	<record alias="Warlock_MasterSkill_1_E2_01_Dmg_Add" id="28430007" level="1" type="force-attack"/>
+	<record alias="Warlock_MasterSkill_1_E3_01_Dmg_Add" id="28430008" level="1" type="force-attack"/>
+	<record alias="Warlock_MasterSkill_1_2_E1_01_Dmg" id="28400009" level="1" type="force-attack"/>
+	<record alias="Warlock_MasterSkill_1_2_E2_01_Dmg" id="28400010" level="1" type="force-attack"/>
+	<record alias="Warlock_MasterSkill_1_2_E3_01_Dmg" id="28400011" level="1" type="force-attack"/>
+	<record alias="Warlock_MasterSkill_1_2_E2_01_Dmg_Add" id="28400013" level="1" type="force-attack"/>
+	<record alias="Warlock_MasterSkill_1_2_E3_01_Dmg_Add" id="28400014" level="1" type="force-attack"/>
+	<record alias="Warlock_MasterSkill_2_Cast_Flag" id="28431000" level="1" type="Modify-Ability-153"/>
+	<record alias="Warlock_MasterSkill_2_Cast_Flag_Trans" id="28431001" level="2" type="Modify-Ability-153"/>
+	<record alias="Warlock_MasterSkill_2_Cast_Flag_Dispel" id="28431002" level="1" type="dispel-type"/>
+	<record alias="Warlock_MasterSkill_2_MoveBlock" attribute-1="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" id="28431003" level="2" type="Modify-Ability-1"/>
+	<record alias="Warlock_MasterSkill_2_fx" id="28431005" level="1" type="hp-damage"/>
+	<record alias="Warlock_MasterSkill_2_MoveBlock_Target" attribute-1="이동불가" function-1="block-move" function-2="block-rotate" id="28431006" level="1" type="modify-ability-215"/>
+	<record alias="Warlock_MasterSkill_2_kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="28431007" level="1" type="kneel"/>
+	<record alias="Warlock_MasterSkill_2_kneel_noshow" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="28431008" level="1" type="kneel"/>
+	<record alias="Warlock_MasterSkill_2_superkneel" attribute-1="행동불가" attribute-2="위치바꾸기" attribute-3="클래스-2" attribute-4="거미줄" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="28431009" level="1" type="Modify-Ability-164"/>
+	<record alias="Warlock_Summoned_Hourglass_RdcCoolDown_Lv1_fx" id="18001004" level="1" type="hp-damage"/>
+	<record alias="Warlock_Summoned_Hourglass_RdcCoolDown_Lv1_All_10s" id="18001001" level="1" type="modify-recycle-time"/>
+	<record alias="Warlock_Summoned_Hourglass_RdcCoolDown_Lv1_Warlock_inc_10s" id="18001002" level="1" type="modify-recycle-time"/>
+	<record alias="Warlock_Spell_TargetBeam_Item2_Flag_Stack" id="28900000" level="1" type="modify-ability-18"/>
+	<record alias="Warlock_Spell_TargetBeam_Item2_Flag_Trans" id="28900001" level="1" type="modify-ability-18"/>
+	<record alias="Warlock_Spell_TargetBeam_Item2_Flag_Dispel" id="28900002" level="1" type="dispel-type"/>
+	<record alias="Warlock_Spell_TargetBeam_Item2_v1_Dmg" id="28900003" level="1" type="force-attack-hate"/>
+	<record alias="Warlock_Spell_TargetBeam_Nuke_Item2_v1_Dmg" id="28900004" level="1" type="force-attack-hate"/>
+	<record alias="Warlock_Spell_TargetBeam_Item2_v2_Dmg" id="28900005" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_TargetBeam_Nuke_Item2_v2_Dmg" id="28900006" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_TargetBeam_Item2_v3_Dmg" id="28900007" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_TargetBeam_Nuke_Item2_v3_Dmg" id="28900008" level="1" type="force-attack-hp-drain"/>
+	<record alias="Warlock_Spell_TargetBeam_Item2_v3_Dmg_BG" id="28900009" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_TargetBeam_Item4_v1_SpDmg" id="28920000" level="1" type="sp-damage"/>
+	<record alias="Warlock_Spell_TargetBeam_Item4_v1_Dmg" id="28920001" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_TargetBeam_Item4_v1_Dmg_Add" id="28920002" level="1" type="force-attack-sp-drain"/>
+	<record alias="Warlock_Spell_TargetBeam_Item4_v2_Imm" id="28920003" level="1" type="modify-ability-18"/>
+	<record alias="Warlock_Spell_TargetBeam_Item4_v2_Dmg" id="28920004" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_TargetBeam_Item4_v2_Dmg_Add" id="28920005" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_TargetBeam_Item4_v3_Dmg" id="28920006" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_TargetBeam_Item4_v3_Dmg_Add" id="28920007" level="1" type="force-attack-hp-drain"/>
+	<record alias="Warlock_Spell_TargetBeam_Item5_v1_HpDmg" id="28930000" level="1" type="hp-damage"/>
+	<record alias="Warlock_Spell_TargetBeam_Item5_v1_Dmg" id="28930001" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_TargetBeam_Item5_v1_Dmg_Add" id="28930002" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_TargetBeam_Item5_v2_SpDmg" id="28930003" level="1" type="sp-damage"/>
+	<record alias="Warlock_Spell_TargetBeam_Item5_v2_Dmg" id="28930004" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_TargetBeam_Item5_v2_Dmg_Add" id="28930005" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_TargetBeam_Item5_v3_Flag" id="28930006" level="1" type="modify-ability-18"/>
+	<record alias="Warlock_Spell_TargetBeam_Item5_v3_Dmg" id="28930007" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_TargetBeam_Item5_v3_Dmg_Add" id="28930008" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_GroundAttack_Item_Flag_X" id="28940000" level="1" type="modify-ability-18"/>
+	<record alias="Warlock_Spell_GroundAttack_Item_Flag_Y" id="28940001" level="1" type="modify-ability-19"/>
+	<record alias="Warlock_Spell_GroundAttack_Item_Flag_X_Stack" id="28940002" level="1" type="modify-ability-18"/>
+	<record alias="Warlock_Spell_GroundAttack_Item_Flag_Y_Stack" id="28940003" level="1" type="modify-ability-19"/>
+	<record alias="Warlock_Spell_GroundAttack_Item_Flag_X_Trans" id="28940004" level="2" type="modify-ability-18"/>
+	<record alias="Warlock_Spell_GroundAttack_Item_Flag_Y_Trans" id="28940005" level="2" type="modify-ability-19"/>
+	<record alias="Warlock_Spell_GroundAttack_Item_Flag_X_Dispel" id="28940006" level="1" type="dispel-type"/>
+	<record alias="Warlock_Spell_GroundAttack_Item_Flag_Y_Dispel" id="28940007" level="1" type="dispel-type"/>
+	<record alias="Warlock_Spell_GroundAttack_Item1_Sp" id="28940008" level="1" type="force-attack-sp-drain"/>
+	<record alias="Warlock_Spell_GroundAttack_Item1_v1_combo1_Dmg_NoHate" id="28940009" level="1" type="force-attack-hate"/>
+	<record alias="Warlock_Spell_GroundAttack_Item1_v1_combo1_Dmg_Add_NoHate" id="28940010" level="1" type="force-attack-hate"/>
+	<record alias="Warlock_Spell_GroundAttack_Item1_v1_combo2_Dmg_NoHate" id="28940011" level="1" type="force-attack-hate"/>
+	<record alias="Warlock_Spell_GroundAttack_Item1_v1_combo2_Dmg_Add_NoHate" id="28940012" level="1" type="force-attack-hate"/>
+	<record alias="Warlock_Spell_GroundAttack_Item1_v1_combo3_Dmg_NoHate" id="28940013" level="1" type="force-attack-hate"/>
+	<record alias="Warlock_Spell_GroundAttack_Item1_v1_combo3_Dmg_Add_NoHate" id="28940014" level="1" type="force-attack-hate"/>
+	<record alias="Warlock_Spell_GroundAttack_Item1_v1_combo4_Dmg_NoHate" id="28940015" level="1" type="force-attack-hate"/>
+	<record alias="Warlock_Spell_GroundAttack_Item1_v1_combo4_Dmg_Add_NoHate" id="28940016" level="1" type="force-attack-hate"/>
+	<record alias="Warlock_Spell_GroundAttack_Item1_v2_combo1_Dmg_amplify" id="28940017" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_GroundAttack_Item1_v2_combo1_Dmg_Add_amplify" id="28940018" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_GroundAttack_Item1_v2_combo2_Dmg_amplify" id="28940019" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_GroundAttack_Item1_v2_combo2_Dmg_Add_amplify" id="28940020" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_GroundAttack_Item1_v2_combo3_Dmg_amplify" id="28940021" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_GroundAttack_Item1_v2_combo3_Dmg_Add_amplify" id="28940022" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_GroundAttack_Item1_v2_combo4_Dmg_amplify" id="28940023" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_GroundAttack_Item1_v2_combo4_Dmg_Add_amplify" id="28940024" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_GroundAttack_Item1_v3_combo1_Dmg_DrainHP" id="28940025" level="1" type="force-attack-hp-drain"/>
+	<record alias="Warlock_Spell_GroundAttack_Item1_v3_combo1_Dmg_Add_DrainHP" id="28940026" level="1" type="force-attack-hp-drain"/>
+	<record alias="Warlock_Spell_GroundAttack_Item1_v3_combo2_Dmg_DrainHP" id="28940027" level="1" type="force-attack-hp-drain"/>
+	<record alias="Warlock_Spell_GroundAttack_Item1_v3_combo2_Dmg_Add_DrainHP" id="28940028" level="1" type="force-attack-hp-drain"/>
+	<record alias="Warlock_Spell_GroundAttack_Item1_v3_combo3_Dmg_DrainHP" id="28940029" level="1" type="force-attack-hp-drain"/>
+	<record alias="Warlock_Spell_GroundAttack_Item1_v3_combo3_Dmg_Add_DrainHP" id="28940030" level="1" type="force-attack-hp-drain"/>
+	<record alias="Warlock_Spell_GroundAttack_Item1_v3_combo4_Dmg_DrainHP" id="28940031" level="1" type="force-attack-hp-drain"/>
+	<record alias="Warlock_Spell_GroundAttack_Item1_v3_combo4_Dmg_Add_DrainHP" id="28940032" level="1" type="force-attack-hp-drain"/>
+	<record alias="Warlock_Spell_GroundAttack_Item3_Dmg" id="28952000" level="1" type="force-attack-sp-drain"/>
+	<record alias="Warlock_Spell_GroundAttack_Item3_v1_initializeRG17" id="28952001" level="1" type="initialize-recycle-group"/>
+	<record alias="Warlock_Spell_GroundAttack_Item3_v2_Cri100" id="28952002" level="1" type="modify-ability-18"/>
+	<record alias="Warlock_Spell_GroundAttack_Item3_v3_HpHeal" attribute-1="치유" id="28952003" level="1" type="hp-heal"/>
+	<record alias="Warlock_Spell_Escape_Item6_v1_immune_2800ms" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="28955000" level="1" type="Modify-Ability-7"/>
+	<record alias="Warlock_Spell_Escape_Item6_v2_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="28955001" level="1" type="stun"/>
+	<record alias="Warlock_Spell_BackwardRoll_Item7_v1_immune_1800ms" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="28970000" level="1" type="Modify-Ability-7"/>
+	<record alias="Warlock_Spell_BackwardRoll_Item7_v2_not-targetable_2800ms" id="28970001" level="1" not-targetable="y" type="Modify-Ability-7"/>
+	<record alias="Warlock_Spell_BackwardRoll_Item7_v3_HpHeal" id="28970002" level="1" type="hp-heal"/>
+	<record alias="Warlock_Spell_Backstep_Item8_v1_Ability_Enhanced" id="28973000" level="1" type="Modify-Ability-13"/>
+	<record alias="Warlock_Spell_Backstep_Item8_v2_Ability_Enhanced" id="28973001" level="1" type="Modify-Ability-13"/>
+	<record alias="Warlock_Spell_Backstep_Item8_v3_Ability_Enhanced" id="28973002" level="1" type="Modify-Ability-13"/>
+	<record alias="Warlock_Spell_Nuke_Item9_AttackPowerUp" id="28976000" level="1" type="Modify-Ability-13"/>
+	<record alias="Warlock_Spell_Nuke_Item9_Dmg" id="28976001" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_Nuke_Item9_hid1_Dmg" id="28976002" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_Nuke_Item9_Dmg_Add" id="28976003" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_Nuke_Item9_hid1_Dmg_Add" id="28976005" level="1" type="force-attack"/>
+	<record alias="Warlock_Summoned_Caster360_Lv1_Dmg" id="28700007" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_TargetGround_Lv1_knockback_pull" attribute-1="이동불가" attribute-2="위치바꾸기" function-1="block-move" function-2="block-rotate" id="28110000" level="1" type="knockback"/>
+	<record alias="Warlock_Spell_TargetGround_Lv1_speeddown" attribute-1="감속" id="28110001" level="1" type="modify-move-speed"/>
+	<record alias="Warlock_Spell_TargetGround_Lv1_Dmg" id="28110002" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_SummonPoint_Lv1_icon" id="28180000" level="1" type="Modify-Ability-144"/>
+	<record alias="Warlock_Spell_SummonPoint_Lv1_icon_Dispel" id="28180001" level="1" type="dispel-type"/>
+	<record alias="Warlock_Spell_SummonPoint_Lv1_Dmg" id="28180002" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_TargetNoCast_Link_Lv1_Dmg" id="28190000" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_TargetNoCast_Link_Lv1_Dmg_Big" id="28190001" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_MoveBlockBreak_Lv1_Dmg_Fx" id="28200000" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_MoveBlockBreak_Lv1_Dmg" id="28200001" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_MoveBlockBreak_Lv1_Dmg_Big" id="28200002" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_MidAir_LV1_MidAir" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="28210000" level="1" type="midair-1"/>
+	<record alias="Warlock_Spell_MidAir_LV1_MidAir_Dmg" id="28210001" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_MidAir_LV1_MidAir_Dmg_Big" id="28210002" level="1" type="force-attack"/>
+	<record alias="Warlock_Spell_EventTargetNuke_SoulMask_Dmg" id="28225000" level="1" type="force-attack-hate"/>
+	<record alias="Warlock_Spell_EventTargetNuke_SoulMask_Lv22_Dmg" id="28225001" level="1" type="force-attack-hate"/>
+	<record alias="Warlock_Summoned_Immune_Debuff" function-1="immune-debuff" id="28500001" level="9" type="Modify-Ability-151"/>
+</table>

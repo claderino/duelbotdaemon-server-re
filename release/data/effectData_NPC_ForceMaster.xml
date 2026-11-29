@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="effect" version="0.237">
+	<record alias="MH_ForceMaster_Common_Q_damage1" id="55120001" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Common_Q_burn_damage1" attribute-1="불" id="55120002" level="1" type="burn"/>
+	<record alias="MH_ForceMaster_Common_Q_knockback_damage1" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55120003" level="1" type="knockback"/>
+	<record alias="MH_ForceMaster_Deal_embers" attribute-1="불" id="55120004" level="1" type="embers"/>
+	<record alias="MH_ForceMaster_Deal_embers_explosion" id="55120005" level="1" type="embers-explosion"/>
+	<record alias="MH_ForceMaster_Deal_embers_x_show" id="55120006" level="1" type="hp-damage"/>
+	<record alias="MH_ForceMaster_Deal_fire_ball_Lv1_damage" id="55121010" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Deal_fire_ball_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55121011" level="1" type="knockback"/>
+	<record alias="MH_ForceMaster_Deal_fire_ball_knockback_show" attribute-1="이동불가" attribute-2="넉백" function-1="block-move" function-2="block-rotate" id="55121012" level="1" type="knockback"/>
+	<record alias="MH_ForceMaster_Deal_fire_ball_Lv1_burn" attribute-1="불" id="55121013" level="1" type="burn"/>
+	<record alias="MH_ForceMaster_Deal_fast_energy_missile_Lv1_damage" id="55121020" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Deal_fast_energy_missile_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55121022" level="1" type="knockback"/>
+	<record alias="MH_ForceMaster_Deal_energy_cyclone_Lv1_damage" id="55121030" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Deal_energy_cyclone_Lv1_frostbite" attribute-1="감속" attribute-2="얼음" function-1="block-hyper" id="55121031" level="1" type="modify-ability-8"/>
+	<record alias="MH_ForceMaster_Deal_energy_cyclone_Lv1_freezing" attribute-1="이동불가" attribute-2="얼음" function-1="block-move" function-2="block-rotate" id="55121032" level="1" type="frostbite"/>
+	<record alias="MH_ForceMaster_Deal_common_coldforce" id="55121033" level="1" type="modify-ability-25"/>
+	<record alias="MH_ForceMaster_Deal_fire_bomb_Lv1_damage" id="55121040" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Deal_fire_bomb_Lv1_burn" attribute-1="불" id="55121041" level="1" type="burn"/>
+	<record alias="MH_ForceMaster_Deal_fire_bomb_Lv1_criticalmidair1" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55121042" level="1" type="midair-1"/>
+	<record alias="MH_ForceMaster_Deal_common_fireforce" id="55121045" level="1" type="modify-ability-25"/>
+	<record alias="MH_ForceMaster_Deal_fire_blast_Lv1_damage" id="55121050" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Deal_fire_blast_Lv1_burn" attribute-1="불" id="55121051" level="1" type="burn"/>
+	<record alias="MH_ForceMaster_Deal_cold_blast_Lv1_damage" id="55121060" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Deal_cold_blast_Lv1_freezing" attribute-1="이동불가" attribute-2="얼음" function-1="block-move" function-2="block-rotate" id="55121061" level="1" type="frostbite"/>
+	<record alias="MH_ForceMaster_Deal_cold_energy_wave_Lv1_damage" id="55121070" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Deal_cold_energy_wave_Lv1_freezing" attribute-1="이동불가" attribute-2="얼음" function-1="block-move" function-2="block-rotate" id="55121071" level="1" type="frostbite"/>
+	<record alias="MH_ForceMaster_Deal_rapid_cooling_despeldebuff" id="55121080" level="1" type="dispel-debuff"/>
+	<record alias="MH_ForceMaster_Deal_rapid_cooling_Lv1_fastfreezing" attribute-1="행동불가" attribute-2="얼음" attribute-3="얼음감옥" function-1="immune-damage" function-2="immune-debuff" function-3="block-move" function-4="block-rotate" function-5="block-skill" id="55121081" level="1" type="fast-freezing"/>
+	<record alias="MH_ForceMaster_Deal_fire_ball_instant_Lv1_damage" id="55121090" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Deal_fire_ball_instant_Lv1_burn" attribute-1="불" id="55121091" level="1" type="burn"/>
+	<record alias="MH_ForceMaster_Deal_energy_cyclone_instant_Lv1_damage" id="55121100" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Deal_energy_cyclone_instant_Lv1_frostbite" attribute-1="감속" attribute-2="얼음" function-1="block-hyper" id="55121101" level="1" type="modify-ability-8"/>
+	<record alias="MH_ForceMaster_Deal_energy_cyclone_instant_Lv2_damage" id="55121110" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Deal_energy_cyclone_instant_Lv2_frostbite" attribute-1="감속" attribute-2="얼음" function-1="block-hyper" id="55121111" level="1" type="modify-ability-8"/>
+	<record alias="MH_ForceMaster_Deal_energy_cyclone_instant_Lv2_freezing" attribute-1="이동불가" attribute-2="얼음" function-1="block-move" function-2="block-rotate" id="55121112" level="1" type="frostbite"/>
+	<record alias="MH_ForceMaster_Deal_energy_cyclone_instant_Lv3_damage" id="55121120" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Deal_energy_cyclone_instant_Lv3_frostbite" attribute-1="감속" attribute-2="얼음" function-1="block-hyper" id="55121121" level="1" type="modify-ability-8"/>
+	<record alias="MH_ForceMaster_Deal_energy_cyclone_instant_Lv3_freezing" attribute-1="이동불가" attribute-2="얼음" function-1="block-move" function-2="block-rotate" id="55121122" level="1" type="frostbite"/>
+	<record alias="MH_ForceMaster_Deal_magnetic_energy_Lv1_inhalation" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55121130" level="1" type="link"/>
+	<record alias="MH_ForceMaster_Deal_magnetic_energy_dispelattribute" id="55121131" level="1" type="dispel-attribute"/>
+	<record alias="MH_ForceMaster_Deal_magnetic_energyfront_Lv1_pull" attribute-1="흡공" attribute-2="넉백" attribute-3="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55121132" level="1" type="recall-to-caster"/>
+	<record alias="MH_ForceMaster_magnetic_energy_common_unlink" id="55121140" level="1" type="unlink"/>
+	<record alias="MH_ForceMaster_magnetic_energyback_Lv1_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55121141" level="1" type="knockback"/>
+	<record alias="MH_ForceMaster_Deal_magnetic_energyback_Lv1_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55121142" level="1" type="down"/>
+	<record alias="MH_ForceMaster_Deal_fast_energy_missile_0_Lv1_damage" id="55121150" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_magnetic_energy_common_enddelay" function-1="block-move" function-2="block-rotate" function-3="block-skill" id="55121151" level="1" type="seal-military-arts"/>
+	<record alias="MH_ForceMaster_Deal_magnetic_seal_Lv1_magneticseal" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55121160" level="1" type="kneel"/>
+	<record alias="MH_ForceMaster_Deal_cold_missile_Lv1_damage" id="55121170" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Deal_frost_explosion_Lv1_damage" id="55121180" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Deal_frost_explosion_Lv2_damage" id="55121181" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Deal_breakaway_Lv1_tumbling" function-1="block-move" function-2="block-rotate" id="55121191" level="1" type="tumbling"/>
+	<record alias="MH_ForceMaster_Deal_magnetic_energy_Q_inhalation" attribute-1="흡공" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55125010" level="1" type="link"/>
+	<record alias="MH_ForceMaster_Deal_magnetic_energyfront_Q_pull" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55125011" level="1" type="knockback"/>
+	<record alias="MH_ForceMaster_Deal_magnetic_seal_Q_magneticseal" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55125020" level="1" type="Modify-Ability-24"/>
+	<record alias="MH_ForceMaster_Deal_magnetic_seal_Q_hp_damage" id="55125021" level="1" type="hp-damage"/>
+	<record alias="MH_ForceMaster_Deal_heat_wave_Lv1_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55125031" level="1" type="down"/>
+	<record alias="MH_ForceMaster_Deal_heat_wave_Lv1_damage" id="55125032" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Deal_heat_wave_Lv1_Q_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55125033" level="1" type="down"/>
+	<record alias="MH_ForceMaster_Deal_heat_wave_Lv1_Q_damage" id="55125034" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Deal_heat_wave_Lv1_Q_T3_damage" id="55125035" level="1" type="hp-damage"/>
+	<record alias="MH_ForceMaster_Common_Q_SelfKneel_Kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-dodge" function-4="block-bounce" function-5="block-parry" id="55125130" level="1" type="kneel"/>
+	<record alias="MH_ForceMaster_Common_Coolreset_sp_heal" id="55125043" level="1" type="sp-heal"/>
+	<record alias="MH_ForceMaster_Common_Coolreset_4" id="55125304" level="1" type="initialize-recycle-group"/>
+	<record alias="MH_ForceMaster_Common_Coolreset_7" id="55125307" level="1" type="initialize-recycle-group"/>
+	<record alias="MH_ForceMaster_Common_Coolreset_8" id="55125308" level="1" type="initialize-recycle-group"/>
+	<record alias="MH_ForceMaster_Common_Coolreset_9" id="55125309" level="1" type="initialize-recycle-group"/>
+	<record alias="MH_ForceMaster_Common_Coolreset_10" id="55125310" level="1" type="initialize-recycle-group"/>
+	<record alias="MH_ForceMaster_Common_Coolreset_12" id="55125312" level="1" type="initialize-recycle-group"/>
+	<record alias="MH_ForceMaster_Common_Coolreset_13" id="55125313" level="1" type="initialize-recycle-group"/>
+	<record alias="MH_ForceMaster_Common_Coolreset_14" id="55125314" level="1" type="initialize-recycle-group"/>
+	<record alias="MH_ForceMaster_Common_Coolreset_15" id="55125315" level="1" type="initialize-recycle-group"/>
+	<record alias="MH_ForceMaster_Common_Coolreset_16" id="55125316" level="1" type="initialize-recycle-group"/>
+	<record alias="MH_ForceMaster_Common_Coolreset_17" id="55125317" level="1" type="initialize-recycle-group"/>
+	<record alias="MH_ForceMaster_Common_Coolreset_18" id="55125318" level="1" type="initialize-recycle-group"/>
+	<record alias="MH_ForceMaster_Common_Coolreset_19" id="55125319" level="1" type="initialize-recycle-group"/>
+	<record alias="MH_ForceMaster_Common_Coolreset_20" id="55125320" level="1" type="initialize-recycle-group"/>
+	<record alias="MH_ForceMaster_Common_Coolreset_22" id="55125322" level="1" type="initialize-recycle-group"/>
+	<record alias="MH_ForceMaster_Common_Coolreset_23" id="55125323" level="1" type="initialize-recycle-group"/>
+	<record alias="MH_ForceMaster_Common_Coolreset_26" id="55125326" level="1" type="initialize-recycle-group"/>
+	<record alias="MH_ForceMaster_Common_Coolreset_28" id="55125328" level="1" type="initialize-recycle-group"/>
+	<record alias="MH_ForceMaster_Common_Coolreset_30" id="55125330" level="1" type="initialize-recycle-group"/>
+	<record alias="MH_ForceMaster_Common_Coolreset_32" id="55125332" level="1" type="initialize-recycle-group"/>
+	<record alias="MH_ForceMaster_Common_Coolreset_33" id="55125333" level="1" type="initialize-recycle-group"/>
+	<record alias="MH_ForceMaster_Common_Kfdispel" id="55125334" level="1" type="dispel-type"/>
+	<record alias="MH_ForceMaster_Common_Kfdispel2" id="55125335" level="1" type="dispel-type"/>
+	<record alias="MH_ForceMaster_Common_Kfdispel3" id="55125336" level="1" type="dispel-type"/>
+	<record alias="MH_ForceMaster_Common_Kfdispel4" id="55125337" level="1" type="dispel-type"/>
+	<record alias="MH_ForceMaster_Common_Coolreset_5" id="55125338" level="1" type="initialize-recycle-group"/>
+	<record alias="MH_ForceMaster_Common_Coolreset_11" id="55125339" level="1" type="initialize-recycle-group"/>
+	<record alias="MH_ForceMaster_Common_Coolreset_34" id="55125340" level="1" type="initialize-recycle-group"/>
+	<record alias="MH_ForceMaster_Common_Coolreset_37" id="55125341" level="1" type="initialize-recycle-group"/>
+	<record alias="MH_ForceMaster_Common_Coolreset_25" id="55125342" level="1" type="initialize-recycle-group"/>
+	<record alias="MH_ForceMaster_Deal_heat_wave_Lv2_damage" id="55125270" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Deal_heat_wave_Lv2_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55125271" level="1" type="down"/>
+	<record alias="MH_ForceMaster_Deal_fire_bit_missile_Lv1_damage" id="55125280" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Deal_ice_bit_missile_Lv1_damage" id="55125281" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Deal_fire_missile_Lv1_damage" id="55125282" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Deal_common_FireBit_Dispel" id="55125283" level="1" type="dispel-type"/>
+	<record alias="MH_ForceMaster_Deal_common_FireBit_1" id="55125284" level="1" type="modify-ability-126"/>
+	<record alias="MH_ForceMaster_Deal_common_FireBit_2" id="55125285" level="1" type="modify-ability-126"/>
+	<record alias="MH_ForceMaster_Deal_common_FireBit_3" id="55125286" level="1" type="modify-ability-126"/>
+	<record alias="MH_ForceMaster_Deal_fire_ball_Lv2_damage" id="55125287" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Deal_common_IceBit_3" id="55125288" level="1" type="Modify-Ability-127"/>
+	<record alias="MH_ForceMaster_Deal_cold_missile_Lv2_damage" id="55125289" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Deal_common_IceBit_Dispel" id="55125290" level="1" type="dispel-type"/>
+	<record alias="MH_ForceMaster_Deal_common_IceBit_1" id="55125291" level="1" type="Modify-Ability-127"/>
+	<record alias="MH_ForceMaster_Deal_common_IceBit_2" id="55125292" level="1" type="Modify-Ability-127"/>
+	<record alias="MH_ForceMaster_Deal_energy_bit_missile_Lv1_damage" id="55125293" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Deal_common_knockback2stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55125294" level="1" type="stun"/>
+	<record alias="MH_ForceMaster_Deal_fire_bomb_Lv2_E1_01_damage" id="55125295" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Deal_energy_cyclone_Lv2_damage" id="55125296" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Deal_cold_blast_Lv2_damage" id="55125297" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Deal_Named_cold_missile_Lv2_damage" id="55125298" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Deal_fast_energy_missile_Lv2_damage" id="55125299" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Deal_Named_energy_cyclone_instant_Lv1_damage" id="55125300" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Deal_frost_explosion_Lv3_damage" id="55125301" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Deal_Named_fire_ball_Lv1_damage" id="55125302" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Deal_fire_missile_Lv2_damage" id="55125303" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Deal_fire_ball_instant_Lv2_damage" id="55125305" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Deal_Named_heat_wave_Lv3_down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55125306" level="1" type="down"/>
+	<record alias="MH_ForceMaster_Deal_fast_energy_missile_Lv3_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55121307" level="1" type="knockback"/>
+	<record alias="MH_ForceMaster_Deal_fire_blast_Lv2_damage" id="55125400" level="1" type="force-attack"/>
+	<record alias="MH_ForceMaster_Deal_fire_blast_Lv22_knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="55125600" level="1" type="knockback"/>
+	<record alias="MH_ForceMaster_Deal_fire_blast_dispel_attribute" id="55125601" level="1" type="dispel-attribute"/>
+	<record alias="MH_ForceMaster_Deal_fire_blast_dispel_fast_freezing" id="55125602" level="1" type="dispel-type"/>
+	<record alias="MH_ForceMaster_Deal_chain_cold_storm_Lv1_damage" id="55125650" level="1" type="force-attack"/>
+</table>

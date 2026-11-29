@@ -1,0 +1,548 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="duelbot" type="effect" version="0.237">
+	<record alias="Assassin_Hide_Reveal_Lv1_Stance" id="15000011" level="1" type="stance"/>
+	<record alias="Assassin_Hide_Reveal_Lv1_Reveal" id="15000012" level="1" type="dispel-attribute"/>
+	<record alias="Assassin_Hide_Reveal_Lv1_Passive" id="15000013" level="1" type="put-in-sword"/>
+	<record alias="Assassin_Hide_PassiveEffect" function-1="block-parry" id="15000025" level="1" type="Modify-Ability-25"/>
+	<record alias="Assassin_Common_dispelStun" id="15000026" level="1" type="dispel-type"/>
+	<record alias="Assassin_Common_dispelKneel" id="15000027" level="1" type="dispel-type"/>
+	<record alias="Assassin_Common_dispelDown" id="15000028" level="1" type="dispel-type"/>
+	<record alias="Assassin_Common_dispelSwoon" id="15000029" level="1" type="dispel-type"/>
+	<record alias="Assassin_Common_detect-hiding" id="15000030" level="1" type="detect-hiding"/>
+	<record alias="Assassin_common_burrow-scan" id="15000031" level="1" type="burrow-scan"/>
+	<record alias="Assassin_Disturb_Hide_check" attribute-1="은신" attribute-2="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="15000032" level="1" type="burrow"/>
+	<record alias="Assassin_spiderweb_airdetach" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="15000033" level="1" type="Modify-Ability-67"/>
+	<record alias="Assassin_common_movedispel" id="15000034" level="1" type="dispel-attribute"/>
+	<record alias="Assassin_common_stundispel" id="15000035" level="1" type="dispel-attribute"/>
+	<record alias="Assassin_Common_downtoswoon" function-1="block-move" function-2="block-rotate" id="15000037" level="1" type="Modify-Ability-6"/>
+	<record alias="Assassin_Common_castcancel" id="15000038" level="1" type="cast-cancel"/>
+	<record alias="Assassin_CommonairDown" attribute-1="다운" attribute-2="도망" attribute-3="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="15000040" level="1" type="down"/>
+	<record alias="Assassin_Common_MoveBlock_300ms" function-1="block-rotate" function-2="block-move" function-3="block-parry" function-4="block-dodge" id="15000041" level="1" type="Modify-Ability-1"/>
+	<record alias="Assassin_Common_MoveBlock_800ms" function-1="block-rotate" function-2="block-move" function-3="block-parry" function-4="block-dodge" id="15000042" level="1" type="Modify-Ability-1"/>
+	<record alias="Assassin_Common_Dispel_Midair1" id="15000043" level="1" type="dispel-type"/>
+	<record alias="Assassin_Common_Dispel_Down" id="15000044" level="1" type="dispel-type"/>
+	<record alias="Assassin_Common_Dispel_Midair3" id="15000045" level="1" type="dispel-type"/>
+	<record alias="Assassin_Common_MoveBlock_1400ms" function-1="block-move" function-2="block-rotate" function-3="block-parry" function-4="block-dodge" id="15000046" level="1" type="Modify-ability-1"/>
+	<record alias="Assassin_Common_Poison_Explosion" id="15000047" level="1" type="poison-explosion"/>
+	<record alias="Assassin_Common_Dispel_air" id="15000048" level="1" type="dispel-attribute"/>
+	<record alias="Assassin_Common_MoveBlock_1200ms" function-1="block-move" function-2="block-rotate" function-3="block-parry" function-4="block-dodge" id="15000049" level="1" type="Modify-ability-1"/>
+	<record alias="Assassin_Common_AntiPoison" id="15000050" level="1" type="Modify-ability-1"/>
+	<record alias="Assassin_Common_Burrow_Dispel" id="15000051" level="1" type="dispel-type"/>
+	<record alias="Assassin_Common_Hide" attribute-1="은신" attribute-2="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="15000052" level="1" type="hide"/>
+	<record alias="Assassin_common_dispel_all" id="15000053" level="1" type="dispel-attribute"/>
+	<record alias="Assassin_common_dispel_all2" id="15000054" level="1" type="dispel-attribute"/>
+	<record alias="Assassin_Common_Tumbling_Dispel" id="15001000" level="1" type="dispel-type"/>
+	<record alias="Assassin_Common_MoveBlock_Dispel" id="15001001" level="1" type="dispel-type"/>
+	<record alias="Assassin_Disturb_Hide_Lv1_Stance" id="15001011" level="1" type="stance"/>
+	<record alias="Assassin_Disturb_Hide_Lv1_Passive" attribute-1="은신" id="15001012" level="1" type="hide"/>
+	<record alias="Assassin3_Common_SwordGage_Charge1" attribute-1="치유" id="25999000" level="1" type="sp-heal"/>
+	<record alias="Assassin3_Common_SwordGage_Charge2" attribute-1="치유" id="25999001" level="1" type="sp-heal"/>
+	<record alias="Assassin3_Common_SwordGage_Charge3" attribute-1="치유" id="25999002" level="1" type="sp-heal"/>
+	<record alias="Assassin3_Common_SwordGage_Charge4" attribute-1="치유" id="25999003" level="1" type="sp-heal"/>
+	<record alias="Assassin3_Common_SwordGage_Charge5" attribute-1="치유" id="25999004" level="1" type="sp-heal"/>
+	<record alias="Assassin3_Common_SwordGage_Charge1_Signal" attribute-1="치유" id="25999005" level="1" type="sp-heal"/>
+	<record alias="Assassin3_Common_SwordGage_Charge2_Signal" attribute-1="치유" id="25999006" level="1" type="sp-heal"/>
+	<record alias="Assassin3_Common_SwordGage_Charge3_Signal" attribute-1="치유" id="25999007" level="1" type="sp-heal"/>
+	<record alias="Assassin3_Common_SwordGage_Charge4_Signal" attribute-1="치유" id="25999008" level="1" type="sp-heal"/>
+	<record alias="Assassin3_Common_SwordGage_Charge5_Signal" attribute-1="치유" id="25999009" level="1" type="sp-heal"/>
+	<record alias="Assassin3_Common_SwordGage_Charge6" attribute-1="치유" id="25044018" level="1" type="sp-heal"/>
+	<record alias="Assassin3_Common_SwordGage_Charge7" attribute-1="치유" id="25044019" level="1" type="sp-heal"/>
+	<record alias="Assassin3_Common_Reveal_Stance" id="25999010" level="1" type="stance"/>
+	<record alias="Assassin3_Common_Reveal_Reveal" id="25999011" level="1" type="dispel-attribute"/>
+	<record alias="Assassin3_Common_Reveal_Passive" id="25999012" level="1" type="put-in-sword"/>
+	<record alias="Assassin3_Common_rupture" id="25999013" level="1" type="rupture"/>
+	<record alias="Assassin3_targetPoison_Flag2" attribute-1="맹독" attribute-2="독나방" id="25999014" level="1" type="Modify-Ability-24"/>
+	<record alias="Assassin3_targetPoison_Flag" attribute-1="맹독" id="25999015" level="1" type="Modify-Ability-23"/>
+	<record alias="Assassin3_Poison_Lv1" attribute-1="맹독" id="25999016" level="1" type="poison"/>
+	<record alias="Assassin3_Poison_Lv1_Probability" attribute-1="맹독" id="25999090" level="1" type="poison"/>
+	<record alias="Assassin3_Common_MoveBlock_1000ms" function-1="block-move" function-2="block-rotate" function-3="block-parry" function-4="block-dodge" id="25999017" level="1" type="Modify-Ability-1"/>
+	<record alias="Assassin3_Common_PoisonFlag1_Dispel" id="25999018" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Common_PoisonFlag2_Dispel" id="25999019" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Common_spiderweb_dispel" id="25999020" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Common_airdetach" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="25999021" level="1" type="Modify-Ability-1"/>
+	<record alias="Assassin3_Common_applied_poison_dispel" id="25999022" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Common_poison_dispel" id="25999023" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Hide_PassiveEffect" function-1="block-parry" id="25999024" level="1" type="Modify-Ability-25"/>
+	<record alias="Assassin3_Common_dispelStun" id="25999025" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Common_dispelKneel" id="25999026" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Common_dispelDown" id="25999027" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Common_dispelSwoon" id="25999028" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Common_detect-hiding" id="25999029" level="1" type="detect-hiding"/>
+	<record alias="Assassin3_common_burrow-scan" id="25999030" level="1" type="burrow-scan"/>
+	<record alias="Assassin3_Disturb_Hide_check" attribute-1="은신" attribute-2="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="25999031" level="1" type="burrow"/>
+	<record alias="Assassin3_spiderweb_airdetach" attribute-1="행동불가" attribute-2="공중" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="25999032" level="1" type="Modify-Ability-67"/>
+	<record alias="Assassin3_Common_MoveDispel" id="25999033" level="1" type="dispel-attribute"/>
+	<record alias="Assassin3_Common_StunDispel" id="25999034" level="1" type="dispel-attribute"/>
+	<record alias="Assassin3_Common_MoveBlock_700ms" function-1="block-move" function-2="block-rotate" function-3="block-parry" function-4="block-dodge" id="25999035" level="1" type="Modify-Ability-1"/>
+	<record alias="Assassin3_Common_downtoswoon" function-1="block-move" function-2="block-rotate" id="25999036" level="1" type="Modify-Ability-6"/>
+	<record alias="Assassin3_Common_castcancel" id="25999037" level="1" type="cast-cancel"/>
+	<record alias="Assassin3_CommonairDown" attribute-1="다운" attribute-2="도망" attribute-3="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="25999038" level="1" type="down"/>
+	<record alias="Assassin3_Common_MoveBlock_300ms" function-1="block-rotate" function-2="block-move" function-3="block-parry" function-4="block-dodge" id="25999039" level="1" type="Modify-Ability-1"/>
+	<record alias="Assassin3_Common_MoveBlock_800ms" function-1="block-rotate" function-2="block-move" function-3="block-parry" function-4="block-dodge" id="25999040" level="1" type="Modify-Ability-1"/>
+	<record alias="Assassin3_Common_Dispel_Midair1" id="25999041" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Common_Dispel_Down" id="25999042" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Common_Dispel_Midair3" id="25999043" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Common_MoveBlock_1400ms" function-1="block-move" function-2="block-rotate" function-3="block-parry" function-4="block-dodge" id="25999044" level="1" type="Modify-ability-1"/>
+	<record alias="Assassin3_Common_Poison_Explosion" id="25999045" level="1" type="poison-explosion"/>
+	<record alias="Assassin3_Common_Dispel_air" id="25999046" level="1" type="dispel-attribute"/>
+	<record alias="Assassin3_Common_MoveBlock_1200ms" function-1="block-move" function-2="block-rotate" function-3="block-parry" function-4="block-dodge" id="25999047" level="1" type="Modify-ability-1"/>
+	<record alias="Assassin3_Common_AntiPoison" id="25999048" level="1" type="Modify-ability-1"/>
+	<record alias="Assassin3_Common_Burrow_Dispel" id="25999049" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Common_Hide" attribute-1="은신" id="25999050" level="1" type="hide"/>
+	<record alias="Assassin3_Common_Dispel_All" id="25999051" level="1" type="dispel-attribute"/>
+	<record alias="Assassin3_Common_Dispel_All2" id="25999052" level="1" type="dispel-attribute"/>
+	<record alias="Assassin3_Common_Dispel_All3" id="25999053" level="1" type="dispel-attribute"/>
+	<record alias="Assassin3_Common_Tumbling_Dispel" id="25999054" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Common_MoveBlock_Dispel" id="25999055" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Common_Hide_Stance" id="25999056" level="1" type="stance"/>
+	<record alias="Assassin3_Common_Hide_Passive" attribute-1="은신" id="25999057" level="1" type="hide"/>
+	<record alias="Assassin3_Disturb_Hide_Lv1_BindingSkillStep" id="25999058" level="1" type="binding-skill-step"/>
+	<record alias="Assassin3_Disturb_Hide_Lv1_Stun" attribute-1="기절" attribute-2="행동불가" function-1="block-skill" function-2="block-force-skill" id="25999059" level="1" type="stun"/>
+	<record alias="Assassin3_Disturb_Hide_Lv1_Dodge" id="25999060" level="1" type="impregnability"/>
+	<record alias="Assassin3_Disturb_Hide_Lv1_Passive2" attribute-1="은신" id="25999061" level="1" type="hide"/>
+	<record alias="Assassin3_Disturb_Hide_Lv1_Passive3" attribute-1="은신" id="25999062" level="1" type="hide"/>
+	<record alias="Assassin3_Common_Bleeding" id="25999063" level="1" type="interval-melee-physical-damage"/>
+	<record alias="Assassin3_Common_Re_Cool_Shadowslash" id="25999064" level="1" type="modify-recycle-time"/>
+	<record alias="Assassin3_Common_Re_Cool_HideEscape" id="25999065" level="1" type="modify-recycle-time"/>
+	<record alias="Assassin3_Common_Re_Cool_ShadowDance" id="25999066" level="1" type="modify-recycle-time"/>
+	<record alias="Assassin3_Common_Re_Cool_ShadowDance2" id="25999067" level="1" type="modify-recycle-time"/>
+	<record alias="Assassin3_Common_Re_Cool_SpineStab" id="25999068" level="1" type="modify-recycle-time"/>
+	<record alias="Assassin3_Common_Hp_heal_1p" id="25999069" level="1" type="hp-heal"/>
+	<record alias="Assassin3_Common_Hp_heal_2p" id="25999070" level="1" type="hp-heal"/>
+	<record alias="Assassin3_Common_Hp_heal_5p" id="25999071" level="1" type="hp-heal"/>
+	<record alias="Assassin3_Common_Additional_Hp_5p" id="25999072" level="1" type="additional-hp"/>
+	<record alias="Assassin3_Common_SwordGage_Charge10p_Signal" attribute-1="치유" id="25999073" level="1" type="sp-heal"/>
+	<record alias="Assassin3_Common_SwordGage_Charge50p_Signal" attribute-1="치유" id="25999074" level="1" type="sp-heal"/>
+	<record alias="Assassin3_Common_ShadowSlow_6s" attribute-1="감속" id="25999075" level="1" type="Modify-Ability-32"/>
+	<record alias="Assassin3_Common_ShadowSlow_9s" attribute-1="감속" id="25999076" level="1" type="Modify-Ability-32"/>
+	<record alias="Assassin3_Common_ShadowSlow_12s" attribute-1="감속" id="25999077" level="1" type="Modify-Ability-32"/>
+	<record alias="Assassin3_Common_SPDamage_10p" id="25999078" level="1" type="sp-damage"/>
+	<record alias="Assassin3_Common_Critical_Flag" id="25999079" level="1" type="Modify-Ability-184"/>
+	<record alias="Assassin3_Common_Critical_FlagDispel" id="25999080" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Common_MoveBlock_500ms" function-1="block-rotate" function-2="block-move" function-3="block-parry" function-4="block-dodge" id="25999081" level="1" type="Modify-Ability-1"/>
+	<record alias="Assassin3_Disturb_MistSlash_Lv1_Damage" id="25000000" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Disturb_MistSlash_Lv1_Damage_Add" id="25000001" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Disturb_MistSlash_Lv12_Damage" id="25000002" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_MistSlash_Lv12_Damage_Add" id="25000003" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_DewSlash_Lv1_Damage" id="25000004" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_DewSlash_Lv1_Damage_Add" id="25000005" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_DewSlash_Lv12_Damage" id="25000006" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_DewSlash_Lv12_Damage_Add" id="25000007" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_MoonlightSlash_Lv1_Damage" id="25000008" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_MoonlightSlash_Lv1_Damage_Add" id="25000009" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_MoonlightSlash_Lv12_Damage" id="25000010" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_MoonlightSlash_Lv12_Damage_Add" id="25000011" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_MistSlash_Lv2_MRT28" id="25000012" level="1" type="modify-recycle-time"/>
+	<record alias="Assassin3_Disturb_HeartStab_Lv1_Damage" id="25003000" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_HeartStab_Lv1_Damage_Add" id="25003001" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_HeartStab_Lv1_Damage_lightning" id="25003002" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_HeartStab_Lv1_Damage_lightning_Add" id="25003003" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_HeartBomb_Lv1_Damage" id="25003004" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_HeartBomb_Lv1_Damage_Add" id="25003005" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_HeartBomb_Lv1_Slow" attribute-1="감속" id="25003006" level="1" type="Modify-Ability-23"/>
+	<record alias="Assassin3_Disturb_HeartStab_LegendItemSkill_Lv1_Damage" id="25003024" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_HeartStab_LegendItemSkill_Hide_Lv1_Damage" id="25003025" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_HeartStab_LegendItemSkill_Lv1_Damage_Add" id="25003027" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_HeartStab_LegendItemSkill_Hide_Lv1_Damage_Add" id="25003028" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_SoulMask_HeartStab_Lv1_Damage" id="25003030" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_SoulMask_HeartStab_Lv1_Damage_Add" id="25003031" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Hide_SoulMask_HeartStab_Lv1_Damage" id="25003032" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Hide_SoulMask_HeartStab_Lv1_Damage_Add" id="25003033" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_HeartBomb_Lv2_Damage" id="25003034" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_HeartBomb_Lv2_Damage_Add" id="25003035" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_LightningSplit_Lv1_Damage" id="25050000" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Hide_LightningSlash_Lv1_Flag" id="25050001" level="1" type="Modify-Ability-187"/>
+	<record alias="Assassin3_Hide_LightningSlash_Lv1_Flag_Dispel" id="25050002" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Disturb_WoodBlock_Counter_detection" function-1="block-parry" function-2="block-dodge" id="25005000" level="1" type="defence"/>
+	<record alias="Assassin3_Disturb_WoodBlock_Counter_Lv1_Camera" id="25005001" level="1" type="Modify-Ability-155"/>
+	<record alias="Assassin3_Disturb_WoodBlock_Counter_Lv1_DOT_Heal" id="25005002" level="1" type="interval-hp-heal"/>
+	<record alias="Assassin3_Disturb_WoodBlock_Counter_Lv1_Immune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="25005003" level="1" type="immune-debuff"/>
+	<record alias="Assassin_Disturb_WoodBlock_Defend_Lv1_Immune" id="25005004" level="1" type="Modify-Ability-150"/>
+	<record alias="Assassin_Disturb_WoodBlock_Defend_Lv1_CastFlag" id="25005005" level="1" type="Modify-Ability-230"/>
+	<record alias="Assassin3_Disturb_WoodBlock_Lv1_CounterKneel" id="25005006" level="1" type="Modify-Ability-67"/>
+	<record alias="Assassin3_Disturb_WoodBlock_Lv1_Kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-dodge" function-6="block-bounce" function-7="block-parry" id="25005007" level="1" type="Kneel"/>
+	<record alias="Assassin3_Disturb_WoodBlock_Lv1_SPDamage_40p" id="25005008" level="1" type="sp-damage"/>
+	<record alias="Assassin3_Disturb_WoodBlock_Lv1_Flash" id="25005009" level="1" type="flash"/>
+	<record alias="Assassin_Disturb_WoodBlock_Defend_Lv1" attribute-1="퀘스트-4" attribute-2="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="25005010" level="1" type="Modify-Ability-80"/>
+	<record alias="Assassin_Disturb_WoodBlock_Defend_Lv2" attribute-1="퀘스트-4" attribute-2="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="25005011" level="1" type="Modify-Ability-80"/>
+	<record alias="Assassin_Disturb_WoodBlock_Defend_Lv3" attribute-1="퀘스트-4" attribute-2="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="25005012" level="1" type="Modify-Ability-80"/>
+	<record alias="Assassin_Disturb_WoodBlock_Defend_Hide_Exhaustion" attribute-1="은신" id="25005013" level="1" type="hide"/>
+	<record alias="Assassin_Disturb_WoodBlock_Defend_Hide_Friend" attribute-1="은신" id="25005014" level="1" type="hide"/>
+	<record alias="Assassin_Disturb_WoodBlock_Defend_PartyImmune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="25005015" level="1" type="Modify-Ability-122"/>
+	<record alias="Assassin_Disturb_WoodBlock_Defend_Hide_Assassin" attribute-1="은신" id="25005016" level="1" type="hide"/>
+	<record alias="Assassin_Immune_Physical_Abnormal_100ms" attribute-1="중첩불가2" function-1="block-parry" function-2="block-dodge" id="25005017" level="1" type="Modify-Ability-9"/>
+	<record alias="Assassin3_Disturb_WoodBlock_Lv1_IRG20" id="25005018" level="1" type="initialize-recycle-group"/>
+	<record alias="Assassin_Disturb_WoodBlock_Defend_Lv1_Immune_1Sec" id="25005019" level="1" type="Modify-Ability-150"/>
+	<record alias="Assassin3_Disturb_WoodBlock_Counter_Lv1_Immune_1Sec" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="25005020" level="1" type="immune-debuff"/>
+	<record alias="Assassin3_Disturb_WoodBlock_Counter_Lv22_DOT_Heal" id="25005021" level="1" type="item-interval-hp-heal-2"/>
+	<record alias="Assassin3_Hide_Mine_Lv1_Icon" id="25006000" level="1" type="Modify-Ability-22"/>
+	<record alias="Assassin3_Hide_Mine_Lv1_Dispel" id="25006001" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Hide_Mine_Lv1_SpeedDown" attribute-1="감속" id="25006002" level="1" type="Modify-Ability-32"/>
+	<record alias="Assassin3_Hide_Mine_Lv1_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="25006003" level="1" type="down"/>
+	<record alias="Assassin3_Hide_Mine_Lv1_Down_NoDamage" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="25006004" level="1" type="down"/>
+	<record alias="Assassin3_Hide_ThrowMine_Lv13_Damage" id="25006005" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Hide_ThrowMine_Lv13_Damage_Add" id="25006006" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Hide_IceMine_Lv12_fastfreezing_Shadow" attribute-1="행동불가" attribute-2="얼음" attribute-3="얼음감옥" attribute-4="클래스-17" function-1="immune-damage" function-2="block-move" function-3="block-rotate" function-4="block-skill" function-5="immune-debuff" id="25006007" level="1" type="fast-freezing"/>
+	<record alias="Assassin3_Hide_Mine_Lv1_DashBlock" attribute-1="대시불가" function-1="block-hyper" id="25006008" level="1" type="dash-block"/>
+	<record alias="Assassin3_Hide_Mine_Lv2_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="25006009" level="1" type="down"/>
+	<record alias="Assassin3_Hide_ThrowMine_Lv23_Damage" id="25006010" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Hide_ThrowMine_Lv23_Damage_Add" id="25006011" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_ShadowSlash_Lv1_Damage" id="25007000" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_ShadowSlash_Lv1_Damage_Add" id="25007001" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_ShadowSlash_Lv1_IRC11" id="25007002" level="1" type="initialize-recycle-group"/>
+	<record alias="Assassin3_Disturb_ShadowSlash_Lv1_SpFull" attribute-1="치유" id="25007003" level="1" type="sp-heal"/>
+	<record alias="Assassin3_Disturb_ShadowSlash_Lv12_Damage" id="25007004" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_ShadowSlash_Lv12_DashBlock" attribute-1="대시불가" function-1="block-hyper" id="25007005" level="1" type="dash-block"/>
+	<record alias="Assassin3_Disturb_ShadowSlash_Lv12_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-dodge" function-6="block-bounce" function-7="block-parry" id="25007006" level="1" type="down"/>
+	<record alias="Assassin3_Disturb_ShadowSlash_Lv13_Damage" id="25007007" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_ShadowSlash_Lv2_Damage" id="25007008" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_ShadowSlash_Lv2_MRT28" id="25007009" level="1" type="modify-recycle-time"/>
+	<record alias="Assassin3_Disturb_ShadowSlash_Lv1_Flag" id="25007010" level="1" type="Modify-Ability-115"/>
+	<record alias="Assassin3_Disturb_ShadowSlash_Lv1_FlagDispel" id="25007011" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Disturb_Dash_Lv1_BuffDodge" id="25008000" level="1" type="Modify-ability-33"/>
+	<record alias="Assassin3_Disturb_Dash_Lv1_BuffPerfectDodge" id="25008001" level="1" type="Modify-ability-127"/>
+	<record alias="Assassin3_Disturb_Dash_Hate_Lv1" id="25008002" level="1" type="desire-increase"/>
+	<record alias="Assassin3_Disturb_Dash_Lv1_Damage" id="25008003" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_ShadowDance_Lv1_Damage" id="25009000" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_ShadowDance_Lv1_Drain" id="25009001" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Disturb_ShadowDance_Lv1_Immune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="25009002" level="1" type="immune-debuff"/>
+	<record alias="Assassin3_Disturb_ShadowDance_Lv12_Damage" id="25009003" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_ShadowDance_Lv12_Stun_3Sec" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="25009004" level="1" type="stun"/>
+	<record alias="Assassin3_Disturb_ShadowDance_Lv1_Immune_Add" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="25009005" level="1" type="immune-debuff"/>
+	<record alias="Assassin3_Disturb_ShadowDance_Lv12_Stun_2Sec" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="25009006" level="1" type="stun"/>
+	<record alias="Assassin3_Disturb_VanishingStep_Lv1_Damage" id="25199000" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_VanishingStep_Lv1_Tumbling" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" function-3="block-parry" function-4="block-dodge" id="25199001" level="1" type="tumbling"/>
+	<record alias="Assassin3_Disturb_VanishingStep_Lv1_Moveblock" attribute-1="행동불가" function-1="block-parry" function-2="block-dodge" id="25199002" level="1" type="stagger"/>
+	<record alias="Assassin3_Disturb_VanishingStep_Lv1_Caster_Moveblock" function-1="block-move" id="25199003" level="1" type="Modify-Ability-1"/>
+	<record alias="Assassin3_Disturb_VanishingStep_Lv1_Dashblock" attribute-1="대시불가" function-1="block-hyper" id="25199004" level="1" type="dash-block"/>
+	<record alias="Assassin3_Disturb_VanishingStep_Lv1_Stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-dodge" function-6="block-bounce" function-7="block-parry" id="25199006" level="1" type="stun"/>
+	<record alias="Assassin3_Assassinate_SpiderWeb_Lv1_Down" attribute-1="행동불가" attribute-2="거미줄" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="25010000" level="1" type="down"/>
+	<record alias="Assassin3_Assassinate_SpiderWeb_Lv1_Midair1" attribute-1="공중" attribute-2="행동불가" attribute-3="거미줄" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="25010001" level="1" type="midair-1"/>
+	<record alias="Assassin3_Assassinate_SpiderWeb_Lv1_Midair2" attribute-1="공중" attribute-2="행동불가" attribute-3="거미줄" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="25010002" level="1" type="midair-2"/>
+	<record alias="Assassin3_Assassinate_SpiderWeb_Lv1_Midair3" attribute-1="공중" attribute-2="행동불가" attribute-3="거미줄" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="25010003" level="1" type="midair-3"/>
+	<record alias="Assassin3_Hide_LowKick_Lv1_Damage" id="25111000" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Hide_LowKick_Lv1_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="25111001" level="1" type="down"/>
+	<record alias="Assassin3_Hide_LowKick_Lv12_Kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="25111002" level="1" type="kneel"/>
+	<record alias="Assassin3_Hide_LowKick_Lv1_DashBlock" attribute-1="대시불가" function-1="block-hyper" id="25111003" level="1" type="dash-block"/>
+	<record alias="Assassin3_Hide_ShadowDrain_IntervalSP" attribute-1="치유" id="25111004" level="1" type="interval-sp-heal"/>
+	<record alias="Assassin3_Disturb_PoisonBreath_DodgeParryblock" function-1="block-parry" function-2="block-dodge" id="25012001" level="1" type="Modify-Ability-28"/>
+	<record alias="Assassin3_Disturb_PoisonBreath_DodgeParryblock2" function-1="block-parry" function-2="block-dodge" id="25012002" level="1" type="Modify-Ability-28"/>
+	<record alias="Assassin3_Disturb_PoisonBreath_Lv1_Damage" attribute-1="맹독" id="25012003" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Disturb_PoisonSpider_Lv1_DOT" id="25012004" level="1" type="interval-range-physical-damage"/>
+	<record alias="Assassin3_Disturb_PoisonSpider_Lv1_Damage" id="25012005" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_PoisonSpider_Lv1_Blockdefence" id="25012006" level="1" type="defence-block"/>
+	<record alias="Assassin3_Disturb_PoisonExplosion_Lv1_Damage" id="25012007" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Disturb_PoisonExplosion_ShadowSlow_6s" attribute-1="감속" id="25012008" level="1" type="Modify-Ability-32"/>
+	<record alias="Assassin3_Disturb_PoisonBreath_Lv1_MCT4" id="25012009" level="1" type="modify-recycle-time"/>
+	<record alias="Assassin3_Disturb_Shunpo_Lv1_Hide" id="25013000" level="1" type="hide"/>
+	<record alias="Assassin3_Disturb_Shunpo_Lv1_Tumbling" function-1="block-parry" function-2="block-dodge" id="25013001" level="1" type="tumbling"/>
+	<record alias="Assassin3_Disturb_Shunpo_Lv1_Immune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" function-3="block-parry" function-4="block-dodge" id="25013002" level="1" type="Modify-Ability-7"/>
+	<record alias="Assassin3_Disturb_Shunpo_Lv1_SpeedUP" id="25013003" level="1" type="Modify-ability-39"/>
+	<record alias="Assassin3_Disturb_Dispel_DispelDashBlock" id="25013004" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Disturb_Dispel_DispelDashBlock2" id="25013005" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Disturb_Dispel_DispelDashBlock3" id="25013006" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Disturb_Shunpo_Lv1_MasterSkill_Tumbling" function-1="block-parry" function-2="block-dodge" id="25013007" level="1" type="tumbling"/>
+	<record alias="Assassin_Disturb_BloodyStep_Lv1_CastFlag_Binding" id="25045001" level="1" type="Modify-ability-144"/>
+	<record alias="Assassin_Disturb_BloodyStep_Lv1_CastFlag_Dispel" id="25045002" level="1" type="dispel-type"/>
+	<record alias="Assassin_Disturb_BloodyStep_Lv1_Damage" id="25045003" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin_Disturb_BloodyStep_Lv1_Damage_Add" id="25045004" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin_Disturb_BloodyStep_Lv1_5Poison_extend" attribute-1="맹독" id="25045005" level="1" type="extend-effect"/>
+	<record alias="Assassin_Disturb_BloodyStep_Lv1_Tumbling" function-1="block-parry" function-2="block-dodge" function-3="block-move" function-4="block-rotate" id="25045006" level="1" type="tumbling"/>
+	<record alias="Assassin3_Disturb_SummonPoint_Lv1_icon" id="25214000" level="1" type="Modify-Ability-19"/>
+	<record alias="Assassin3_Disturb_SummonPoint_Lv1_icon3" id="25214001" level="1" type="Modify-Ability-19"/>
+	<record alias="Assassin3_Hide_SummonPoint_Lv1_DispelIcon" id="25214002" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Hide_SummonPoint_Lv1_Immune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="25214003" level="1" type="immune-debuff"/>
+	<record alias="Assassin3_Hide_SummonPoint_Lv1_Unlink" id="25214004" level="1" type="unlink"/>
+	<record alias="Assassin3_Disturb_SummonPoint_Lv1_Combat" id="25214005" level="1" type="Modify-Ability-1"/>
+	<record alias="Assassin3_Disturb_SummonPoint_Lv1_RtP_Friend" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="25214006" level="1" type="recall-to-position"/>
+	<record alias="Assassin3_Disturb_SummonPoint_Lv1_Help" id="25214007" level="1" type="help-restoration"/>
+	<record alias="Assassin3_Disturb_SummonPoint_Lv12_RtC" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="25214008" level="1" type="recall-to-caster"/>
+	<record alias="Assassin3_Disturb_SummonPoint_Lv12_friend" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="25214009" level="1" type="Modify-Ability-51"/>
+	<record alias="Assassin3_Disturb_SummonPoint_Lv12_Hide" attribute-1="은신" id="25214010" level="1" type="hide"/>
+	<record alias="Assassin3_Disturb_SummonPoint_Lv12_RtC_Immune" id="25214011" level="1" type="Modify-Ability-199"/>
+	<record alias="Assassin3_Disturb_SummonPoint_Lv12_SpeedUP" id="25214012" level="1" type="Modify-ability-39"/>
+	<record alias="Assassin3_Disturb_SummonPoint_Lv12_Hide_3000" attribute-1="은신" id="25214013" level="1" type="hide"/>
+	<record alias="Assassin3_Disturb_RapidCooling_Lv13_PartyBuff" attribute-1="클래스-19" id="25214014" level="3" type="Modify-Ability-236"/>
+	<record alias="Assassin3_Disturb_RapidCooling_Lv13_HpDrain" id="25214015" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Disturb_RapidCooling_Lv13_Charge100p" attribute-1="치유" id="25214016" level="1" type="sp-heal"/>
+	<record alias="Assassin3_Disturb_SummonPoint_Lv12_Immune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="25214017" level="1" type="immune-debuff"/>
+	<record alias="Assassin3_Disturb_RapidCooling_Lv13_IRG26" id="25214018" level="1" type="initialize-recycle-group"/>
+	<record alias="Assassin3_Disturb_RapidCooling_Lv13_Flag" id="25214019" level="1" type="Modify-Ability-154"/>
+	<record alias="Assassin3_Disturb_PoisonShuriken_Lv1_Damage" id="25051000" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_PoisonShuriken_Lv1_Flag" id="25051002" level="1" type="Modify-ability-143"/>
+	<record alias="Assassin3_Disturb_PoisonShuriken_Lv1_Flag_Dispel" id="25051003" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Disturb_Shuriken_Lv1_Damage" id="25016000" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_SmokeScreen_Lv12_Smoke" function-1="block-parry" function-2="block-dodge" id="25016001" level="1" type="Modify-Ability-46"/>
+	<record alias="Assassin3_Disturb_SmokeScreen_Lv12_Smokescreen" id="25016002" level="1" type="smokescreen"/>
+	<record alias="Assassin3_Disturb_SmokeScreen_Lv12_Heal" attribute-1="치유" id="25016003" level="1" type="hp-heal"/>
+	<record alias="Assassin3_Disturb_SmokeScreen_Lv13_Hide" attribute-1="퀘스트-4" attribute-2="은신" id="25016004" level="1" type="hide"/>
+	<record alias="Assassin3_Common_Hide_Passive_10Sec" attribute-1="퀘스트-4" attribute-2="은신" id="25016005" level="1" type="hide"/>
+	<record alias="Assassin3_Disturb_SmokeScreen_Lv13_Immune" attribute-1="퀘스트-4" attribute-2="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="25016006" level="1" type="immune-debuff"/>
+	<record alias="Assassin3_Disturb_SmokeScreen_Lv12_SPHealTransfer" id="25016007" level="1" type="Modify-Ability-241"/>
+	<record alias="Assassin3_Disturb_SmokeScreen_Lv13_Hide_Stance" attribute-1="퀘스트-4" id="25016008" level="1" type="stance"/>
+	<record alias="Assassin3_Disturb_ShadowShuriken_Lv1_Damage" id="25017000" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_ShadowShuriken_Lv1_Flag" id="25017001" level="1" type="Modify-Ability-66"/>
+	<record alias="Assassin3_Disturb_ShadowShuriken_Lv1_DispelFlag" id="25017002" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Disturb_ShadowShuriken_Lv1_Hit_Flag" id="25017003" level="1" type="Modify-Ability-153"/>
+	<record alias="Assassin3_Disturb_ShadowShuriken_Lv1_Hit_Flag_Dispel" id="25017004" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Disturb_ShadowShuriken_Lv1_Slow" attribute-1="감속" id="25017005" level="1" type="Modify-Ability-149"/>
+	<record alias="Assassin3_Disturb_ShadowShuriken_Lv2_Slow" attribute-1="감속" id="25017006" level="1" type="Modify-Ability-149"/>
+	<record alias="Assassin3_Disturb_ShadowStep_Lv1_Moveblock" function-1="block-move" id="25018000" level="1" type="Modify-Ability-1"/>
+	<record alias="Assassin3_Disturb_ShadowStep_Lv1_Damage" id="25018001" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_ShadowStep_Lv1_Kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="25018002" level="1" type="kneel"/>
+	<record alias="Assassin3_Common_Down_Dispel" id="25019000" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Common_Swoon_Dispel" id="25019001" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Disturb_HideEscape_Catch_Lv1_Unlink" id="25019002" level="1" type="unlink"/>
+	<record alias="Assassin3_Disturb_HideEscape_Mount_Lv1_Unlink" id="25019003" level="1" type="unlink"/>
+	<record alias="Assassin3_Disturb_HideEscape_inhalation_NPC_Lv1_Unlink" id="25019004" level="1" type="unlink"/>
+	<record alias="Assassin3_Disturb_HideEscape_inhalation_Lv1_Unlink" id="25019005" level="1" type="unlink"/>
+	<record alias="Assassin3_Disturb_HideEscape_Down_Lv1_Tumbling" attribute-1="클래스-17" function-1="block-skill" function-2="block-dodge" function-3="block-bounce" function-4="block-parry" function-5="immune-debuff" function-6="immune-damage" id="25019006" level="1" type="tumbling"/>
+	<record alias="Assassin3_Disturb_HideEscape_Stun_Lv1_Tumbling" attribute-1="클래스-17" function-1="block-skill" function-2="block-dodge" function-3="block-bounce" function-4="block-parry" function-5="immune-debuff" function-6="immune-damage" id="25019007" level="1" type="tumbling"/>
+	<record alias="Assassin3_Disturb_HideEscape_Lv1_Slow" attribute-1="감속" function-1="block-hyper" id="25019008" level="1" type="Modify-Ability-32"/>
+	<record alias="Assassin3_Disturb_HideEscape_Lv1_Flash" id="25019009" level="1" type="flash"/>
+	<record alias="Assassin3_Disturb_HideEscape_Lv1_Stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="25019010" level="1" type="stagger"/>
+	<record alias="Assassin3_Disturb_HideEscape_Immune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" function-3="block-parry" function-4="block-dodge" id="25019011" level="1" type="Modify-Ability-7"/>
+	<record alias="Assassin3_Disturb_HideEscape_Immune_Ab" id="25019012" level="1" type="Modify-Ability-4"/>
+	<record alias="Assassin3_Disturb_HideEscape_Kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="25019013" level="1" type="kneel"/>
+	<record alias="Assassin3_Disturb_HideEscape_Tumbling" function-1="block-skill" function-2="block-dodge" function-3="block-bounce" function-4="block-parry" id="25019014" level="1" type="tumbling"/>
+	<record alias="Assassin3_Hide_SpineStab_Lv1_Damage" id="25120000" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Hide_SpineStab_Lv1_Stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-dodge" function-6="block-bounce" function-7="block-parry" id="25120001" level="1" type="stun"/>
+	<record alias="Assassin3_Hide_SpineStab_Lv1_Stun_NoDamage" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-dodge" function-6="block-bounce" function-7="block-parry" id="25120002" level="1" type="stun"/>
+	<record alias="Assassin3_Disturb_BackStep_Lv1_Tumbling" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" function-3="block-parry" function-4="block-dodge" id="25022000" level="1" type="tumbling"/>
+	<record alias="Assassin3_Disturb_BackStep_Lv1_Immune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="25022001" level="1" type="Modify-Ability-7"/>
+	<record alias="Assassin3_Disturb_LeafSlash_Lv1_Damage" id="25049000" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_LeafSlash_Lv1_Flag" id="25049001" level="1" type="Modify-ability-142"/>
+	<record alias="Assassin3_Disturb_LeafSlash_Lv1_Flag_Dispel" id="25049002" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Disturb_LeafSlash_Lv1_CooltimeFlag" id="25049003" level="1" type="Modify-Ability-147"/>
+	<record alias="Assassin3_Disturb_LeafSlash_CamBlock_Dodge100p" id="25049004" level="1" type="Modify-Ability-156"/>
+	<record alias="Assassin3_Disturb_LeafDodge_Lv1_Flag" id="25023000" level="1" type="Modify-Ability-146"/>
+	<record alias="Assassin3_Disturb_LeafDodge_Lv1_Flag_Dispel" id="25023001" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Disturb_LeafDodge_Lv1_Moveblock" attribute-1="행동불가" function-1="block-parry" function-2="block-dodge" id="25023002" level="1" type="stagger"/>
+	<record alias="Assassin3_Disturb_LeafDodge_Lv1_Kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="25023003" level="1" type="kneel"/>
+	<record alias="Assassin3_Disturb_LeafDodge_Lv1_Damage" id="25023004" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_LeafDodge_Lv1_CastFlag_Binding" id="25023005" level="1" type="Modify-Ability-146"/>
+	<record alias="Assassin3_Disturb_LeafDodge_Lv1_kneel_NoDamage" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="25023006" level="1" type="kneel"/>
+	<record alias="Assassin3_Disturb_LeafDodge_MoveBlock_500ms" function-1="block-rotate" function-2="block-move" function-3="block-parry" function-4="block-dodge" id="25023007" level="1" type="Modify-Ability-1"/>
+	<record alias="Assassin3_Disturb_SideStep_Lv1_Immune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="25024000" level="1" type="Modify-Ability-7"/>
+	<record alias="Assassin3_Disturb_MoveParry_Lv1_Damage" id="25025000" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_MoveParry_Lv1_Dispel" id="25025001" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Disturb_MoveParry_Lv1_Knockback" attribute-1="넉백" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="25025002" level="1" type="knockback"/>
+	<record alias="Assassin3_Disturb_MoveParry_Lv1_Tumbling" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" function-3="block-parry" function-4="block-dodge" id="25025003" level="1" type="tumbling"/>
+	<record alias="Assassin3_Disturb_MoveParry_Lv1_Defenceblock" id="25025005" level="1" type="defence-block"/>
+	<record alias="Assassin3_Disturb_MoveParry_Lv1_Stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-dodge" function-6="block-bounce" function-7="block-parry" id="25025006" level="1" type="stun"/>
+	<record alias="Assassin3_Disturb_ReplacePosition_Lv1_Change" attribute-1="위치바꾸기" id="25026000" level="1" type="replace-position"/>
+	<record alias="Assassin3_Disturb_ReplacePosition_Lv1_Target" attribute-1="행동불가" attribute-2="위치바꾸기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="25026001" level="1" type="Modify-Ability-53"/>
+	<record alias="Assassin3_Disturb_ReplacePosition_Lv1_Caster" id="25026002" level="1" type="Modify-Ability-1"/>
+	<record alias="Assassin3_Disturb_ReplacePosition_Lv1_Damage" id="25026003" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_ReplacePosition_Lv1_Hate" id="25026004" level="1" type="desire-increase"/>
+	<record alias="Assassin3_Disturb_ReplacePosition_Lv1_Cancel" attribute-1="위치바꾸기" id="25026005" level="1" type="cast-cancel"/>
+	<record alias="Assassin3_Hide_HideKick_Lv1_Damage" id="25127000" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Hide_TimeBomb_Lv1_Bomb" id="25128000" level="1" type="time-bomb"/>
+	<record alias="Assassin3_Hide_TimeBomb_Lv1_5Poison_extend" attribute-1="맹독" id="25128002" level="1" type="extend-effect"/>
+	<record alias="Assassin3_Hide_TimeBomb_Lv1_Bomb_Kneel" id="25128001" level="1" type="Modify-Ability-24"/>
+	<record alias="Assassin3_Hide_TimeBomb_Lv1_Kneel" attribute-1="그로기" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="25128003" level="1" type="kneel"/>
+	<record alias="Assassin3_Hide_TimeBomb_Lv1_Bomb_Dispel" id="25128007" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Hide_TimeBomb_Lv1_Bomb_Dispel2" id="25128008" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Hide_TimeBomb_Lv1_Bomb_Kneel_hid1" id="25128010" level="1" type="Modify-Ability-231"/>
+	<record alias="Assassin3_Disturb_ShadowMove_Counter_Lv1_Stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-dodge" function-6="block-bounce" function-7="block-parry" id="25029000" level="1" type="stun"/>
+	<record alias="Assassin3_Disturb_ShadowMove_Down" attribute-1="클래스-18" function-1="block-move" function-2="block-rotate" function-3="block-jump" id="25029001" level="1" type="down"/>
+	<record alias="Assassin3_Disturb_ShadowMove_Counter_detection" id="25029002" level="1" type="defence"/>
+	<record alias="Assassin3_Disturb_Down_BackStep_Lv1_Tumbling" attribute-1="클래스-17" function-1="block-dodge" function-2="block-bounce" function-3="block-parry" function-4="immune-debuff" function-5="immune-damage" id="25030000" level="1" type="tumbling"/>
+	<record alias="Assassin3_Disturb_ShurikenBurst_Lv1_Damage" id="25330000" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_ShurikenBurst_Lv1_Speed" attribute-1="감속" id="25330001" level="1" type="Modify-Ability-32"/>
+	<record alias="Assassin3_Disturb_ShurikenBurst_Lv1_Dispel" id="25330002" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Disturb_ShurikenBurst_Lv1_Flag" id="25330003" level="1" type="Modify-Ability-6"/>
+	<record alias="Assassin3_Disturb_ShurikenBurst_Lv1_DownAgain" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="25330004" level="1" type="down"/>
+	<record alias="Assassin3_Hide_MidAir_Lv1_Air" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="25031001" level="1" type="midair-1"/>
+	<record alias="Assassin3_Disturb_Airkick_Lv1_Midair" attribute-1="공중" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="25032000" level="1" type="midair-3"/>
+	<record alias="Assassin3_Disturb_Airkick_Lv1_Damage" id="25032001" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Assassinate_ThunderDrop_Lv1_anim" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="25033000" level="1" type="Modify-Ability-27"/>
+	<record alias="Assassin3_Assassinate_ThunderDrop_Lv1_Down2" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="25033001" level="1" type="down"/>
+	<record alias="Assassin3_Assassinate_ThunderDrop_Lv1_Tumbling" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="25033002" level="1" type="tumbling"/>
+	<record alias="Assassin3_Assassinate_ThunderDrop_Lv1_Midair" attribute-1="공중" attribute-2="행동불가" id="25033003" level="1" type="Modify-Ability-208"/>
+	<record alias="Assassin3_Assassinate_ThunderDrop_Lv1_Midair_Dispel" id="25033004" level="1" type="dispel-type"/>
+	<record alias="Assassin3_ThunderDrop_MoveBlock_1500ms" attribute-1="공중" function-1="block-move" function-2="block-rotate" function-3="block-rotate" id="25033005" level="1" type="Modify-ability-1"/>
+	<record alias="Assassin3_Assassinate_Decapitation_Lv1_DamageDrain" id="25034000" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Assassinate_Decapitation_Lv1_DispelStun" id="25034001" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Assassinate_Decapitation_Lv1_Dispel" id="25034002" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Assassinate_Decapitation_Lv1_Stun" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-parry" function-6="block-bounce" id="25034004" level="1" type="modify-ability-54"/>
+	<record alias="Assassin3_Assassinate_Decapitation_Lv1_Tumbling" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" function-3="block-parry" function-4="block-dodge" id="25034005" level="1" type="tumbling"/>
+	<record alias="Assassin3_Assassinate_Decapitation_Lv1_Kneel" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="25034006" level="1" type="Modify-Ability-67"/>
+	<record alias="Assassin3_Assassinate_Decapitation_Lv1_DamageDrain_Big" id="25034008" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Assassinate_Decapitation_Lv1_DispelStun_Big" id="25034009" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Assassinate_Decapitation_Lv1_Dispel_Big" id="25034010" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Assassinate_Decapitation_Lv1_Stun_Big" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-parry" function-6="block-bounce" id="25034011" level="1" type="modify-ability-54"/>
+	<record alias="Assassin3_Assassinate_Decapitation_Lv1_Tumbling_Big" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" function-3="block-parry" function-4="block-dodge" id="25034012" level="1" type="tumbling"/>
+	<record alias="Assassin3_Assassinate_Decapitation_Lv1_Kneel_Big" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="25034013" level="1" type="Modify-Ability-67"/>
+	<record alias="Assassin3_Disturb_DarkSlash_Lv1_Flag" id="25034050" level="1" type="Modify-Ability-145"/>
+	<record alias="Assassin3_Disturb_DarkSlash_Lv1_Flag_Dispel" id="25034051" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Hide_LightningSlash_Lv1_Damage" id="25034015" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Hide_LightningSlash_Lv1_Damage_Add" id="25034017" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Disturb_DarkSlash_Lv1_Damage" id="25047000" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Disturb_DarkSlash_Lv1_Damage_p5" id="25047001" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Disturb_DarkSlash_Lv1_Damage_Ab" id="25047002" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Disturb_DarkSlash_Lv1_Damage_Ab_p5" id="25047003" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Hide_LightningSlash_Lv2_Damage" id="25034041" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Hide_LightningSlash_Lv2_Damage_Add" id="25034043" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Hide_LightningDagger_RecycleTime_3s" id="25034018" level="1" type="modify-recycle-time"/>
+	<record alias="Assassin3_Hide_LightningDagger_RecycleTime_6s" id="25034019" level="1" type="modify-recycle-time"/>
+	<record alias="Assassin3_Disturb_DarkSlash_Lv2_Damage" id="25047010" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Disturb_DarkSlash_Lv2_Damage_p5" id="25047011" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Disturb_DarkSlash_Lv2_Damage_Ab" id="25047012" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Disturb_DarkSlash_Lv2_Damage_Ab_p5" id="25047013" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Disturb_SoulMask_LightningSlash_Lv1_Damage" id="25047004" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Disturb_SoulMask_LightningSlash_Lv13_Damage" id="25047005" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Disturb_SoulMask_LightningSlash_Damage_Abnormal" id="25047006" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Disturb_SoulMask_LightningSlash_Damage_Abnormal_Poison5" id="25047007" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Disturb_SoulMask_LightningSlash_Lv2_Damage" id="25047014" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Disturb_SoulMask_LightningSlash_Lv2_Damage_Add" id="25047015" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Disturb_SoulMask_LightningSlash_Lv2_Damage_Abnormal" id="25047016" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Disturb_SoulMask_LightningSlash_Lv2_Damage_Abnormal_Poison5" id="25047017" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Hide_SoulMask_LightningStab_Lv31_Damage" id="25034030" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Hide_SoulMask_LightningStab_Lv31_Damage_Add1" id="25034031" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Hide_SoulMask_LightningStab_Lv31_Damage_Add2" id="25034032" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Hide_SoulMask_LightningStab_Lv31_Damage_Add3" id="25034033" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Hide_SoulMask_LightningStab_Lv32_Damage" id="25034044" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Hide_SoulMask_LightningStab_Lv32_Damage_Add1" id="25034045" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Hide_SoulMask_LightningStab_Lv32_Damage_Add2" id="25034046" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Hide_SoulMask_LightningStab_Lv32_Damage_Add3" id="25034047" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Disturb_SoulMask_LightningSlash_Flag" id="25034020" level="1" type="Modify-Ability-230"/>
+	<record alias="Assassin3_Disturb_SoulMask_LightningSlash_Flag_Dispel" id="25034021" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Disturb_SoulMask_LightningStab_Flag" id="25034022" level="1" type="Modify-Ability-116"/>
+	<record alias="Assassin3_Disturb_SoulMask_LightningStab_Flag_Dispel" id="25034023" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Disturb_String_Lv1_Moveblock" attribute-1="은사" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="25037000" level="1" type="Modify-Ability-40"/>
+	<record alias="Assassin3_Disturb_String_Lv1_CasterFlag" id="25037001" level="1" type="Modify-Ability-40"/>
+	<record alias="Assassin3_Disturb_String_Lv1_CasterFlag2" id="25037002" level="1" type="Modify-Ability-15"/>
+	<record alias="Assassin3_Disturb_String_Lv1_SimFinish" id="25037003" level="1" type="return-sim-skill"/>
+	<record alias="Assassin3_Disturb_String_Lv1_DispelAttr" id="25037004" level="1" type="dispel-attribute"/>
+	<record alias="Assassin3_Disturb_String_Lv1_Dispel" id="25037006" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Disturb_StringPlay_Lv1_Down" attribute-1="다운" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="25038000" level="1" type="down"/>
+	<record alias="Assassin3_Disturb_StringPull_Lv1_Damage" id="25039000" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_StringPull_Lv1_Pull" attribute-1="행동불가" attribute-2="위치바꾸기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" function-6="block-bounce" id="25039001" level="1" type="recall-to-caster"/>
+	<record alias="Assassin3_Disturb_StringPull_Lv1_kneel" attribute-1="행동불가" attribute-2="그로기" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="25039002" level="1" type="kneel"/>
+	<record alias="Assassin3_Disturb_StringLightning_Lv1_Damage" id="25040000" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_StringLightning_Lv1_Slow" attribute-1="감속" function-1="block-hyper" id="25040001" level="1" type="Modify-Ability-51"/>
+	<record alias="Assassin3_Disturb_ShadowPenetration_Lv1_Damage" id="25041000" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Hide_LightningDagger_Lv1_Stun" attribute-1="기절" attribute-2="행동불가" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-force-skill" function-5="block-dodge" function-6="block-bounce" function-7="block-parry" id="25142000" level="1" type="stun"/>
+	<record alias="Assassin3_Hide_LightningDagger_Lv1_DamageSP" id="25142001" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Assassin3_Hide_LightningDagger_Lv12_Damage" id="25142002" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Hide_LightningDagger_Lv1_DamageSP_Add" id="25142003" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Assassin3_Hide_LightningDagger_Lv12_Damage_Add" id="25142004" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Hide_LightningDagger_Lv22_Damage" id="25142005" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Hide_LightningDagger_Lv22_Damage_Add" id="25142006" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Hide_LightningDagger_Lv22_Damage_Add2" id="25142007" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Hide_LightningDagger_IntervalSP" attribute-1="치유" id="25142008" level="1" type="interval-sp-heal"/>
+	<record alias="Assassin3_Hide_LightningDagger_Lv22_Damage2" id="25142009" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Hide_LightningDagger_Lv22_Damage2_Add" id="25142010" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Hide_LightningDagger_Lv22_Damage2_Add2" id="25142011" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin3_Disturb_Link_Attack_Lv1_Damage" id="25043000" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_Link_Escape_Immune" attribute-1="클래스-17" function-1="immune-debuff" function-2="immune-damage" function-3="block-parry" function-4="block-dodge" id="25044000" level="1" type="Modify-Ability-4"/>
+	<record alias="Assassin3_Disturb_Link_Escape_Catch_Lv1_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="25044001" level="1" type="Modify-Ability-30"/>
+	<record alias="Assassin3_Disturb_Link_Escape_Catch_Lv1_damage1" id="25044002" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_Link_Escape_Catch_Lv1_damage2" id="25044003" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_Link_Escape_inhalation_Lv1_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="25044004" level="1" type="Modify-Ability-30"/>
+	<record alias="Assassin3_Disturb_Link_Escape_inhalation_Lv1_damage1" id="25044005" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_Link_Escape_inhalation_Lv1_damage2" id="25044006" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_Link_Escape_Mount_Lv1_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="25044007" level="1" type="Modify-Ability-30"/>
+	<record alias="Assassin3_Disturb_Link_Escape_Mount_Lv1_damage1" id="25044008" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_Link_Escape_Mount_Lv1_damage2" id="25044009" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_Link_Escape_inhalation_NPC_Lv1_stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-parry" function-5="block-dodge" id="25044010" level="1" type="Modify-Ability-30"/>
+	<record alias="Assassin3_Disturb_Link_Escape_inhalation_NPC_Lv1_damage1" id="25044011" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_Link_Escape_inhalation_NPC_Lv1_damage2" id="25044012" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_Link_Escape_inhalation_Lv1_unlink" id="25044013" level="1" type="unlink"/>
+	<record alias="Assassin3_Disturb_Link_Escape_Catch_Lv1_unlink" id="25044014" level="1" type="unlink"/>
+	<record alias="Assassin3_Disturb_Link_Escape_Mount_Lv1_unlink" id="25044015" level="1" type="unlink"/>
+	<record alias="Assassin3_Disturb_Link_Escape_inhalation_NPC_Lv1_unlink" id="25044016" level="1" type="unlink"/>
+	<record alias="Assassin3_Disturb_PoisonHeartStab_Lv1_Flag" id="25052000" level="1" type="Modify-Ability-149"/>
+	<record alias="Assassin3_Disturb_PoisonHeartStab_Lv1_Flag_Dispel" id="25052001" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Disturb_PoisonHeartStab_Lv1_Damage" id="25052002" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_SadowDash_Lv1_Damage" id="25470000" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Hide_SadowDash_Lv1_Damage" id="25470001" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Disturb_SadowDash_Lv1_Buff" id="25470002" level="1" type="Modify-Ability-13"/>
+	<record alias="Assassin3_Disturb_DarkStem_Lv1_Damage" id="25473000" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Hide_LightningStem_Lv1_Damage" id="25474000" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_MasterSkill_Lv1_Damage" id="25480000" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_Common_Hide_Passive_15Sec" attribute-1="은신" id="25480001" level="1" type="hide"/>
+	<record alias="Assassin3_Disturb_MasterSkill_Lv1_immune" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="25480002" level="1" type="immune-debuff"/>
+	<record alias="Assassin3_Disturb_MasterSkill_Lv1_Flag" id="25480004" level="1" type="Modify-Ability-163"/>
+	<record alias="Assassin3_Disturb_MasterSkill_Lv1_Flag_Dispel" id="25480005" level="1" type="dispel-type"/>
+	<record alias="Assassin3_Disturb_MasterSkill_Lv1_Recast_Flag" id="25480008" level="1" type="Modify-Ability-174"/>
+	<record alias="Assassin3_Disturb_MasterSkill_Lv1_Recast_Flag_Dispel" id="25480009" level="1" type="dispel-type"/>
+	<record alias="Assassin3_MasterSkill_Lv1_Damage_Add" id="25480010" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_MasterSkill_Lv2_Damage" id="25480011" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin3_MasterSkill_Lv2_Damage_Add" id="25480012" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill_Var1_Flag_X" id="25055000" level="1" type="Modify-ability-124"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill_Var1_Flag_Y" id="25055001" level="1" type="Modify-ability-157"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill_Var1_Flag_X_Stack" id="25055002" level="1" type="Modify-ability-124"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill_Var1_Flag_Y_Stack" id="25055003" level="1" type="Modify-ability-157"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill_Var1_Flag_X_Trans" id="25055004" level="2" type="Modify-ability-124"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill_Var1_Flag_Y_Trans" id="25055005" level="2" type="Modify-ability-157"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill_Var1_Flag_X_Dispel" id="25055006" level="1" type="dispel-type"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill_Var1_Flag_Y_Dispel" id="25055007" level="1" type="dispel-type"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill_Var1_Dmg1" id="25055008" level="1" type="melee-physical-attack-hate"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill_Var1_hid1_Dmg1" id="25055009" level="1" type="melee-physical-attack-hate"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill_Var1_hid2_Dmg1" id="25055010" level="1" type="melee-physical-attack-hate"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill_Var1_hid3_Dmg1" id="25055011" level="1" type="melee-physical-attack-hate"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill_Var2_Dmg1" id="25055012" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill_Var2_hid1_Dmg1" id="25055013" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill_Var2_hid2_Dmg1" id="25055014" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill_Var2_hid3_Dmg1" id="25055015" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill_Var3_Dmg1" id="25055016" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill_Var3_hid1_Dmg1" id="25055017" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill_Var3_hid2_Dmg1" id="25055018" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill_Var3_hid3_Dmg1" id="25055019" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill_DmgAdd1" id="25055020" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill_DmgAdd2" id="25055021" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_Flag_Stack" id="25070000" level="1" type="Modify-Ability-25"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_Flag_Trans" id="25070001" level="1" type="modify-ability-147"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_Flag_Dispel" id="25070002" level="1" type="dispel-type"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_Var1_Dmg1" id="25070003" level="1" type="melee-physical-attack-hate"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_Var1_hid1_Dmg1" id="25070004" level="1" type="melee-physical-attack-hate"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_Var2_Dmg1" id="25070005" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_Var2_hid1_Dmg1" id="25070006" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_Var3_Dmg1" id="25070007" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_Var3_hid1_Dmg1" id="25070008" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill_ShoutSP_Var1_Recycle" id="25090000" level="1" type="initialize-recycle-group"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill_ShoutSP_Var2_Critical" id="25090001" level="1" type="Modify-Ability-64"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill_ShoutSP_Var3_Hpheal" id="25090002" level="1" type="hp-heal"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill__ShoutSP_Var1_Dmg1" id="25090003" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill__ShoutSP_Var2_Dmg1" id="25090004" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill__ShoutSP_Var3_Dmg1" id="25090005" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_MainDealNuke_Var1_Dmg1" id="25150000" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_MainDealNuke_Var1_Dmg2" id="25150001" level="1" type="melee-physical-attack-sp-drain"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_MainDealNuke_Var1_SpDmg1" id="25150002" level="1" type="sp-damage"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_MainDealNuke_Var2_Dmg1" id="25150003" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_MainDealNuke_Var2_Dmg2" id="25150004" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_MainDealNuke_Var2_Imm" id="25150005" level="1" type="Modify-Ability-64"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_MainDealNuke_Var3_Dmg1" id="25150006" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_MainDealNuke_Var3_Dmg2" id="25150007" level="1" type="melee-physical-attack-drain"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_MainDealProb_Var1_Dmg1" id="25160000" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_MainDealProb_Var1_Dmg2" id="25160001" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_MainDealProb_Var1_HpDmg1" id="25160002" level="1" type="hp-damage"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_MainDealProb_Var2_Dmg1" id="25160003" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_MainDealProb_Var2_Dmg2" id="25160004" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_MainDealProb_Var2_SpDmg1" id="25160005" level="1" type="sp-damage"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_MainDealProb_Var3_Dmg1" id="25160006" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_MainDealProb_Var3_Dmg2" id="25160007" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_MainDealProb_Var3_Flag" id="25160008" level="1" type="Modify-Ability-64"/>
+	<record alias="Assassin_Disturb_HeartStab_ItemSkill_MainDealProb_Var3_HealPower" id="25160009" level="1" type="modify-ability-18"/>
+	<record alias="Assassin_Disturb_HideEscape_ItemSkill_Var1_Imm_2s" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" function-3="block-parry" function-4="block-dodge" id="25170001" level="1" type="Modify-Ability-7"/>
+	<record alias="Assassin_Disturb_HideEscape_ItemSkill_Var1_Imm_binding" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" function-3="block-parry" function-4="block-dodge" id="25170002" level="1" type="Modify-Ability-7"/>
+	<record alias="Assassin_Disturb_HideEscape_ItemSkill_Var2_Stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="25170003" level="1" type="stun"/>
+	<record alias="Assassin_Disturb_HideEscape_ItemSkill_Var3_Hpheal" id="25170004" level="1" type="hp-heal"/>
+	<record alias="Assassin_Disturb_Down_BackStep_ItemSkill_Var1_Binding" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="25230000" level="1" type="modify-ability-144"/>
+	<record alias="Assassin_Disturb_Down_BackStep_ItemSkill_Var2_Binding" id="25230001" level="1" not-targetable="y" type="modify-ability-144"/>
+	<record alias="Assassin_Disturb_Down_BackStep_ItemSkill_Var1_Imm_1s" attribute-1="클래스-17" function-1="immune-damage" function-2="immune-debuff" id="25230002" level="1" type="modify-ability-144"/>
+	<record alias="Assassin_Disturb_Down_BackStep_ItemSkill_Var2_TargetBlock" id="25230003" level="1" not-targetable="y" type="modify-ability-144"/>
+	<record alias="Assassin_Disturb_Down_BackStep_ItemSkill_Var3_Hpheal" id="25230004" level="1" type="hp-heal"/>
+	<record alias="Assassin_Disturb_BackStep_ItemSkill_Var1_Buff" id="25240000" level="1" type="modify-ability-144"/>
+	<record alias="Assassin_Disturb_BackStep_ItemSkill_Var1_Buff_Stun" attribute-1="행동불가" attribute-2="기절" function-1="block-move" function-2="block-rotate" function-3="block-skill" function-4="block-dodge" function-5="block-bounce" function-6="block-parry" id="25240001" level="1" type="stun"/>
+	<record alias="Assassin_Disturb_BackStep_ItemSkill_Var2_Buff" id="25240002" level="1" type="modify-ability-144"/>
+	<record alias="Assassin_Disturb_BackStep_ItemSkill_Var2_Buff_Hpheal" id="25240003" level="1" type="hp-heal"/>
+	<record alias="Assassin_Disturb_BackStep_ItemSkill_Var3_Buff" id="25240004" level="1" type="modify-ability-144"/>
+	<record alias="Assassin_Disturb_BackStep_ItemSkill_Var3_Buff_Spheal" attribute-1="치유" id="25240005" level="1" type="sp-heal"/>
+	<record alias="Assassin_Disturb_BackStep_ItemSkill_Var3_Buff_SpDmg1" id="25240006" level="1" type="sp-damage"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill_KillBuff_Var1_Dmg1" id="25250001" level="1" type="melee-physical-attack"/>
+	<record alias="Assassin_Disturb_ShadowSlash_ItemSkill_KillBuff_Var1_Buff" id="25250002" level="1" type="modify-ability-18"/>
+	<record alias="Assassin_Disturb_SoulMask_PoisonSlash_Lv1_Damage" id="25263001" level="1" type="melee-physical-attack-hate"/>
+	<record alias="Assassin_Disturb_SoulMask_PoisonSlash_Lv2_Damage" id="25264001" level="1" type="melee-physical-attack-hate"/>
+</table>

@@ -1,0 +1,187 @@
+﻿<?xml version='1.0' encoding='utf-8' standalone='yes'?>
+<instrumentationManifest
+    xmlns="http://schemas.microsoft.com/win/2004/08/events"
+    xmlns:trace="http://schemas.microsoft.com/win/2004/08/events/trace"
+    xmlns:win="http://manifests.microsoft.com/win/2004/08/windows/events"
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://schemas.microsoft.com/win/2004/08/events eventman.xsd"
+    >
+  <instrumentation>
+    <counters
+			xmlns="http://schemas.microsoft.com/win/2005/12/counters"
+			xmlns:auto-ns1="http://schemas.microsoft.com/win/2004/08/events"
+			schemaVersion="1.1"
+			>
+      <provider callback = "custom"
+                applicationIdentity = "DuelBotDaemon.exe"
+                providerName = "DuelBotDaemon"
+                providerType = "userMode"
+                symbol = "DuelBotDaemon"
+                providerGuid = "{FA0BB63D-6331-4DE7-ADB6-DF113F4996A8}">
+        <counterSet	guid = "{B4F058CF-7921-4B6A-B635-AE9A204BAB15}"
+							uri = "BnS.DuelBotDaemon"
+							name = "BnS DuelBotDaemon"
+							description = "BnS DuelBotDaemon"
+							symbol = "DuelBot"
+							instances = "multipleAggregate">
+
+          <counter id			      = "1"
+                   uri			    = "BnS.DuelBotDaemon.BrainCount"
+                   name			    = "Brain Count"
+                   description	= "Brain Count"
+                   type         = "perf_counter_large_rawcount"
+                   detailLevel  = "standard">
+          </counter>
+          
+          <counter id			      = "2"
+                   uri			    = "BnS.DuelBotDaemon.BrainCreatedCountPerSec"
+                   name			    = "Brain Created Count/sec"
+                   description	= "Brain Created Count/sec"
+                   type         = "perf_counter_bulk_count"
+                   detailLevel  = "standard">
+          </counter>
+          
+          <counter id			      = "3"
+                   uri			    = "BnS.DuelBotDaemon.DuelBotCreatureCount"
+                   name			    = "DuelBotCreatureCount"
+                   description	= "DuelBotCreatureCount"
+                   type         = "perf_counter_large_rawcount"
+                   detailLevel  = "standard">
+          </counter>
+          
+          <counter id			      = "4"
+                   uri			    = "BnS.DuelBotDaemon.DuelBotSummonedCount"
+                   name			    = "DuelBotSummonedCount"
+                   description	= "DuelBotSummonedCount"
+                   type         = "perf_counter_large_rawcount"
+                   detailLevel  = "standard">
+          </counter>
+          
+          <counter id			      = "5"
+                   uri			    = "BnS.DuelBotDaemon.DuelBotPcCount"
+                   name			    = "DuelBotPcCount"
+                   description	= "DuelBotPcCount"
+                   type         = "perf_counter_large_rawcount"
+                   detailLevel  = "standard">
+          </counter>
+          
+          <counter id			      = "6"
+                   uri			    = "BnS.DuelBotDaemon.DuelBotNpcCount"
+                   name			    = "DuelBotNpcCount"
+                   description	= "DuelBotNpcCount"
+                   type         = "perf_counter_large_rawcount"
+                   detailLevel  = "standard">
+          </counter>
+          
+          <counter id			      = "7"
+                   uri			    = "BnS.DuelBotDaemon.ControlledPlayingActionsCount"
+                   name			    = "ControlledPlayingActionsCount"
+                   description	= "ControlledPlayingActionsCount"
+                   type         = "perf_counter_large_rawcount"
+                   detailLevel  = "standard">
+          </counter>
+          
+          <counter id			      = "8"
+                   uri			    = "BnS.DuelBotDaemon.DuelBotTaskCreatedCountPerSec"
+                   name			    = "DuelBotTask Created Count/sec"
+                   description	= "DuelBotTask Created Count/sec"
+                   type         = "perf_counter_bulk_count"
+                   detailLevel  = "standard">
+          </counter>
+          
+          <counter id			      = "9"
+                   uri			    = "BnS.DuelBotDaemon.DuelBotThinkTaskCount"
+                   name			    = "DuelBotThinkTaskCount"
+                   description	= "DuelBotThinkTaskCount"
+                   type         = "perf_counter_large_rawcount"
+                   detailLevel  = "standard">
+          </counter>
+          
+          <counter id			      = "10"
+                   uri			    = "BnS.DuelBotDaemon.SyncDuelBotBrainTaskCount"
+                   name			    = "SyncDuelBotBrainTaskCount"
+                   description	= "SyncDuelBotBrainTaskCount"
+                   type         = "perf_counter_large_rawcount"
+                   detailLevel  = "standard">
+          </counter>
+          
+          <counter id			      = "11"
+                   uri			    = "BnS.DuelBotDaemon.DiffSyncDuelBotBrainTaskCount"
+                   name			    = "DiffSyncDuelBotBrainTaskCount"
+                   description	= "DiffSyncDuelBotBrainTaskCount"
+                   type         = "perf_counter_large_rawcount"
+                   detailLevel  = "standard">
+          </counter>
+          
+          <counter id			      = "12"
+                   uri			    = "BnS.DuelBotDaemon.ActionNotifyDuelBotBrainTaskCount"
+                   name			    = "ActionNotifyDuelBotBrainTaskCount"
+                   description	= "ActionNotifyDuelBotBrainTaskCount"
+                   type         = "perf_counter_large_rawcount"
+                   detailLevel  = "standard">
+          </counter>
+          
+          <counter id			      = "13"
+                   uri			    = "BnS.DuelBotDaemon.UseSkillFailBotBrainTaskCountPerSec"
+                   name			    = "UseSkillFailBotBrainTaskCount/sec"
+                   description	= "UseSkillFailBotBrainTaskCount/sec"
+                   type         = "perf_counter_bulk_count"
+                   detailLevel  = "standard">
+          </counter>
+          
+          <counter id			      = "14"
+                   uri			    = "BnS.DuelBotDaemon.CancelSkillActionBotBrainTaskCountPerSec"
+                   name			    = "CancelSkillActionBotBrainTaskCountPerSec/sec"
+                   description	= "CancelSkillActionBotBrainTaskCountPerSec/sec"
+                   type         = "perf_counter_bulk_count"
+                   detailLevel  = "standard">
+          </counter>
+          
+          <counter id			      = "15"
+                   uri			    = "BnS.DuelBotDaemon.EffectCatalogItemCount"
+                   name			    = "EffectCatalogItemCount"
+                   description	= "EffectCatalogItemCount"
+                   type         = "perf_counter_large_rawcount"
+                   detailLevel  = "standard">
+          </counter>          
+        </counterSet>
+      </provider>
+    </counters>
+  </instrumentation>
+</instrumentationManifest>
+
+<!-- bw : 151002 new하는 객체 조사.
+  DuelBotBrain
+
+  DuelBotCreature
+  DuelBotSummoned
+  DuelBotPc
+  DuelBotNpc
+  ControlledPlayingActions
+
+DuelBotThread       : 굳이
+DuelBotGameChannel  : 굳이
+
+  DuelBotTask
+DuelBotUnloadAllTask      : 굳이
+  DuelBotThinkTask
+CombatStartTask         : 굳이
+CreateDuelBotBrainTask  : 브래인수와 동일
+  SyncDuelBotBrainTask
+  DiffSyncDuelBotBrainTask
+RemoveDuelBotBrainTask  : 굳이
+SkillListDuelBotBrainTask : 굳이
+RemoveCreatureTask  : 굳이
+  ActionNotifyDuelBotBrainTask  : Sync or diff와 비례할듯.
+  UseSkillFailBotBrainTask  : 일단 실패가 나는 횟수를 확인하기 위해 필요할듯.
+  CancelSkillActionBotBrainTask : 일단 실패가 나는 횟수를 확인하기 위해 필요할듯.
+CreatureInfoForMonitoringBotBrainTask : 굳이
+
+CheckPingTimer  : 굳이
+UpdatePerfCounter : 굳이
+BrainThinkTimer : 굳이
+
+  EffectCatalog::Item
+
+-->
