@@ -17,6 +17,7 @@ were never bound; production PID 25828 stayed alive.
 | 9 | Window visual structure | MATCH | Both open a 1024x480 `BnS Console:Main` window with the same child classes/rects (Log, LogView, Status, LogControl, Tool, status bar); screenshots `analysis/window_original.png` and
   `analysis/window_reconstruction.png` |
 | 10 | AIAgentDLL exports called by the reconstruction | PASS | `GetVersion`→`0.3.9.16`, `SetLogPath`/`SetDataPath`/`LoadSharedData` return; measured `loading time: 14047` (original 14688); wire differential still 0 failures |
+| 11 | Swap in reconstructed `AIAgentDLL.dll` | PASS | daemon log multiset still 146/146 identical, wire differential 0 failures; AIAgent `devel\*AILogger.log` is 0 bytes with production `DISABLE` and 244 bytes / 6 lines (same as original) when `DEVEL_LOG_LEVEL=DEBUG` |
 
 ## Wire scenarios (all byte-identical)
 

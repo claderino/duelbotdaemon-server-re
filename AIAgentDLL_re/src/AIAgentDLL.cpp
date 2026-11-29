@@ -32,18 +32,34 @@ std::wstring Stamp() {
     return b;
 }
 
-void WriteLogLine(const wchar_t* tag, const wchar_t* line) {
-    std::wstring dir = g_logPath + L"devel\\";
-    EnsureDir(dir);
-    std::wstring path = dir + Stamp() + tag + L".log";
-    HANDLE h = CreateFileW(path.c_str(), FILE_APPEND_DATA, FILE_SHARE_READ | FILE_SHARE_WRITE,
-                           NULL, OPEN_ALWAYS, FILE_ATTRIBUTE_NORMAL, NULL);
+std::wstring LogFileBase(const wchar_t* tag) {
+    EnsureDir(g_logPath + L"devel\\");
+    return g_logPath + L"devel/" + Stamp() + tag + L".log";
+}
+
+void WriteLogFile(const wchar_t* tag, const std::wstring& text) {
+    HANDLE h = CreateFileW(LogFileBase(tag).c_str(), FILE_APPEND_DATA,
+                           FILE_SHARE_READ | FILE_SHARE_WRITE, NULL, OPEN_ALWAYS,
+                           FILE_ATTRIBUTE_NORMAL, NULL);
     if (h == INVALID_HANDLE_VALUE) return;
     SetFilePointer(h, 0, NULL, FILE_END);
-    std::wstring text = std::wstring(L"[I] ") + line + L"\r\n";
-    DWORD n = 0;
-    WriteFile(h, text.c_str(), (DWORD)(text.size() * sizeof(wchar_t)), &n, NULL);
+    int n = WideCharToMultiByte(CP_UTF8, 0, text.c_str(), (int)text.size(), NULL, 0, NULL, NULL);
+    if (n > 0) {
+        char* bytes = new char[n];
+        WideCharToMultiByte(CP_UTF8, 0, text.c_str(), (int)text.size(), bytes, n, NULL, NULL);
+        DWORD written = 0;
+        WriteFile(h, bytes, (DWORD)n, &written, NULL);
+        delete[] bytes;
+    }
     CloseHandle(h);
+}
+
+bool DevelEnabled() {
+    wchar_t value[64] = L"";
+    wchar_t ini[MAX_PATH];
+    swprintf_s(ini, MAX_PATH, L"%sConfiguration.ini", g_dataPath.c_str());
+    GetPrivateProfileStringW(L"Logger", L"DEVEL_LOG_LEVEL", L"DISABLE", value, 64, ini);
+    return _wcsicmp(value, L"DISABLE") != 0 && value[0] != L'\0';
 }
 
 // ---- object / vtable ---------------------------------------------------------------------------
@@ -64,15 +80,17 @@ struct Logger {
 void* LoggerInit(void* self, const wchar_t* name, int) {
     Logger* l = (Logger*)self;
     if (name) l->name = name;
-    std::wstring dir = g_logPath + L"devel\\";
-    EnsureDir(dir);
-    std::wstring path = dir + Stamp() + l->name + L".log";
+    std::wstring path = LogFileBase(l->name.c_str());
     l->file = CreateFileW(path.c_str(), FILE_APPEND_DATA, FILE_SHARE_READ | FILE_SHARE_WRITE,
                           NULL, OPEN_ALWAYS, FILE_ATTRIBUTE_NORMAL, NULL);
+    if (DevelEnabled())
+        WriteLogFile(l->name.c_str(), L"[I] Open Devel Log : " + l->name + L" => " + path + L" \r\n");
     return NULL;
 }
 void* LoggerClose(void* self) {
     Logger* l = (Logger*)self;
+    if (DevelEnabled())
+        WriteLogFile(l->name.c_str(), L"[I] Close Devel Log " + l->name + L" \r\n");
     if (l->file != INVALID_HANDLE_VALUE && l->file) CloseHandle(l->file);
     l->file = INVALID_HANDLE_VALUE;
     return NULL;
@@ -129,7 +147,15 @@ EXPORT void SetDataPath(const wchar_t* p) { if (p) g_dataPath = p; }
 EXPORT void LoadSharedData() {
     if (g_loaded) return;
     InitVtables();
-    WriteLogLine(L"AILogger", L"데이터를 로딩 중입니다...");
+    bool devel = DevelEnabled();
+    std::wstring logPath = LogFileBase(L"AILogger");
+    HANDLE marker = CreateFileW(logPath.c_str(), FILE_APPEND_DATA,
+                                FILE_SHARE_READ | FILE_SHARE_WRITE, NULL, OPEN_ALWAYS,
+                                FILE_ATTRIBUTE_NORMAL, NULL);
+    if (marker != INVALID_HANDLE_VALUE) CloseHandle(marker);   // original creates the file even when disabled
+    if (devel)
+        WriteLogFile(L"AILogger", L"[I] Open Devel Log : AILogger => " + logPath + L" \r\n\r\n"
+                                  L"[I] 데이터를 로딩 중입니다...\r\n");
 
     wchar_t ini[MAX_PATH];
     swprintf_s(ini, MAX_PATH, L"%sConfiguration.ini", g_dataPath.c_str());
@@ -154,7 +180,9 @@ EXPORT void LoadSharedData() {
             p += wcslen(p) + 1;
         }
     }
-    WriteLogLine(L"AILogger", L"데이터 로드가 완료되었습니다.");
+    if (devel)
+        WriteLogFile(L"AILogger", L"[I] 데이터 로드가 완료되었습니다. \r\n"
+                                  L"[I] Close Devel Log AILogger \r\n\r\n");
     g_loaded = true;
 }
 
