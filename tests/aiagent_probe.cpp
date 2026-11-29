@@ -13,6 +13,7 @@ typedef void* (*GetFn)(uint64_t);
 typedef void (*DeleteFn)(void*);
 
 int wmain(int argc, wchar_t** argv) {
+    setvbuf(stdout, NULL, _IONBF, 0);
     const wchar_t* dll = argc > 1 ? argv[1] : L"D:\\service\\DuelbotDaemon\\bin\\AIAgentDLL.dll";
     const wchar_t* data = argc > 2 ? argv[2] : L"C:\\serverside_re\\duelbot\\tests\\ours\\AIAgent\\";
     const wchar_t* log  = argc > 3 ? argv[3] : L"C:\\serverside_re\\duelbot\\tests\\ours\\log\\AIAgent\\";

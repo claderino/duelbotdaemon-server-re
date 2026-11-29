@@ -23,7 +23,7 @@ image base `0x180000000`, entry `0x83B74`). Unlike `DuelBotDaemon.exe` this DLL 
 | 3 | `Free` | 0x26F50 | inline | calls vtable `+0x190` (virtual destructor), zeroes caller's pointer |
 | 4 | `Get` | 0x26F40 | 0x1C6C0 | returns a per-id object (dynamic probe shows a fresh pointer per call) |
 | 5 | `GetVersion` | 0x26EC0 | inline | returns wide string **L"0.3.9.16"** (verified by calling it) |
-| 6 | `LoadSharedData` | 0x26EF0 | 0x1A7E0 | loads `Configuration.ini` + 138 data files; returns 1 |
+| 6 | `LoadSharedData` | 0x26EF0 | 0x1A7E0 | `void`; loads `Configuration.ini` + 137 distinct data files (161 load operations) |
 | 7 | `New` | 0x26F10 | ctor 0x1EE50 | allocates **0x260** bytes, constructs a `CAIAgent2` |
 | 8 | `SetDataPath` | 0x26EE0 | 0x19C50 | stores wide path |
 | 9 | `SetLogPath` | 0x26ED0 | 0x19CD0 | stores wide path; appends `devel\` directly (pass a trailing backslash) |
@@ -35,8 +35,8 @@ image base `0x180000000`, entry `0x83B74`). Unlike `DuelBotDaemon.exe` this DLL 
 ```
 GetVersion -> 0.3.9.16
 SetLogPath(private)... SetDataPath(private)...
-LoadSharedData -> 1 in 4812..5078 ms   (with real AIAgent\ data)
-LoadSharedData -> 1 in 0 ms            (with an empty data directory)
+LoadSharedData -> void, 4812..5078 ms  (with real AIAgent\ data; probe printed EAX=1)
+LoadSharedData -> void, 0 ms           (with an empty data directory)
 New(0x11) -> heap object, vtable printed (52 slots through +0x1A0)
 slot +0x168 -> RVA 0x26E40: `mov rax,[rcx+0x150]; ret` (getter)
 iface (returned by the getter) vtable slots: 2fc40 2ff70 2ffd0 2ffe0 30020 30140 30260 30380
@@ -63,7 +63,7 @@ Failure behavior (dynamic): temporarily removing one weight CSV from the private
 copy changed exactly one log record, from
 `[I] "weight/weight_blademaster_blademaster.csv" 파일을 Weight Loader에 'WEIGHT_BLADEMASTER_BLADEMASTER'태그로 등록하였습니다.`
 to `[E] "weight/weight_blademaster_blademaster.csv" 파일을 읽는데 실패하였습니다.`;
-`LoadSharedData` still returned **1** (failure is logged, not propagated).
+`LoadSharedData` still returned normally (void; failure is logged, not propagated).
 
 i.e. standard Snappy ABI: `snappy_compress(in,inlen,out,*outlen)->0`,
 `snappy_uncompressed_length(in,inlen,*declen)->0`, `snappy_validate_compressed_buffer->0`,
