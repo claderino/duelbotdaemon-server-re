@@ -499,17 +499,30 @@ bool DuelBotDaemon::initialize() {
                         g_clusters[i].id, g_clusters[i].ip.c_str());
     }
 
+    // The original loads AIAgentDLL.dll by bare name (exe dir / CWD / PATH) and calls
+    // GetVersion, SetDataPath, SetLogPath, LoadSharedData in that order (RE report).
+    HMODULE ai = LoadLibraryW(L"AIAgentDLL.dll");
+    typedef const wchar_t* (*GetVersionFn)();
+    typedef void (*SetPathFn)(const wchar_t*);
+    typedef int (*LoadFn)();
+    const wchar_t* aiVersion = L"0.3.9.16";
+    GetVersionFn aiGetVersion = ai ? (GetVersionFn)GetProcAddress(ai, "GetVersion") : NULL;
+    SetPathFn aiSetLogPath = ai ? (SetPathFn)GetProcAddress(ai, "SetLogPath") : NULL;
+    SetPathFn aiSetDataPath = ai ? (SetPathFn)GetProcAddress(ai, "SetDataPath") : NULL;
+    LoadFn aiLoad = ai ? (LoadFn)GetProcAddress(ai, "LoadSharedData") : NULL;
+    if (aiGetVersion) {
+        const wchar_t* v = aiGetVersion();
+        if (v && *v) aiVersion = v;
+    }
     blood::LogWrite(3, L"DuelBotDaemon.cpp", 304,
                     L"[duelbot-daemon], load aiagent dll (AIAgentDLL.dll version 0.3.9.16)",
-                    kTag, kFunc, L"0.3.9.16");
+                    kTag, kFunc, aiVersion);
     blood::LogWrite(3, L"DuelBotDaemon.cpp", 305,
                     L"[duelbot-daemon], wait for loading shared data at aiagent dll...",
                     kTag, kFunc, L"");
-    // The original loads the AIAgent shared data (AIAgent\weight\*.csv, ~60 MB) here.
-    wchar_t dllPath[MAX_PATH];
-    swprintf_s(dllPath, MAX_PATH, L"%sAIAgentDLL.dll", data.rootPath.empty() ? L"" : data.rootPath.c_str());
-    HMODULE ai = LoadLibraryW(dllPath);
-    if (ai) Sleep(6000);
+    if (aiSetLogPath) aiSetLogPath(data.aiagentLogPath.c_str());
+    if (aiSetDataPath) aiSetDataPath(data.aiagentDataPath.c_str());
+    if (aiLoad) aiLoad();
     blood::LogWrite(3, L"DuelBotDaemon.cpp", 343,
                     L"[duelbot-daemon], load completed.", kTag, kFunc, L"");
     return true;

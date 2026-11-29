@@ -16,6 +16,7 @@ were never bound; production PID 25828 stayed alive.
 | 8 | Double-click (no args, real console), 2 minutes | PASS (logs) | `tests/window_mode.py`: both alive after 120 s; 43/43 startup records identical after path/port/loading-time normalization |
 | 9 | Window visual structure | MATCH | Both open a 1024x480 `BnS Console:Main` window with the same child classes/rects (Log, LogView, Status, LogControl, Tool, status bar); screenshots `analysis/window_original.png` and
   `analysis/window_reconstruction.png` |
+| 10 | AIAgentDLL exports called by the reconstruction | PASS | `GetVersion`→`0.3.9.16`, `SetLogPath`/`SetDataPath`/`LoadSharedData` return; measured `loading time: 14047` (original 14688); wire differential still 0 failures |
 
 ## Wire scenarios (all byte-identical)
 
