@@ -25,3 +25,5 @@ cfg*.tmp
 *.pdb
 *.ilk
 *.map
+tests/*.exe
+analysis/tmp_*.txt
