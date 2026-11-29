@@ -75,6 +75,9 @@ config, the exe listens on 22400 (and 32400 only when `open-debug-port` is enabl
 
 ## Scope decisions
 
+* Window (double-click) mode uses a native Win32 console because the original
+  `bsConsole_sv64.dll` is ABI-incompatible with the reconstructed log record;
+  the captured window layout, child controls and log text are reproduced.
 * The AI engine itself lives in the closed-source `AIAgentDLL.dll`; the
   reconstruction reproduces the daemon-side observable behaviour (DLL load,
   config/data paths, brain lifecycle, wire replies, log records) and ships the

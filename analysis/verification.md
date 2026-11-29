@@ -13,6 +13,9 @@ were never bound; production PID 25828 stayed alive.
 | 5 | Runtime log multiset | PASS | `tests/diff_logs2.py`: 146 vs 146 records, 0 only-original, 0 only-reconstruction |
 | 6 | Release EXE smoke test | PASS | `release\DuelBotDaemon.exe --text --conf=tests\ours\config` bound 22701, replied `06000200791e` to a valid hello, `loading time: 15032` (original 14688) |
 | 7 | Port isolation | PASS | `Get-NetTCPConnection -State Listen` showed only 22700/22701 for test processes |
+| 8 | Double-click (no args, real console), 2 minutes | PASS (logs) | `tests/window_mode.py`: both alive after 120 s; 43/43 startup records identical after path/port/loading-time normalization |
+| 9 | Window visual structure | MATCH | Both open a 1024x480 `BnS Console:Main` window with the same child classes/rects (Log, LogView, Status, LogControl, Tool, status bar); screenshots `analysis/window_original.png` and
+  `analysis/window_reconstruction.png` |
 
 ## Wire scenarios (all byte-identical)
 
@@ -35,6 +38,11 @@ cmd10/11/20 empty, badcmd: matching logs/replies
   earlier than in the original (record multiset is identical).
 * Brain ids are a fresh in-process counter; a long-running oracle naturally has a
   higher counter than a freshly started reconstruction.
+* The original `bsConsole_sv64.dll` cannot be driven from the reconstructed
+  `LogBuffer` ABI (it crashes on `EnqueueLogRecord`), so window mode uses a native
+  Win32 console that reproduces the captured window/control layout and log text.
+  The original caption is nondeterministic (`BnS Console` or `<name> <version>`);
+  ours always uses `<name> <version>`.
 * The proprietary AI decisions inside `AIAgentDLL.dll` are not reimplemented;
   the daemon-side lifecycle, data/DLL loading, CLI, logs and wire protocol are.
 * Fragmented brain-sync payload semantics beyond the observed ack behaviour are

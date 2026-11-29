@@ -9,6 +9,10 @@ SOURCE_FILE("WindowConsole.cpp");
 
 namespace blood {
 
+// The final reconstruction draws the console natively (the original bsConsole_sv64.dll
+// cannot be driven from the reconstructed LogBuffer ABI). See NativeConsole.cpp.
+Console* CreateNativeWindowConsole();
+
 namespace {
 const wchar_t* StateText(int s) {
     static const wchar_t* const kNames[10] = {
@@ -178,6 +182,6 @@ DWORD WINAPI WindowThread(void* arg) {
 
 } // anonymous namespace
 
-Console* CreateWindowConsole() { return new WindowConsole; }
+Console* CreateWindowConsole() { return CreateNativeWindowConsole(); }
 
 } // namespace blood
